@@ -2,7 +2,7 @@
 """True-scale SVGs for the Cherry Hallway Console plan (+ drawbore and leg-layout details).
 
 Usage: python3 tools/woodworking/cherry_console_drawings.py
-Writes public/static/woodworking/cherry-console-{front,side,plan,drawbore,legs}.svg
+Writes public/static/woodworking/cherry-console-{front,side,plan,drawbore,legs,taper}.svg
 Geometry in inches. Reuses the Drawing helper from modern_craftsman_drawings.py.
 Every label is built from the constants below with frac(), so edit them and re-run.
 """
@@ -31,6 +31,11 @@ NEAR = (STOCK_T - TEN_T) / 2           # 7/32 leg face to mortise (tenon centred
 PIN_D, PIN_IN, OFF, BLIND = 1 / 8, 0.5, 1 / 32, 0.25
 PINS_LONG, PIN_SHORT = (0.75, 2.75), 1.75     # pin heights below the leg/apron top
 RAIL_ZONE = (LEG_L - RAIL_TOP, LEG_L - RAIL_TOP + RAIL_H)   # 24..26 1/2 below leg top
+# optional taper: the two mortised (inside) faces only, starting below the lower-rail mortise
+TAPER_START = RAIL_ZONE[1]             # 26 1/2 below the leg top = bottom of the rail mortise
+TAPER_LEN = LEG_L - TAPER_START        # 6 3/4
+FOOT = 1.0                             # leg section at the floor (1 x 1)
+TAPER_OFF = LEG - FOOT                 # 1/2 off each inside face
 
 EXTRA = """
 <style>
@@ -79,13 +84,18 @@ class CDrawing(Drawing):
         self.add(f'<line class="dim" x1="{px:.1f}" y1="{b+14:.1f}" x2="{px:.1f}" y2="{b:.1f}" marker-end="url(#a)"/>')
         self.text(px if lx is None else lx, a - 18 if ly is None else ly, label, "t", anchor)
 
+    def taper_wedge(self, edge_x, direction):
+        """Dashed wedge removed by the optional leg taper; edge_x = the leg's inner edge, direction -1 = leg is to the left of it."""
+        y0 = TOP_T + TAPER_START
+        self.poly([(edge_x, y0), (edge_x + direction * TAPER_OFF, H), (edge_x, H)], "hid")
+
     def floor(self, x1, x2):
         self.add(f'<line class="floor" x1="{self.x(x1):.1f}" y1="{self.y(H):.1f}" '
                  f'x2="{self.x(x2):.1f}" y2="{self.y(H):.1f}"/>')
 
 
 def front(path):
-    d = CDrawing(760, 580, 95, 100)
+    d = CDrawing(760, 620, 95, 100)
     d.text(20, 24, "Front elevation — 1 in = 12 px", "h", "start")
     sy = H - RAIL_TOP - SHELF_T
     ry = H - RAIL_TOP
@@ -95,6 +105,7 @@ def front(path):
     d.rect(R0, TOP_T, R1, H, "leg")
     d.rect(L1, TOP_T, R0, TOP_T + AP_H, "face")
     d.rect(L1, ry, R0, ry + RAIL_H, "face")
+    d.taper_wedge(L1, -1); d.taper_wedge(R0, +1)
     d.floor(-3, W + 3)
     d.text(d.x(W / 2), d.y(TOP_T + AP_H / 2) + 4, f"front apron {frac(STOCK_T)} × {frac(AP_H)}", "n")
     d.text(d.x(W / 2), d.y(ry + RAIL_H / 2) + 4, f"lower rail {frac(STOCK_T)} × {frac(RAIL_H)}", "n")
@@ -118,11 +129,12 @@ def front(path):
     d.dim_h(L1, R0, yb, f"{frac(SH_L)} shoulder to shoulder (+ {frac(TEN)} tenon each end = {frac(CUT_L)} cut)",
             pyo=d.y(H), below=True)
     d.dim_h(R0, R1, yb, frac(LEG), pyo=d.y(H), below=True)
+    d.text(d.x(W / 2), yb + 44, f"Dashed wedges at the foot of each leg = the optional {frac(FOOT)} taper (see the tapered-leg section).", "n")
     d.save(path, "Cherry hallway console, front elevation")
 
 
 def side(path):
-    d = CDrawing(420, 580, 95, 100)
+    d = CDrawing(420, 620, 95, 100)
     d.text(20, 24, "Side elevation — 1 in = 12 px", "h", "start")
     sy = H - RAIL_TOP - SHELF_T
     ry = H - RAIL_TOP
@@ -132,6 +144,7 @@ def side(path):
     d.rect(B0, TOP_T, B1, H, "leg")
     d.rect(F1, TOP_T, B0, TOP_T + AP_H, "face")
     d.rect(F1, ry, B0, ry + RAIL_H, "face")
+    d.taper_wedge(F1, -1); d.taper_wedge(B0, +1)
     d.floor(-3, D + 3)
     d.text(d.x(D / 2), d.y(TOP_T + AP_H / 2) - 2, "side apron", "n")
     d.text(d.x(D / 2), d.y(TOP_T + AP_H / 2) + 12, f"{frac(STOCK_T)} × {frac(AP_H)}", "n")
@@ -148,6 +161,7 @@ def side(path):
     d.dim_h(F1, B0, yb, f"{frac(SH_S)} shoulders", pyo=d.y(H), below=True)
     d.dim_h(B0, B1, yb, frac(LEG), pyo=d.y(H), below=True)
     d.text(d.x(D / 2), yb + 34, f"cut {frac(CUT_S)} with {frac(TEN)} tenons", "n")
+    d.text(d.x(D / 2), yb + 50, "dashed = optional leg taper", "n")
     d.save(path, "Cherry hallway console, side elevation")
 
 
@@ -357,6 +371,51 @@ def legs(path):
     d.save(path, "Cherry hallway console, leg layout", extra=EXTRA)
 
 
+def taper(path):
+    """Optional taper: leg profile (both views are identical for the front-left leg) + the foot section."""
+    d = CDrawing(820, 640, 150, 100)
+    d.text(20, 24, "Optional tapered leg — front-left leg (1 in = 12 px; foot 1 in = 48 px)", "h", "start")
+    x, y = d.x, d.y
+    def view(u0, title, edge):
+        pts = [(u0, 0), (u0 + LEG, 0), (u0 + LEG, TAPER_START), (u0 + FOOT, LEG_L), (u0, LEG_L)]
+        d.poly(pts, "leg")
+        d.poly([(u0 + FOOT, LEG_L), (u0 + LEG, TAPER_START), (u0 + LEG, LEG_L)], "hid")
+        d.line(u0 - 6 / S, TAPER_START, u0 + LEG + 6 / S, TAPER_START, "hid")
+        d.text(x(u0 + LEG / 2), y(0) - 24, title, "ts")
+        d.text(x(u0 + LEG / 2), y(0) - 10, edge, "n")
+    view(0, "from the front", "tapered edge = inner face")
+    view(16, "from the left end", "tapered edge = back face")
+    d.add(f'<line class="floor" x1="{x(-1):.1f}" y1="{y(LEG_L):.1f}" x2="{x(16 + LEG + 1):.1f}" y2="{y(LEG_L):.1f}"/>')
+    d.dim_v(0, TAPER_START, x(0) - 24, f"{frac(TAPER_START)} straight", pxo=x(0))
+    d.dim_v(TAPER_START, LEG_L, x(0) - 24, f"{frac(TAPER_LEN)} taper", pxo=x(0))
+    d.dim_v(0, LEG_L, x(0) - 50, f"{frac(LEG_L)} leg", pxo=x(0))
+    d.dim_h(0, LEG, y(LEG_L) + 22, f"{frac(LEG)} → {frac(FOOT)}", pyo=y(LEG_L), below=True)
+    d.dim_h(16, 16 + LEG, y(LEG_L) + 22, f"{frac(LEG)} → {frac(FOOT)}", pyo=y(LEG_L), below=True)
+    d.text(x(LEG) + 8, y(TAPER_START) - 4, "taper starts at the bottom of", "n", "start")
+    d.text(x(LEG) + 8, y(TAPER_START) + 8, "the lower-rail mortise", "n", "start")
+    # foot section, plan view: front at the bottom, outer corner stays square
+    K = 48
+    k = CDrawing(1, 1, 560, 190, s=K)
+    k.text(540, 140, "Foot section, looking down", "ts", "start")
+    k.rect(0, 0, LEG, LEG, "hid")
+    k.rect(0, LEG - FOOT, FOOT, LEG, "leg")
+    k.text(k.x(FOOT / 2), k.y(LEG - FOOT / 2) + 4, f"{frac(FOOT)} × {frac(FOOT)}", "t")
+    k.text(k.x(LEG) + 8, k.y(LEG - FOOT) + 4, "inner face tapers", "n", "start")
+    k.text(k.x(0) - 4, k.y(LEG - FOOT) - 8, "back face tapers", "n", "start")
+    k.text(k.x(0) - 8, k.y(LEG) - 10, "outer faces", "n", "end")
+    k.text(k.x(0) - 8, k.y(LEG) + 2, "stay plumb", "n", "end")
+    k.text(k.x(FOOT / 2), k.y(LEG) + 18, "front", "n")
+    k.dim_h(FOOT, LEG, k.y(LEG) + 36, frac(TAPER_OFF), pyo=k.y(LEG), below=True)
+    d.p += k.p
+    notes = [f"Taper only the two mortised (inside) faces, from {frac(TAPER_START)} below the leg top (the bottom of the lower-rail mortise) to the foot.",
+             f"The foot ends {frac(FOOT)} × {frac(FOOT)}: {frac(TAPER_OFF)} comes off each inside face over {frac(TAPER_LEN)}, about {__import__('math').degrees(__import__('math').atan(TAPER_OFF / TAPER_LEN)):.1f}° per face.",
+             "The two outer faces stay plumb, so the legs still read as square at the corners. Cut every mortise first, on the square leg.",
+             "Dashed wedge = wood removed. The other three legs are the same part turned or mirrored, tapering the faces that carry mortises."]
+    for i, t in enumerate(notes):
+        d.text(20, 574 + 16 * i, t, "n", "start")
+    d.save(path, "Cherry hallway console, optional tapered leg", extra=EXTRA)
+
+
 if __name__ == "__main__":
     out = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
     os.makedirs(out, exist_ok=True)
@@ -365,4 +424,5 @@ if __name__ == "__main__":
     plan(os.path.join(out, "cherry-console-plan.svg"))
     drawbore(os.path.join(out, "cherry-console-drawbore.svg"))
     legs(os.path.join(out, "cherry-console-legs.svg"))
-    print("wrote 5 SVGs to", os.path.normpath(out))
+    taper(os.path.join(out, "cherry-console-taper.svg"))
+    print("wrote 6 SVGs to", os.path.normpath(out))
