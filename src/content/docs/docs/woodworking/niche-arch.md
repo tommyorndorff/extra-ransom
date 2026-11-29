@@ -133,6 +133,14 @@ In words: a base board lies flat. Two plywood ribs stand on it, each with a flat
 
 **Laying out a rib.** Draw a centerline, mark the arc center 1½″ above the bottom edge, tack a nail there and swing an 11⅛″ arc with a trammel stick. Mark the 21½″ width, drop the sides straight down from where the arc meets them, and cut. A 21½″ piece will not swing past the 14″ bandsaw's column (Jet JWBS-14CS, 1 HP), so **cut one rib with a jigsaw, sand it smooth, and use it as a pattern** (traced, or with a flush-trim router bit) for the second.
 
+**Cutting the rib template with a circle-cutting jig.** If you have a router circle jig, set the cut radius to **11⅛″** (11.097″), measured from the pivot to the edge of the cut. Some jigs read to the bit's centre and some to its cutting edge, so set it for the finished edge and test on scrap first.
+
+- The rib is a 152° segment of that circle, not a full circle: **21½″ wide, about 12⅝″ tall at the centre**, with the pivot **1½″ above the bottom edge** on the centreline.
+- Cut the arc with the jig, then square off the two sides and the bottom (sides about 4³⁄₁₆″ tall).
+- Cut the **template** this way, then trace or flush-trim the second rib from it.
+- A second, full-size template at the **11⅞″ outside radius** is handy for checking the real niche. The 11.847″ comes from the owner's sketch, so confirm it against the cardboard template on site.
+- The casing bending form uses a **10″** radius (an untested springback guess), and the casing's outer edge is **13⅛″**.
+
 ## Glue-up
 
 Do a **full dry run** with the form, straps and glue staged before opening the bottle.
