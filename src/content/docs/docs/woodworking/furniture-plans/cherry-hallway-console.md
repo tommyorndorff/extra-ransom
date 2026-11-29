@@ -11,7 +11,6 @@ A **proposed** build — fully dimensioned and detailed, but not yet cut. A narr
 - **Top overhang:** 1" all around the leg frame
 - **Lower shelf:** ~10" off the floor, resting on the lower rails
 - **Joinery:** mortise-and-tenon frame, drawbored; floating solid top
-- **Legs:** square, or [optionally tapered](#optional-tapered-legs) on the two inside faces below the lower rails
 
 ## Drawings (true scale)
 
@@ -125,28 +124,6 @@ The blue hole is drilled in the leg; the red hole is drilled in the tenon, cente
 - Drive the pins **one corner at a time**. A single pipe clamp is only for starting the joints, not for holding them.
 - **Test on scrap first:** make one joint in cherry with the same 5/16″ tenon and 1/8″ pin. A good result is a closed shoulder with no cracks around the pin; if the tenon splits, reduce the offset.
 
-## Optional: tapered legs
-
-The Woodsmith original has slim tapered legs, and the plan above works either way: the taper is cut **after** the joinery, so the cut list, mortise heights, pins and shoulder distances do not change. Leave the legs square for the stout version.
-
-[![Tapered leg: straight for the top 26½ inches, then tapering from 1½ to 1 inch over the last 6¾ inches, shown from the front and from the end with the foot section](/static/woodworking/cherry-console-taper.svg)](/static/woodworking/cherry-console-taper.svg)
-
-| Item | Value | Why |
-|---|---|---|
-| Faces tapered | The **two mortised (inside) faces** only | The outer faces stay plumb and flush with the aprons, so the legs still read as square at the corners and the frame still sits flat to a wall |
-| Taper starts | **26½″ below the leg top** | The bottom of the lower-rail mortise. Starting higher would thin the leg at the mortise; the taper is short (6¾″) because the lower rails sit so low |
-| Foot size | **1″ × 1″** (**est.**) | ½″ off each inside face, about 4.2° per face. For a subtler look use 1¼″ (¼″ off, about 2.1°) |
-| Leg length, cut list | **Unchanged** (33¼″) | The top and the foot stay square-cut |
-
-**Sequence.** Cut every mortise on the square leg first (and the Domino mortises, if you use them), then taper, then glue up.
-
-1. Mark the taper start line (26½″ from the top) on both inside faces and the foot size on the end grain.
-2. Scribe or pencil the line from the start mark to the foot corner on each inside face.
-3. Saw outside the line (bandsaw or a rip saw) and plane to it with a jointer plane, or use a tapering jig on the jointer or table saw. Plane toward the foot, with the grain.
-4. Ease the foot's arrises lightly and do the same on all four legs. Mirror the layout so each leg's two tapered faces are the two that carry mortises.
-
-Cherry tapers cleanly, but plane downhill along the grain and finish with a card scraper rather than sanding, which rounds the crisp start line.
-
 ## Domino option
 
 A Festool Domino can cut the apron joints instead of hand-cut tenons. The plan's 5/16″ mortise is 7.9 mm, so an **8 mm Domino** matches it, and a 40 mm Domino sits 20 mm (¾″) deep in each part.
@@ -176,4 +153,3 @@ A Festool Domino can cut the apron joints instead of hand-cut tenons. The plan's
 - Stretch to 48" long, or drop height to 30".
 - Add a drawer in the front apron (would change the front apron to a rail + drawer pocket).
 - Bump legs to 1¾" square for a heavier look (still cut from 8/4).
-- Taper the legs ([see above](#optional-tapered-legs)); a 1¾" leg tapers well to 1¼" at the foot.
