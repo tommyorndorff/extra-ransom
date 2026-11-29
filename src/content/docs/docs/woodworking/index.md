@@ -18,5 +18,6 @@ Notes on furniture and shop projects outside the bamboo rod bench — plans, bui
 - [Overarm Dust-Collection Arm (Proposed)](/docs/woodworking/overarm-dust-arm/) — C-shaped overhead dust pickup for the table saw from 1¼″ Sch 80 pipe, with printed 90° elbows
 - [Staved White Oak Niche Arch (Proposed)](/docs/woodworking/niche-arch/) — nine ripped and glued white oak staves forming the 23″ × 9″ segmental arch of a 44″ niche lining, with a two-rib plywood glue-up form, mitered legs and a table-saw setup; drawings attached
 - [Coopered Fly-Rod Tube (Proposed)](/docs/woodworking/rod-tube/) — octagonal cherry tube from eight tape-rolled staves (22.5° rips) with a 2″ clear bore for a sock'd 9′ 4-piece rod, a welted end, a magnet-held lid with a tether, and a list of 3D-printed glue-up aids; drawings attached
+- [Western NC Birdhouses (Proposed)](/docs/woodworking/birdhouse-plans/) — a bluebird house and a chickadee/titmouse house for Brevard, NC: 8:12 gabled boxes of white oak or cedar with a side door, vent slots and a drained floor, plus printed entrance portals, a quarter-turn latch and pivot caps; drawings and STLs attached
 - [Stair Railing (In Progress)](/docs/woodworking/stair-railing/) — white oak rail with cleat-mounted panel infill; drawing set PDF attached
 - [Tool Links](/docs/woodworking/tool-links/) — tools and suppliers worth knowing about

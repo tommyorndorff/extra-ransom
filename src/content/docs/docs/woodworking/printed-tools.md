@@ -186,3 +186,7 @@ The plans also call for these printed parts; none of them has an STL yet:
 ## Fly-rod tube aids
 
 The [Coopered Fly-Rod Tube](/docs/woodworking/rod-tube/) plan calls for nine printed glue-up and check parts (clamp saddles, V-cradles, bore and outside gauges, an octagonal swab, a magnet drill guide, angle gauges and a spacer ring). Their STLs and previews are listed on that page, and the source is [`generate_rod_tube_stls.py`](/static/woodworking-3d/generate_rod_tube_stls.py).
+
+## Birdhouse hardware
+
+The [Western NC Birdhouses](/docs/woodworking/birdhouse-plans/) plan uses printed entrance portals in three hole sizes (flush and tunnel versions), a quarter-turn door latch and pivot and fixed caps. Print them in ASA or PETG, not PLA. Their STLs and previews are listed on that page, and the source is [`generate_birdhouse_stls.py`](/static/woodworking-3d/generate_birdhouse_stls.py).
