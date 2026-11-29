@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-label="Side elevation of the fly-rod tube: base plug, 31 inch clear space, lid spigot, welts and lid">
+<title>Side elevation of the fly-rod tube: base plug, 31 inch clear space, lid spigot, welts and lid</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .bore{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .welt{fill:#e1c28f;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .joint{stroke:#4a3320;stroke-width:1;fill:none}
+  .circ{stroke:#b0452b;stroke-width:1.2;stroke-dasharray:6 3;fill:none}
+  .mag{fill:#b9bcc4;stroke:#444;stroke-width:1.1}
+  .felt{fill:#9a8a6a;stroke:#4a3320;stroke-width:.8}
+  .plug{fill:#d9b97f;stroke:#4a3320;stroke-width:1.3}
+</style>
+<rect class="bg" width="1000" height="330"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Side elevation, lid closed — 1 in = 26 px</text>
+<rect class="wood" x="60.00" y="135.88" width="848.25" height="68.25"/>
+<rect class="welt" x="60.00" y="127.75" width="19.50" height="84.50"/>
+<rect class="welt" x="888.75" y="127.75" width="19.50" height="84.50"/>
+<rect class="bore" x="81.12" y="144.00" width="807.62" height="52.00"/>
+<rect class="plug" x="60.00" y="144.00" width="19.50" height="52.00"/>
+<rect class="felt" x="79.50" y="144.00" width="1.62" height="52.00"/>
+<rect class="plug" x="888.75" y="144.39" width="19.50" height="51.22"/>
+<rect class="felt" x="887.12" y="144.39" width="1.62" height="51.22"/>
+<rect class="welt" x="908.25" y="127.75" width="19.50" height="84.50"/>
+<rect class="mag" x="904.74" y="131.00" width="3.51" height="9.75"/>
+<rect class="mag" x="908.25" y="131.00" width="3.51" height="9.75"/>
+<rect class="mag" x="904.74" y="199.25" width="3.51" height="9.75"/>
+<rect class="mag" x="908.25" y="199.25" width="3.51" height="9.75"/>
+<line class="ext" x1="60.0" y1="91.8" x2="60.0" y2="127.8"/>
+<line class="ext" x1="927.8" y1="91.8" x2="927.8" y2="127.8"/>
+<line class="dim" x1="60.0" y1="91.8" x2="927.8" y2="91.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="493.9" y="86.8" text-anchor="middle">33⅜″ closed</text>
+<line class="ext" x1="60.0" y1="246.2" x2="60.0" y2="212.2"/>
+<line class="ext" x1="908.2" y1="246.2" x2="908.2" y2="212.2"/>
+<line class="dim" x1="60.0" y1="246.2" x2="908.2" y2="246.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="484.1" y="241.2" text-anchor="middle">32⅝″ body (staves 34⅛″ before trimming)</text>
+<line class="ext" x1="81.1" y1="284.2" x2="81.1" y2="196.0"/>
+<line class="ext" x1="888.8" y1="284.2" x2="888.8" y2="196.0"/>
+<line class="dim" x1="81.1" y1="284.2" x2="888.8" y2="284.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="484.9" y="279.2" text-anchor="middle">31″ clear, felt to felt</text>
+<text class="n" x="69.8" y="174.0" text-anchor="middle">plug</text>
+<text class="n" x="918.0" y="174.0" text-anchor="middle">lid</text>
+<text class="n" x="482.5" y="174.0" text-anchor="middle">clear space for the rod in its sock</text>
+</svg>

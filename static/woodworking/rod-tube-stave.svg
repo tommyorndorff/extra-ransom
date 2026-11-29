@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Stave section: an 8-sided tube stave, 0.828 inch inside face, 1.087 inch outside face, 5/16 inch wall">
+<title>Stave section: an 8-sided tube stave, 0.828 inch inside face, 1.087 inch outside face, 5/16 inch wall</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .bore{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .welt{fill:#e1c28f;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .joint{stroke:#4a3320;stroke-width:1;fill:none}
+  .circ{stroke:#b0452b;stroke-width:1.2;stroke-dasharray:6 3;fill:none}
+  .mag{fill:#b9bcc4;stroke:#444;stroke-width:1.1}
+  .felt{fill:#9a8a6a;stroke:#4a3320;stroke-width:.8}
+  .plug{fill:#d9b97f;stroke:#4a3320;stroke-width:1.3}
+</style>
+<rect class="bg" width="1000" height="560"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Stave section — 1 in = 380 px (finished, and as cut)</text>
+<polygon class="welt" points="342.6,420.0 657.4,420.0 712.5,287.0 287.5,287.0"/>
+<polygon class="wood" points="342.6,420.0 657.4,420.0 706.6,301.2 293.4,301.2"/>
+<line class="ext" x1="342.6" y1="460.0" x2="342.6" y2="420.0"/>
+<line class="ext" x1="657.4" y1="460.0" x2="657.4" y2="420.0"/>
+<line class="dim" x1="342.6" y1="460.0" x2="657.4" y2="460.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="500.0" y="455.0" text-anchor="middle">13/16″ inside face (sets the bore)</text>
+<line class="ext" x1="293.4" y1="251.0" x2="293.4" y2="301.2"/>
+<line class="ext" x1="706.6" y1="251.0" x2="706.6" y2="301.2"/>
+<line class="dim" x1="293.4" y1="251.0" x2="706.6" y2="251.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="500.0" y="246.0" text-anchor="middle">1 1/16″ outside, finished  (1.118″ as cut)</text>
+<line class="ext" x1="796.6" y1="301.2" x2="706.6" y2="301.2"/>
+<line class="ext" x1="796.6" y1="420.0" x2="706.6" y2="420.0"/>
+<line class="dim" x1="796.6" y1="301.2" x2="796.6" y2="420.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(790.6,360.6) rotate(-90)" text-anchor="middle">5/16″ finished</text>
+<line class="ext" x1="862.5" y1="287.0" x2="712.5" y2="287.0"/>
+<line class="ext" x1="862.5" y1="420.0" x2="712.5" y2="420.0"/>
+<line class="dim" x1="862.5" y1="287.0" x2="862.5" y2="420.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(856.5,353.5) rotate(-90)" text-anchor="middle">0.35″ leaf</text>
+<text class="h" x="263.4" y="364.6" text-anchor="end" fill="#b0452b">22.5°</text>
+<text class="n" x="500.0" y="530.0" text-anchor="middle">inside (factory) face down on the saw table</text>
+<text class="n" x="500.0" y="550.0" text-anchor="middle">both long edges cut with the blade tilted 22.5° from vertical</text>
+<text class="n" x="500.0" y="570.0" text-anchor="middle">the tight ring joints depend on this angle: make the test ring (see Ripping)</text>
+</svg>
