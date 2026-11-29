@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" width="1120" height="760" role="img" aria-label="Cross-section of the photo mantle: mitered top and front, bottom, French cleat, and the frame groove">
+<title>Cross-section of the photo mantle: mitered top and front, bottom, French cleat, and the frame groove</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wall{fill:url(#wallh);stroke:#555;stroke-width:1}
+  .cleat{fill:#d9c29b;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .dom{fill:#f6e7a8;stroke:#8a6d1c;stroke-width:1;stroke-dasharray:3 2}
+  .frame{fill:#e9eef5;stroke:#53607a;stroke-width:1.4;stroke-linejoin:round}
+  .photo{fill:#cdd8e6}
+  .stud{fill:#eed9b6;stroke:#8a6d4b;stroke-width:1;stroke-dasharray:4 3}
+  .scr{fill:#b9a26a;stroke:#5c4a1e;stroke-width:1}
+  .ctr{stroke:#b0452b;stroke-width:1;stroke-dasharray:6 3;fill:none}
+  .mit{stroke:#4a3320;stroke-width:1;stroke-dasharray:3 2}
+  .grv{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+</style>
+<defs>
+  <pattern id="wallh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1120" height="760"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Cross-section at mid-length — 1 in = 100 px</text>
+<rect class="wall" x="240.00" y="55.00" width="90.00" height="570.00"/>
+<polygon class="wood" points="330.0,190.0 330.0,115.0 730.0,115.0 655.0,190.0"/>
+<polygon class="wood" points="655.0,190.0 730.0,115.0 730.0,565.0 655.0,565.0"/>
+<polygon class="wood" points="330.0,565.0 655.0,565.0 655.0,490.0 330.0,490.0"/>
+<polygon class="grv" points="405.0,115.0 530.0,115.0 530.0,140.0 405.0,140.0"/>
+<line class="mit" x1="655.0" y1="190.0" x2="730.0" y2="115.0"/>
+<polygon class="cleat" points="330.0,190.0 405.0,190.0 405.0,265.0 330.0,340.0"/>
+<polygon class="cleat" points="330.0,465.0 405.0,465.0 405.0,265.0 330.0,340.0"/>
+<rect class="scr" x="240.0" y="372.0" width="165.0" height="6"/>
+<line class="ext" x1="800.0" y1="115.0" x2="730.0" y2="115.0"/>
+<line class="ext" x1="800.0" y1="565.0" x2="730.0" y2="565.0"/>
+<line class="dim" x1="800.0" y1="115.0" x2="800.0" y2="565.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(794.0,340.0) rotate(-90)" text-anchor="middle">4½″ high</text>
+<line class="ext" x1="330.0" y1="605.0" x2="330.0" y2="565.0"/>
+<line class="ext" x1="730.0" y1="605.0" x2="730.0" y2="565.0"/>
+<line class="dim" x1="330.0" y1="605.0" x2="730.0" y2="605.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="530.0" y="600.0" text-anchor="middle">4″ deep</text>
+<line class="ext" x1="330.0" y1="45.0" x2="330.0" y2="115.0"/>
+<line class="ext" x1="405.0" y1="45.0" x2="405.0" y2="115.0"/>
+<line class="dim" x1="330.0" y1="45.0" x2="405.0" y2="45.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="367.5" y="40.0" text-anchor="middle">¾″ to the wall</text>
+<line class="ext" x1="405.0" y1="75.0" x2="405.0" y2="115.0"/>
+<line class="ext" x1="530.0" y1="75.0" x2="530.0" y2="115.0"/>
+<line class="dim" x1="405.0" y1="75.0" x2="530.0" y2="75.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="467.5" y="70.0" text-anchor="middle">groove 1¼″ wide</text>
+<line class="ext" x1="530.0" y1="75.0" x2="530.0" y2="115.0"/>
+<line class="ext" x1="730.0" y1="75.0" x2="730.0" y2="115.0"/>
+<line class="dim" x1="530.0" y1="75.0" x2="730.0" y2="75.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="630.0" y="70.0" text-anchor="middle">2″ lip</text>
+<line class="dim" x1="538.0" y1="115.0" x2="538.0" y2="140.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="543.0" y="131.5" text-anchor="start">¼″ deep</text>
+<line class="ext" x1="500.0" y1="190.0" x2="405.0" y2="190.0"/>
+<line class="ext" x1="500.0" y1="340.0" x2="405.0" y2="340.0"/>
+<line class="dim" x1="500.0" y1="190.0" x2="500.0" y2="340.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="505.0" y="269.0" text-anchor="start">hanging cleat 1½″</text>
+<line class="ext" x1="641.0" y1="490.0" x2="655.0" y2="490.0"/>
+<line class="ext" x1="641.0" y1="190.0" x2="655.0" y2="190.0"/>
+<line class="dim" x1="641.0" y1="490.0" x2="641.0" y2="190.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="636.0" y="344.0" text-anchor="end">3″ cavity</text>
+<line class="ext" x1="720.0" y1="135.0" x2="840.0" y2="145.0"/>
+<text class="n" x="843.0" y="149.0" text-anchor="start">45° miter, top to front</text>
+<line class="ext" x1="692.5" y1="280.0" x2="840.0" y2="175.0"/>
+<text class="n" x="843.0" y="179.0" text-anchor="start">front ¾″, grain along the length</text>
+<line class="ext" x1="530.0" y1="527.5" x2="840.0" y2="205.0"/>
+<text class="n" x="843.0" y="209.0" text-anchor="start">bottom ¾″, Domino'd to the front</text>
+<line class="ext" x1="280.0" y1="375.0" x2="24.0" y2="525.0"/>
+<text class="n" x="27.0" y="529.0" text-anchor="start">#10 × 3″ screw into a stud</text>
+<line class="ext" x1="367.5" y1="420.0" x2="24.0" y2="555.0"/>
+<text class="n" x="27.0" y="559.0" text-anchor="start">wall cleat ¾″ × 2″, 45° bevel</text>
+</svg>
