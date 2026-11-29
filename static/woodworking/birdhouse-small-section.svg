@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 660" width="1060" height="660" role="img" aria-label="Chickadee and titmouse house: cross-section showing walls, floor, vent slots, mitered ridge and the door opened">
+<title>Chickadee and titmouse house: cross-section showing walls, floor, vent slots, mitered ridge and the door opened</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .roofc{fill:#d9b27e;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .printed{fill:#d5dbe2;stroke:#44505c;stroke-width:1.2;stroke-linejoin:round}
+  .dark{fill:#3a2c20;stroke:#4a3320;stroke-width:1}
+  .vent{fill:#2b2118;stroke:none}
+  .ghost{fill:none;stroke:#b0452b;stroke-width:1.3;stroke-dasharray:6 4}
+  .cut{fill:#c9a574;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .screw{fill:#b9bcc4;stroke:#444;stroke-width:1}
+  .axis{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3;fill:none}
+  .red{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="1060" height="660"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Chickadee and titmouse house: cross-section, front to back looking at the back panel — 1 in = 40 px</text>
+<polygon class="face" points="410.0,560.0 630.0,560.0 630.0,220.0 520.0,146.7 410.0,220.0"/>
+<polygon class="cut" points="520.0,146.7 340.0,266.7 323.4,241.7 520.0,110.6"/>
+<polygon class="cut" points="520.0,146.7 700.0,266.7 716.6,241.7 520.0,110.6"/>
+<rect class="cut" x="410.00" y="235.00" width="30.00" height="325.00"/>
+<rect class="cut" x="600.00" y="235.00" width="30.00" height="325.00"/>
+<rect class="cut" x="442.50" y="520.00" width="155.00" height="30.00"/>
+<line class="floor" x1="410.0" y1="560.0" x2="630.0" y2="560.0"/>
+<polygon class="ghost" points="900.1,372.6 910.6,344.5 606.2,230.7 595.7,258.8"/>
+<circle class="screw" cx="615.0" cy="250.0" r="3.6"/>
+<text class="red" x="720.0" y="330.0">door open to 70°</text>
+<text class="n" x="720.0" y="348.0">before it meets the roof edge</text>
+<line class="axis" x1="520.0" y1="572.0" x2="520.0" y2="78.6"/>
+<line class="ext" x1="440.0" y1="598.0" x2="440.0" y2="560.0"/>
+<line class="ext" x1="600.0" y1="598.0" x2="600.0" y2="560.0"/>
+<line class="dim" x1="440.0" y1="598.0" x2="600.0" y2="598.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="520.0" y="613.0" text-anchor="middle">4″ clear between the walls</text>
+<line class="ext" x1="410.0" y1="634.0" x2="410.0" y2="560.0"/>
+<line class="ext" x1="630.0" y1="634.0" x2="630.0" y2="560.0"/>
+<line class="dim" x1="410.0" y1="634.0" x2="630.0" y2="634.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="520.0" y="649.0" text-anchor="middle">5½″ outside</text>
+<line class="ext" x1="340.0" y1="670.0" x2="340.0" y2="274.7"/>
+<line class="ext" x1="700.0" y1="670.0" x2="700.0" y2="274.7"/>
+<line class="dim" x1="340.0" y1="670.0" x2="700.0" y2="670.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="520.0" y="685.0" text-anchor="middle">9″ roof</text>
+<line class="ext" x1="350.0" y1="550.0" x2="442.5" y2="550.0"/>
+<line class="ext" x1="350.0" y1="520.0" x2="442.5" y2="520.0"/>
+<line class="dim" x1="350.0" y1="550.0" x2="350.0" y2="520.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(364.0,535.0) rotate(-90)" text-anchor="middle">¾″ floor</text>
+<line class="ext" x1="382.0" y1="560.0" x2="410.0" y2="560.0"/>
+<line class="ext" x1="382.0" y1="550.0" x2="410.0" y2="550.0"/>
+<line class="dim" x1="382.0" y1="560.0" x2="382.0" y2="550.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(396.0,555.0) rotate(-90)" text-anchor="middle">¼″</text>
+<line class="ext" x1="300.0" y1="520.0" x2="410.0" y2="520.0"/>
+<line class="ext" x1="300.0" y1="220.0" x2="410.0" y2="220.0"/>
+<line class="dim" x1="300.0" y1="520.0" x2="300.0" y2="220.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(294.0,370.0) rotate(-90)" text-anchor="middle">7½″ floor to eave line</text>
+<line class="ext" x1="382.0" y1="235.0" x2="410.0" y2="235.0"/>
+<line class="ext" x1="382.0" y1="220.0" x2="410.0" y2="220.0"/>
+<line class="dim" x1="382.0" y1="235.0" x2="382.0" y2="220.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(396.0,227.5) rotate(-90)" text-anchor="middle">⅜″</text>
+<line class="ext" x1="409.6" y1="397.5" x2="330.0" y2="517.5"/>
+<text class="n" x="327.0" y="521.5" text-anchor="end">fixed wall (glued, Domino'd)</text>
+<line class="ext" x1="626.0" y1="397.5" x2="720.0" y2="457.5"/>
+<text class="n" x="723.0" y="461.5" text-anchor="start">door</text>
+<line class="ext" x1="520.0" y1="519.0" x2="720.0" y2="540.0"/>
+<text class="n" x="723.0" y="544.0" text-anchor="start">floor, 3⅞″ square, corners clipped ⅝″</text>
+<line class="ext" x1="520.0" y1="110.6" x2="720.0" y2="104.6"/>
+<text class="n" x="723.0" y="108.6" text-anchor="start">ridge: both boards mitered</text>
+</svg>
