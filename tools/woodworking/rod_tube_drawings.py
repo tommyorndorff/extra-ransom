@@ -2,7 +2,7 @@
 """SVG drawings for the Coopered Fly-Rod Tube plan.
 
 Usage: python3 tools/woodworking/rod_tube_drawings.py
-Writes public/static/woodworking/rod-tube-{end,stave,side,lid}.svg. Geometry is in
+Writes public/static/woodworking/rod-tube-{end,stave,side,lid}-id22.svg. Geometry is in
 inches; the constants match tools/woodworking/rod_tube_calc.py (which prints the
 numbers the page quotes). Edit them together and re-run both. Reuses the Drawing
 helper from modern_craftsman_drawings.py.
@@ -23,7 +23,7 @@ def frac(v):
 
 
 # ---- the tube (chosen) ------------------------------------------------------------
-ID = 2.000            # inscribed (flat to flat) inside diameter
+ID = 2.200            # inscribed (flat to flat) inside diameter
 N = 8                 # staves
 T = 5 / 16            # finished wall
 T_CUT = 0.350         # leaf thickness as resawn (outside planed to T after glue-up)
@@ -70,9 +70,14 @@ def octagon(a, rot=0.0):
     return pts
 
 
+def dec(v):
+    """Thousandths label: the 2.2 inch bore is not a sixteenth."""
+    return f"{v:.3f}″"
+
+
 def check():
-    assert abs(W_IN - 0.8284) < 1e-3 and abs(W_OUT - 1.0873) < 1e-3, (W_IN, W_OUT)
-    assert abs(2 * A_OUT - 2.625) < 1e-9
+    assert abs(W_IN - ID * TAN) < 1e-9 and abs(W_OUT - (ID + 2 * T) * TAN) < 1e-9
+    assert abs(2 * A_OUT - (ID + 2 * T)) < 1e-9
     assert A_OUT - MAG_D / 2 >= 0.0 and MAG_DEPTH < WELT_L, "magnet pocket does not fit"
     # pocket (0.375 wide) sits on the glue line with 1/8 in of wood either side
     assert abs((WELT_T - MAG_D) / 2 - 0) >= 0 and (MAG_D / 2 + 0.125) <= A_OUT - A_IN + (A_WELT - A_OUT) / 1, "pocket wall"
@@ -93,14 +98,14 @@ def end(path):
     for sy in (-1, 1):
         d.add(f'<circle class="mag" cx="{d.x(0):.1f}" cy="{d.y(sy * MAG_R):.1f}" r="{MAG_D / 2 * s:.1f}"/>')
     # dimensions
-    d.dim_v(-A_IN, A_IN, d.x(A_IN) + 70 + 0.0, f"{frac(ID)} clear (flat to flat)", pxo=d.x(A_IN) + 0.0)
-    d.dim_v(-A_OUT, A_OUT, d.x(A_WELT) + 110, f"{frac(2 * A_OUT)} body", pxo=d.x(A_OUT))
-    d.dim_h(-A_WELT, A_WELT, d.y(A_WELT) + 50, f"{frac(2 * A_WELT)} welt and lid (flats)", pyo=d.y(A_WELT))
-    d.dim_h(-A_OUT, A_OUT, d.y(A_WELT) + 90, f"{frac(2 * A_OUT)} body (flats)", pyo=d.y(A_OUT))
-    d.leader(d.x(0), d.y(-MAG_R), d.x(A_WELT) + 40, d.y(-A_WELT) - 4, f"⅜″ × ⅛″ magnet, on the glue line, {frac(MAG_R)} out", "start")
-    d.leader(d.x(0.6), d.y(0.2), d.x(-A_WELT) - 40, d.y(0.2) - 90, "2.000″ clear circle (dashed)", "end")
-    d.leader(d.x(A_IN * TAN + 0.0), d.y(A_IN), d.x(-A_WELT) - 40, d.y(A_WELT) - 30, f"stave: {frac(W_IN)} inside, {frac(W_OUT)} outside", "end")
-    d.save(path, "End view of the fly-rod tube: eight staves around a 2 inch clear round, the welt around the end, and two magnet pockets", EXTRA)
+    d.dim_v(-A_IN, A_IN, d.x(A_IN) + 70 + 0.0, f"{dec(ID)} clear (flat to flat)", pxo=d.x(A_IN) + 0.0)
+    d.dim_v(-A_OUT, A_OUT, d.x(A_WELT) + 110, f"{dec(2 * A_OUT)} body", pxo=d.x(A_OUT))
+    d.dim_h(-A_WELT, A_WELT, d.y(A_WELT) + 50, f"{dec(2 * A_WELT)} welt and lid (flats)", pyo=d.y(A_WELT))
+    d.dim_h(-A_OUT, A_OUT, d.y(A_WELT) + 90, f"{dec(2 * A_OUT)} body (flats)", pyo=d.y(A_OUT))
+    d.leader(d.x(0), d.y(-MAG_R), d.x(A_WELT) + 40, d.y(-A_WELT) - 4, f"⅜″ × ⅛″ magnet, on the glue line, {dec(MAG_R)} out", "start")
+    d.leader(d.x(0.6), d.y(0.2), d.x(-A_WELT) - 40, d.y(0.2) - 90, f"{ID:.3f}″ clear circle (dashed)", "end")
+    d.leader(d.x(A_IN * TAN + 0.0), d.y(A_IN), d.x(-A_WELT) - 40, d.y(A_WELT) - 30, f"stave: {dec(W_IN)} inside, {dec(W_OUT)} outside", "end")
+    d.save(path, "End view of the fly-rod tube: eight staves around a 2.2 inch clear round, the welt around the end, and two magnet pockets", EXTRA)
 
 
 def stave(path):
@@ -113,15 +118,15 @@ def stave(path):
     cut = [(-W_IN / 2, 0), (W_IN / 2, 0), (cut_w / 2, -T_CUT), (-cut_w / 2, -T_CUT)]
     d.poly(cut, "welt")
     d.poly(fin, "wood")
-    d.dim_h(-W_IN / 2, W_IN / 2, d.y(0) + 40, f"{frac(W_IN)} inside face (sets the bore)", pyo=d.y(0))
-    d.dim_h(-W_OUT / 2, W_OUT / 2, d.y(-T_CUT) - 36, f"{frac(W_OUT)} outside, finished  ({cut_w:.3f}″ as cut)", pyo=d.y(-T))
+    d.dim_h(-W_IN / 2, W_IN / 2, d.y(0) + 40, f"{dec(W_IN)} inside face (sets the bore)", pyo=d.y(0))
+    d.dim_h(-W_OUT / 2, W_OUT / 2, d.y(-T_CUT) - 36, f"{dec(W_OUT)} outside, finished  ({cut_w:.3f}″ as cut)", pyo=d.y(-T))
     d.dim_v(-T, 0, d.x(W_OUT / 2) + 90, f"{frac(T)} finished", pxo=d.x(W_OUT / 2))
     d.dim_v(-T_CUT, 0, d.x(cut_w / 2) + 150, f"{T_CUT:.2f}″ leaf", pxo=d.x(cut_w / 2))
     d.add(f'<text class="h" x="{d.x(-W_OUT / 2) - 30:.1f}" y="{d.y(-T / 2) + 4:.1f}" text-anchor="end" fill="#b0452b">22.5°</text>')
     d.text(d.x(0), d.y(0) + 110, "inside (factory) face down on the saw table", "n")
     d.text(d.x(0), d.y(0) + 130, "both long edges cut with the blade tilted 22.5° from vertical", "n")
     d.text(d.x(0), d.y(0) + 150, "the tight ring joints depend on this angle: make the test ring (see Ripping)", "n")
-    d.save(path, "Stave section: an 8-sided tube stave, 0.828 inch inside face, 1.087 inch outside face, 5/16 inch wall", EXTRA)
+    d.save(path, "Stave section: an 8-sided tube stave with a 5/16 inch wall and 22.5 degree edges", EXTRA)
 
 
 def side(path):
@@ -159,7 +164,7 @@ def lid(path):
     s = 130
     d = Drawing(1200, 520, 480, 250, s=s)
     d.text(20, 26, f"Lid section — 1 in = {s} px", "h", "start")
-    a = 3.25 / 2
+    a = A_WELT
     # section through the lid: disc on top (y negative), spigot below
     d.rect(-a, -LID_T, a, 0, "welt")
     d.rect(-SPIGOT_FLATS / 2, 0, SPIGOT_FLATS / 2, SPIGOT, "plug")
@@ -167,23 +172,23 @@ def lid(path):
     d.poly([(-SPIGOT_FLATS / 2, SPIGOT - cm), (-SPIGOT_FLATS / 2 + cm, SPIGOT), (-SPIGOT_FLATS / 2, SPIGOT)], "wood")
     for sx in (-1, 1):
         d.rect(sx * MAG_R - MAG_D / 2, -MAG_DEPTH, sx * MAG_R + MAG_D / 2, 0, "mag")
-    d.dim_h(-a, a, d.y(-LID_T) - 30, f"{frac(2 * a)} across the flats", pyo=d.y(-LID_T))
+    d.dim_h(-a, a, d.y(-LID_T) - 30, f"{dec(2 * a)} across the flats", pyo=d.y(-LID_T))
     d.dim_h(-SPIGOT_FLATS / 2, SPIGOT_FLATS / 2, d.y(SPIGOT) + 40, f"{SPIGOT_FLATS:.3f}″ spigot (flats)", pyo=d.y(SPIGOT))
     d.dim_v(-LID_T, 0, d.x(a) + 40, f"{frac(LID_T)}", pxo=d.x(a))
     d.dim_v(0, SPIGOT, d.x(SPIGOT_FLATS / 2) + 40, f"{frac(SPIGOT)}", pxo=d.x(SPIGOT_FLATS / 2))
-    d.leader(d.x(MAG_R), d.y(-MAG_DEPTH / 2), d.x(a) + 60, d.y(-LID_T) - 5, f"⅜″ magnet pockets, {MAG_DEPTH:.3f}″ deep, {frac(MAG_R)} from the axis", "start")
+    d.leader(d.x(MAG_R), d.y(-MAG_DEPTH / 2), d.x(a) + 60, d.y(-LID_T) - 5, f"⅜″ magnet pockets, {MAG_DEPTH:.3f}″ deep, {dec(MAG_R)} from the axis", "start")
     d.text(d.x(0), d.y(SPIGOT) + 70, "1/16″ lead-in chamfer and 1/16″ felt on the spigot face; 1/8″ tether hole through one corner of the disc", "n")
-    d.save(path, "Lid section: a 3 1/4 inch octagonal disc with a 1.97 inch spigot and two magnet pockets", EXTRA)
+    d.save(path, "Lid section: an octagonal disc with a spigot 0.03 inch smaller than the bore, and two magnet pockets", EXTRA)
 
 
 def main():
     check()
     out = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
     os.makedirs(out, exist_ok=True)
-    end(os.path.join(out, "rod-tube-end.svg"))
-    stave(os.path.join(out, "rod-tube-stave.svg"))
-    side(os.path.join(out, "rod-tube-side.svg"))
-    lid(os.path.join(out, "rod-tube-lid.svg"))
+    end(os.path.join(out, "rod-tube-end-id22.svg"))
+    stave(os.path.join(out, "rod-tube-stave-id22.svg"))
+    side(os.path.join(out, "rod-tube-side-id22.svg"))
+    lid(os.path.join(out, "rod-tube-lid-id22.svg"))
     print(f"inside face {W_IN:.3f}, outside face {W_OUT:.3f}, body flats {2 * A_OUT:.3f}, welt flats {2 * A_WELT:.3f}")
     print(f"body length {frac(BODY_L)}, closed {frac(CLOSED_L)}, clear {frac(CLEAR)}")
     print("wrote 4 SVGs to", os.path.normpath(out))
