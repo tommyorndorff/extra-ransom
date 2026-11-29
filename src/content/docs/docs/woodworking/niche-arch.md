@@ -46,7 +46,7 @@ Assuming ¾″ stock.
 
 With 7 staves instead of 9, each is 21.7° (10.9° bevel, 4½″ outside face) and the wall-side gaps are bigger, so use 9 or more. Cut 1″ to 1¼″ stock if you want room to scrape or sand the inside to a smooth curve after glue-up.
 
-**Fence setting.** The strip is the narrow face down on the table, so the blade-to-fence distance at the tabletop starts near the **narrow-face width (3¼″ for ¾″ stock)**, not the wide face. Set it from test cuts instead: cut three test staves, then adjust the fence until the **wide face is exactly 3.48″**, and rip the rest without moving it.
+**Fence setting.** The strip rips narrow face down on the table, and the board's bevel lifts its edge off the fence by about 0.11″, so the blade-to-fence distance at the tabletop starts near **3⅜″** (narrow face 3.26″ + 0.11″). Set it from test cuts instead: cut three test staves, then adjust the fence until the **wide face is exactly 3.48″**, and rip the rest without moving it. The strip width is not 6¼″: that is the blank length.
 
 ## Stock
 
@@ -85,16 +85,33 @@ Finished sizes.
 
 ## Table-saw setup, ripping and safety
 
-Rip the staves from long boards (4′ or more) with the blade tilted **8.4° away from the fence**, and confirm the stave shape on scrap before cutting the real stock.
+Rip the staves from long boards (4′ or more) with the blade tilted **8.4° away from the fence**, and confirm the stave shape on scrap before cutting the real stock. Each rip makes one long **trapezoid strip** that is later crosscut into blanks.
+
+**Settings (¾″ stock):**
+
+| Setting | Value | Notes |
+|---|---|---|
+| Blade tilt | **8.4°** away from the fence | Digital angle gauge reads **81.6°** if you zero it on the table (blade vertical = 90°), or **8.4°** if you zero it on the vertical blade. Both are the same tilt |
+| Strip width, **wide** face (up) | **3.48″** | This is the number to trust. It is the face away from the table |
+| Strip width, **narrow** face (on the table) | **3.26″** | Wide face minus 2 × 0.111″ (¾″ × tan 8.4°) |
+| Fence to blade, measured at the table | about **3.37″** (3⅜″) | Narrow face + 0.111″, because the board's bevel lifts the edge off the fence. A starting point only; set it from test cuts |
+| Blank length (crosscut) | **6¼″** | This is the stave's length along the grain, **not** a rip width |
+
+With 1″ stock the wide face is still 3.48″, the narrow face is 3.19″ and the fence starts at about 3.34″.
+
+**Ripping:**
 
 1. Joint or plane one edge flat first and mark the face that stays up.
-2. Set the blade to 8.4° with a **digital angle gauge**, not the saw's scale. Put the fence on the side the blade tilts away from, so the strip is never trapped between blade and fence.
-3. Use a sharp 24T to 40T rip blade with the riving knife and guard on.
-4. The first cut only creates a bevel. That strip is scrap, not a stave.
-5. After each cut, switch off and wait for the blade to stop, remove the stave with a push stick, then reposition the board so the next cut mirrors the bevel. The usual rule: rotate the board end for end so the same long edge stays on the fence side. Confirm this on scrap.
-6. Check the first good strip. It must be a **trapezoid**, wider on one face than the other. If both edges lean the same way (a parallelogram), the board was turned the wrong way.
-7. Cut three test staves and measure the wide face. Adjust the fence until it is exactly 3.48″, then rip the rest without moving the fence.
-8. Crosscut blanks to 6¼″ on a crosscut sled with a clamped stave and a stop on the sled. Cut 12.
+2. Fit a sharp 24T to 40T rip blade, with the riving knife and guard on. Unplug the saw, raise the blade, and tilt it **8.4° away from the fence** (blade top leans away, so on a left-tilt saw the fence goes on the right). Check the tilt with the **digital angle gauge** resting on the blade plate, not on a tooth, and not the saw's scale. Lock the tilt.
+3. **Bevel pass (scrap).** Set the fence to about 1″ and rip the first edge of the board, jointed edge against the fence. This only puts the bevel on the board. The sliver is scrap.
+4. **Set the working fence.** Move the fence to about **3⅜″** (3.37″), measured from the fence to the blade at the table surface.
+5. **Flip the board.** Turn it over and spin it end for end (like turning a pizza peel over), so the freshly beveled edge is still against the fence but the bevel now leans the other way. If you only rotate it flat, the strip comes out as a parallelogram.
+6. **Cut test strip 1.** Feed it with the featherboard and push stick, then switch off and wait for the blade to stop before reaching in. Check that the strip is a **trapezoid**, wide on top, narrow on the table.
+7. **Measure.** The wide (top) face should be **3.48″**. If it is off, move the fence by the same amount (3.52″ wide means move the fence in 0.04″) and cut again.
+8. **Confirm on three test strips**, then lock the fence. Do not move it again for the rest of the stock.
+9. **Rip the rest.** After every cut, flip the board over and end for end again so the new edge goes against the fence. Each pass yields one strip. Two good strips of about 4′ give roughly 14 blanks, so you will have spares.
+10. **Crosscut the blanks** to **6¼″** on a crosscut sled, with the strip clamped and a stop on the sled. Cut **12**.
+11. **Dry-stack** the blanks edge to edge on the bench. They should fan into a curve with no gaps on the faces. Clean any rough bevel with a jointer, hand plane or sanding block before glue-up.
 
 **Safety:**
 
@@ -224,5 +241,5 @@ The casing is a **2″ band** (¾″ over the lining edge plus **1¼″** lapped
 - **Lining flush with the wall:** the casing needs the lining's front edge flush with the finished wall face. Check that on site.
 - **Stock thickness:** the numbers here assume ¾″. The stave-width numbers change with it (see the 1″ column above).
 - **Does the real niche match the sketch?** Make a cardboard template of the true top curve and compare it to the 11⅞″ radius before cutting.
-- **Fence setting:** the starting fence-to-blade figure in the source notes (about 3⅜″ for ¾″ stock) is larger than the 3¼″ narrow-face width worked out here. Trust the three test staves, not either number.
+- **Fence setting:** the 3⅜″ starting figure is derived (narrow face + the bevel's 0.11″ lift off the fence), not measured. Trust the three test staves, not the number.
 - **Rib spacing:** the source gave 3½″ center to center and 1½″ from the stave ends, which does not close on 6¼″ blanks. This page uses 3¼″ so both figures hold.
