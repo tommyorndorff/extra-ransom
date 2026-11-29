@@ -34,31 +34,31 @@
 </style>
 <rect class="bg" width="1000" height="330"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">Side elevation, lid closed — 1 in = 26 px</text>
-<rect class="wood" x="60.00" y="135.88" width="848.25" height="68.25"/>
-<rect class="welt" x="60.00" y="127.75" width="19.50" height="84.50"/>
-<rect class="welt" x="888.75" y="127.75" width="19.50" height="84.50"/>
-<rect class="bore" x="81.12" y="144.00" width="807.62" height="52.00"/>
-<rect class="plug" x="60.00" y="144.00" width="19.50" height="52.00"/>
-<rect class="felt" x="79.50" y="144.00" width="1.62" height="52.00"/>
-<rect class="plug" x="888.75" y="144.39" width="19.50" height="51.22"/>
-<rect class="felt" x="887.12" y="144.39" width="1.62" height="51.22"/>
-<rect class="welt" x="908.25" y="127.75" width="19.50" height="84.50"/>
-<rect class="mag" x="904.74" y="131.00" width="3.51" height="9.75"/>
-<rect class="mag" x="908.25" y="131.00" width="3.51" height="9.75"/>
-<rect class="mag" x="904.74" y="199.25" width="3.51" height="9.75"/>
-<rect class="mag" x="908.25" y="199.25" width="3.51" height="9.75"/>
-<line class="ext" x1="60.0" y1="91.8" x2="60.0" y2="127.8"/>
-<line class="ext" x1="927.8" y1="91.8" x2="927.8" y2="127.8"/>
-<line class="dim" x1="60.0" y1="91.8" x2="927.8" y2="91.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="493.9" y="86.8" text-anchor="middle">33⅜″ closed</text>
-<line class="ext" x1="60.0" y1="246.2" x2="60.0" y2="212.2"/>
-<line class="ext" x1="908.2" y1="246.2" x2="908.2" y2="212.2"/>
-<line class="dim" x1="60.0" y1="246.2" x2="908.2" y2="246.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="484.1" y="241.2" text-anchor="middle">32⅝″ body (staves 34⅛″ before trimming)</text>
-<line class="ext" x1="81.1" y1="284.2" x2="81.1" y2="196.0"/>
-<line class="ext" x1="888.8" y1="284.2" x2="888.8" y2="196.0"/>
-<line class="dim" x1="81.1" y1="284.2" x2="888.8" y2="284.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="484.9" y="279.2" text-anchor="middle">31″ clear, felt to felt</text>
+<rect class="wood" x="60.00" y="133.28" width="848.25" height="73.45"/>
+<rect class="welt" x="60.00" y="125.15" width="19.50" height="89.70"/>
+<rect class="welt" x="888.75" y="125.15" width="19.50" height="89.70"/>
+<rect class="bore" x="81.12" y="141.40" width="807.62" height="57.20"/>
+<rect class="plug" x="60.00" y="141.40" width="19.50" height="57.20"/>
+<rect class="felt" x="79.50" y="141.40" width="1.62" height="57.20"/>
+<rect class="plug" x="888.75" y="141.79" width="19.50" height="56.42"/>
+<rect class="felt" x="887.12" y="141.79" width="1.62" height="56.42"/>
+<rect class="welt" x="908.25" y="125.15" width="19.50" height="89.70"/>
+<rect class="mag" x="904.74" y="128.40" width="3.51" height="9.75"/>
+<rect class="mag" x="908.25" y="128.40" width="3.51" height="9.75"/>
+<rect class="mag" x="904.74" y="201.85" width="3.51" height="9.75"/>
+<rect class="mag" x="908.25" y="201.85" width="3.51" height="9.75"/>
+<line class="ext" x1="60.0" y1="89.2" x2="60.0" y2="125.2"/>
+<line class="ext" x1="927.8" y1="89.2" x2="927.8" y2="125.2"/>
+<line class="dim" x1="60.0" y1="89.2" x2="927.8" y2="89.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="493.9" y="84.2" text-anchor="middle">33⅜″ closed</text>
+<line class="ext" x1="60.0" y1="248.8" x2="60.0" y2="214.8"/>
+<line class="ext" x1="908.2" y1="248.8" x2="908.2" y2="214.8"/>
+<line class="dim" x1="60.0" y1="248.8" x2="908.2" y2="248.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="484.1" y="243.8" text-anchor="middle">32⅝″ body (staves 34⅛″ before trimming)</text>
+<line class="ext" x1="81.1" y1="286.9" x2="81.1" y2="198.6"/>
+<line class="ext" x1="888.8" y1="286.9" x2="888.8" y2="198.6"/>
+<line class="dim" x1="81.1" y1="286.9" x2="888.8" y2="286.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="484.9" y="281.9" text-anchor="middle">31″ clear, felt to felt</text>
 <text class="n" x="69.8" y="174.0" text-anchor="middle">plug</text>
 <text class="n" x="918.0" y="174.0" text-anchor="middle">lid</text>
 <text class="n" x="482.5" y="174.0" text-anchor="middle">clear space for the rod in its sock</text>

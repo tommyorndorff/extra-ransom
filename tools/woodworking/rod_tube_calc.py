@@ -16,7 +16,7 @@ t = math.tan
 r = math.radians
 
 # ---------------- design inputs ----------------
-ID = 2.000          # inscribed (flat-to-flat) inside diameter: the smallest clear round (design)
+ID = 2.200          # inscribed (flat-to-flat) inside diameter: the smallest clear round (design)
 N = 8               # staves (design)
 T = 5 / 16          # finished wall (design); staves are ripped from ~0.35 leaves, outside planed after glue-up
 T_CUT = 0.350       # leaf thickness as resawn from 3/4 stock (est.: (0.75 - 0.05 kerf) / 2)

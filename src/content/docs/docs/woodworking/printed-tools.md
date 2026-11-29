@@ -180,3 +180,9 @@ The plans also call for these printed parts; none of them has an STL yet:
 
 - Scarf jig: the end-alignment gauge and the beam handles.
 - Table saw: a flip-stop and a sled stop block; a positively locking featherboard.
+
+---
+
+## Fly-rod tube aids
+
+The [Coopered Fly-Rod Tube](/docs/woodworking/rod-tube/) plan calls for nine printed glue-up and check parts (clamp saddles, V-cradles, bore and outside gauges, an octagonal swab, a magnet drill guide, angle gauges and a spacer ring). Their STLs and previews are listed on that page, and the source is [`generate_rod_tube_stls.py`](/static/woodworking-3d/generate_rod_tube_stls.py).
