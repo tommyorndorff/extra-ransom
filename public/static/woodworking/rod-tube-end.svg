@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-label="End view of the fly-rod tube: eight staves around a 2 inch clear round, the welt around the end, and two magnet pockets">
+<title>End view of the fly-rod tube: eight staves around a 2 inch clear round, the welt around the end, and two magnet pockets</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .bore{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .welt{fill:#e1c28f;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .joint{stroke:#4a3320;stroke-width:1;fill:none}
+  .circ{stroke:#b0452b;stroke-width:1.2;stroke-dasharray:6 3;fill:none}
+  .mag{fill:#b9bcc4;stroke:#444;stroke-width:1.1}
+  .felt{fill:#9a8a6a;stroke:#4a3320;stroke-width:.8}
+  .plug{fill:#d9b97f;stroke:#4a3320;stroke-width:1.3}
+</style>
+<rect class="bg" width="1160" height="720"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">End view — 1 in = 140 px</text>
+<polygon class="welt" points="564.2,557.5 697.5,424.2 697.5,235.8 564.2,102.5 375.8,102.5 242.5,235.8 242.5,424.2 375.8,557.5"/>
+<polygon class="wood" points="546.1,513.8 653.8,406.1 653.8,253.9 546.1,146.2 393.9,146.2 286.2,253.9 286.2,406.1 393.9,513.8"/>
+<polygon class="bore" points="528.0,470.0 610.0,388.0 610.0,272.0 528.0,190.0 412.0,190.0 330.0,272.0 330.0,388.0 412.0,470.0"/>
+<line class="joint" x1="528.0" y1="470.0" x2="546.1" y2="513.8"/>
+<line class="joint" x1="610.0" y1="388.0" x2="653.8" y2="406.1"/>
+<line class="joint" x1="610.0" y1="272.0" x2="653.8" y2="253.9"/>
+<line class="joint" x1="528.0" y1="190.0" x2="546.1" y2="146.2"/>
+<line class="joint" x1="412.0" y1="190.0" x2="393.9" y2="146.2"/>
+<line class="joint" x1="330.0" y1="272.0" x2="286.2" y2="253.9"/>
+<line class="joint" x1="330.0" y1="388.0" x2="286.2" y2="406.1"/>
+<line class="joint" x1="412.0" y1="470.0" x2="393.9" y2="513.8"/>
+<circle class="circ" cx="470.0" cy="330.0" r="140.0"/>
+<circle class="mag" cx="470.0" cy="146.2" r="26.2"/>
+<circle class="mag" cx="470.0" cy="513.8" r="26.2"/>
+<line class="ext" x1="680.0" y1="190.0" x2="610.0" y2="190.0"/>
+<line class="ext" x1="680.0" y1="470.0" x2="610.0" y2="470.0"/>
+<line class="dim" x1="680.0" y1="190.0" x2="680.0" y2="470.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(674.0,330.0) rotate(-90)" text-anchor="middle">2″ clear (flat to flat)</text>
+<line class="ext" x1="807.5" y1="146.2" x2="653.8" y2="146.2"/>
+<line class="ext" x1="807.5" y1="513.8" x2="653.8" y2="513.8"/>
+<line class="dim" x1="807.5" y1="146.2" x2="807.5" y2="513.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(801.5,330.0) rotate(-90)" text-anchor="middle">2⅝″ body</text>
+<line class="ext" x1="242.5" y1="607.5" x2="242.5" y2="557.5"/>
+<line class="ext" x1="697.5" y1="607.5" x2="697.5" y2="557.5"/>
+<line class="dim" x1="242.5" y1="607.5" x2="697.5" y2="607.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="470.0" y="602.5" text-anchor="middle">3¼″ welt and lid (flats)</text>
+<line class="ext" x1="286.2" y1="647.5" x2="286.2" y2="513.8"/>
+<line class="ext" x1="653.8" y1="647.5" x2="653.8" y2="513.8"/>
+<line class="dim" x1="286.2" y1="647.5" x2="653.8" y2="647.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="470.0" y="642.5" text-anchor="middle">2⅝″ body (flats)</text>
+<line class="ext" x1="470.0" y1="146.2" x2="737.5" y2="98.5"/>
+<text class="n" x="740.5" y="102.5" text-anchor="start">⅜″ × ⅛″ magnet, on the glue line, 1 5/16″ out</text>
+<line class="ext" x1="554.0" y1="358.0" x2="202.5" y2="268.0"/>
+<text class="n" x="199.5" y="272.0" text-anchor="end">2.000″ clear circle (dashed)</text>
+<line class="ext" x1="528.0" y1="470.0" x2="202.5" y2="527.5"/>
+<text class="n" x="199.5" y="531.5" text-anchor="end">stave: 13/16″ inside, 1 1/16″ outside</text>
+</svg>
