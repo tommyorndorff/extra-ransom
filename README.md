@@ -40,7 +40,7 @@ Sections list their pages in the sidebar automatically; a new subdirectory needs
 
 - [`/warbirds/`](https://www.extra-ransom.net/warbirds/) — *Mustang & Company*, an interactive P-51 and WWII aircraft explorer.
 - [`/salamanders/`](https://www.extra-ransom.net/salamanders/) — *Salamanders of Western North Carolina*, a herpetology reference. Its [methods & re-run workbook](https://www.extra-ransom.net/salamanders/methods.html) explains how it was researched and how to update it; photo tooling is in `tools/salamanders/photos.py`.
-- `/frame-calc/` (picture frame calculator), `/couch-to-5k/` (training calendar) and `/norway/`.
+- `/frame-calc/` (picture frame calculator) and `/norway/`.
 
 When you change a standalone page's CSS/JS, bump the `?v=YYYYMMDD` query strings in its HTML (those assets are cached immutably for a year).
 

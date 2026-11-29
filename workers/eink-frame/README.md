@@ -2,7 +2,7 @@
 
 Cloudflare Worker + D1 backend for the e-ink gift frames (`firmware/eink-frame/`). Each frame calls one endpoint a couple of times a day and gets back the weather line, the day's poem or a personal message, and how long to sleep.
 
-- Runs on `www.extra-ransom.net/api/eink/*` (same zone as the site and the c25k worker).
+- Runs on `www.extra-ransom.net/api/eink/*` (same zone as the site).
 - **Weather**: [Open-Meteo](https://open-meteo.com/) daily forecast (no API key; free for non-commercial use), cached 15 min at the edge. After 3 pm local the header shows tomorrow's forecast.
 - **Poem of the day**: one per local date, shared by every frame, from [PoetryDB](https://poetrydb.org/) (`/random,linecount/1;N` with N from 4 to 14 depending on the date). Anything too long for the screen is rejected (over 16 lines, a line over 70 characters, or over 650 characters in all), and if PoetryDB is down it uses one of four public-domain fallbacks in `src/poems.js`. Stored in `daily_poems` so it doesn't change between wakes.
 - **Messages** replace the poem. A message dated for the frame's local date wins over the newest pinned message, which wins over the poem. Unscheduled, unpinned messages are never shown.
