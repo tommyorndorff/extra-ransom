@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-label="Taper jig, plan">
+<title>Taper jig, plan</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .car{fill:#e7d8b9;stroke:#4a3320;stroke-width:1.4}
+  .legp{fill:#dcb988;stroke:#4a3320;stroke-width:1.4}
+  .cut{fill:#c0392b;fill-opacity:.35;stroke:#c0392b;stroke-width:1;stroke-dasharray:3 2}
+  .fence{fill:#c9ced4;stroke:#5a6270;stroke-width:1.2}
+  .blade{fill:#8a929c;stroke:#3a3f46;stroke-width:1}
+  .pin{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .pinx{fill:none;stroke:#5a3b26;stroke-width:1.2;stroke-dasharray:3 2}
+  .clamp{fill:#a9b6c6;stroke:#3a4a5e;stroke-width:1.2}
+  .rs{fill:#b98c5b;stroke:#4a3320;stroke-width:1.2}
+  .lab{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .sm{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#555}
+  .hd{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+  .tag{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<rect class="bg" width="860" height="400"/>
+<text class="hd" x="20.0" y="26.0" text-anchor="start">Taper jig, plan: looking down, feed to the right, blade side (the cut edge) at the top</text>
+<text class="sm" x="20.0" y="44.0" text-anchor="start">14 px = 1 in. Shown set for pass 1 or 2: pin A in, pin B hole empty. The leg is drawn to scale (the 5/16″ overhang at the foot is about 4 px).</text>
+<rect class="fence" x="7.0" y="194.0" width="812.0" height="18.2"/>
+<text class="sm" x="97.0" y="208.0" text-anchor="start">rip fence, set the carrier's width from the blade (see Setting up the saw)</text>
+<rect class="car" x="49.0" y="110.0" width="560.0" height="84.0"/>
+<rect class="blade" x="637.0" y="108.2" width="140.0" height="1.8"/>
+<text class="sm" x="707.0" y="102.2" text-anchor="middle">blade seen from above: its right face is the cut line</text>
+<line x1="21.0" y1="110.0" x2="805.0" y2="110.0" stroke="#c0392b" stroke-width="1" stroke-dasharray="8 3"/>
+<rect class="rs" x="59.5" y="111.8" width="10.5" height="76.6"/>
+<polygon class="legp" points="70.0,110.1 560.0,105.5 560.0,126.5 70.0,131.1"/>
+<polygon class="cut" points="80.5,110.0 560.0,110.0 560.0,105.5"/>
+<rect x="59.5" y="113.5" width="10.5" height="14.0" fill="#cfa06b" stroke="#4a3320"/>
+<line x1="80.5" y1="101.6" x2="80.5" y2="136.6" stroke="#7a6a5a" stroke-width="1" stroke-dasharray="4 3"/>
+<text class="sm" x="80.5" y="97.6" text-anchor="middle">shoulder</text>
+<line x1="544.3" y1="101.6" x2="544.3" y2="136.6" stroke="#7a6a5a" stroke-width="1" stroke-dasharray="4 3"/>
+<text class="sm" x="544.3" y="97.6" text-anchor="middle">foot line</text>
+<circle class="pin" cx="80.5" cy="132.8" r="1.8"/>
+<text class="tag" x="80.5" y="152.8" text-anchor="middle">P1</text>
+<circle class="pin" cx="544.3" cy="128.4" r="1.8"/>
+<text class="tag" x="544.3" y="148.4" text-anchor="middle">A</text>
+<circle class="pinx" cx="497.9" cy="124.9" r="1.8"/>
+<text class="tag" x="497.9" y="144.9" text-anchor="middle">B</text>
+<rect class="clamp" x="192.0" y="146.4" width="19.2" height="21.0"/>
+<line x1="196.0" y1="118.4" x2="201.6" y2="156.9" stroke="#3a4a5e" stroke-width="3"/>
+<circle cx="196.0" cy="118.4" r="5" fill="#3a4a5e"/>
+<rect class="clamp" x="388.0" y="146.4" width="19.2" height="21.0"/>
+<line x1="392.0" y1="118.4" x2="397.6" y2="156.9" stroke="#3a4a5e" stroke-width="3"/>
+<circle cx="392.0" cy="118.4" r="5" fill="#3a4a5e"/>
+<text class="sm" x="206.0" y="174.4" text-anchor="middle">hold-down clamp (base 1⅜ × 1½″)</text>
+<rect x="523.3" y="110.7" width="28.0" height="14.0" fill="none" stroke="#7a6a5a" stroke-dasharray="3 2"/>
+<text class="sm" x="537.3" y="161.8" text-anchor="middle">riser, pass 4 only</text>
+<line class="dim" x1="49.0" y1="260.0" x2="609.0" y2="260.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="329.0" y="255.0" text-anchor="middle">carrier 40″ long</text>
+<line class="dim" x1="70.0" y1="282.0" x2="560.0" y2="282.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="315.0" y="277.0" text-anchor="middle">leg blank 35″ (tenon end to foot end)</text>
+<line class="dim" x1="80.5" y1="304.0" x2="544.3" y2="304.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="312.4" y="299.0" text-anchor="middle">P1 to A: 33⅛″      B is 3 5/16″ short of A</text>
+<line class="dim" x1="30" y1="110.0" x2="30" y2="194.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" transform="translate(24,152.0) rotate(-90)" text-anchor="middle">6″</text>
+<text class="sm" x="20.0" y="354.0" text-anchor="start">Pin centres, measured from the cut edge:  P1 1 5/8″ at s = ¾″   ·   A 1 5/16″ at s = 33⅞″   ·   B 1 1/16″ at s = 30 9/16″   (s from the tenon end)</text>
+<text class="sm" x="20.0" y="372.0" text-anchor="start">Pass 1-2: P1 + A.  Pass 3-4: P1 + B.  The leg's cut face lies at x = 0 at the shoulder and 5/16″ outboard at the foot line (0.54°).</text>
+</svg>
