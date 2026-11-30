@@ -12,19 +12,19 @@ Click any drawing to open it full size.
 
 **End view**
 
-[![End view: eight staves forming an octagonal bore with a 2.2-inch inscribed clear circle, the 2.825-inch body, the 3.45-inch welt around the end, and two magnet pockets on the glue line](/static/woodworking/rod-tube-end-id22.svg)](/static/woodworking/rod-tube-end.svg)
+[![End view: eight staves forming an octagonal bore with a 2.2-inch inscribed clear circle, the 2.825-inch body, the 3.45-inch welt around the end, and two magnet pockets on the glue line](/static/woodworking/rod-tube-end-id22.svg)](/static/woodworking/rod-tube-end-id22.svg)
 
 **Stave section**
 
-[![Stave section: a trapezoid with a 0.911-inch inside face, a 1.170-inch outside face, 5/16-inch wall and 22.5° edges, with the as-cut 0.35-inch leaf outlined](/static/woodworking/rod-tube-stave-id22.svg)](/static/woodworking/rod-tube-stave.svg)
+[![Stave section: a trapezoid with a 0.911-inch inside face, a 1.170-inch outside face, 5/16-inch wall and 22.5° edges, with the as-cut 0.35-inch leaf outlined](/static/woodworking/rod-tube-stave-id22.svg)](/static/woodworking/rod-tube-stave-id22.svg)
 
 **Side elevation, lid closed**
 
-[![Side elevation: base plug, felt, 31 inches of clear space, lid spigot, the welts at each end and the lid, with magnets at the lid joint](/static/woodworking/rod-tube-side-id22.svg)](/static/woodworking/rod-tube-side.svg)
+[![Side elevation: base plug, felt, 31 inches of clear space, lid spigot, the welts at each end and the lid, with magnets at the lid joint](/static/woodworking/rod-tube-side-id22.svg)](/static/woodworking/rod-tube-side-id22.svg)
 
 **Lid section**
 
-[![Lid section: a 3.45-inch octagonal disc with a 2.17-inch spigot, two magnet pockets and a lead-in chamfer](/static/woodworking/rod-tube-lid-id22.svg)](/static/woodworking/rod-tube-lid.svg)
+[![Lid section: a 3.45-inch octagonal disc with a 2.17-inch spigot, two magnet pockets and a lead-in chamfer](/static/woodworking/rod-tube-lid-id22.svg)](/static/woodworking/rod-tube-lid-id22.svg)
 
 The drawings come from `tools/woodworking/rod_tube_drawings.py`, and the numbers on this page from `tools/woodworking/rod_tube_calc.py` (needs `numpy` for `rod_tube_magnets.py`; add `--json` to dump the parameters). Edit the constants in both and re-run.
 
