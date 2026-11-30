@@ -1,6 +1,5 @@
 ---
-title: Turned Woggle (Scarf Ring) (Proposed)
-draft: true
+title: Turned Woggle (Scarf Ring)
 sidebar:
   order: 36
 ---
@@ -46,3 +45,9 @@ Numbers below are **(est.)**, meaning they are starting points to be confirmed a
 - Is 1″ the right bore for the scarf? Check with the test ring.
 - Plain ring, or an inlay such as a split-cane band or contrasting stripe?
 - Which finish: shellac, friction polish or hard wax oil?
+
+## Build log
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | Proposed | |

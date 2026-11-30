@@ -1,5 +1,5 @@
 ---
-title: Serving Tray 6″ × 16″ (Proposed)
+title: Serving Tray 6″ × 16″
 sidebar:
   order: 37
 ---
@@ -58,3 +58,9 @@ Regenerate with `python3 tools/woodworking/serving_tray_drawings.py`.
 - Is 2″ tall right, or should it be taller for a deeper tray?
 - Do you want handle cutouts in the end pieces (a cut in the top of each end)?
 - Is a through groove with plugs acceptable, or would you rather use stopped grooves with a plywood floor that's glued from the top?
+
+## Build log
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | Proposed | |

@@ -21,5 +21,6 @@ Notes on furniture and shop projects outside the bamboo rod bench — plans, bui
 - [Coopered Fly-Rod Tube (Proposed)](/docs/woodworking/rod-tube/) — octagonal cherry tube from eight tape-rolled staves (22.5° rips) with a 2″ clear bore for a sock'd 9′ 4-piece rod, a welted end, a magnet-held lid with a tether, and a list of 3D-printed glue-up aids; drawings attached
 - [Western NC Birdhouses (Proposed)](/docs/woodworking/birdhouse-plans/) — a bluebird house and a chickadee/titmouse house for Brevard, NC: 8:12 gabled boxes of white oak or cedar with a side door, vent slots and a drained floor, plus printed entrance portals, a quarter-turn latch and pivot caps; drawings and STLs attached
 - [Stair Railing (In Progress)](/docs/woodworking/stair-railing/) — white oak rail with cleat-mounted panel infill; drawing set PDF attached
-- [Serving Tray 6″ × 16″ (Proposed)](/docs/woodworking/serving-tray/) — hardwood tray with the ends tilted out 8° and a ¼″ plywood floor floating in a groove on all four sides; cut list and cutting order
+- [Serving Tray 6″ × 16″](/docs/woodworking/serving-tray/) — hardwood tray with the ends tilted out 8° and a ¼″ plywood floor floating in a groove on all four sides; cut list and cutting order
+- [Turned Woggle (Scarf Ring)](/docs/woodworking/woggle/) — a small lathe project: a 1″-bore ring turned from a hardwood offcut for a folded scarf, with a test-ring step to confirm sizing
 - [Tool Links](/docs/woodworking/tool-links/) — tools and suppliers worth knowing about
