@@ -129,7 +129,7 @@ With nine flat staves, the first stave meets the vertical leg at a turn of about
 
 - Make the end staves slightly wide, dry-fit them, then re-rip the leg-side edge to 11.2°.
 - Cut the legs from the same oak at the same thickness. Make the 11.2° cuts on a crosscut sled with the blade tilted.
-- The leg end is end grain against a stave edge, a weak glue joint on its own. Reinforce it. **Festool Dominos** fit well (suggested): three 5 × 30 per joint at about 1″, 3″ and 5″ across the 6″ depth, with the Domino's fence set to **11.2°** so each mortise is cut square to the bevel. Cut the mortises before the final glue-up, on the dry-fitted parts. Biscuits, dowels, or screws from the back where they will not show also work.
+- The leg end is end grain against a stave edge, a weak glue joint on its own. Reinforce it. **Festool Dominos** fit well (suggested): three 5 × 30 per joint at about 1″, 3″ and 5″ across the 6″ depth, with the Domino's fence set to **78.8°** (90° − 11.2°, since 90° is square on the fence scale) so each mortise is cut square to the bevel. Cut the mortises before the final glue-up, on the dry-fitted parts. Biscuits, dowels, or screws from the back where they will not show also work.
 
 ## Glue-up form: two plywood ribs on a base
 
