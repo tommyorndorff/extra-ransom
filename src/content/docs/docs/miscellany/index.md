@@ -15,6 +15,10 @@ Stuff that doesn't fit the fly rod bench, the shop, the roaster, or the water �
 - [Dog Chews: Banana and Oat](/docs/miscellany/dog-chews-banana-oat/) — soft, four-ingredient chews that mix in one bowl; no nut butter; fridge and freezer storage
 - [Fall Vegetable Soup with Tiny Pasta](/docs/miscellany/fall-vegetable-soup-tiny-pasta/) — vegetarian celery-onion-carrot soup with sweet potato, canned tomatoes, and ditalini; serves 6, with leftovers and swap notes
 
+## Meal prep
+
+- [Meal Prep](/docs/miscellany/meal-prep/) — weekly lacto-ovo vegetarian prep with an optional non-veg protein add-on; menus, Costco (bulk) and Whole Foods grocery links, and a freezer/carry-over plan to cut waste. Nine weeks from Nov 30, 2026 through January
+
 ## Other
 
 - [E-ink Poem Frames: Gift Build](/docs/miscellany/eink-gift-frames/) — battery e-paper frames that show a daily poem or message under a one-line weather forecast; parts list, 3D-printed case, ESP32 firmware and a Cloudflare Worker
