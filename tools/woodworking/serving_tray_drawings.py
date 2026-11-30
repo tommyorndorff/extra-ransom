@@ -85,7 +85,7 @@ def plan(path):
 
 def section(path):
     s = 52
-    d = Drawing(960, 420, 110, 110, s=s)
+    d = Drawing(1040, 420, 110, 110, s=s)
     d.text(20, 26, f"Section along the length, center of the tray — 1 in = {s} px", "h", "start")
     # end pieces: parallelograms, outer face tilts in toward the base
     left = [(0, 0), (END_T_H, 0), (END_T_H + INSET, H), (INSET, H)]
@@ -112,7 +112,7 @@ def section(path):
 
 def long_side(path):
     s = 52
-    d = Drawing(960, 300, 110, 100, s=s)
+    d = Drawing(1040, 300, 110, 100, s=s)
     d.text(20, 26, f"Long side (cut 2) — 1 in = {s} px, inside face shown", "h", "start")
     d.poly([(0, 0), (L, 0), (L - INSET, H), (INSET, H)], "wood")
     # groove runs the full length (through), shown dashed on the end-cut edges
