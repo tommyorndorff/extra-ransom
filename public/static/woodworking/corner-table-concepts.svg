@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1440" width="1200" height="1440" role="img" aria-label="Three-legged corner table, four concepts">
+<title>Three-legged corner table, four concepts</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wall{stroke:#9a9a9a;stroke-width:6;stroke-linecap:butt;fill:none}
+  .topf{fill:#f1dcb8;stroke:#4a3320;stroke-width:1.4;stroke-linejoin:round}
+  .lt{fill:#7a4f2a;stroke:#2b1a0f;stroke-width:1}
+  .lf{fill:#dcb988;stroke:#4a3320;stroke-width:1}
+  .tip{fill:rgba(31,95,168,.07);stroke:#1f5fa8;stroke-width:1.3;stroke-dasharray:6 3}
+  .com{stroke:#c0392b;stroke-width:2;fill:none}
+  .lg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .arr{stroke:#4a3320;stroke-width:.8;fill:none}
+  .slab{fill:#f1dcb8;stroke:#4a3320;stroke-width:1.4}
+  .pt{font:600 16px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+  .ps{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#555}
+  .m{font:11.5px 'Helvetica Neue',Arial,sans-serif;fill:#333}
+  .mb{font:600 11.5px 'Helvetica Neue',Arial,sans-serif;fill:#333}
+</style>
+<rect class="bg" width="1200" height="1440"/>
+<text class="h" x="20" y="28">Three-legged corner table: four concepts (16″ × 16″ walls, 22⅝″ front, 34″ tall)</text>
+<text class="ps" x="20" y="47">Top view (corner at the top, walls grey) and elevation from the room. Dashed blue = triangle the feet make. Red + = centre of mass. Concept sketch, not a build drawing.</text>
+<text class="pt" x="24" y="94">A · Plumb trio</text>
+<text class="ps" x="24" y="113">Legs plumb, 1¾″ in from every edge, arris to the room. The calm one.</text>
+<line class="wall" x1="300.0" y1="162.0" x2="136.7" y2="325.3"/>
+<line class="wall" x1="300.0" y1="162.0" x2="463.3" y2="325.3"/>
+<polygon class="topf" points="300.0,162.0 181.2,280.8 418.8,280.8"/>
+<polygon class="tip" points="300.0,188.0 225.6,262.4 374.4,262.4"/>
+<polygon class="lf" points="300.0,181.5 293.5,188.0 300.0,194.5 306.5,188.0"/>
+<polygon class="lt" points="300.0,176.8 288.9,188.0 300.0,199.1 311.1,188.0"/>
+<polygon class="lf" points="225.6,255.9 219.1,262.4 225.6,268.9 232.1,262.4"/>
+<polygon class="lt" points="225.6,251.3 214.4,262.4 225.6,273.6 236.7,262.4"/>
+<polygon class="lf" points="374.4,255.9 367.9,262.4 374.4,268.9 380.9,262.4"/>
+<polygon class="lt" points="374.4,251.3 363.3,262.4 374.4,273.6 385.6,262.4"/>
+<path class="com" d="M294.0,239.0h12M300.0,233.0v12"/>
+<text class="ps" x="309.0" y="243.0">CoM</text>
+<polygon class="lg" points="292.4,385.4 307.6,385.4 304.5,624.8 295.5,624.8"/>
+<line class="arr" x1="300.0" y1="385.4" x2="300.0" y2="624.8"/>
+<polygon class="lg" points="241.3,385.4 256.6,385.4 253.4,624.8 244.5,624.8"/>
+<line class="arr" x1="249.0" y1="385.4" x2="249.0" y2="624.8"/>
+<polygon class="lg" points="343.4,385.4 358.7,385.4 355.5,624.8 346.6,624.8"/>
+<line class="arr" x1="351.0" y1="385.4" x2="351.0" y2="624.8"/>
+<rect class="slab" x="218.5" y="380.0" width="162.9" height="5.4"/>
+<line class="floor" x1="30" y1="624.8" x2="570" y2="624.8"/>
+<line class="dim" x1="34" y1="380.0" x2="34" y2="624.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(28,502.4) rotate(-90)" text-anchor="middle">34″</text>
+<text class="ps" x="570" y="618.8" text-anchor="end">leg 1½″ → ⅞″</text>
+<text class="mb" x="24" y="647">Whole table ≈ 4.9 lb (cherry); feet triangle 50 in²</text>
+<text class="m" x="24" y="663">Load that tips it, 1″ in from the edge: front edge 14.4 lb · acute corner 14.4 lb · right-angle corner 22.3 lb</text>
+<text class="pt" x="619" y="94">B · Open fan</text>
+<text class="ps" x="619" y="113">Corner leg plumb; the two front legs splay 5° outward in the plane of their wall. No compound angles.</text>
+<line class="wall" x1="895.0" y1="162.0" x2="731.7" y2="325.3"/>
+<line class="wall" x1="895.0" y1="162.0" x2="1058.3" y2="325.3"/>
+<polygon class="topf" points="895.0,162.0 776.2,280.8 1013.8,280.8"/>
+<polygon class="tip" points="895.0,188.0 799.0,284.0 991.0,284.0"/>
+<polygon class="lf" points="895.0,181.5 888.5,188.0 895.0,194.5 901.5,188.0"/>
+<polygon class="lt" points="895.0,176.8 883.9,188.0 895.0,199.1 906.1,188.0"/>
+<line class="arr" x1="820.6" y1="262.4" x2="799.0" y2="284.0"/>
+<polygon class="lf" points="799.0,277.5 792.5,284.0 799.0,290.5 805.5,284.0"/>
+<polygon class="lt" points="820.6,251.3 809.4,262.4 820.6,273.6 831.7,262.4"/>
+<line class="arr" x1="969.4" y1="262.4" x2="991.0" y2="284.0"/>
+<polygon class="lf" points="991.0,277.5 984.5,284.0 991.0,290.5 997.5,284.0"/>
+<polygon class="lt" points="969.4,251.3 958.3,262.4 969.4,273.6 980.6,262.4"/>
+<path class="com" d="M889.0,243.4h12M895.0,237.4v12"/>
+<text class="ps" x="904.0" y="247.4">CoM</text>
+<polygon class="lg" points="887.4,385.4 902.6,385.4 899.5,624.8 890.5,624.8"/>
+<line class="arr" x1="895.0" y1="385.4" x2="895.0" y2="624.8"/>
+<polygon class="lg" points="836.3,385.4 851.6,385.4 833.6,624.8 824.7,624.8"/>
+<line class="arr" x1="844.0" y1="385.4" x2="829.2" y2="624.8"/>
+<polygon class="lg" points="938.4,385.4 953.7,385.4 965.3,624.8 956.4,624.8"/>
+<line class="arr" x1="946.0" y1="385.4" x2="960.8" y2="624.8"/>
+<rect class="slab" x="813.5" y="380.0" width="162.9" height="5.4"/>
+<line class="floor" x1="625" y1="624.8" x2="1165" y2="624.8"/>
+<line class="dim" x1="629" y1="380.0" x2="629" y2="624.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(623,502.4) rotate(-90)" text-anchor="middle">34″</text>
+<text class="ps" x="1165" y="618.8" text-anchor="end">leg 1½″ → ⅞″</text>
+<text class="mb" x="619" y="647">Whole table ≈ 4.9 lb (cherry); feet triangle 84 in²</text>
+<text class="m" x="619" y="663">Load that tips it, 1″ in from the edge: front edge never · acute corner 24.2 lb · right-angle corner 24.2 lb</text>
+<text class="pt" x="24" y="809">C · Pinwheel</text>
+<text class="ps" x="24" y="828">One leg on each edge, each slid the same way round, so the table looks like it is turning.</text>
+<line class="wall" x1="300.0" y1="877.0" x2="136.7" y2="1040.3"/>
+<line class="wall" x1="300.0" y1="877.0" x2="463.3" y2="1040.3"/>
+<polygon class="topf" points="300.0,877.0 181.2,995.8 418.8,995.8"/>
+<polygon class="tip" points="242.5,960.5 329.1,977.4 320.4,923.4"/>
+<polygon class="lf" points="242.5,954.0 236.0,960.5 242.5,967.0 249.0,960.5"/>
+<polygon class="lt" points="242.5,949.4 231.3,960.5 242.5,971.7 253.6,960.5"/>
+<polygon class="lf" points="329.1,970.9 322.6,977.4 329.1,983.9 335.6,977.4"/>
+<polygon class="lt" points="329.1,966.3 318.0,977.4 329.1,988.6 340.3,977.4"/>
+<polygon class="lf" points="320.4,916.9 313.9,923.4 320.4,929.9 326.9,923.4"/>
+<polygon class="lt" points="320.4,912.3 309.3,923.4 320.4,934.5 331.6,923.4"/>
+<path class="com" d="M292.4,954.7h12M298.4,948.7v12"/>
+<text class="ps" x="307.4" y="958.7">CoM</text>
+<polygon class="lg" points="306.4,1100.4 321.6,1100.4 318.5,1339.8 309.5,1339.8"/>
+<line class="arr" x1="314.0" y1="1100.4" x2="314.0" y2="1339.8"/>
+<polygon class="lg" points="252.9,1100.4 268.2,1100.4 265.0,1339.8 256.1,1339.8"/>
+<line class="arr" x1="260.5" y1="1100.4" x2="260.5" y2="1339.8"/>
+<polygon class="lg" points="312.3,1100.4 327.6,1100.4 324.4,1339.8 315.5,1339.8"/>
+<line class="arr" x1="320.0" y1="1100.4" x2="320.0" y2="1339.8"/>
+<rect class="slab" x="218.5" y="1095.0" width="162.9" height="5.4"/>
+<line class="floor" x1="30" y1="1339.8" x2="570" y2="1339.8"/>
+<line class="dim" x1="34" y1="1095.0" x2="34" y2="1339.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(28,1217.4) rotate(-90)" text-anchor="middle">34″</text>
+<text class="ps" x="570" y="1333.8" text-anchor="end">leg 1½″ → ⅞″</text>
+<text class="mb" x="24" y="1362">Whole table ≈ 4.9 lb (cherry); feet triangle 21 in²</text>
+<text class="m" x="24" y="1378">Load that tips it, 1″ in from the edge: front edge 6.0 lb · acute corner 2.6 lb · right-angle corner 2.5 lb</text>
+<text class="pt" x="619" y="809">D · Bowfront, flat faces</text>
+<text class="ps" x="619" y="828">Front edge bowed 1½″; legs turned 45° so a flat face looks into the room; wedged through-tenons.</text>
+<line class="wall" x1="895.0" y1="877.0" x2="731.7" y2="1040.3"/>
+<line class="wall" x1="895.0" y1="877.0" x2="1058.3" y2="1040.3"/>
+<polygon class="topf" points="895.0,877.0 776.2,995.8 785.9,998.3 795.7,1000.6 805.5,1002.7 815.3,1004.5 825.2,1006.2 835.1,1007.6 845.0,1008.8 855.0,1009.8 865.0,1010.6 875.0,1011.1 885.0,1011.4 895.0,1011.5 905.0,1011.4 915.0,1011.1 925.0,1010.6 935.0,1009.8 945.0,1008.8 954.9,1007.6 964.8,1006.2 974.7,1004.5 984.5,1002.7 994.3,1000.6 1004.1,998.3 1013.8,995.8"/>
+<polygon class="tip" points="895.0,906.7 826.9,974.8 963.1,974.8"/>
+<polygon class="lf" points="890.4,902.1 890.4,911.3 899.6,911.3 899.6,902.1"/>
+<polygon class="lt" points="887.1,898.8 887.1,914.6 902.9,914.6 902.9,898.8"/>
+<polygon class="lf" points="822.3,970.2 822.3,979.4 831.5,979.4 831.5,970.2"/>
+<polygon class="lt" points="819.0,966.9 819.0,982.7 834.8,982.7 834.8,966.9"/>
+<polygon class="lf" points="958.5,970.2 958.5,979.4 967.7,979.4 967.7,970.2"/>
+<polygon class="lt" points="955.2,966.9 955.2,982.7 971.0,982.7 971.0,966.9"/>
+<path class="com" d="M889.0,956.9h12M895.0,950.9v12"/>
+<text class="ps" x="904.0" y="960.9">CoM</text>
+<polygon class="lg" points="889.6,1100.4 900.4,1100.4 898.1,1339.8 891.9,1339.8"/>
+<polygon class="lg" points="842.9,1100.4 853.7,1100.4 851.5,1339.8 845.2,1339.8"/>
+<polygon class="lg" points="936.3,1100.4 947.1,1100.4 944.8,1339.8 938.5,1339.8"/>
+<rect class="slab" x="813.5" y="1095.0" width="162.9" height="5.4"/>
+<line class="floor" x1="625" y1="1339.8" x2="1165" y2="1339.8"/>
+<line class="dim" x1="629" y1="1095.0" x2="629" y2="1339.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(623,1217.4) rotate(-90)" text-anchor="middle">34″</text>
+<text class="ps" x="1165" y="1333.8" text-anchor="end">leg 1½″ → ⅞″</text>
+<text class="mb" x="619" y="1362">Whole table ≈ 5.2 lb (cherry); feet triangle 42 in²</text>
+<text class="m" x="619" y="1378">Load that tips it, 1″ in from the edge: front edge 3.5 lb · acute corner 8.8 lb · right-angle corner 17.6 lb</text>
+</svg>

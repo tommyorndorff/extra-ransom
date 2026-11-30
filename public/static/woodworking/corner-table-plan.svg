@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="Corner table, plan">
+<title>Corner table, plan</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wall{stroke:#9a9a9a;stroke-width:7;fill:none}
+  .bb{stroke:#c0866b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}
+  .topf{fill:#f1dcb8;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .lt{fill:#7a4f2a;stroke:#2b1a0f;stroke-width:1}
+  .lf{fill:#dcb988;stroke:#4a3320;stroke-width:1}
+  .stk{fill:#e8c692;stroke:#4a3320;stroke-width:1.3}
+  .stkh{fill:#e8c692;stroke:#4a3320;stroke-width:1.3;stroke-dasharray:4 2}
+  .tip{fill:rgba(31,95,168,.06);stroke:#1f5fa8;stroke-width:1.2;stroke-dasharray:6 3}
+  .com{stroke:#c0392b;stroke-width:2;fill:none}
+  .lg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .arr{stroke:#4a3320;stroke-width:.8;fill:none}
+  .cen{stroke:#7a6a5a;stroke-width:.8;stroke-dasharray:10 3 2 3;fill:none}
+  .slab{fill:#f1dcb8;stroke:#4a3320;stroke-width:1.5}
+  .flat{fill:#b98c5b;stroke:#4a3320;stroke-width:1}
+  .hole{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .endg{fill:#cfa06b;stroke:#4a3320;stroke-width:1.2}
+  .lab{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .sm{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#555}
+  .hd{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<rect class="bg" width="900" height="640"/>
+<text class="hd" x="20.0" y="28.0" text-anchor="start">Corner table, plan: looking down, corner at the top, front (bowed) at the bottom</text>
+<text class="sm" x="20.0" y="46.0" text-anchor="start">Scale 1 square ≈ 1″: 25 px = 1 in. Dark squares = leg tops at the underside of the top; light squares = feet; blue dashed = the triangle the feet make.</text>
+<line class="wall" x1="450.0" y1="70.0" x2="78.8" y2="441.2"/>
+<line class="wall" x1="450.0" y1="70.0" x2="821.2" y2="441.2"/>
+<line class="bb" x1="467.7" y1="87.7" x2="96.4" y2="458.9"/>
+<line class="bb" x1="432.3" y1="87.7" x2="803.6" y2="458.9"/>
+<polygon class="topf" points="450.0,70.0 167.2,352.8 181.0,356.5 194.9,359.9 208.8,363.2 222.8,366.3 236.8,369.2 250.8,371.9 264.9,374.4 279.0,376.8 293.2,379.0 307.3,380.9 321.5,382.7 335.8,384.3 350.0,385.7 364.2,386.9 378.5,388.0 392.8,388.8 407.1,389.5 421.4,390.0 435.7,390.2 450.0,390.3 464.3,390.2 478.6,390.0 492.9,389.5 507.2,388.8 521.5,388.0 535.8,386.9 550.0,385.7 564.2,384.3 578.5,382.7 592.7,380.9 606.8,379.0 621.0,376.8 635.1,374.4 649.2,371.9 663.2,369.2 677.2,366.3 691.2,363.2 705.1,359.9 719.0,356.5 732.8,352.8"/>
+<polygon class="tip" points="450.0,131.9 221.7,360.1 678.3,360.1"/>
+<polygon class="stkh" points="230.2,331.3 669.8,331.3 669.8,353.2 230.2,353.2"/>
+<polygon class="stkh" points="460.9,122.5 460.9,353.2 439.1,353.2 439.1,122.5"/>
+<polygon class="lf" points="450.0,116.4 434.5,131.9 450.0,147.3 465.5,131.9"/>
+<polygon class="lt" points="450.0,105.4 423.5,131.9 450.0,158.4 476.5,131.9"/>
+<circle cx="450.0" cy="131.9" r="12.5" fill="none" stroke="#f1dcb8" stroke-width="1.2"/>
+<text class="sm" x="450.0" y="135.9" text-anchor="middle">C</text>
+<line class="arr" x1="272.8" y1="309.1" x2="221.7" y2="360.1"/>
+<polygon class="lf" points="221.7,344.7 206.3,360.1 221.7,375.6 237.2,360.1"/>
+<polygon class="lt" points="272.8,282.6 246.3,309.1 272.8,335.6 299.3,309.1"/>
+<circle cx="272.8" cy="309.1" r="12.5" fill="none" stroke="#f1dcb8" stroke-width="1.2"/>
+<text class="sm" x="272.8" y="313.1" text-anchor="middle">A</text>
+<line class="arr" x1="627.2" y1="309.1" x2="678.3" y2="360.1"/>
+<polygon class="lf" points="678.3,344.7 662.8,360.1 678.3,375.6 693.7,360.1"/>
+<polygon class="lt" points="627.2,282.6 600.7,309.1 627.2,335.6 653.7,309.1"/>
+<circle cx="627.2" cy="309.1" r="12.5" fill="none" stroke="#f1dcb8" stroke-width="1.2"/>
+<text class="sm" x="627.2" y="313.1" text-anchor="middle">B</text>
+<path class="com" d="M444.0,273.5h12M450.0,267.5v12"/>
+<text class="sm" x="460.0" y="277.5" text-anchor="start">CoM</text>
+<line class="ext" x1="167.2" y1="354.8" x2="167.2" y2="433.8"/>
+<line class="ext" x1="732.8" y1="354.8" x2="732.8" y2="433.8"/>
+<line class="dim" x1="167.2" y1="430.8" x2="732.8" y2="430.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" transform="translate(450.0,442.8) rotate(0.0)" text-anchor="middle">front chord 22⅝″</text>
+<line class="ext" x1="451.4" y1="71.4" x2="467.7" y2="87.7"/>
+<line class="ext" x1="168.6" y1="354.3" x2="184.8" y2="370.5"/>
+<line class="dim" x1="465.6" y1="85.6" x2="182.7" y2="368.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" transform="translate(329.8,236.6) rotate(-45.0)" text-anchor="middle">16″ along the wall</text>
+<line class="ext" x1="448.6" y1="71.4" x2="432.3" y2="87.7"/>
+<line class="ext" x1="731.4" y1="354.3" x2="715.2" y2="370.5"/>
+<line class="dim" x1="434.4" y1="85.6" x2="717.3" y2="368.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" transform="translate(570.2,236.6) rotate(45.0)" text-anchor="middle">16″ along the wall</text>
+<line class="dim" x1="490.0" y1="352.8" x2="490.0" y2="390.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="498.0" y="375.6" text-anchor="start">bow 1½″</text>
+<text class="sm" x="450.0" y="560.0" text-anchor="middle">Leg centres: C is 1¾″ from each wall; A and B are 1¾″ from their wall and 1¾″ from the front chord (on the corner bisector).</text>
+<text class="sm" x="450.0" y="577.0" text-anchor="middle">A and B splay 5° along their wall: each foot lands 2⅞″ further out than its top, so the feet span 18¼″ across, the tops 14 3/16″.</text>
+<text class="sm" x="450.0" y="594.0" text-anchor="middle">Dashed brown lines are the assumed 1″ of baseboard and shoe; the nearest foot face is 1 5/16″ from the wall.</text>
+<text class="sm" x="450.0" y="611.0" text-anchor="middle">Dashed rectangles are the T of sticks under the top: crossbar A–B and stem C to the crossbar's front face.</text>
+</svg>
