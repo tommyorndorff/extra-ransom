@@ -8,6 +8,18 @@ A **proposed** small hardwood serving tray, **16″ × 6″ at the rim**, 2″ t
 
 Labels: **(stated)** from the brief, **(derived)** worked out from it, **(est.)** a judgement call to confirm on a dry fit.
 
+## Drawings
+
+[![Plan view of the serving tray](/static/woodworking/serving-tray-plan.svg)](/static/woodworking/serving-tray-plan.svg)
+
+[![Lengthwise section: end pieces tilted 8 degrees, floor in a level groove](/static/woodworking/serving-tray-section.svg)](/static/woodworking/serving-tray-section.svg)
+
+[![Long side trapezoid with through groove](/static/woodworking/serving-tray-long-side.svg)](/static/woodworking/serving-tray-long-side.svg)
+
+[![End piece section with 8 degree bevels and level groove](/static/woodworking/serving-tray-end-piece.svg)](/static/woodworking/serving-tray-end-piece.svg)
+
+Regenerate with `python3 tools/woodworking/serving_tray_drawings.py`.
+
 ## Dimensions
 
 | Item | Value |
