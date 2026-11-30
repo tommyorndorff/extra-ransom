@@ -56,7 +56,7 @@ export default defineConfig({
         section('Woodworking', 'woodworking', [sub('Furniture plans', 'woodworking/furniture-plans')]),
         section('Coffee roasting', 'coffee-roasting'),
         section('Hydroponics', 'hydroponics'),
-        section('Miscellany', 'miscellany'),
+        section('Miscellany', 'miscellany', [sub('Meal prep', 'miscellany/meal-prep')]),
       ],
     }),
   ],
