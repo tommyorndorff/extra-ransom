@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="A 4/4 cutoff ripped into 1-1/2 inch strips and turned 90 degrees so each strip is 3/4 inch wide and 1-1/2 inches tall">
+<title>A 4/4 cutoff ripped into 1-1/2 inch strips and turned 90 degrees so each strip is 3/4 inch wide and 1-1/2 inches tall</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e6cd9a;stroke:#5b4630;stroke-width:1.1}
+  .cherry{fill:#b8683f;stroke:#4a2a18;stroke-width:1.1}
+  .grain{stroke:#7a5c3a;stroke-width:.6;fill:none;opacity:.55}
+  .cut{stroke:#b0452b;stroke-width:1.2;stroke-dasharray:7 4;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="900" height="420"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Turning a 4/4 cutoff 90° — 1 in = 64 px</text>
+<text class="n" x="90.0" y="66.0" text-anchor="start">1. Cutoff, ¾″ milled × 7″ wide (end view). Rip at 1½″, ⅛″ kerf</text>
+<rect class="oak" x="90.00" y="90.00" width="96.00" height="48.00"/>
+<line class="cut" x1="190.0" y1="82.3" x2="190.0" y2="145.7"/>
+<rect class="cherry" x="194.00" y="90.00" width="96.00" height="48.00"/>
+<line class="cut" x1="294.0" y1="82.3" x2="294.0" y2="145.7"/>
+<rect class="oak" x="298.00" y="90.00" width="96.00" height="48.00"/>
+<line class="cut" x1="398.0" y1="82.3" x2="398.0" y2="145.7"/>
+<rect class="cherry" x="402.00" y="90.00" width="96.00" height="48.00"/>
+<rect class="bg" x="498.00" y="90.00" width="40.00" height="48.00"/>
+<rect class="grain" x="498.0" y="90.0" width="40.0" height="48.0"/>
+<text class="n" x="518.0" y="160.0" text-anchor="middle">scrap</text>
+<line class="ext" x1="90.0" y1="178.0" x2="90.0" y2="138.0"/>
+<line class="ext" x1="538.0" y1="178.0" x2="538.0" y2="138.0"/>
+<line class="dim" x1="90.0" y1="178.0" x2="538.0" y2="178.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="314.0" y="173.0" text-anchor="middle">7″</text>
+<line class="ext" x1="562.0" y1="90.0" x2="538.0" y2="90.0"/>
+<line class="ext" x1="562.0" y1="138.0" x2="538.0" y2="138.0"/>
+<line class="dim" x1="562.0" y1="90.0" x2="562.0" y2="138.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(556.0,114.0) rotate(-90)" text-anchor="middle">¾″</text>
+<text class="n" x="90.0" y="264.0" text-anchor="start">2. Stand the strips on edge: each is now 1½″ tall, which sets the board thickness</text>
+<rect class="oak" x="90.00" y="282.00" width="48.00" height="96.00"/>
+<rect class="cherry" x="138.00" y="282.00" width="48.00" height="96.00"/>
+<rect class="oak" x="186.00" y="282.00" width="48.00" height="96.00"/>
+<rect class="cherry" x="234.00" y="282.00" width="48.00" height="96.00"/>
+<line class="ext" x1="310.0" y1="282.0" x2="282.0" y2="282.0"/>
+<line class="ext" x1="310.0" y1="378.0" x2="282.0" y2="378.0"/>
+<line class="dim" x1="310.0" y1="282.0" x2="310.0" y2="378.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="315.0" y="334.0" text-anchor="start">1½″ = board thickness</text>
+<line class="ext" x1="90.0" y1="406.0" x2="90.0" y2="378.0"/>
+<line class="ext" x1="138.0" y1="406.0" x2="138.0" y2="378.0"/>
+<line class="dim" x1="90.0" y1="406.0" x2="138.0" y2="406.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="114.0" y="401.0" text-anchor="middle">¾″ each</text>
+<text class="n" x="90.0" y="440.0" text-anchor="start">Face or edge of the original cutoff no longer matters; each strip must be flat, square and the same height.</text>
+</svg>
