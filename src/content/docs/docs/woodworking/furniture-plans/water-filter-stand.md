@@ -9,8 +9,6 @@ A **proposed** build: a hardwood floor stand for a gravity-fed stainless water f
 
 **How it works.** Four **vertical** legs stand at the compass points, in the style of the oak Berkey stands. Each leg is 2″ wide at the top and **narrows to 1⅛″ at the foot**: its outside edge is plumb and its **inside face is plumb down to the bottom of the X, then tapers outward**, so the gap between the legs opens toward the floor. A cross member is **Domino'd** square into each pair's plumb inside faces, and the two cross members **half-lap into an X**. The filter's base ring **drops between the four legs and sits on the X**, with the legs standing 2″ above it as short posts. A small corner shelf sits between two of the legs, under the spigot; the Berkey photo has none, so leave it out if you want the plainer, more elegant stand.
 
-> **Provenance of the numbers.** **(maker)** = a filter maker's published figures, rounded; sources disagree by up to an inch, so **measure your own filter before cutting** (see *Fit*). **(derived)** = worked out from those so everything closes. **(chosen)** = a design decision of mine. **(est.)** = a guess I couldn't verify (spigot height and reach, weight), flagged in *Open questions*. The drawings come from `tools/woodworking/water_filter_stand_drawings.py`; change a constant there and the SVGs and the numbers it prints move together (the tables on this page are written by hand).
-
 ## Renderings
 
 Concept view drawn from the plan dimensions (a BOROUX 3-Gallon is shown, 23″ tall on the X). It is an illustration, not a photograph. Click the figure to open it full size.
@@ -161,3 +159,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [maker, derived, chosen, est.]
+  generators:
+    - tools/woodworking/water_filter_stand_drawings.py
+  notes: |
+    **(maker)** = a filter maker's published figures, rounded; sources disagree by up to an inch, so **measure your own filter before cutting** (see *Fit*). **(derived)** = worked out from those so everything closes. **(chosen)** = a design decision of mine. **(est.)** = a guess I couldn't verify (spigot height and reach, weight), flagged in *Open questions*. The drawings come from `tools/woodworking/water_filter_stand_drawings.py`; change a constant there and the SVGs and the numbers it prints move together (the tables on this page are written by hand).
+-->

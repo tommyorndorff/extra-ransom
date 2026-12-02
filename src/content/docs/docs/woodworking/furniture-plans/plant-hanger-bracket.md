@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build: a wall bracket with a band-sawn arm whose top rises in a gentle S toward the tip, a curved brace, and a forged eye bolt near the tip for hanging a planter on a chain. The joinery is all **Festool Domino** and the shaping is all **table saw and band saw**, plus a drill. No router is needed.
 
-> **Provenance of the numbers.** This is an original design based on an AI-generated picture you sent, so no maker's dimensions exist. **(design)** = a size I chose. **(derived)** = worked out from those so the parts close. The drawings come from `tools/woodworking/plant_hanger_bracket_drawings.py`. Change a constant there and re-run it, and the SVGs and the printed numbers move together.
-
 ## Drawings
 
 Click either drawing to open it full size.
@@ -149,3 +147,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [design, derived]
+  generators:
+    - tools/woodworking/plant_hanger_bracket_drawings.py
+  notes: |
+    This is an original design based on an AI-generated picture you sent, so no maker's dimensions exist. **(design)** = a size I chose. **(derived)** = worked out from those so the parts close. The drawings come from `tools/woodworking/plant_hanger_bracket_drawings.py`. Change a constant there and re-run it, and the SVGs and the printed numbers move together.
+-->

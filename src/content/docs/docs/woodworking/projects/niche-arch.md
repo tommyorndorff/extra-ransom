@@ -4,8 +4,6 @@ title: Staved White Oak Niche Arch
 
 A **proposed** build: the lining of an arched wall niche, **23″ wide × 44″ tall × 6″ deep**, made from **nine glued white oak staves** (a coopered arch) for the curved top and two straight legs for the sides. Staves, not steam bending, so kiln-dried oak works at any thickness and no steam box is needed. The staves are ripped on the table saw with the blade tilted, glued up on a two-rib plywood form, and strapped down.
 
-> **Provenance of the numbers.** The niche size comes from the owner's hand sketch, so **verify it on site with a cardboard template** before cutting anything. **(stated)** = from that sketch. **(design)** = a size I chose. **(derived)** = worked out from those, and re-checked by `tools/woodworking/niche_arch_drawings.py`. Change a constant there and re-run, and the SVGs and printed numbers move together.
-
 ## Drawings
 
 Click any drawing to open it full size.
@@ -251,3 +249,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, design, derived]
+  generators:
+    - tools/woodworking/niche_arch_drawings.py
+  notes: |
+    The niche size comes from the owner's hand sketch, so **verify it on site with a cardboard template** before cutting anything. **(stated)** = from that sketch. **(design)** = a size I chose. **(derived)** = worked out from those, and re-checked by `tools/woodworking/niche_arch_drawings.py`. Change a constant there and re-run, and the SVGs and printed numbers move together.
+-->

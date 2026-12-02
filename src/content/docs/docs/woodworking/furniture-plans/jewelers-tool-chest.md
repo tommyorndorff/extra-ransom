@@ -7,8 +7,6 @@ sidebar:
 
 A tool chest for a **jeweler who solders rings and pendants and teaches lapidary workshops** (domed cabochons and flat/faceted stones). It has to do two jobs: sit on a bench as a daily soldering kit, and travel to a workshop with a lapidary teaching kit. Two classic chest styles fit; this page compares them, then lays out a **proposed** build modeled on Mike Pekovich's traveling tool chest, resized and re-organized for jewelry and lapidary tools.
 
-> **Provenance of the numbers.** Pekovich's chest is a course product, and its page publishes **no dimensions, species or drawer count**, so this is a *design inspired by it*, not a copy. **(stated)** = from the course page. **(derived)** = worked out from the sizes I chose so everything closes. **(est.)** = typical sizes of tools and supplies, which vary by brand: put your own tools on the bench and check them before cutting.
-
 **The finished chest (concept rendering)**
 
 [![Concept rendering of the proposed jeweler's traveling chest with the lid propped open](/static/woodworking/jewelers-chest-render.svg)](/static/woodworking/jewelers-chest-render.svg)
@@ -174,3 +172,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, derived, est.]
+  generators:
+    []
+  notes: |
+    Pekovich's chest is a course product, and its page publishes **no dimensions, species or drawer count**, so this is a *design inspired by it*, not a copy. **(stated)** = from the course page. **(derived)** = worked out from the sizes I chose so everything closes. **(est.)** = typical sizes of tools and supplies, which vary by brand: put your own tools on the bench and check them before cutting.
+-->

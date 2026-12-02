@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build — a copy of the Vermont Furniture Designs *Heartwood Shaker 3-Drawer Nightstand* ([product page](https://vermontwoodsstudios.com/products/heartwood-shaker-3-drawer-night-stand), [archive](https://web.archive.org/web/2024/https://vermontwoodsstudios.com/products/heartwood-shaker-3-drawer-night-stand)), with the proportions taken from the maker's photos and drawing. Three equal drawers stacked under a top that flares out past the case at the ends, four straight legs, an arched apron across the front, and frame-and-panel sides.
 
-> **Provenance of the numbers.** The maker publishes only the overall size and the construction notes. **(stated)** = from the maker's page. **(derived)** = worked out from other numbers here so everything closes. **(est.)** = measured off the maker's front photo, dimensioned drawing and three-quarter photo — good to about ±¼″ at best. The front/back overhang in particular is **borrowed from a sibling model** (the Heartwood Shaker End Table), because it cannot be read from a front view. Check the (est.) items before cutting.
-
 ## Stated by the maker
 
 | Item | Value |
@@ -157,3 +155,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, derived, est.]
+  generators:
+    []
+  notes: |
+    The maker publishes only the overall size and the construction notes. **(stated)** = from the maker's page. **(derived)** = worked out from other numbers here so everything closes. **(est.)** = measured off the maker's front photo, dimensioned drawing and three-quarter photo — good to about ±¼″ at best. The front/back overhang in particular is **borrowed from a sibling model** (the Heartwood Shaker End Table), because it cannot be read from a front view. Check the (est.) items before cutting.
+-->

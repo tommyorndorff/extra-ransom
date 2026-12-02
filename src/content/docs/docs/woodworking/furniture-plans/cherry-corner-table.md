@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build: a small cherry table for the corner of a room. The top is a right triangle with **16″ sides** against the walls and a **front edge bowed out 1½″**, on **three legs** of 1½″ square stock tapered to ⅞″ at the foot. The legs go into the top with **round tenons and blind round mortises**. The corner leg stands plumb; the two front legs **splay 5° outward along their wall**, which widens the stance and keeps every cut a single angle. A **T of two ⅞″ sticks** ties the legs together at about 12″: a crossbar between the front legs, and a stem running from the corner leg to the crossbar, half-lapped where they meet. The table is **34″ tall** and weighs about **6½ lb**.
 
-> **Provenance of the numbers.** **(stated)** = from the brief: a three-legged corner table, a 90° back corner, sides of "maybe 16 inches", about 34″ tall, simple legs tapered from 1½″ square stock, round tenons and mortises, cherry, a baseboard in the corner, a T of cross-leg sticks, and a bowed front. **(chosen)** = a design decision of mine. **(derived)** = worked out from the others so everything closes. **(est.)** = a guess to confirm (baseboard thickness, cherry weight). The drawings come from `tools/woodworking/corner_table_drawings.py` and the early concept sheet from `tools/woodworking/corner_table_concepts.py`. Change a constant and re-run, and the SVGs and the printed numbers move together; the tables on this page are written by hand, so update them afterwards. The script refuses a leg that would touch the baseboard, a mortise that leaves less than ¾″ of wood to an edge, or a stick tenon with thin walls.
-
 ## How I got here
 
 Four concepts were drawn first, each as a plan and an elevation, with a rough check on how easily it tips. Click to open it full size.
@@ -131,3 +129,14 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived, est.]
+  generators:
+    - tools/woodworking/corner_table_concepts.py
+    - tools/woodworking/corner_table_drawings.py
+  notes: |
+    **(stated)** = from the brief: a three-legged corner table, a 90° back corner, sides of "maybe 16 inches", about 34″ tall, simple legs tapered from 1½″ square stock, round tenons and mortises, cherry, a baseboard in the corner, a T of cross-leg sticks, and a bowed front. **(chosen)** = a design decision of mine. **(derived)** = worked out from the others so everything closes. **(est.)** = a guess to confirm (baseboard thickness, cherry weight). The drawings come from `tools/woodworking/corner_table_drawings.py` and the early concept sheet from `tools/woodworking/corner_table_concepts.py`. Change a constant and re-run, and the SVGs and the printed numbers move together; the tables on this page are written by hand, so update them afterwards. The script refuses a leg that would touch the baseboard, a mortise that leaves less than ¾″ of wood to an edge, or a stick tenon with thin walls.
+-->

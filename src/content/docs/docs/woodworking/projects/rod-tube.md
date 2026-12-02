@@ -4,8 +4,6 @@ title: Coopered Fly-Rod Tube
 
 A **proposed** build: a wooden fly-rod tube made like the [staved niche arch](/docs/woodworking/projects/niche-arch/), with **eight tapered cherry staves** glued edge to edge into an octagonal tube. Inside, the smallest clear round is **2.2″** (your spec: **2.2″ inside diameter**) for **31″** of length, which takes a **9′ 4-piece rod in its sock**. The lid is held on by **two pairs of ⅜″ × ⅛″ N42 magnets**, and a leather tether keeps it with the tube. The staves are ripped on the table saw with the blade tilted **22.5°**, taped on the outside, glued, rolled up like a cigar, and clamped with hose clamps over printed saddles.
 
-> **Provenance of the numbers.** **(stated)** = from the brief or a published product listing (see *Sources*). **(chosen)** = a size I picked. **(derived)** = worked out from those by `rod_tube_calc.py`; change a constant there and re-run, and every number on this page moves with it. **(est.)** = an estimate that needs checking against a real rod, real magnets or a test cut.
-
 ## Drawings
 
 Click any drawing to open it full size.
@@ -360,3 +358,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived, est.]
+  generators:
+    []
+  notes: |
+    **(stated)** = from the brief or a published product listing (see *Sources*). **(chosen)** = a size I picked. **(derived)** = worked out from those by `rod_tube_calc.py`; change a constant there and re-run, and every number on this page moves with it. **(est.)** = an estimate that needs checking against a real rod, real magnets or a test cut.
+-->

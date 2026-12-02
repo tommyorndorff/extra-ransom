@@ -4,8 +4,6 @@ title: Western NC Birdhouses
 
 A **proposed** pair of gift birdhouses for the mountains around **Brevard, NC (28712)**: a **bluebird house** and a smaller **chickadee and titmouse house**. They are one design at two sizes. Each is a square-plan box with a gabled front, an 8:12 roof with a mitered ridge, a floor set up out of the wet, vent slots under the eaves, and a **side door** that swings out on two pivots and shuts with a quarter-turn latch. The boxes, floors and roofs are cut from 4/4 stock. The parts that decide who moves in, and the parts that wear, are **3D printed**: the entrance portals, the latch and the pivot caps.
 
-> **Provenance of the numbers.** **(stated)** = from the brief or a published nest-box spec (see *Sources*). **(chosen)** = a size I picked. **(derived)** = worked out from those by `tools/woodworking/birdhouse_drawings.py`; change a constant there, re-run, and every drawing moves with it. **(est.)** = a guess that needs checking against the real wood, a real print or a real yard.
-
 ## Drawings
 
 Click any drawing to open it full size. **Bluebird house:**
@@ -225,3 +223,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived, est.]
+  generators:
+    - tools/woodworking/birdhouse_drawings.py
+  notes: |
+    **(stated)** = from the brief or a published nest-box spec (see *Sources*). **(chosen)** = a size I picked. **(derived)** = worked out from those by `tools/woodworking/birdhouse_drawings.py`; change a constant there, re-run, and every drawing moves with it. **(est.)** = a guess that needs checking against the real wood, a real print or a real yard.
+-->
