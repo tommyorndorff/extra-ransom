@@ -15,3 +15,4 @@ Builds that aren't furniture: things for the house, the yard and the rod bench.
 - [Stair Railing (In Progress)](/docs/woodworking/projects/stair-railing/) — white oak rail with cleat-mounted panel infill; drawing set PDF attached
 - [Serving Tray 6″ × 16″](/docs/woodworking/projects/serving-tray/) — hardwood tray with the ends tilted out 8° and a ¼″ plywood floor floating in a groove on all four sides; cut list and cutting order
 - [Turned Woggle (Scarf Ring)](/docs/woodworking/projects/woggle/) — a small lathe project: a 1″-bore ring turned from a hardwood offcut for a folded scarf, with a test-ring step to confirm sizing
+- [Cutting Boards](/docs/woodworking/projects/cutting-boards/) — edge-grain, face-grain and end-grain hardwood boards in oak, cherry, ash, hickory and walnut: species notes, cut list, glue-up sequence and a mineral oil finish
