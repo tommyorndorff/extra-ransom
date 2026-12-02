@@ -28,6 +28,20 @@ A **proposed** project plan for hardwood cutting boards: one repeatable process,
 - Do not mix species with very different movement in one board; the listed species are close enough **(est.)**
 - Skip **spalted, punky or checked** stock and anything with bark or voids
 
+## Drawings
+
+Click any drawing to open it full size.
+
+[![Plan view of a 12 by 18 inch edge-grain board of eight alternating strips, trim cuts marked](/static/woodworking/cutting-board-plan.svg)](/static/woodworking/cutting-board-plan.svg)
+
+[![End view two ways: eight 1½ inch strips from 8/4 stock, or sixteen ¾ by 1½ inch strips from 4/4 cutoffs turned 90 degrees](/static/woodworking/cutting-board-section.svg)](/static/woodworking/cutting-board-section.svg)
+
+[![A 4/4 cutoff ripped at 1½ inches and stood on edge](/static/woodworking/cutting-board-cutoff.svg)](/static/woodworking/cutting-board-cutoff.svg)
+
+[![End-grain board: edge-grain panel cut into slices, turned and offset into a checkerboard](/static/woodworking/cutting-board-endgrain.svg)](/static/woodworking/cutting-board-endgrain.svg)
+
+Regenerate with `python3 tools/woodworking/cutting_board_drawings.py`.
+
 ## Using cutoffs and leftovers
 
 - **Turn the stock 90°.** The board's thickness comes from a strip's *width*, so a **4/4 cutoff (¾″ milled)** ripped at **1½″** gives strips that stand on edge: ¾″ wide faces, 1½″ tall
@@ -38,7 +52,7 @@ A **proposed** project plan for hardwood cutting boards: one repeatable process,
 - Mixed scrap means mixed species; keep to the table below, and **skip anything oily, spalted, punky or of unknown species**
 - Avoid ends with **checks or snipe**; cut those off before ripping
 - **Face-grain** boards need wide cutoffs ≥ 1½″ thick, so they are rarely a scrap project
-- **End-grain** boards work well from scrap too: any edge-grain panel can be sliced; the panel must still be flat first
+- **End-grain** boards work well from scrap too, if the strips are all **1½″ square**
 
 ## Constructions
 
@@ -51,9 +65,9 @@ A **proposed** project plan for hardwood cutting boards: one repeatable process,
   - Good for serving boards
 - **End grain** (checkerboard or random)
   - Kinder to knives and self-heals; the most work and the most risk
-  - Make an edge-grain panel, crosscut it into 1½″ slices, rotate 90° and re-glue
-  - Needs **2″** stock, a planer sled or drum sander, and **very flat** glue-ups
-  - Glue only after the first panel is dead flat or the slices will not mate
+  - Glue an edge-grain panel of **1½″ × 1½″** strips, crosscut it into **2⅛″** slices (board thickness plus flattening), turn them end-grain up and re-glue, shifting every other slice one strip for a checkerboard
+  - Needs a planer sled or drum sander, and **very flat** glue-ups
+  - Flatten the panel before slicing, or the slices will not mate
 
 ## Cut list (12″ × 18″ × 1½″ edge grain)
 
@@ -63,7 +77,7 @@ A **proposed** project plan for hardwood cutting boards: one repeatable process,
 | Strip (4/4 cutoffs, turned 90°) | 16 | ¾″ × 1½″ × 18½″ | Same board; stand on edge; rip at 1½″ from the cutoff's width |
 
 - Net volume is about **2¼ bf**; if buying, **~4–5 bf of 8/4** to cover kerf, milling loss and a spare strip **(est.)**
-- **End grain** 12″ × 12″ × 2″: about **3½ bf net**; buy **7–8 bf** **(est.)**
+- **End grain** 12″ × 12″ × 2″: panel 12″ × 1½″ × 17″ (8 slices), about **2¼ bf net**; buy **~4½ bf of 8/4** **(est.)**
 
 ## Build sequence
 
