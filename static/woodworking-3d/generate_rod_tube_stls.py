@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the 3D-printed aids of the Coopered Fly-Rod Tube
-(src/content/docs/docs/woodworking/rod-tube.md). All dimensions in mm; parts export
+(src/content/docs/docs/woodworking/projects/rod-tube.md). All dimensions in mm; parts export
 in print orientation as rod_tube_*.stl with previews in previews/.
 
 Everything follows the tube's geometry: an 8-stave octagon whose smallest clear round
