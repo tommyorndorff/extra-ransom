@@ -1,5 +1,5 @@
 ---
-title: 'Mitered Picture Frame, 1¼″ × ⅞″ Profile (Proposed)'
+title: 'Mitered Picture Frame, 1¼″ × ⅞″ Profile'
 weight: 50
 sidebar:
   order: 50
@@ -101,3 +101,11 @@ If a ⅜″-wide rabbet hides too much of the picture, a **¼″ rabbet** is fin
 - **Mat or no mat:** if the picture is to be matted, the "picture" in every formula is the mat's outside size, and the glass is cut to that.
 - **Print thickness:** a thick print or a stretched canvas needs a deeper rabbet. ½″ allows about 5/16″ of glass + print + backing.
 - **Hanging weight:** the D-ring setup suits anything up to the 5–10 lb range. A frame this size with glass weighs about 2–3 lb.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

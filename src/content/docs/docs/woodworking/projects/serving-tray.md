@@ -63,4 +63,4 @@ Regenerate with `python3 tools/woodworking/serving_tray_drawings.py`.
 
 | Date | Completed | Feedback |
 |---|---|---|
-| | Proposed | |
+| | | |

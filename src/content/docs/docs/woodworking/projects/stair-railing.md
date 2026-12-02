@@ -24,3 +24,11 @@ An **in-progress** project: a white oak stair railing built from 4/4 stock, with
 - Use stainless or coated fasteners with white oak (tannin staining).
 - Panel art in the drawing is a placeholder.
 - Dimensions come from an assumed riser/tread; re-measure before cutting.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

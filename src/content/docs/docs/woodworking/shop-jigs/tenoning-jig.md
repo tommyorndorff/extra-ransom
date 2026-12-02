@@ -1,5 +1,5 @@
 ---
-title: Miter-Slot Tenoning Jig (Proposed)
+title: Miter-Slot Tenoning Jig
 weight: 28
 sidebar:
   order: 28
@@ -100,3 +100,11 @@ STLs and the parametric source are on the [3D-Printed Shop Tools](/docs/woodwork
 - **Slot-to-blade distance** on your saw determines whether the jig's base fits left of the blade with A = 1¼″. If your slot is closer, shorten the base; if it is far, the base can be wider.
 - **Guard clearance.** A crown guard may interfere with tall stock; remove it only if you have a safe alternative.
 - **Stock width.** The clamp and fence are set for stock up to about 5″ wide; wider stock needs a taller fence.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

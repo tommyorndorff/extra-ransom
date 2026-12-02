@@ -1,0 +1,17 @@
+---
+title: Shop Projects
+sidebar:
+  order: 0
+  label: Overview
+---
+
+Builds that aren't furniture: things for the house, the yard and the rod bench.
+
+## Pages
+
+- [Staved White Oak Niche Arch](/docs/woodworking/projects/niche-arch/) — nine ripped and glued white oak staves forming the 23″ × 9″ segmental arch of a 44″ niche lining, with a two-rib plywood glue-up form, mitered legs and a table-saw setup; drawings attached
+- [Coopered Fly-Rod Tube](/docs/woodworking/projects/rod-tube/) — octagonal cherry tube from eight tape-rolled staves (22.5° rips) with a 2″ clear bore for a sock'd 9′ 4-piece rod, a welted end, a magnet-held lid with a tether, and a list of 3D-printed glue-up aids; drawings attached
+- [Western NC Birdhouses](/docs/woodworking/projects/birdhouse-plans/) — a bluebird house and a chickadee/titmouse house for Brevard, NC: 8:12 gabled boxes of white oak or cedar with a side door, vent slots and a drained floor, plus printed entrance portals, a quarter-turn latch and pivot caps; drawings and STLs attached
+- [Stair Railing (In Progress)](/docs/woodworking/projects/stair-railing/) — white oak rail with cleat-mounted panel infill; drawing set PDF attached
+- [Serving Tray 6″ × 16″](/docs/woodworking/projects/serving-tray/) — hardwood tray with the ends tilted out 8° and a ¼″ plywood floor floating in a groove on all four sides; cut list and cutting order
+- [Turned Woggle (Scarf Ring)](/docs/woodworking/projects/woggle/) — a small lathe project: a 1″-bore ring turned from a hardwood offcut for a folded scarf, with a test-ring step to confirm sizing

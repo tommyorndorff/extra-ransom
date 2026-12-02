@@ -1,5 +1,5 @@
 ---
-title: Heartwood Shaker 3-Drawer Nightstand (Proposed)
+title: Heartwood Shaker 3-Drawer Nightstand
 weight: 30
 sidebar:
   order: 30
@@ -149,3 +149,11 @@ A Domino is a **poor fit for the leg joints** on this piece, and a good fit for 
 - **Front/back overhang** — 1¼″ is borrowed from the sibling model; the three-quarter photo suggests it is in that range but doesn't prove it.
 - **Leg section** — 1½″ closes the 16″ opening, but the photos read as slightly lighter. If you go to 1¼″, either narrow the case to 18½″ (2¾″ end overhang) or widen the opening to 16½″ and the drawer fronts to 16⅜″.
 - **Drawer depth** — 12″ box length is my choice; the maker doesn't state it.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

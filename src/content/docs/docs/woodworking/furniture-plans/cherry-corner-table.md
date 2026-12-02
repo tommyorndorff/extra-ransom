@@ -1,5 +1,5 @@
 ---
-title: 'Cherry Three-Leg Corner Table (Proposed)'
+title: 'Cherry Three-Leg Corner Table'
 weight: 110
 sidebar:
   order: 110
@@ -80,7 +80,7 @@ So a lamp, a plant or a stack of books will not tip it; a person leaning on a co
 
 | Part | Qty | T × W × L | Notes |
 |---|---|---|---|
-| Top blank | 1 | 1″ × 13¼″ × 23¼″ | Glue up from two boards of 5/4 stock, grain **along the front chord**. Cut to the 1:1 template. |
+| Top blank | 1 | 1″ × 13¼″ × 23¼″ | Edge-glue two boards of 5/4 stock (each about 6⅝″ × 23¼″; a single cherry board 13¼″ wide is rare, and 5/4 is what planes down to a full 1″) with the seam parallel to the front chord, so the grain runs **along the front chord**. Cut to the 1:1 template. |
 | Legs A and B | 2 | 1½″ × 1½″ × 35″ | From 8/4. Mirror pairs. Final length 33⅛″ on the axis plus the ¾″ tenon; the extra is trim. |
 | Leg C | 1 | 1½″ × 1½″ × 35″ | 33″ plus the ¾″ tenon. |
 | Crossbar | 1 | ⅞″ × ⅞″ × 17 9/16″ | With integral tenons; **cut to the assembled legs**. |
@@ -104,7 +104,7 @@ If you would rather not cut ⅜″ tenons, make the sticks **16 1/16″** and **
 2. **Top.** Glue up the blank, plane it to 1″, print or trace the 1:1 template (`corner-table-top-print.pdf`, 8 letter sheets), and cut the triangle with the bow on the band saw; fair the bow with a spokeshave or a plane. Leave the two back edges a little long and scribe them to the walls at the end.
 3. **Mortises.** Mark the three centres from the template. Bore C plumb; tilt the drill-press table 5° for A and B, with the table tilted so the blind end leans toward the corner. Test the angle on a scrap first.
 4. **Leg tenons.** On the square blanks, cut the 1″ × ¾″ round tenons with a 1″ tenon cutter or a rabbeting router bit and jig. Cut the 5° shoulders and the parallel 5° feet on A and B.
-5. **Taper.** Taper all four faces from 1½″ at the shoulder to ⅞″ at the foot with the [fence-riding taper jig](/docs/woodworking/taper-jig/) (four passes), or on the band saw and clean with a plane. A taper of about 0.3″ per face over 33″.
+5. **Taper.** Taper all four faces from 1½″ at the shoulder to ⅞″ at the foot with the [fence-riding taper jig](/docs/woodworking/shop-jigs/taper-jig/) (four passes), or on the band saw and clean with a plane. A taper of about 0.3″ per face over 33″.
 6. **Chamfers.** Mark the 13/16″ flat on the inside arris of each leg, 9″–14″ up. Cut the stopped chamfers with a chisel and a spokeshave or a low-angle block plane, knifing the stops.
 7. **Stick mortises.** Bore the ⅜″ holes in the centres of the flats at 11 9/16″. The hole axis must be **horizontal** once the leg stands at its assembled angle. On A and B the flat leans 3.5° off vertical, so bore with the leg held in a V-block shimmed to its assembled angle on the drill press, or with a horizontal drilling guide. Try it on scrap first; this is the fussiest step.
 8. **Dry-fit the legs** into the top and measure the real distances between the flats. Cut the crossbar and stem to those, cut the half-laps, then bevel each stick shoulder 3.5° where it meets A and B.
@@ -123,3 +123,11 @@ Hardwax oil (Osmo Polyx or Rubio) suits a table that sees drinks and plants; a w
 - **The 3.5° stick bevel.** I derived it from the 5° splay seen across a 45° face; confirm on a dry-fit before cutting the final sticks.
 - **Weight.** About 6½ lb at 35 lb/ft³ cherry (**est.**); a heavier top or denser wood moves the balance numbers a little.
 - **Through tenons.** The tenons are blind. If you want the wedged-through look from the early concept D, make the top 1¼″ thick and the tenons 1¼″ long; the plan changes only in the top's thickness and the leg length (33¼″ → 32¾″ rise).
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

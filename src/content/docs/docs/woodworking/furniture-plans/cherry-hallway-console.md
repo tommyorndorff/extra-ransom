@@ -1,5 +1,5 @@
 ---
-title: Cherry Hallway Console (Proposed)
+title: Cherry Hallway Console
 weight: 10
 sidebar:
   order: 10
@@ -153,3 +153,11 @@ A Festool Domino can cut the apron joints instead of hand-cut tenons. The plan's
 - Stretch to 48" long, or drop height to 30".
 - Add a drawer in the front apron (would change the front apron to a rail + drawer pocket).
 - Bump legs to 1¾" square for a heavier look (still cut from 8/4).
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

@@ -1,5 +1,5 @@
 ---
-title: Staved White Oak Niche Arch (Proposed)
+title: Staved White Oak Niche Arch
 ---
 
 A **proposed** build: the lining of an arched wall niche, **23″ wide × 44″ tall × 6″ deep**, made from **nine glued white oak staves** (a coopered arch) for the curved top and two straight legs for the sides. Staves, not steam bending, so kiln-dried oak works at any thickness and no steam box is needed. The staves are ripped on the table saw with the blade tilted, glued up on a two-rib plywood form, and strapped down.
@@ -243,3 +243,11 @@ The casing is a **2″ band** (¾″ over the lining edge plus **1¼″** lapped
 - **Does the real niche match the sketch?** Make a cardboard template of the true top curve and compare it to the 11⅞″ radius before cutting.
 - **Fence setting:** the 3⅜″ starting figure is derived (narrow face + the bevel's 0.11″ lift off the fence), not measured. Trust the three test staves, not the number.
 - **Rib spacing:** the source gave 3½″ center to center and 1½″ from the stave ends, which does not close on 6¼″ blanks. This page uses 3¼″ so both figures hold.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

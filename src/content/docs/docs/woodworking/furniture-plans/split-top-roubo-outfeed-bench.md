@@ -1,5 +1,5 @@
 ---
-title: Split-Top Roubo Bench + Table-Saw Outfeed (Proposed)
+title: Split-Top Roubo Bench + Table-Saw Outfeed
 weight: 80
 sidebar:
   order: 80
@@ -132,3 +132,11 @@ Order **~140 bf** of the main species and **~10 bf** of the hard one, so there's
 - **Leg vise end.** Saw end (as drawn) or tail end?
 - **Plan details I couldn't read:** the chop thickness, tail-vise screw offset, guide-rail and end-cap mortises, and the dog pitch are est. Confirm against the plan and the hardware manuals ([Crisscross Glide manual, 2025](https://info.highlandwoodworking.com/library/manuals/benchcrafted/Crisscross_Glide_Instructions_2025.pdf)).
 - **Sheet goods.** The 24″ width won't support a full sheet. A drop-down side extension is a possible later add.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

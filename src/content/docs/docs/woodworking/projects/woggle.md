@@ -50,4 +50,4 @@ Numbers below are **(est.)**, meaning they are starting points to be confirmed a
 
 | Date | Completed | Feedback |
 |---|---|---|
-| | Proposed | |
+| | | |

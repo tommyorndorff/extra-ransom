@@ -20,7 +20,7 @@ extra-ransom/
 │           ├── rods-and-fishing/
 │           │   ├── making/   # rod making: tapers, Morgan Hand Mill, printable tools, binders/, builds/
 │           │   └── trips/    # fishing trip dossiers
-│           ├── woodworking/  # incl. furniture-plans/ (dimensioned plans with SVG drawings)
+│           ├── woodworking/  # furniture-plans/ (dimensioned plans), projects/ (non-furniture builds), shop-jigs/
 │           ├── coffee-roasting/
 │           ├── hydroponics/
 │           └── miscellany/

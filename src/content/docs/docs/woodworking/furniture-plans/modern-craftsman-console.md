@@ -1,5 +1,5 @@
 ---
-title: Modern Craftsman 2-Drawer Console (Proposed)
+title: Modern Craftsman 2-Drawer Console
 weight: 20
 sidebar:
   order: 20
@@ -159,3 +159,11 @@ A Festool Domino can cut most of the joints instead of hand-cut tenons. The 5/16
 - **Frame joinery** — the maker's page does not say how the legs and rails are joined, so mortise-and-tenon here is my choice, to match the other console plan on this site.
 - **Space behind the drawers** — see the note above.
 - **Slide clearance** — the stated 18″ interior with ½″ sides makes a 19″ box, but each bay is 19⅞″ between slide faces: 7/16″ per side, where ½″ slides need ½″. To fit them, either plane the drawer sides to 7/16″ (box 18⅞″, keeps the stated interior), take 1/16″ off each spacer and make the runner ⅝″ (bays 20″), or keep ½″ sides on a 17⅞″ interior.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

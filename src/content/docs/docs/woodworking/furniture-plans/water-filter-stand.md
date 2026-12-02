@@ -1,5 +1,5 @@
 ---
-title: 'Gravity Water-Filter Floor Stand (Proposed)'
+title: 'Gravity Water-Filter Floor Stand'
 weight: 70
 sidebar:
   order: 70
@@ -153,3 +153,11 @@ Water **will** drip on this stand. Use something water-resistant: wipe-on or spr
 - **Shelf attachment:** four 5×30 Dominos, glued, two per leg along the leg's width. For heavier use (a full pitcher), glue a ¾″ × ¾″ cleat under the shelf along each leg-side edge or add a screw from below.
 - **Footprint:** the legs are vertical, so the footprint is just 13¾″ square. The diagonal tips first (about 7°). A wall anchor is required; for a free-standing stand, add a base plate.
 - **Hardware:** wall brackets and felt pads aren't in the cut list. The Dominos are, but not the glue (Titebond III; epoxy if the stand lives somewhere damp).
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

@@ -1,5 +1,5 @@
 ---
-title: Cherry Photo Mantle (Proposed)
+title: Cherry Photo Mantle
 weight: 100
 sidebar:
   order: 100
@@ -150,3 +150,11 @@ It saves cherry and moves less, but the solid version needs only four board type
 - **Height.** 4½″ meets "at least that tall". It could be 4″ (the cavity shrinks to 2½″ and the cleats have to fit it; the script's clearance asserts check that).
 - **End look.** The caps show a thin band of end grain along the top edge, ¾″ long × 1″ wide, which darkens under a finish. If that bothers you, sand it to a higher grit than the long grain or ease it a touch more.
 - **Stud layout.** The drawing's 16″ example is a guess. Find your studs and use them.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

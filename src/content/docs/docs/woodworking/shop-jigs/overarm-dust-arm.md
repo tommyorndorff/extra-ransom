@@ -1,5 +1,5 @@
 ---
-title: Overarm Dust-Collection Arm (Proposed)
+title: Overarm Dust-Collection Arm
 weight: 29
 sidebar:
   order: 29
@@ -105,3 +105,11 @@ Cut square (a miter box or a chop saw with a plastic-cutting blade works), debur
 - How the clamp relief behaves on your printer. This one needs a test print.
 
 **Parametric source:** [`generate_woodworking_stls.py`](/static/woodworking-3d/generate_woodworking_stls.py), the same script as the other [printed shop tools](/docs/woodworking/printed-tools/).
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

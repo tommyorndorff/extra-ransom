@@ -5,7 +5,7 @@ sidebar:
   order: 20
 ---
 
-Printable jigs and shop tools for woodworking projects — the woodworking counterpart to the [rodmaking tool set](/docs/rods-and-fishing/making/printable-rod-tools/). This page covers the printed parts that the [Adjustable Scarf Jig](/docs/woodworking/scarf-jig/) plan already calls for, plus **table-saw accessories that fit any SawStop** (they key off the standard ¾″ × ⅜″ miter slot and the flat table, not a model).
+Printable jigs and shop tools for woodworking projects — the woodworking counterpart to the [rodmaking tool set](/docs/rods-and-fishing/making/printable-rod-tools/). This page covers the printed parts that the [Adjustable Scarf Jig](/docs/woodworking/shop-jigs/scarf-jig/) plan already calls for, plus **table-saw accessories that fit any SawStop** (they key off the standard ¾″ × ⅜″ miter slot and the flat table, not a model).
 
 All are FDM-printable, generated parametrically, and validated watertight. STLs export in print orientation. Print in **PETG**, **4+ perimeters, 40% infill** — the ratio gauge at 100%.
 
@@ -126,7 +126,7 @@ A 100 mm right isosceles triangle, 6 mm thick. Stand a leg on the table and the 
 
 **For:** the miter-slot bars of a crosscut sled.
 
-The [tenoning jig](/docs/woodworking/tenoning-jig/) uses one of these. A 240 mm segment, 18.6 mm wide (0.45 mm under the slot width) and 8.8 mm tall so it stays below the table surface, with six M5 nut pockets on a 40 mm pitch. Lay the sled base on the runners and screw down through it with M5 flat-head machine screws into the nuts. Print 4 and butt them end to end for two 480 mm runners. A runner this tight is a clearance fit, so **tune it with masking tape or thin shims** until it slides without side play, and keep the sled's runners parallel to each other.
+The [tenoning jig](/docs/woodworking/shop-jigs/tenoning-jig/) uses one of these. A 240 mm segment, 18.6 mm wide (0.45 mm under the slot width) and 8.8 mm tall so it stays below the table surface, with six M5 nut pockets on a 40 mm pitch. Lay the sled base on the runners and screw down through it with M5 flat-head machine screws into the nuts. Print 4 and butt them end to end for two 480 mm runners. A runner this tight is a clearance fit, so **tune it with masking tape or thin shims** until it slides without side play, and keep the sled's runners parallel to each other.
 
 [`sled_runner.stl`](/static/woodworking-3d/sled_runner.stl) · print 4 · hardware: 6 M5 nuts and M5 × 25 flat-head screws per segment
 
@@ -134,7 +134,7 @@ The [tenoning jig](/docs/woodworking/tenoning-jig/) uses one of these. A 240 mm 
 
 ## Tenoning jig
 
-These print the parts of the [Miter-Slot Tenoning Jig](/docs/woodworking/tenoning-jig/); the wood and the clamp are on that page. It also uses one [sled runner](#crosscut-sled-runner).
+These print the parts of the [Miter-Slot Tenoning Jig](/docs/woodworking/shop-jigs/tenoning-jig/); the wood and the clamp are on that page. It also uses one [sled runner](#crosscut-sled-runner).
 
 ### Tenon shim set
 
@@ -170,7 +170,7 @@ A flange with two screw holes, a 28 mm post and a rounded top. Screw it to the b
 
 ## Overarm dust-collection arm
 
-The 90° elbows for the [Overarm Dust-Collection Arm](/docs/woodworking/overarm-dust-arm/): a clamp-on sleeve elbow for 1¼″ Sch 80 pipe, printed in two identical halves with no supports. [`dust_elbow_half.stl`](/static/woodworking-3d/dust_elbow_half.stl) · print 4 · hardware: M4 × 12 hex bolts and nuts. See that page for the design and hardware list.
+The 90° elbows for the [Overarm Dust-Collection Arm](/docs/woodworking/shop-jigs/overarm-dust-arm/): a clamp-on sleeve elbow for 1¼″ Sch 80 pipe, printed in two identical halves with no supports. [`dust_elbow_half.stl`](/static/woodworking-3d/dust_elbow_half.stl) · print 4 · hardware: M4 × 12 hex bolts and nuts. See that page for the design and hardware list.
 
 ---
 
@@ -185,8 +185,8 @@ The plans also call for these printed parts; none of them has an STL yet:
 
 ## Fly-rod tube aids
 
-The [Coopered Fly-Rod Tube](/docs/woodworking/rod-tube/) plan calls for nine printed glue-up and check parts (clamp saddles, V-cradles, bore and outside gauges, an octagonal swab, a magnet drill guide, angle gauges and a spacer ring). Their STLs and previews are listed on that page, and the source is [`generate_rod_tube_stls.py`](/static/woodworking-3d/generate_rod_tube_stls.py).
+The [Coopered Fly-Rod Tube](/docs/woodworking/projects/rod-tube/) plan calls for nine printed glue-up and check parts (clamp saddles, V-cradles, bore and outside gauges, an octagonal swab, a magnet drill guide, angle gauges and a spacer ring). Their STLs and previews are listed on that page, and the source is [`generate_rod_tube_stls.py`](/static/woodworking-3d/generate_rod_tube_stls.py).
 
 ## Birdhouse hardware
 
-The [Western NC Birdhouses](/docs/woodworking/birdhouse-plans/) plan uses printed entrance portals in three hole sizes (flush and tunnel versions), a quarter-turn door latch and pivot and fixed caps. Print them in ASA or PETG, not PLA. Their STLs and previews are listed on that page, and the source is [`generate_birdhouse_stls.py`](/static/woodworking-3d/generate_birdhouse_stls.py).
+The [Western NC Birdhouses](/docs/woodworking/projects/birdhouse-plans/) plan uses printed entrance portals in three hole sizes (flush and tunnel versions), a quarter-turn door latch and pivot and fixed caps. Print them in ASA or PETG, not PLA. Their STLs and previews are listed on that page, and the source is [`generate_birdhouse_stls.py`](/static/woodworking-3d/generate_birdhouse_stls.py).

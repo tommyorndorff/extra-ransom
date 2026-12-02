@@ -1,5 +1,5 @@
 ---
-title: Plant-Hanger Wall Bracket (Proposed)
+title: Plant-Hanger Wall Bracket
 weight: 90
 sidebar:
   order: 90
@@ -141,3 +141,11 @@ Use a hardwax oil (Osmo Polyx or Rubio Monocoat). It looks like the oiled oak in
 - **Reach:** 13″ to the chain suits a planter up to about 22″ across. For bigger baskets, lengthen `ARM_L` and `EYE_X` in the script. The load check scales with `EYE_X`, so re-read it.
 - **Height on the wall:** pick the height from the chain length and the planter's hanging height, then find the stud.
 - **Visible screws:** the brass cup washers are the only visible metal besides the eye bolt. Plug the screws with oak plugs instead if you'd rather hide them.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

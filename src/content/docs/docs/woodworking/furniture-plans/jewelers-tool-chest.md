@@ -1,5 +1,5 @@
 ---
-title: Jeweler's Traveling Tool Chest (Proposed)
+title: Jeweler's Traveling Tool Chest
 weight: 40
 sidebar:
   order: 40
@@ -166,3 +166,11 @@ Hardware: two butt hinges and a cord or chain stay (as in the photo), one half-m
 - **Lap size.** The laps drawer assumes 6″ discs. 8″ laps do not fit a 9⅝″ drawer with their sleeves, so check yours.
 - **Weight.** About 22 lb empty is heavy for a chest that will go up stairs. Basswood or poplar drawers, or ⅜″ case parts, save about 4 lb; I kept ½″ for the dovetails and handles.
 - **Hinge, lock and handle choices.** The course page does not name them; the ones above are my choice.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |
