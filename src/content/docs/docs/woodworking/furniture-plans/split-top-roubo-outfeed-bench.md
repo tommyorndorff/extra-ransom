@@ -9,8 +9,6 @@ A **proposed** build: a Benchcrafted-style **split-top Roubo bench**, 87″ × 2
 
 Starting point: the [Benchcrafted Split-Top Roubo plan](https://benchcrafted.com/products/split-top-roubo-bench) ([archive](https://web.archive.org/web/2024/https://benchcrafted.com/products/split-top-roubo-bench)), from its preview drawings. This page does not replace the plan: it keeps the plan's envelope, adds what outfeed duty needs, and flags everything I could not read from a preview image.
 
-> **Provenance of the numbers.** **(stated)** = read off the Benchcrafted preview drawings or product pages. **(chosen)** = my design decision for outfeed use. **(derived)** = worked out so the stated ones close. **(est.)** = measured off a preview image or a single reseller figure; confirm against the plan and the hardware manuals before cutting. Drawings come from `tools/woodworking/split_top_roubo_drawings.py`; change a constant and re-run.
-
 ## What changes for outfeed duty
 
 1. **The saw end is plain.** The bench's left end faces the saw. It carries no vise, no end cap, no handwheel and no chamfer, so a long board slides off the saw table onto an uninterrupted surface. The tail vise goes at the far end, as in the Benchcrafted drawing, and the leg vise stays at the saw end of the front, so nothing sticks out where the work travels.
@@ -140,3 +138,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived, est.]
+  generators:
+    - tools/woodworking/split_top_roubo_drawings.py
+  notes: |
+    **(stated)** = read off the Benchcrafted preview drawings or product pages. **(chosen)** = my design decision for outfeed use. **(derived)** = worked out so the stated ones close. **(est.)** = measured off a preview image or a single reseller figure; confirm against the plan and the hardware manuals before cutting. Drawings come from `tools/woodworking/split_top_roubo_drawings.py`; change a constant and re-run.
+-->

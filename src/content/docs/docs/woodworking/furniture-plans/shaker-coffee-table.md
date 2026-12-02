@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build: a coffee table with two drawers and a lower shelf, modeled on the Vermont Woods Studios *Burlington Shaker 2-Drawer Coffee Table* ([product page](https://vermontwoodsstudios.com/products/burlington-shaker-2-drawer-coffee-table), [archive](https://web.archive.org/web/2024/https://vermontwoodsstudios.com/products/burlington-shaker-2-drawer-coffee-table)), and **fitted to an existing top, 19½″ × 48″**. The look: square-section legs, a top that overhangs the ends by a lot and the front and back by a little, two wide drawers hung right under the top over a thin rail, end aprons with a shallow arch, and a lower shelf sitting on chunky end rails.
 
-> **Provenance of the numbers.** The maker publishes very little. **(stated)** = from the maker's page or from you. **(derived)** = worked out so everything closes. **(est.)** = measured off the maker's photos or chosen by me, and the numbers to sanity-check before cutting. **The top's thickness is not known**: I assumed 1″, so measure it first (see *Open questions*).
-
 ## Stated
 
 | Item | Value |
@@ -168,3 +166,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, derived, est.]
+  generators:
+    []
+  notes: |
+    The maker publishes very little. **(stated)** = from the maker's page or from you. **(derived)** = worked out so everything closes. **(est.)** = measured off the maker's photos or chosen by me, and the numbers to sanity-check before cutting. **The top's thickness is not known**: I assumed 1″, so measure it first (see *Open questions*).
+-->

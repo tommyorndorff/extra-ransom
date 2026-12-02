@@ -9,8 +9,6 @@ A **proposed** build: a wall-mounted plant hanger whose arm **swings** on a vert
 
 It's the swing-arm option from the search for alternatives to the fixed [plant-hanger wall bracket](/docs/woodworking/furniture-plans/plant-hanger-bracket/).
 
-> **Provenance of the numbers.** An original design from your sketch, so every number is **(design)** = a size I chose or **(derived)** = worked out from those. The drawings come from `tools/woodworking/swing_arm_plant_hanger_drawings.py`. Change a constant and re-run it, and the SVGs and the printed numbers move together. The script also refuses geometry that would bind or collide (leg corners against the backplate, the arm against the knuckle, an arm thinner than 2″, a Domino into an insert).
-
 ## Drawings
 
 Click any drawing to open it full size.
@@ -187,3 +185,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [design, derived]
+  generators:
+    - tools/woodworking/swing_arm_plant_hanger_drawings.py
+  notes: |
+    An original design from your sketch, so every number is **(design)** = a size I chose or **(derived)** = worked out from those. The drawings come from `tools/woodworking/swing_arm_plant_hanger_drawings.py`. Change a constant and re-run it, and the SVGs and the printed numbers move together. The script also refuses geometry that would bind or collide (leg corners against the backplate, the arm against the knuckle, an arm thinner than 2″, a Domino into an insert).
+-->

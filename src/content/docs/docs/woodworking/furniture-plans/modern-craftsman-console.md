@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build — a copy of the Vermont Woods Studios / Vermont Furniture Designs *Modern Craftsman 2-Drawer Console Table* ([product page](https://vermontwoodsstudios.com/products/modern-craftsman-2-drawer-console-table), [archive](https://web.archive.org/web/2024/https://vermontwoodsstudios.com/products/modern-craftsman-2-drawer-console-table)), with the **proportions held to the maker's published numbers**. A long, low console: a wide, thin top that overhangs the leg frame by a lot at the ends, two shallow drawers hung right under the top, and a narrow lower shelf carried on chunky side rails.
 
-> **Provenance of the numbers.** Dimensions marked **(stated)** come straight from the maker's *Dimensions* and *Construction Details* panels. Dimensions marked **(derived)** are worked out from the stated ones so everything closes. Dimensions marked **(est.)** are measured off the maker's front and three-quarter photos — good to roughly ±¼″ — and are the ones to sanity-check against the real piece, or against your own taste, before cutting.
-
 ## Stated by the maker
 
 | Item | Value |
@@ -167,3 +165,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, derived, est.]
+  generators:
+    []
+  notes: |
+    Dimensions marked **(stated)** come straight from the maker's *Dimensions* and *Construction Details* panels. Dimensions marked **(derived)** are worked out from the stated ones so everything closes. Dimensions marked **(est.)** are measured off the maker's front and three-quarter photos — good to roughly ±¼″ — and are the ones to sanity-check against the real piece, or against your own taste, before cutting.
+-->

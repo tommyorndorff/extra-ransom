@@ -7,8 +7,6 @@ sidebar:
 
 A plain, square-profile **mitered picture frame** made from stock that is **1¼″ wide and ⅞″ tall**, rabbeted on the back to hold glass, a picture and a backing board. The worked example is a picture **11½″ tall × 15⅝″ wide**; a formula and a size table at the bottom give the numbers for any other picture.
 
-> **Provenance of the numbers.** **(stated)** = given by you: the stock profile and the picture size. **(chosen)** = a design decision I made because the profile alone doesn't settle it (rabbet size, glass clearance). **(derived)** = worked out from those so everything closes. Change a **(chosen)** value and the **(derived)** ones move with it. The *Alternate rabbet* section shows how.
-
 ## What is stated, what is chosen
 
 | Item | Value |
@@ -109,3 +107,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived]
+  generators:
+    []
+  notes: |
+    **(stated)** = given by you: the stock profile and the picture size. **(chosen)** = a design decision I made because the profile alone doesn't settle it (rabbet size, glass clearance). **(derived)** = worked out from those so everything closes. Change a **(chosen)** value and the **(derived)** ones move with it. The *Alternate rabbet* section shows how.
+-->

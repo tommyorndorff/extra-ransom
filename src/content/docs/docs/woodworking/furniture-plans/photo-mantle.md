@@ -7,8 +7,6 @@ sidebar:
 
 A **proposed** build: a shallow, fireplace-less "mantle" for the wall, **48″ long × 4″ deep × 4½″ tall**, for standing photo frames and whatever else you want on it. It is a hollow cherry box on a **French cleat**. The top stays **dead flat**. A **⅜″ solid brass rod** runs along it near the front, held 1″ above the top by **four small cherry brackets**, and frames lean back behind the rod with their tops against the wall. The rod stops a frame sliding forward, and everything else (books, vases, candles) sits on the flat top as on any shelf. Joinery is a mitered top-to-front corner, glue, and **Festool Domino** into the end caps. All of it is table-saw and drill-press work; no router, no hand-planed groove.
 
-> **Provenance of the numbers.** **(stated)** = from you: shallow, about 3–4″ deep, at least as tall as deep, a flat top, cherry, and (your later idea) a small brass rod between wooden brackets as the frame stop. An earlier groove version is gone: a groove in a ¾″ top could only catch a frame by 0.04–0.18″. **(chosen)** = a size I picked, so change it. **(derived)** = worked out from those and re-checked by `tools/woodworking/photo_ledge_drawings.py`. **(est.)** = a guess nobody has measured (frame sizes, weight). Change a constant in the script and re-run it, and the SVGs and the printed numbers move together. **The 48″ length is a placeholder: set `L` to your wall.**
-
 ## Drawings
 
 Click any drawing to open it full size.
@@ -158,3 +156,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, chosen, derived, est.]
+  generators:
+    - tools/woodworking/photo_ledge_drawings.py
+  notes: |
+    **(stated)** = from you: shallow, about 3–4″ deep, at least as tall as deep, a flat top, cherry, and (your later idea) a small brass rod between wooden brackets as the frame stop. An earlier groove version is gone: a groove in a ¾″ top could only catch a frame by 0.04–0.18″. **(chosen)** = a size I picked, so change it. **(derived)** = worked out from those and re-checked by `tools/woodworking/photo_ledge_drawings.py`. **(est.)** = a guess nobody has measured (frame sizes, weight). Change a constant in the script and re-run it, and the SVGs and the printed numbers move together. **The 48″ length is a placeholder: set `L` to your wall.**
+-->

@@ -9,8 +9,6 @@ A **built** design (made a couple of times): the [swing-arm plant hanger](/docs/
 
 If you want a plainer fixed bracket with a brace instead of a swoop, see the [plant-hanger wall bracket](/docs/woodworking/furniture-plans/plant-hanger-bracket/).
 
-> **Provenance of the numbers.** Derived from the swing-arm plan, so every number is **(design)** = a size I chose or **(derived)** = worked out from those. The drawings come from `tools/woodworking/swoop_plant_hanger_drawings.py`. Change a constant and re-run it, and the SVGs and the printed numbers move together. The script refuses geometry that thins the arm below 2″, puts a Domino or wall screw where it doesn't fit, or **leaves the grain too weak (see below)**.
-
 ## Drawings
 
 Click either drawing to open it full size.
@@ -156,3 +154,13 @@ Notes from the build: dates, what changed, what to do differently next time.
 | Date | Completed | Feedback |
 |---|---|---|
 | | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [design, derived]
+  generators:
+    - tools/woodworking/swoop_plant_hanger_drawings.py
+  notes: |
+    Derived from the swing-arm plan, so every number is **(design)** = a size I chose or **(derived)** = worked out from those. The drawings come from `tools/woodworking/swoop_plant_hanger_drawings.py`. Change a constant and re-run it, and the SVGs and the printed numbers move together. The script refuses geometry that thins the arm below 2″, puts a Domino or wall screw where it doesn't fit, or **leaves the grain too weak (see below)**.
+-->
