@@ -1,5 +1,5 @@
 ---
-title: Fence-Riding Taper Jig (Proposed)
+title: Fence-Riding Taper Jig
 weight: 26
 sidebar:
   order: 26
@@ -114,3 +114,11 @@ For a two-face taper (inside faces only), only passes 1 and 2 are needed and you
 - **Fence distance.** The carrier is 6″ wide so the fence reading is 6″ from the tooth tip; if your saw's fence can't lock that close to the blade without catching the carrier, widen or narrow the carrier and use the same pin positions (they are measured from the cut edge).
 - **Dowel adjustment.** The ±0.010″ pin adjustments are an estimate; a test scrap tells you. If a thin dowel flexes, use a ⅜″ dowel or a ¼″ bolt and re-measure the centres from the contact faces.
 - **Blade height.** 2½″ assumes a 10″ blade; check it clears the top of the leg and the clamp arm in all four passes with the saw off.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

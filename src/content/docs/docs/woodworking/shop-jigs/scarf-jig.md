@@ -1,5 +1,5 @@
 ---
-title: Adjustable Scarf Jig (Proposed)
+title: Adjustable Scarf Jig
 weight: 27
 sidebar:
   order: 27
@@ -215,3 +215,11 @@ are the whole tool. Printed parts only hold, locate and set.
 - **Longer scarfs:** lengthen the rails and bed together. Keep the 12″
   setting mark, and capacity grows with the bed.
 - **Metric:** scribe a second mark 300 mm from the hinge; d = 300 mm ÷ r there.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

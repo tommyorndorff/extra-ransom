@@ -1,5 +1,5 @@
 ---
-title: Swing-Arm Plant Hanger (Proposed)
+title: Swing-Arm Plant Hanger
 weight: 91
 sidebar:
   order: 91
@@ -179,3 +179,11 @@ Hardwax oil (Osmo Polyx or Rubio Monocoat) on everything. Water the plant in the
 - **Reach:** for a bigger basket, lengthen `ARM_TIP` and `EYE_R`. The swing limit and the loads print again, so re-read them.
 - **Bolt heads:** the top bolt's head shows on top of the top knuckle. A brass or black head makes it look like a hinge pin, or cut a shallow counterbore so it sits flush.
 - **Leg and arm proportions:** matched to your sketch (leg about ¾ of the reach). A shorter leg brings the knuckles closer together and raises the pivot forces, so keep the knuckles at least 10″ apart.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

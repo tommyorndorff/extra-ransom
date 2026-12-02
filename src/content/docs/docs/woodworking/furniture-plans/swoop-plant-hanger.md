@@ -148,3 +148,11 @@ Hardwax oil (Osmo Polyx or Rubio Monocoat) on everything. Water the plant in the
 - **Reach:** for a bigger basket, lengthen `ARM_L` and `EYE_X`. The loads and the grain margin print again, so re-read them.
 - **Backplate height:** it's sized to the arm (2½″ of backplate above and below). A taller backplate puts the screws further apart and lowers the top screw's pull.
 - **Strength figures:** the 15,000 psi and 800 psi in the grain check are typical clear white oak values, not measurements of your board. The 10× margin is there to cover that.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

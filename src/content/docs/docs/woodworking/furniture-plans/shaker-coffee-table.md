@@ -1,5 +1,5 @@
 ---
-title: Shaker 2-Drawer Coffee Table (Proposed)
+title: Shaker 2-Drawer Coffee Table
 weight: 60
 sidebar:
   order: 60
@@ -160,3 +160,11 @@ A loose-tenon machine (Domino) works the same way. Cut each part to its shoulder
 - **Frame joinery:** the maker's page doesn't say how the legs and aprons are joined, so mortise-and-tenon here is my choice, to match the other plans on this site.
 - **Space behind the drawers:** about 2″ is left behind each box. Decide whether to leave it open or close it with a back panel.
 - **Slides:** pick them before cutting the runner and spacers. Some slides need more than ½″ per side.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |

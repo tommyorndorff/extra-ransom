@@ -1,5 +1,5 @@
 ---
-title: Cherry Console + Slide-Under Chest Bench (Proposed)
+title: Cherry Console + Slide-Under Chest Bench
 weight: 15
 sidebar:
   order: 15
@@ -122,3 +122,11 @@ Height is 1″ lid + 13¾″ case + 2¼″ plinth = **17″**. The interior is a
 - **Seat depth.** 13″ is comfortable for shoes but shallow for general sitting. Going deeper means a deeper, taller console so the lid still clears; the arc check above is the thing to redo.
 - **Console leg section.** 1½″ legs were fine for the original shelf version; with the front rail gone you may prefer 1¾″.
 - **Floor type.** Glides assume a hard floor; for carpet use rigid plastic skids instead.
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |
