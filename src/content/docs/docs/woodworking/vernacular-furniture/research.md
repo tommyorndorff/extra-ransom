@@ -22,6 +22,7 @@ Notes for learning to build Welsh stick chairs. Class dates and prices were read
 Also seen:
 
 - **Don Weber** (Paint Lick, Kentucky), "the Bodger of Paint Lick", taught a five-day, pay-what-you-can Welsh stick chair workshop at Berea Makerspace in June 2025. It was labelled advanced, and I found no current listing, so watch for the next one. [2025 listing](https://bereamakerspace.clubexpress.com/content.aspx?page_id=4002&club_id=440327&item_id=2454840) ([archive](https://web.archive.org/web/2024/https://bereamakerspace.clubexpress.com/content.aspx?page_id=4002&club_id=440327&item_id=2454840))
+- **Paparwark Furniture** (Bigton, Shetland) runs a one-day [creepie course](https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/) ([archive](https://web.archive.org/web/2024/https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/)): £125, tools and materials included, max five. I saw no dates.
 - **Country Workshops** (Marshall, North Carolina) teaches Windsors, ladderbacks and rocking chairs, but I saw no stick chair class and no 2027 dates.
 - SBWI also runs Windsor classes through 2027. Its Windsor listing shows a different address than the stick chair and stool pages, so confirm the location.
 
@@ -79,11 +80,11 @@ Channels:
   - [Oisín Studio, settled urushi creepies](https://www.bard-scotland.com/products/oisin-studio-settled-urushi-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/oisin-studio-settled-urushi-creepies/))
   - [Laurence Veitch, Sitrus stools](https://www.bard-scotland.com/products/laurence-veitch-sitrus-stools/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/laurence-veitch-sitrus-stools/))
   - [Jonnie Crawford, milking stools](https://www.bard-scotland.com/products/jonnie-crawford-milking-stools/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/jonnie-crawford-milking-stools/))
-  - [Paparwark creepies](https://www.bard-scotland.com/products/paparwark-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/paparwark-creepies/)): see the [creepie](/docs/woodworking/vernacular-furniture/creepie/) page.
+  - [Paparwark creepies](https://www.bard-scotland.com/products/paparwark-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/paparwark-creepies/)): see the [creepie](/docs/woodworking/vernacular-furniture/creepie/) and [milk stool](/docs/woodworking/vernacular-furniture/milk-stool/) pages.
 
 ## Learning path
 
 1. Read the Brown book end to end and buy the Visual Record.
 2. Build the [stick stool](/docs/woodworking/vernacular-furniture/stick-stool/): splayed legs, wedged tenons and a T cross post, with no chair geometry yet.
-3. Build the [creepie](/docs/woodworking/vernacular-furniture/creepie/) for compound-angle practice, and take a class.
+3. Build the [milk stool](/docs/woodworking/vernacular-furniture/milk-stool/) for compound-angle practice, and the [creepie](/docs/woodworking/vernacular-furniture/creepie/) for a quick board-built one. Take a class.
 4. Build the chair, as laid out on [Next up](/docs/woodworking/vernacular-furniture/next-up/).

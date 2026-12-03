@@ -1,12 +1,18 @@
 ---
-title: 'Creepie (First Build)'
+title: 'Creepie (Board-Stock Build)'
 sidebar:
-  order: 25
+  order: 26
 ---
 
-A second first build, smaller and faster than the [stick stool](/docs/woodworking/vernacular-furniture/stick-stool/): a **creepie**, the low stool of Scotland and the northern isles. The name comes from "to stoop" in Old Scots. It was used for milking, stirring porridge, as a child's seat and as a footrest or step. It is designed, not yet built. Every number is tagged **(chosen)**, **(derived)** or **(est.)**.
+A **creepie** is the low stool of Shetland and the northern isles, the kind found in old croft houses as a seat, a step or a milking stool. The name comes from "to stoop" in Old Scots. This one is built **entirely from flat boards**: a thick top and two leg boards with an arch cut into each foot. It is designed, not yet built. Every number is tagged **(chosen)**, **(derived)** or **(est.)**.
 
-Where the stick stool has three legs that splay in plain radial planes, the creepie has four, and each bore is a **compound angle**. That makes it the better rehearsal for the chair's drilling.
+It is a different build from the [milk stool](/docs/woodworking/vernacular-furniture/milk-stool/), which is a plank on four splayed round-tenon legs. This one needs no compound angles, no turning or tapering and no wedges: it is mostly square cuts, a couple of arcs and a few Dominos. That makes it the quickest of the three first builds.
+
+## What it's modelled on
+
+The design follows the look of the stool pictured on Paparwark Furniture's [one-day creepie course](https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/) ([archive](https://web.archive.org/web/2024/https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/)): a plank top that overhangs two wide leg boards with arched feet and a small finger slot. The course page doesn't give dimensions, wood or the joint between leg and top, so every number and the joinery here are mine, not Paparwark's.
+
+The course, as listed: £125, one day (10–5), at the Paparwark workshop in Bigton, Shetland, maximum five people, tools and materials included. I saw no dates, so check. See also the [Paparwark creepie on Bard](https://www.bard-scotland.com/products/paparwark-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/paparwark-creepies/)), made by Cecil Tait in Shetland in elm, oak or ash.
 
 ## Drawings
 
@@ -18,60 +24,53 @@ Click any drawing to open it full size. Regenerate with `python3 tools/woodworki
 
 [![End elevation](/static/woodworking/creepie-end.svg)](/static/woodworking/creepie-end.svg)
 
-[![One leg](/static/woodworking/creepie-leg.svg)](/static/woodworking/creepie-leg.svg)
+[![Leg board with Domino positions](/static/woodworking/creepie-leg.svg)](/static/woodworking/creepie-leg.svg)
 
 ## Numbers
 
 | Item | Value | Tag |
 |---|---|---|
-| Seat | 13 × 8 × 1¼″, 1½″ corner radius | chosen |
-| Height (floor to seat top) | 10″ | chosen |
-| Floor to seat underside | 8¾″ | derived |
-| Leg holes at the underside | 4¾″ along the length and 2¾″ across, from the center | chosen |
-| Splay, along each leg's diagonal | 12° from vertical | chosen |
-| Diagonal angle in plan | 30.1° from the long side | derived |
-| Foot reach beyond the hole | 1⅞″ | derived |
-| Feet | 12¾″ × 7⅜″ apart | derived |
-| Lean seen from the side | 10.4° | derived |
-| Lean seen from the end | 6.1° | derived |
-| Leg octagon, across flats | 1¼″ at the seat tapering to ¾″ at the foot | chosen |
-| Leg, shoulder to floor along the axis | 8 15/16″ | derived |
-| Leg tenon | ¾″ round, 1½″ long along the axis (about ¼″ proud to trim) | chosen / derived |
-| Seat wood outside the underside holes | 1⅜″ at the ends, ⅞″ at the sides | derived |
-| Finger hole | 1¼″, in the middle of the seat | chosen |
-| Weight | about 3 lb in ash | est. |
-
-For comparison, the [Paparwark creepie](https://www.bard-scotland.com/products/paparwark-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/paparwark-creepies/)) is 32 × 18 × 25 cm (about 12½ × 7 × 10″), made in Shetland by Cecil Tait in elm, oak or ash, with finger holes for carrying. It gives no joinery details, so the joinery here is my own, borrowed from the stick stool.
-
-**Boring the legs.** Each leg leans 12° along the diagonal from the middle of the seat to its hole. A jig that holds the seat on a 12° slope, with the diagonal's plan angle (30.1°) lined up with the drill, drills one hole at a time. Without a compound jig, set a sliding bevel to the leans seen from the side (10.4°) and from the end (6.1°) and sight the bit against both.
+| Top | 14 × 7½ × 1″ | chosen |
+| Leg boards | 2 × (5½ × 8½ × ¾″) | chosen |
+| Overall height | 9½″ | derived |
+| Top overhang at the ends | 2½″ | chosen |
+| Top overhang at the sides | 1″ | derived |
+| Legs apart, outside to outside | 9″ | derived |
+| Arched cutout in each foot | 3½″ chord, 1″ rise (about 2″ radius) | chosen / derived |
+| Flat foot each side of the arch | 1″ | derived |
+| Finger slot | 2 × ½″, in the middle of the top | chosen |
+| Joint | 3 × Festool Domino 5 × 30 mm per leg, 1¾″ apart | chosen |
+| Top wood left past the Domino | 7/16″ | derived |
+| Weight | about 3 lb | est. |
 
 ## Cut list
 
 | Part | Qty | Size | Wood |
 |---|---|---|---|
-| Seat | 1 | 13 × 8 × 1¼″ | ash, elm, oak or cherry |
-| Leg | 4 | 1¼ × 1¼ × 10¾″ (octagon from a square) | ash or white oak |
-| Wedge | 4 | ¼ × 1¼ × about 1¼″, contrasting | hard maple or walnut |
+| Top | 1 | 14 × 7½ × 1″ | pine, ash or oak |
+| Leg board | 2 | 5½ × 8½ × ¾″ | same |
+
+One 1″ board about 8″ wide and 16″ long, and one ¾″ board about 6″ wide and 20″ long, will do it.
 
 ## Joinery
 
-¾″ round through tenons, wedged across the seat grain, then trimmed flush. There is no stretcher. For a first creepie the splayed, wedged legs carry the whole stool.
+Each leg board meets the underside of the top square, 2½″ in from the end and centered across the width. Three 5 × 30 mm Dominos per leg, in the leg's top edge and the top's underside, carry the joint, with glue. A stopped dado (housing) ⅜″ deep across the underside of the top, with glue and a pair of screws or dowels, is the hand-tool alternative; it uses up the top's thickness, though, so check that the arch and slot stay clear of it.
 
 ## Building
 
-1. **Seat.** Plane the board to 1¼″, cut it to 13 × 8″, and round the corners with the bandsaw or a router. Bore the 1¼″ finger hole in the middle and ease its edges.
-2. **Mark and drill.** Mark the four hole centers on the underside. Bore ¾″ holes at 12° with the compound jig, from the top, testing each with a scrap tenon.
-3. **Legs.** Mill 1¼″ square stock. Taper to ¾″ at the foot on the bandsaw, shape the octagon with a plane or spokeshave, and round the tenon on a ¾″ tenon cutter.
-4. **Dry fit.** Stand the legs in the seat, check the splay and level, then scribe and cut the feet parallel to the floor.
-5. **Glue up.** Cut the kerfs, glue and drive the wedges, and trim flush.
-6. **Finish.** Scrape and sand to 220, then oil and wax, or milk paint.
+1. **Cut the boards** to size and plane them square.
+2. **Arch.** Draw a 3½″ chord with a 1″ rise on the foot of each leg board (a 2″ radius), cut it on the bandsaw or with a jigsaw and fair it with a spokeshave or a sanding block. Do both legs together, taped face to face.
+3. **Finger slot.** Drill two ½″ holes 1½″ apart in the middle of the top, join them with a saw or chisel and ease the edges.
+4. **Mortise.** Mark the leg positions on the underside, cut the Domino mortises, and cut the matching mortises in the leg tops.
+5. **Dry fit,** then glue and clamp the legs square to the top.
+6. **Shape and finish.** Ease the edges, round the corners of the top if you like, scrape and sand, then oil and wax.
 
 ## Open questions
 
-- **The 12° splay and the seat size.** Both are starting points (**chosen**). A real creepie may stand more upright; check the tip-over feel with a person on it.
-- **Narrow side.** The feet are only 7⅜″ apart across the short direction. Widen the seat or the splay if it feels tippy.
-- **Wood.** Ash is the easiest; elm is traditional and harder to find.
-- **Footrest or seat.** At 10″ it works as either; lower it to 8″ for a footrest.
+- **The top's underside near the legs.** In the photo the top looks coved where it meets the legs. I haven't drawn that. It could be a cove cut into the overhangs, or just thicker stock.
+- **Leg height and width.** 8½″ tall suits a footrest or milking seat; lower it for a child's seat.
+- **Domino or dado.** Which one holds a thin ¾″ leg better under a rocking load?
+- **Wood.** Pine is the cheapest and looks right for a Shetland creepie; ash or oak will last.
 
 ## Build log
 
@@ -89,5 +88,5 @@ provenance:
     - tools/woodworking/creepie_drawings.py
     - tools/woodworking/stick_stool_drawings.py
   notes: |
-    **(chosen)** = a design decision: the user asked for a milking stool or creepie as a second first build; the seat size, height, splay, hole positions and joint sizes are mine, loosely sized after the Paparwark creepie's overall dimensions (32 x 18 x 25 cm). **(derived)** = worked out from those so everything closes. **(est.)** = a guess to confirm (weight). Nothing is copied from a maker's piece. The drawings come from `tools/woodworking/creepie_drawings.py`, which reuses helpers from `tools/woodworking/stick_stool_drawings.py`; change a constant and re-run, and the SVGs and the printed numbers move together. The tables on this page are written by hand, so update them afterwards. The script refuses a seat with under ¾″ of wood outside a hole or feet less than 6½″ apart across the short direction.
+    **(chosen)** = a design decision. The user asked for a creepie made all from board stock, like the stool pictured on the Paparwark Furniture course page; that page gives no dimensions, wood or joint, so every size and the Domino joinery are mine. **(derived)** = worked out from those so everything closes. **(est.)** = a guess to confirm (weight). Nothing is copied from a maker's piece. The drawings come from `tools/woodworking/creepie_drawings.py`, which reuses `frac` and the extra CSS from `tools/woodworking/stick_stool_drawings.py`. Change a constant and re-run, and the SVGs and the printed numbers move together; the tables on this page are written by hand, so update them afterwards. The script refuses a Domino that leaves under 0.3″ of top, three Dominos that don't fit across a leg, or a foot left thinner than ¾″ beside the arch.
 -->
