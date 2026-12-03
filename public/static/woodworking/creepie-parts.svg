@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="The five boards of the creepie: a scooped apron with peg holes, and a leg board seen face on and edge on">
+<title>The five boards of the creepie: a scooped apron with peg holes, and a leg board seen face on and edge on</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .seat{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.3}
+  .str{fill:#d9b98a;stroke:#4a3320;stroke-width:1.2}
+  .wedge{fill:#b8683f;stroke:#4a2a18;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="900" height="640"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">The five boards — 1 in = 34 px</text>
+<text class="n" x="60.0" y="56.8" text-anchor="start">Apron × 2:  12⅝″ × 2½″ × ¾″</text>
+<polygon class="face" points="111.0,169.0 110.7,163.3 109.7,157.7 108.1,152.2 105.9,146.9 103.2,141.9 99.9,137.2 96.1,132.9 91.8,129.1 87.1,125.8 82.1,123.1 76.8,120.9 71.3,119.3 65.7,118.3 60.0,118.0 60.0,84.0 488.3,84.0 488.3,118.0 482.6,118.3 477.0,119.3 471.5,120.9 466.2,123.1 461.2,125.8 456.5,129.1 452.3,132.9 448.5,137.2 445.2,141.9 442.4,146.9 440.2,152.2 438.6,157.7 437.7,163.3 437.3,169.0"/>
+<circle class="hid" fill="#4a3320" cx="126.4" cy="126.5" r="6.4"/>
+<circle class="hid" fill="#4a3320" cx="421.9" cy="126.5" r="6.4"/>
+<line class="ext" x1="60.0" y1="193.0" x2="60.0" y2="169.0"/>
+<line class="ext" x1="488.3" y1="193.0" x2="488.3" y2="169.0"/>
+<line class="dim" x1="60.0" y1="193.0" x2="488.3" y2="193.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="274.2" y="188.0" text-anchor="middle">12⅝″</text>
+<text class="t" x="274.2" y="130.5" text-anchor="middle">scoop radius 1½″ at each lower end</text>
+<text class="n" x="60.0" y="232.4" text-anchor="start">Leg board × 2:  5 9/16″ × 9 3/16″ × ¾″</text>
+<rect class="leg" x="60.00" y="240.40" width="189.94" height="156.09"/>
+<text class="t" x="155.0" y="322.4" text-anchor="middle">face (shown half length)</text>
+<line class="ext" x1="60.0" y1="420.5" x2="60.0" y2="396.5"/>
+<line class="ext" x1="249.9" y1="420.5" x2="249.9" y2="396.5"/>
+<line class="dim" x1="60.0" y1="420.5" x2="249.9" y2="420.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="155.0" y="415.5" text-anchor="middle">5 9/16″</text>
+<polygon class="leg" points="340.8,240.4 315.0,240.4 271.6,549.5 297.3,549.5"/>
+<text class="t" x="265.6" y="571.5" text-anchor="start">edge: both ends cut level, 9 1/16″ high</text>
+<text class="ang" x="356.8" y="395.0">8° lean</text>
+</svg>
