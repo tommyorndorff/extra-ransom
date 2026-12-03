@@ -7,6 +7,14 @@ sidebar:
 
 A **proposed** build: a small cherry table for the corner of a room. The top is a right triangle with **16″ sides** against the walls and a **front edge bowed out 1½″**, on **three legs** of 1½″ square stock tapered to ⅞″ at the foot. The legs go into the top with **round tenons and blind round mortises**. The corner leg stands plumb; the two front legs **splay 5° outward along their wall**, which widens the stance and keeps every cut a single angle. A **T of two ⅞″ sticks** ties the legs together at about 12″: a crossbar between the front legs, and a stem running from the corner leg to the crossbar, half-lapped where they meet. The table is **34″ tall** and weighs about **6½ lb**.
 
+## Inspiration
+
+The **Hearth Stool** by Shea Alexander: a round dished seat on three splayed, tapered legs, tied together low by a T of slim sticks that meet the legs on flats. That T of sticks, the all-round leg taper and the round tenons showing as plugs in the seat are what this table borrows. Click for the full-size copy.
+
+[![Hearth Stool designed by Shea Alexander: a round seat on three tapered, splayed legs joined by a T of thin stretchers](/static/woodworking/hearth-stool-shea-alexander.webp)](/static/woodworking/hearth-stool-shea-alexander.webp)
+
+Source image: `https://images.squarespace-cdn.com/content/v1/58cd6fda03596ed4bf8fbe39/1793185555673-DGH1ENQAEFPR8K8B7RZM/windsor+stool+1.png`. The Wayback Machine has no snapshot of it, so the copy above is the archive. Photo and design are Shea Alexander's; it is kept here as a reference only.
+
 ## How I got here
 
 Four concepts were drawn first, each as a plan and an elevation, with a rough check on how easily it tips. Click to open it full size.
