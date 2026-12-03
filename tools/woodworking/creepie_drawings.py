@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""SVG drawings for the board-stock creepie (Shetland-style, all from flat boards).
+"""SVG drawings for the creepie / five-boarded stool (Shetland, all from flat boards).
 
 Usage: python3 tools/woodworking/creepie_drawings.py
-Writes public/static/woodworking/creepie-{plan,side,end,leg}.svg.
+Writes public/static/woodworking/creepie-{plan,side,end,parts}.svg.
 Geometry is in inches; edit the constants and re-run. Reuses the Drawing helper
 (via modern_craftsman_drawings.py) and `frac`/EXTRA from stick_stool_drawings.py.
 
-A top board and two leg boards. Each leg board has an arched cutout in its foot
-and is joined to the underside of the top with three Festool Dominos (a
-stopped-dado alternative is noted on the page).
+Five boards: a top, two side aprons flush with the top's long edges (their lower
+ends scooped), and two leg boards fitted between the aprons, leaning outward
+along the stool's length and pegged through the aprons. Overall size follows the
+Paparwark creepie on Bard (32 x 18 x 25 cm); everything else is estimated from
+photographs and chosen by me.
 """
 import math
 import os
@@ -17,126 +19,145 @@ sys.path.insert(0, os.path.dirname(__file__))
 from modern_craftsman_drawings import Drawing
 from stick_stool_drawings import frac, EXTRA
 
-# ---- chosen design values ------------------------------------------------------------
-TOP_L, TOP_W, TOP_T = 14.0, 7.5, 1.0     # top board (chosen)
-LEG_T, LEG_W, LEG_H = 0.75, 5.5, 8.5     # leg boards (chosen)
-INSET = 2.5                              # end of top to the outside face of a leg (chosen)
-ARCH_C, ARCH_R = 3.5, 1.0                # arched cutout in the foot: chord and rise (chosen)
-SLOT_L, SLOT_W = 2.0, 0.5                # finger slot in the middle of the top (chosen)
-DOM_W, DOM_L, DOM_N = 5 / 25.4, 30 / 25.4, 3   # Festool Domino 5 x 30, three per leg (chosen)
-DOM_SPACE = 1.75                         # between Domino centres along the leg (chosen)
+# ---- stated overall size (Bard / Paparwark: 32 x 18 x 25 cm) ----------------------------
+L_CM, W_CM, H_CM = 32.0, 18.0, 25.0
+TOP_L, TOP_W, HEIGHT = L_CM / 2.54, W_CM / 2.54, H_CM / 2.54     # 12.6, 7.09, 9.84
+# ---- chosen / estimated ---------------------------------------------------------------
+TOP_T = 0.75                  # top board thickness (est.)
+APRON_T, APRON_H = 0.75, 2.5  # side apron (est.)
+SCOOP_R = 1.5                 # concave scoop at each lower end of an apron (est.)
+LEG_T = 0.75                  # leg board thickness (est.)
+SPLAY = 8.0                   # lean of the legs along the length, degrees (est.)
+INSET = 1.75                  # end of the top to the outside face of a leg, at the top (est.)
+PEG_D = 0.375                 # peg (dowel) through each apron into each leg (chosen)
+SLOT_L, SLOT_W = 1.75, 0.5    # finger slot (est.)
 
 # ---- derived -------------------------------------------------------------------------
-HEIGHT = LEG_H + TOP_T
-OVERHANG_W = (TOP_W - LEG_W) / 2
-LEG_SPAN = TOP_L - 2 * INSET             # outside face to outside face
-FOOT_FLAT = (LEG_W - ARCH_C) / 2         # flat foot left each side of the arch
-ARCH_RAD = (ARCH_C ** 2 / 4 + ARCH_R ** 2) / (2 * ARCH_R)
-TOP_LEFT = DOM_L / 2 - 0.0               # Domino depth into the top (half its length)
-TOP_WALL = TOP_T - DOM_L / 2             # top wood left past the Domino
-DOM_SPREAD = (DOM_N - 1) * DOM_SPACE
-BF = TOP_L * TOP_W * TOP_T + 2 * (LEG_H * LEG_W - ARCH_C * ARCH_R * 2 / 3) * LEG_T   # rough in^3 (arch ~ 2/3 chord x rise)
+TH = math.radians(SPLAY)
+LEG_RISE = HEIGHT - TOP_T                  # floor to the underside of the top
+LEG_AXIS = LEG_RISE / math.cos(TH)         # length of a leg board along its lean
+LEG_WIDTH = TOP_W - 2 * APRON_T            # leg board width, between the aprons
+LEG_RUN = LEG_RISE * math.tan(TH)          # how far the leg's face moves out, top to floor
+APRON_BOT = LEG_RISE - APRON_H             # height of the apron's lower edge
+PEG_Z = LEG_RISE - APRON_H / 2             # peg centre height
+LEG_TH_H = LEG_T / math.cos(TH)            # a leg's horizontal thickness
+FOOT_OUT = TOP_L / 2 - INSET + LEG_RUN     # outside face of a leg at the floor
+FOOT_IN = FOOT_OUT - LEG_TH_H
+FOOTPRINT = 2 * FOOT_OUT
 
-assert TOP_WALL >= 0.3, f"Domino too deep for the top: {TOP_WALL:.2f}"
-assert DOM_SPREAD + DOM_L < LEG_W, "Dominos don't fit across the leg"
-assert FOOT_FLAT >= 0.75, "feet too thin at the arch"
-assert OVERHANG_W >= 0.5
-assert SLOT_L < LEG_SPAN - 1
+def leg_outer(z):
+    """x of the outside face of the right-hand leg at height z."""
+    return TOP_L / 2 - INSET + (LEG_RISE - z) * math.tan(TH)
+
+assert FOOT_OUT <= TOP_L / 2, f"feet stick out past the top: {FOOT_OUT:.2f}"
+assert FOOT_IN - 0 > 1.5, "legs too close together"
+assert APRON_BOT > 1.5 and APRON_H > SCOOP_R
+assert SLOT_L < TOP_L - 2 * INSET - 0.5
+assert PEG_D < APRON_H - 1.0
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
 
-def arch_pts(cx, base_y, sign=1, n=24):
-    """Points along the arched cutout, from left foot to right foot (inches, z up)."""
-    cy = ARCH_R - ARCH_RAD
+def apron_outline(x_mid=0.0, z0=0.0, n=14):
+    xl, xr = x_mid - TOP_L / 2, x_mid + TOP_L / 2
     pts = []
-    for i in range(n + 1):
-        x = -ARCH_C / 2 + ARCH_C * i / n
-        z = cy + math.sqrt(ARCH_RAD ** 2 - x ** 2)
-        pts.append((cx + x, z))
-    return pts
-
-def leg_outline(cx):
-    """Leg board seen face-on, centred at cx, with the foot on z=0 (z up)."""
-    pts = [(cx - LEG_W / 2, 0), (cx - ARCH_C / 2, 0)] + arch_pts(cx, 0)[1:-1] + [(cx + ARCH_C / 2, 0), (cx + LEG_W / 2, 0),
-           (cx + LEG_W / 2, LEG_H), (cx - LEG_W / 2, LEG_H)]
+    for i in range(n + 1):    # left scoop: (xl + R, z0) -> (xl, z0 + R), a quarter circle centred on the corner (concave)
+        a = (math.pi / 2) * i / n
+        pts.append((xl + SCOOP_R * math.cos(a), z0 + SCOOP_R * math.sin(a)))
+    pts += [(xl, z0 + APRON_H), (xr, z0 + APRON_H)]
+    for i in range(n + 1):    # right scoop: (xr, z0 + R) -> (xr - R, z0)
+        a = (math.pi / 2) * i / n
+        pts.append((xr - SCOOP_R * math.sin(a), z0 + SCOOP_R * math.cos(a)))
     return pts
 
 def plan(path):
-    s = 36
-    d = Drawing(780, 440, 390, 220, s=s)
+    s = 40
+    d = Drawing(760, 420, 380, 210, s=s)
     d.text(20, 26, f"Plan view (from above) — 1 in = {s} px", "h", "start")
     d.rect(-TOP_L / 2, -TOP_W / 2, TOP_L / 2, TOP_W / 2, "seat")
     d.rect(-SLOT_L / 2, -SLOT_W / 2, SLOT_L / 2, SLOT_W / 2, "bg")
     d.text(d.x(0), d.y(SLOT_W / 2) + 16, "finger slot", "t")
-    for sx in (-1, 1):
+    for sx in (-1, 1):                      # leg boards on the underside, at the top of the leg
         x0 = sx * (TOP_L / 2 - INSET)
-        x1 = x0 - sx * LEG_T
-        d.rect(min(x0, x1), -LEG_W / 2, max(x0, x1), LEG_W / 2, "hid")
-    d.dim_h(-TOP_L / 2, TOP_L / 2, d.y(TOP_W / 2) + 42, f"{frac(TOP_L)}", pyo=d.y(TOP_W / 2))
+        d.rect(min(x0, x0 - sx * LEG_TH_H), -LEG_WIDTH / 2, max(x0, x0 - sx * LEG_TH_H), LEG_WIDTH / 2, "hid")
+    for sy in (-1, 1):                      # aprons, flush with the long edges
+        d.line(-TOP_L / 2, sy * (TOP_W / 2 - APRON_T), TOP_L / 2, sy * (TOP_W / 2 - APRON_T), "hid")
+    d.dim_h(-TOP_L / 2, TOP_L / 2, d.y(TOP_W / 2) + 40, f"{frac(TOP_L)}  (32 cm)", pyo=d.y(TOP_W / 2))
     d.dim_v(-TOP_W / 2, TOP_W / 2, d.x(-TOP_L / 2) - 30, f"{frac(TOP_W)}", pxo=d.x(-TOP_L / 2))
     d.dim_h(-TOP_L / 2, -TOP_L / 2 + INSET, d.y(-TOP_W / 2) - 24, f"{frac(INSET)}", pyo=d.y(-TOP_W / 2))
-    d.dim_v(-LEG_W / 2, LEG_W / 2, d.x(TOP_L / 2) + 34, f"{frac(LEG_W)} leg", pxo=d.x(TOP_L / 2 - INSET))
-    d.text(d.x(0), d.y(TOP_W / 2) + 82, "Dashed: the two leg boards on the underside, set in from each end and centered across the top.", "n")
-    d.save(path, "Plan view of the board-stock creepie: a rectangular top with a finger slot and the two leg boards shown dashed underneath", EXTRA)
+    d.text(d.x(0), d.y(TOP_W / 2) + 80, "Dashed: the aprons and the tops of the two leg boards, on the underside.", "n")
+    d.save(path, "Plan view of the five-boarded creepie: a rectangular top with a finger slot; the side aprons and the two leg boards shown dashed underneath", EXTRA)
 
 def side(path):
-    s = 40
-    d = Drawing(780, 460, 390, 390, s=s)
+    s = 36
+    d = Drawing(760, 470, 380, 400, s=s)
     d.text(20, 26, f"Side elevation (long side) — 1 in = {s} px", "h", "start")
     d.line(-8, 0, 8, 0, "floor")
-    d.rect(-TOP_L / 2, -HEIGHT, TOP_L / 2, -LEG_H, "seat")
+    for sx in (-1, 1):                      # leg boards behind the apron
+        d.poly([(sx * leg_outer(LEG_RISE), -LEG_RISE), (sx * (leg_outer(LEG_RISE) - LEG_TH_H), -LEG_RISE),
+                (sx * FOOT_IN, 0), (sx * FOOT_OUT, 0)], "leg")
+    d.poly([(x, -z) for x, z in apron_outline(0, APRON_BOT)], "face")
+    d.rect(-TOP_L / 2, -HEIGHT, TOP_L / 2, -LEG_RISE, "seat")
     for sx in (-1, 1):
-        x0 = sx * (TOP_L / 2 - INSET)
-        x1 = x0 - sx * LEG_T
-        d.rect(min(x0, x1), -LEG_H, max(x0, x1), 0, "leg")
-    d.dim_v(-HEIGHT, 0, d.x(-TOP_L / 2) - 36, f"{frac(HEIGHT)}", pxo=d.x(-TOP_L / 2))
+        px = sx * (leg_outer(PEG_Z) - LEG_TH_H / 2)
+        d.add(f'<circle class="hid" fill="#4a3320" cx="{d.x(px):.1f}" cy="{d.y(-PEG_Z):.1f}" r="{PEG_D * s / 2:.1f}"/>')
+    d.dim_v(-HEIGHT, 0, d.x(-TOP_L / 2) - 36, f"{frac(HEIGHT)}  (25 cm)", pxo=d.x(-TOP_L / 2))
     d.dim_h(-TOP_L / 2, TOP_L / 2, d.y(-HEIGHT) - 22, f"{frac(TOP_L)}", pyo=d.y(-HEIGHT))
-    d.dim_h(-LEG_SPAN / 2, LEG_SPAN / 2, d.y(0) + 26, f"{frac(LEG_SPAN)} outside the legs", pyo=d.y(0))
-    d.dim_v_text(-HEIGHT, -LEG_H, d.x(TOP_L / 2) + 30, f"{frac(TOP_T)}", pxo=d.x(TOP_L / 2))
-    d.save(path, "Side elevation of the board-stock creepie: a thick top and two thin leg boards seen edge-on", EXTRA)
+    d.dim_h(-FOOT_OUT, FOOT_OUT, d.y(0) + 28, f"feet {frac(FOOTPRINT)} outside", pyo=d.y(0))
+    d.dim_v_text(-LEG_RISE, -APRON_BOT, d.x(TOP_L / 2) + 24, f"apron {frac(APRON_H)}", pxo=d.x(TOP_L / 2))
+    d.add(f'<text class="ang" x="{d.x(TOP_L / 2) + 12:.1f}" y="{d.y(-1.5):.1f}">legs lean {SPLAY:g}°</text>')
+    d.text(d.x(0), d.y(-APRON_BOT) + 22, "peg through each apron into each leg", "t")
+    d.save(path, "Side elevation of the five-boarded creepie: the top, a deep apron with scooped lower ends, and two leaning leg boards pegged through the apron", EXTRA)
 
 def end(path):
     s = 40
-    d = Drawing(780, 480, 390, 410, s=s)
+    d = Drawing(760, 470, 380, 410, s=s)
     d.text(20, 26, f"End elevation — 1 in = {s} px", "h", "start")
     d.line(-6, 0, 6, 0, "floor")
-    d.rect(-TOP_W / 2, -HEIGHT, TOP_W / 2, -LEG_H, "seat")
-    d.poly([(x, -z) for x, z in leg_outline(0)], "leg")
+    d.rect(-LEG_WIDTH / 2, -LEG_RISE, LEG_WIDTH / 2, 0, "leg")
+    for sx in (-1, 1):
+        a, b = sx * (TOP_W / 2 - APRON_T), sx * TOP_W / 2
+        d.rect(min(a, b), -LEG_RISE, max(a, b), -APRON_BOT, "face")
+    d.rect(-TOP_W / 2, -HEIGHT, TOP_W / 2, -LEG_RISE, "seat")
     d.dim_v(-HEIGHT, 0, d.x(-TOP_W / 2) - 36, f"{frac(HEIGHT)}", pxo=d.x(-TOP_W / 2))
-    d.dim_h(-TOP_W / 2, TOP_W / 2, d.y(-HEIGHT) - 22, f"{frac(TOP_W)}", pyo=d.y(-HEIGHT))
-    d.dim_h(-LEG_W / 2, LEG_W / 2, d.y(0) + 28, f"{frac(LEG_W)}", pyo=d.y(0))
-    d.dim_h(-ARCH_C / 2, ARCH_C / 2, d.y(-ARCH_R) - 14, f"{frac(ARCH_C)} arch", pyo=d.y(-ARCH_R) + 10)
-    d.dim_v_text(-ARCH_R, 0, d.x(ARCH_C / 2) + 24, f"{frac(ARCH_R)} rise", pxo=d.x(ARCH_C / 2) + 4)
-    d.dim_v_text(-LEG_H, 0, d.x(LEG_W / 2) + 30, f"{frac(LEG_H)} leg", pxo=d.x(LEG_W / 2))
-    d.text(d.x(0), d.y(-LEG_H) + 18, "top overhangs each side", "t")
-    d.save(path, "End elevation of the board-stock creepie: the top overhanging the leg board, which has an arched cutout in its foot", EXTRA)
+    d.dim_h(-TOP_W / 2, TOP_W / 2, d.y(-HEIGHT) - 22, f"{frac(TOP_W)}  (18 cm)", pyo=d.y(-HEIGHT))
+    d.dim_h(-LEG_WIDTH / 2, LEG_WIDTH / 2, d.y(0) + 28, f"leg board {frac(LEG_WIDTH)}", pyo=d.y(0))
+    d.text(d.x(0), d.y(-LEG_RISE / 2) + 4, "leg board, face on", "n")
+    d.save(path, "End elevation of the five-boarded creepie: the top, the two apron edges either side, and the leg board between them", EXTRA)
 
-def leg(path):
-    s = 44
-    d = Drawing(760, 560, 380, 440, s=s)
-    d.text(20, 26, f"Leg board with Domino positions — 1 in = {s} px", "h", "start")
-    d.poly([(x, -z) for x, z in leg_outline(0)], "leg")
-    for i in range(DOM_N):
-        x = (i - (DOM_N - 1) / 2) * DOM_SPACE
-        d.rect(x - DOM_L / 2, -LEG_H - 0.0, x + DOM_L / 2, -LEG_H + DOM_W, "hid")
-    d.text(d.x(0), d.y(-LEG_H) + 40, f"{DOM_N} × Domino 5 × 30 mm, {frac(DOM_SPACE)} apart, in the top edge", "n")
-    d.dim_h(-LEG_W / 2, LEG_W / 2, d.y(0) + 28, f"{frac(LEG_W)}", pyo=d.y(0))
-    d.dim_v(-LEG_H, 0, d.x(-LEG_W / 2) - 30, f"{frac(LEG_H)}", pxo=d.x(-LEG_W / 2))
-    d.dim_h(-LEG_W / 2, -ARCH_C / 2, d.y(0) + 58, f"{frac(FOOT_FLAT)} foot")
-    d.text(d.x(0), d.y(0) + 86, f"Arch: {frac(ARCH_C)} chord, {frac(ARCH_R)} rise, about {frac(ARCH_RAD)} radius. Thickness {frac(LEG_T)}.", "n")
-    d.save(path, "One leg board of the creepie with the arched foot and three Domino positions along its top edge", EXTRA)
+def parts(path):
+    s = 34
+    d = Drawing(900, 640, 60, 50, s=s)
+    d.text(20, 26, f"The five boards — 1 in = {s} px", "h", "start")
+    # apron, face on
+    d.text(d.x(0), d.y(0.2), f"Apron × 2:  {frac(TOP_L)} × {frac(APRON_H)} × {frac(APRON_T)}", "n", "start")
+    d.poly([(x + TOP_L / 2, 1.0 + APRON_H - z) for x, z in apron_outline(0, 0)], "face")
+    for sx in (-1, 1):
+        px = TOP_L / 2 + sx * (leg_outer(PEG_Z) - LEG_TH_H / 2)
+        d.add(f'<circle class="hid" fill="#4a3320" cx="{d.x(px):.1f}" cy="{d.y(1.0 + APRON_H / 2):.1f}" r="{PEG_D * s / 2:.1f}"/>')
+    d.dim_h(0, TOP_L, d.y(1.0 + APRON_H) + 24, f"{frac(TOP_L)}", pyo=d.y(1.0 + APRON_H))
+    d.text(d.x(TOP_L / 2), d.y(1.0 + APRON_H / 2) + 4, f"scoop radius {frac(SCOOP_R)} at each lower end", "t")
+    # leg board, face on and edge on
+    y0 = 5.6
+    d.text(d.x(0), d.y(y0) - 8, f"Leg board × 2:  {frac(LEG_WIDTH)} × {frac(LEG_AXIS)} × {frac(LEG_T)}", "n", "start")
+    d.rect(0, y0, LEG_WIDTH, y0 + LEG_AXIS * 0.5, "leg")
+    d.text(d.x(LEG_WIDTH / 2), d.y(y0 + LEG_AXIS * 0.25) + 4, "face (shown half length)", "t")
+    d.dim_h(0, LEG_WIDTH, d.y(y0 + LEG_AXIS * 0.5) + 24, f"{frac(LEG_WIDTH)}", pyo=d.y(y0 + LEG_AXIS * 0.5))
+    ex = 7.5
+    d.poly([(ex + LEG_TH_H, y0), (ex, y0), (ex - LEG_RUN, y0 + LEG_RISE), (ex - LEG_RUN + LEG_TH_H, y0 + LEG_RISE)], "leg")
+    d.text(d.x(ex - LEG_RUN) - 6, d.y(y0 + LEG_RISE) + 22, f"edge: both ends cut level, {frac(LEG_RISE)} high", "t", "start")
+    d.add(f'<text class="ang" x="{d.x(ex + LEG_TH_H) + 16:.1f}" y="{d.y(y0 + LEG_RISE / 2):.1f}">{SPLAY:g}° lean</text>')
+    d.save(path, "The five boards of the creepie: a scooped apron with peg holes, and a leg board seen face on and edge on", EXTRA)
 
 def main():
     os.makedirs(OUT, exist_ok=True)
     plan(os.path.join(OUT, "creepie-plan.svg"))
     side(os.path.join(OUT, "creepie-side.svg"))
     end(os.path.join(OUT, "creepie-end.svg"))
-    leg(os.path.join(OUT, "creepie-leg.svg"))
-    print(f"top {frac(TOP_L)} x {frac(TOP_W)} x {frac(TOP_T)}; legs {frac(LEG_W)} x {frac(LEG_H)} x {frac(LEG_T)}; height {frac(HEIGHT)}")
-    print(f"legs {frac(LEG_SPAN)} apart outside to outside; top overhangs {frac(INSET)} at the ends, {frac(OVERHANG_W)} at the sides")
-    print(f"arch: chord {frac(ARCH_C)}, rise {frac(ARCH_R)}, radius {frac(ARCH_RAD)}; flat foot each side {frac(FOOT_FLAT)}")
-    print(f"Dominos 5 x 30: {DOM_N} per leg, {frac(DOM_SPACE)} apart; top wood left past the Domino {frac(TOP_WALL)}")
-    print(f"roughly {BF:.0f} cubic inches of wood, about {BF / 1728 * 30:.1f} lb at 30 lb/ft3 (est.)")
+    parts(os.path.join(OUT, "creepie-parts.svg"))
+    print(f"stated 32 x 18 x 25 cm = {frac(TOP_L)} x {frac(TOP_W)} x {frac(HEIGHT)}")
+    print(f"top {frac(TOP_L)} x {frac(TOP_W)} x {frac(TOP_T)}; aprons {frac(TOP_L)} x {frac(APRON_H)} x {frac(APRON_T)}; legs {frac(LEG_WIDTH)} x {frac(LEG_AXIS)} x {frac(LEG_T)}")
+    print(f"leg rise {frac(LEG_RISE)}; lean {SPLAY:g} deg; run {frac(LEG_RUN)}; apron bottom {frac(APRON_BOT)} above floor; pegs {frac(PEG_D)} at {frac(PEG_Z)}")
+    print(f"feet outside {frac(FOOTPRINT)} (inside faces {frac(2 * FOOT_IN)}); leg tops {frac(TOP_L - 2 * INSET)} apart outside")
 
 if __name__ == "__main__":
     main()

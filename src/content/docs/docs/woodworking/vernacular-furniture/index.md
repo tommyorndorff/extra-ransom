@@ -13,4 +13,4 @@ Vernacular furniture is the unfussy kind that country makers built from what the
 - [First build: a three-legged stick stool](/docs/woodworking/vernacular-furniture/stick-stool/) — octagonal tapered legs, a T cross post and a plain round top, dimensioned and drawn
 - [Next up: a Welsh stick chair](/docs/woodworking/vernacular-furniture/next-up/) — what a stick chair adds to the stool
 - [Second build: a milk stool](/docs/woodworking/vernacular-furniture/milk-stool/) — a low four-legged plank stool with splayed, wedged legs and compound-angle bores, a faster rehearsal for the chair
-- [Third build: a creepie](/docs/woodworking/vernacular-furniture/creepie/) — a Shetland-style stool made all from boards: a top, two arched leg boards and a few Dominos
+- [Third build: a creepie](/docs/woodworking/vernacular-furniture/creepie/) — the five-boarded Shetland stool, sized after the Paparwark creepie (32 × 18 × 25 cm): a top, two scooped aprons and two pegged leg boards
