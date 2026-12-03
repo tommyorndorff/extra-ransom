@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" width="780" height="560" role="img" aria-label="Side elevation of the stick stool">
+<title>Side elevation of the stick stool</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .seat{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.3}
+  .str{fill:#d9b98a;stroke:#4a3320;stroke-width:1.2}
+  .wedge{fill:#b8683f;stroke:#4a2a18;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="780" height="560"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Side elevation — 1 in = 24 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Seen from the right: legs A and B overlap; the T stem runs left to right.</text>
+<line class="floor" x1="162.0" y1="500.0" x2="618.0" y2="500.0"/>
+<rect class="seat" x="222.00" y="68.00" width="336.00" height="42.00"/>
+<rect class="str" x="198.52" y="323.00" width="287.23" height="18.00"/>
+<polygon class="leg" points="438.0,110.0 474.0,110.0 520.3,500.0 496.3,500.0"/>
+<line class="axis" x1="456.0" y1="110.0" x2="456.0" y2="110.0"/>
+<polygon class="leg" points="438.0,110.0 474.0,110.0 520.3,500.0 496.3,500.0"/>
+<line class="axis" x1="456.0" y1="110.0" x2="456.0" y2="110.0"/>
+<polygon class="leg" points="240.0,110.0 276.0,110.0 165.5,500.0 141.5,500.0"/>
+<line class="axis" x1="258.0" y1="110.0" x2="258.0" y2="110.0"/>
+<line class="ext" x1="190.8" y1="68.0" x2="222.0" y2="68.0"/>
+<line class="ext" x1="190.8" y1="500.0" x2="222.0" y2="500.0"/>
+<line class="dim" x1="190.8" y1="68.0" x2="190.8" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(184.8,284.0) rotate(-90)" text-anchor="middle">18″ seat height</text>
+<line class="ext" x1="164.4" y1="110.0" x2="214.8" y2="110.0"/>
+<line class="ext" x1="164.4" y1="500.0" x2="214.8" y2="500.0"/>
+<line class="dim" x1="164.4" y1="110.0" x2="164.4" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(158.4,305.0) rotate(-90)" text-anchor="middle">16¼″ to underside</text>
+<line class="ext" x1="606.0" y1="332.0" x2="582.0" y2="332.0"/>
+<line class="ext" x1="606.0" y1="500.0" x2="582.0" y2="500.0"/>
+<line class="dim" x1="606.0" y1="332.0" x2="606.0" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(600.0,416.0) rotate(-90)" text-anchor="middle">7″ post</text>
+<line class="ext" x1="222.0" y1="46.0" x2="222.0" y2="68.0"/>
+<line class="ext" x1="558.0" y1="46.0" x2="558.0" y2="68.0"/>
+<line class="dim" x1="222.0" y1="46.0" x2="558.0" y2="46.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="390.0" y="41.0" text-anchor="middle">14″</text>
+<text class="t" x="390.0" y="528.0" text-anchor="middle">foot spread 14 13/16″ front to back</text>
+</svg>

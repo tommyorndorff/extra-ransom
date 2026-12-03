@@ -1,0 +1,15 @@
+---
+title: Vernacular Furniture
+sidebar:
+  order: 0
+  label: Overview
+---
+
+Vernacular furniture is the unfussy kind that country makers built from what the wood gave them: stick chairs, creepies, milking stools, Windsor-ish seats. This folder follows a learning path into it with common power tools for stock prep and hand tools for the shaping and finishing. It starts with the **Welsh stick chair**, and other forms can be added as sibling pages. Nothing here is built yet.
+
+## Pages
+
+- [Research: schools, books and galleries](/docs/woodworking/vernacular-furniture/research/) — who teaches Welsh stick chairs, what to read, and where to look for inspiration
+- [First build: a three-legged stick stool](/docs/woodworking/vernacular-furniture/stick-stool/) — octagonal tapered legs, a T cross post and a plain round top, dimensioned and drawn
+- [Next up: a Welsh stick chair](/docs/woodworking/vernacular-furniture/next-up/) — what a stick chair adds to the stool
+- [Second build: a creepie](/docs/woodworking/vernacular-furniture/creepie/) — a low four-legged Scottish stool with compound-angle legs, a faster rehearsal for the chair

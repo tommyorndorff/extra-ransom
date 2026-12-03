@@ -53,7 +53,7 @@ export default defineConfig({
             section('Trips', 'rods-and-fishing/trips'),
           ],
         },
-        section('Woodworking', 'woodworking', [sub('Furniture plans', 'woodworking/furniture-plans'), sub('Shop projects', 'woodworking/projects'), sub('Shop jigs & tools', 'woodworking/shop-jigs')]),
+        section('Woodworking', 'woodworking', [sub('Furniture plans', 'woodworking/furniture-plans'), sub('Shop projects', 'woodworking/projects'), sub('Shop jigs & tools', 'woodworking/shop-jigs'), sub('Vernacular furniture', 'woodworking/vernacular-furniture')]),
         section('Coffee roasting', 'coffee-roasting'),
         section('Hydroponics', 'hydroponics'),
         section('Miscellany', 'miscellany', [sub('Meal prep', 'miscellany/meal-prep')]),
