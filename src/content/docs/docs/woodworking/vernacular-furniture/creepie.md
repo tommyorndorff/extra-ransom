@@ -1,10 +1,10 @@
 ---
-title: 'Creepie (Board-Stock Build)'
+title: 'Creepie / Five-Boarded Stool'
 sidebar:
   order: 26
 ---
 
-A **creepie** is the low stool of Shetland and the northern isles, the kind found in old croft houses as a seat, a step or a milking stool. The name comes from "to stoop" in Old Scots. This one is built **entirely from flat boards**: a thick top and two leg boards with an arch cut into each foot. It is designed, not yet built. Every number is tagged **(chosen)**, **(derived)** or **(est.)**.
+A **creepie**, also called a **five-boarded stool**, is the low stool of Shetland, Orkney and the rest of Scotland, the kind found in old croft houses as a seat, a step or a milking stool. The name comes from "to stoop" in Old Scots. It is built **entirely from flat boards**. The version below is the three-board core of it: a thick top and two leg boards with an arch cut into each foot. The fuller five-board form is described under *Five boards* below. It is designed, not yet built. Every number is tagged **(chosen)**, **(derived)** or **(est.)**.
 
 It is a different build from the [milk stool](/docs/woodworking/vernacular-furniture/milk-stool/), which is a plank on four splayed round-tenon legs. This one needs no compound angles, no turning or tapering and no wedges: it is mostly square cuts, a couple of arcs and a few Dominos. That makes it the quickest of the three first builds.
 
@@ -13,6 +13,10 @@ It is a different build from the [milk stool](/docs/woodworking/vernacular-furni
 The design follows the look of the stool pictured on Paparwark Furniture's [one-day creepie course](https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/) ([archive](https://web.archive.org/web/2024/https://www.paparwark.co.uk/product/how-to-make-a-traditional-shetland-creepie-stool/)): a plank top that overhangs two wide leg boards with arched feet and a small finger slot. The course page doesn't give dimensions, wood or the joint between leg and top, so every number and the joinery here are mine, not Paparwark's.
 
 The course, as listed: £125, one day (10–5), at the Paparwark workshop in Bigton, Shetland, maximum five people, tools and materials included. I saw no dates, so check. See also the [Paparwark creepie on Bard](https://www.bard-scotland.com/products/paparwark-creepies/) ([archive](https://web.archive.org/web/2024/https://www.bard-scotland.com/products/paparwark-creepies/)), made by Cecil Tait in Shetland in elm, oak or ash.
+
+## Five boards
+
+Antique dealers' listings call the old Scottish form a "five boarded stool". One example, an elm creepie dated about 1830–1870 and sold by [W&W Antiques](https://www.wandwantiques.com/en-GB/scottish-antiques/19th-century-scottish-vernacular-decorative-creepie-or-boarded-stool/prod_10394) ([archive](https://web.archive.org/web/2024/https://www.wandwantiques.com/en-GB/scottish-antiques/19th-century-scottish-vernacular-decorative-creepie-or-boarded-stool/prod_10394)), is described as thick boarded construction "screwed neatly together", with a central finger hole in the top, a semicircular arch in each of the two leg panels, and side panels with an ogee-shaped lower edge. It measured 38.5 × 24.5 × 26.5 cm (about 15 × 9½ × 10½″). The listing doesn't say which five boards there are, how thick they are, or how they join. My reading is a top, two leg panels and two side panels between them, which is the usual way to get to five. That is a guess, and the plan below is the three-board core. Adding the two side panels as aprons is the natural step to a true five-board stool; it is listed under the open questions.
 
 ## Drawings
 
@@ -67,6 +71,7 @@ Each leg board meets the underside of the top square, 2½″ in from the end and
 
 ## Open questions
 
+- **Side panels (the other two boards).** To make it a true five-boarded stool, add two ¾″ side panels between the legs, perhaps 3″ deep, with an ogee or arched lower edge. They would also stiffen the thin legs, and the Dominos or a rebate would join them to the legs. Not drawn yet.
 - **The top's underside near the legs.** In the photo the top looks coved where it meets the legs. I haven't drawn that. It could be a cove cut into the overhangs, or just thicker stock.
 - **Leg height and width.** 8½″ tall suits a footrest or milking seat; lower it for a child's seat.
 - **Domino or dado.** Which one holds a thin ¾″ leg better under a rocking load?
