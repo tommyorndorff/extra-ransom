@@ -26,6 +26,15 @@ Click any drawing to open it full size. Regenerate with `python3 tools/woodworki
 
 [![The five boards](/static/woodworking/creepie-parts.svg)](/static/woodworking/creepie-parts.svg)
 
+## The side panels
+
+The two aprons are the stool's side panels, which makes it five boards with the top and the two leg boards. Each is 12⅝ × 2½ × ¾″, glued flush under a long edge of the top. Its lower ends are scooped with a 1½″ radius quarter circle, and a ⅜″ peg goes through it into each leg, about 1 15/16″ in from the end and 1¼″ below the top edge. Click the drawing to open it full size.
+
+[![The two side aprons: plain scoop and ogee lower edge](/static/woodworking/creepie-aprons.svg)](/static/woodworking/creepie-aprons.svg)
+
+- **A. Plain scoop** is what the other drawings show.
+- **B. Ogee lower edge** is an option after the antique example, whose side panels are described as having an "ogee-profile" lower edge. The lower edge lifts ⅜″ over 2½″ from each scoop and then runs flat. The antique's actual profile isn't given, so this curve is my guess (**chosen**). Cut it with a bandsaw and fair it with a spokeshave.
+
 ## Numbers
 
 | Item | Value | Tag |
@@ -77,6 +86,7 @@ One ¾″ board about 8″ wide and 24″ long makes the top and both aprons if 
 
 - **How the originals attach the legs.** The photo shows pegs; the antique example is screwed. I don't know whether the legs are also glued or nailed to the top. Check any real creepie you can handle.
 - **The top and apron thickness (¾″).** My estimate from the photo. Thicker boards look closer to the originals but weigh more.
+- **The ogee.** A matter of taste, since the photo shows plain scoops. Try it on scrap before cutting the real aprons.
 - **The scoop shape.** The photo's aprons end in a horn-like point; a plain quarter-circle scoop is the simple version. A pointed horn takes more drawing.
 - **The 8° lean and the leg position.** Estimated from the photo. Dry fit before gluing.
 - **Wood.** Elm, oak or ash match Paparwark's. Pine is cheaper for a first one.

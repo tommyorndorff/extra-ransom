@@ -2,7 +2,7 @@
 """SVG drawings for the creepie / five-boarded stool (Shetland, all from flat boards).
 
 Usage: python3 tools/woodworking/creepie_drawings.py
-Writes public/static/woodworking/creepie-{plan,side,end,parts}.svg.
+Writes public/static/woodworking/creepie-{plan,side,end,parts,aprons}.svg.
 Geometry is in inches; edit the constants and re-run. Reuses the Drawing helper
 (via modern_craftsman_drawings.py) and `frac`/EXTRA from stick_stool_drawings.py.
 
@@ -31,6 +31,7 @@ SPLAY = 8.0                   # lean of the legs along the length, degrees (est.
 INSET = 1.75                  # end of the top to the outside face of a leg, at the top (est.)
 PEG_D = 0.375                 # peg (dowel) through each apron into each leg (chosen)
 SLOT_L, SLOT_W = 1.75, 0.5    # finger slot (est.)
+OG_RISE, OG_RUN = 0.375, 2.5  # ogee variant: lower edge lifts this much over this run (chosen)
 
 # ---- derived -------------------------------------------------------------------------
 TH = math.radians(SPLAY)
@@ -68,6 +69,40 @@ def apron_outline(x_mid=0.0, z0=0.0, n=14):
         a = (math.pi / 2) * i / n
         pts.append((xr - SCOOP_R * math.sin(a), z0 + SCOOP_R * math.cos(a)))
     return pts
+
+def ogee_outline(x_mid=0.0, z0=0.0, n=14, m=40):
+    """Apron with the same end scoops, and the lower edge lifted toward the middle in an S curve."""
+    xl, xr = x_mid - TOP_L / 2, x_mid + TOP_L / 2
+    ls = [(xl + SCOOP_R * math.cos(a), z0 + SCOOP_R * math.sin(a)) for a in [(math.pi / 2) * i / n for i in range(n + 1)]]
+    rs = [(xr - SCOOP_R * math.sin(a), z0 + SCOOP_R * math.cos(a)) for a in [(math.pi / 2) * i / n for i in range(n + 1)]]
+    a0, a1 = xl + SCOOP_R, xr - SCOOP_R
+    low = []
+    for i in range(m + 1):
+        x = a0 + (a1 - a0) * i / m
+        t = min(x - a0, a1 - x, OG_RUN) / OG_RUN
+        low.append((x, z0 + OG_RISE * t * t * (3 - 2 * t)))
+    return low + rs[::-1] + [(xr, z0 + APRON_H), (xl, z0 + APRON_H)] + ls[::-1]
+
+def aprons(path):
+    s = 34
+    d = Drawing(900, 520, 60, 50, s=s)
+    d.text(20, 26, f"Side panels (aprons) — 1 in = {s} px", "h", "start")
+    for k, (label, fn) in enumerate((("A. Plain scoop (as drawn in the other views)", apron_outline),
+                                      ("B. Ogee lower edge (option, after the antique example)", ogee_outline))):
+        y0 = 1.0 + k * 5.2
+        d.text(d.x(0), d.y(y0) - 8, label, "n", "start")
+        d.poly([(x + TOP_L / 2, y0 + APRON_H - z) for x, z in fn(0, 0)], "face")
+        for sx in (-1, 1):
+            px = TOP_L / 2 + sx * (leg_outer(PEG_Z) - LEG_TH_H / 2)
+            d.add(f'<circle fill="#4a3320" cx="{d.x(px):.1f}" cy="{d.y(y0 + APRON_H / 2):.1f}" r="{PEG_D * s / 2:.1f}"/>')
+        d.dim_h(0, TOP_L, d.y(y0 + APRON_H) + 22, f"{frac(TOP_L)}", pyo=d.y(y0 + APRON_H))
+    d.dim_v(1.0, 1.0 + APRON_H, d.x(0) - 28, f"{frac(APRON_H)}", pxo=d.x(0))
+    d.dim_h_small(TOP_L / 2 - 0.0, TOP_L / 2, d.y(0.3), "") if False else None
+    px = TOP_L / 2 + (leg_outer(PEG_Z) - LEG_TH_H / 2)
+    d.text(d.x(px), d.y(1.0) - 20 + 0, f"pegs {frac(PEG_D)}", "t")
+    d.text(d.x(0), d.y(10.9), f"Scoop radius {frac(SCOOP_R)} at each lower end. Ogee: the lower edge lifts {frac(OG_RISE)} over {frac(OG_RUN)} from each scoop, then runs flat.", "n", "start")
+    d.text(d.x(0), d.y(11.5), f"Pegs {frac(TOP_L / 2 - (leg_outer(PEG_Z) - LEG_TH_H / 2))} in from each end, {frac(APRON_H / 2)} below the top edge.", "n", "start")
+    d.save(path, "The two side aprons of the five-boarded creepie: a plain scooped version and an ogee lower-edge version, with peg positions", EXTRA)
 
 def plan(path):
     s = 40
@@ -154,6 +189,7 @@ def main():
     side(os.path.join(OUT, "creepie-side.svg"))
     end(os.path.join(OUT, "creepie-end.svg"))
     parts(os.path.join(OUT, "creepie-parts.svg"))
+    aprons(os.path.join(OUT, "creepie-aprons.svg"))
     print(f"stated 32 x 18 x 25 cm = {frac(TOP_L)} x {frac(TOP_W)} x {frac(HEIGHT)}")
     print(f"top {frac(TOP_L)} x {frac(TOP_W)} x {frac(TOP_T)}; aprons {frac(TOP_L)} x {frac(APRON_H)} x {frac(APRON_T)}; legs {frac(LEG_WIDTH)} x {frac(LEG_AXIS)} x {frac(LEG_T)}")
     print(f"leg rise {frac(LEG_RISE)}; lean {SPLAY:g} deg; run {frac(LEG_RUN)}; apron bottom {frac(APRON_BOT)} above floor; pegs {frac(PEG_D)} at {frac(PEG_Z)}")
