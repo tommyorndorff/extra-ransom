@@ -6,7 +6,7 @@ sidebar:
   order: 5
 ---
 
-A plan to buy, size, season and bake on a fine **stainless mesh pizza screen** like the ones used by a few Queens, NY pizzerias (Margherita Pizza in Jamaica, Gaby's in Hollis). The pie is dressed on the screen, then usually finished directly on the oven deck, which gives the underside a fine mesh pattern and a bagel-like chew. The notes come from the [pizzamaking.com thread on these screens](https://web.archive.org/web/2024/https://www.pizzamaking.com/forum/index.php/topic,49415.0.html) and the videos linked from it.
+A plan to buy, size, season and bake on a fine **stainless mesh pizza screen** like the ones used by a few Queens, NY pizzerias (Margherita Pizza in Jamaica, Gaby's in Hollis). The pie is dressed on the screen, then usually finished directly on the oven deck, which gives the underside a fine mesh pattern and a bagel-like chew. The notes come from the [pizzamaking.com thread on these screens](https://www.pizzamaking.com/forum/index.php/topic,49415.0.html) and the videos linked from it.
 
 > **Source caveat.** The forum blocks automated fetching, so everything below is from forum posts I read as screenshots (2017 through September 2026) plus one video title. Facts are tagged **(stated)** where a poster said it. Anything else is **(plan)**, my own proposal. See [Open questions](#open-questions).
 
@@ -25,7 +25,7 @@ From a 2026 post in the thread: a poster who called a pizzeria that uses the fin
 ## Videos
 
 - [How to make a pizza at Gaby's Queens, NY](https://www.youtube.com/watch?v=0_PIdYKmUdY) (posted by "Mike", mikeman0341) — the Gaby's screen-and-oil technique. I could not load the page, so I have only the title.
-- A second YouTube link in [post msg826338](https://web.archive.org/web/2024/https://www.pizzamaking.com/forum/index.php/topic,49415.msg826338.html) — still to be added.
+- A second YouTube link in [post msg826338](https://www.pizzamaking.com/forum/index.php/topic,49415.msg826338.html) — still to be added.
 
 ## Choosing a screen
 

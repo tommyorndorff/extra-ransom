@@ -212,8 +212,8 @@ All ¾″ stock (4/4 surfaced). Sizes are finished; allow ¼″ extra on the pan
 - NC State Extension, [Building songbird boxes](https://content.ces.ncsu.edu/building-songbird-boxes) ([archive](https://web.archive.org/web/2024/https://content.ces.ncsu.edu/building-songbird-boxes)): bluebird box dimensions for North Carolina.
 - Texas Parks and Wildlife, [Birdhouses](https://tpwd.texas.gov/huntwild/wild/birding/birdhouses/) ([archive](https://web.archive.org/web/2024/https://tpwd.texas.gov/huntwild/wild/birding/birdhouses/)): chickadee floor, depth and mounting height.
 - Tennessee Wildlife Resources Agency, [Tufted titmouse nest box](https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/tufted-titmouse-nest-box.html) ([archive](https://web.archive.org/web/2024/https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/tufted-titmouse-nest-box.html)).
-- Sialis, [Nestbox specifications](https://www.sialis.org/?p=2462) ([archive](https://web.archive.org/web/2024/https://www.sialis.org/?p=2462)): floor size, depth, height and entrance by species.
-- NC Bluebird Society, [Nesting schedule](https://ncbluebird.org/bluebird-care/nesting-schedule) ([archive](https://web.archive.org/web/2024/https://ncbluebird.org/bluebird-care/nesting-schedule)): when to put boxes up and clean them.
+- Sialis, [Nestbox specifications](https://www.sialis.org/?p=2462): floor size, depth, height and entrance by species.
+- NC Bluebird Society, [Nesting schedule](https://web.archive.org/web/20190924073448/http://www.ncbluebird.org:80/bluebird-care/nesting-schedule/) (2019 archive; the live page returned 404 to our link check): when to put boxes up and clean them.
 - Clemson Home and Garden Information Center, [Providing for bluebirds](https://hgic.clemson.edu/factsheet/providing-for-bluebirds-guidance-for-bluebird-nest-box-establishment-in-south-carolina/) ([archive](https://web.archive.org/web/2024/https://hgic.clemson.edu/factsheet/providing-for-bluebirds-guidance-for-bluebird-nest-box-establishment-in-south-carolina/)): poles and baffles.
 
 ## Build log
