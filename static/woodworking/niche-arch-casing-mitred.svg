@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 731" width="1000" height="731" role="img" aria-label="Staved white oak niche arch, flat mitred casing">
+<title>Staved white oak niche arch, flat mitred casing</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e8d0a4;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .oak2{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ply{fill:#d9d2c3;stroke:#4a4538;stroke-width:1.4}
+  .wall{fill:url(#wallh);stroke:#555;stroke-width:1}
+  .strap{fill:none;stroke:#1f5fa8;stroke-width:3;stroke-linejoin:round}
+  .ctr{stroke:#b0452b;stroke-width:1;stroke-dasharray:6 3;fill:none}
+  .rad{stroke:#9a8a7a;stroke-width:.8;fill:none}
+</style>
+<defs>
+  <pattern id="wallh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1000" height="731"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Casing: 9 flat mitred segments + 2 legs, a 1¾″ band — 1 in = 12 px</text>
+<polygon class="oak" points="170.0,223.0 184.0,183.6 192.0,187.9 178.8,224.7"/>
+<polygon class="oak" points="184.0,183.6 209.3,150.3 215.6,156.8 192.0,187.9"/>
+<polygon class="oak" points="209.3,150.3 243.5,126.2 247.5,134.3 215.6,156.8"/>
+<polygon class="oak" points="243.5,126.2 283.3,113.6 284.7,122.5 247.5,134.3"/>
+<polygon class="oak" points="283.3,113.6 325.2,113.6 323.8,122.5 284.7,122.5"/>
+<polygon class="oak" points="325.2,113.6 365.0,126.2 361.0,134.3 323.8,122.5"/>
+<polygon class="oak" points="365.0,126.2 399.2,150.3 392.9,156.8 361.0,134.3"/>
+<polygon class="oak" points="399.2,150.3 424.5,183.6 416.5,187.9 392.9,156.8"/>
+<polygon class="oak" points="424.5,183.6 438.5,223.0 429.7,224.7 416.5,187.9"/>
+<rect class="oak2" x="170.00" y="223.00" width="9.00" height="420.00"/>
+<rect class="oak2" x="429.50" y="223.00" width="9.00" height="420.00"/>
+<polygon fill="#f1dcb4" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="178.8,224.7 192.0,187.9 173.3,177.8 158.0,220.7"/>
+<text class="n" x="174.0" y="206.2" text-anchor="middle">A</text>
+<polygon fill="#e2c58f" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="192.0,187.9 215.6,156.8 200.8,141.5 173.3,177.8"/>
+<text class="n" x="194.1" y="169.0" text-anchor="middle">B</text>
+<polygon fill="#f1dcb4" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="215.6,156.8 247.5,134.3 238.1,115.3 200.8,141.5"/>
+<text class="n" x="224.6" y="139.6" text-anchor="middle">C</text>
+<polygon fill="#e2c58f" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="247.5,134.3 284.7,122.5 281.5,101.5 238.1,115.3"/>
+<text class="n" x="262.4" y="120.8" text-anchor="middle">D</text>
+<polygon fill="#f1dcb4" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="284.7,122.5 323.8,122.5 327.0,101.5 281.5,101.5"/>
+<text class="n" x="304.2" y="114.4" text-anchor="middle">E</text>
+<polygon fill="#e2c58f" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="323.8,122.5 361.0,134.3 370.4,115.3 327.0,101.5"/>
+<text class="n" x="346.1" y="120.8" text-anchor="middle">F</text>
+<polygon fill="#f1dcb4" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="361.0,134.3 392.9,156.8 407.7,141.5 370.4,115.3"/>
+<text class="n" x="383.9" y="139.6" text-anchor="middle">G</text>
+<polygon fill="#e2c58f" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="392.9,156.8 416.5,187.9 435.2,177.8 407.7,141.5"/>
+<text class="n" x="414.4" y="169.0" text-anchor="middle">H</text>
+<polygon fill="#f1dcb4" fill-opacity=".95" stroke="#4a3320" stroke-width="1.2" points="416.5,187.9 429.7,224.7 450.5,220.7 435.2,177.8"/>
+<text class="n" x="434.5" y="206.2" text-anchor="middle">I</text>
+<polygon fill="#f1dcb4" stroke="#4a3320" stroke-width="1.2" points="450.5,220.7 429.7,224.7 429.5,643.0 450.5,643.0"/>
+<polygon fill="#f1dcb4" stroke="#4a3320" stroke-width="1.2" points="158.0,220.7 178.8,224.7 179.0,643.0 158.0,643.0"/>
+<circle cx="304.2" cy="248.7" r="3" fill="#b0452b"/>
+<line class="ctr" x1="170.0" y1="223.0" x2="438.5" y2="223.0"/>
+<line class="ext" x1="158.0" y1="671.0" x2="158.0" y2="643.0"/>
+<line class="ext" x1="450.5" y1="671.0" x2="450.5" y2="643.0"/>
+<line class="dim" x1="158.0" y1="671.0" x2="450.5" y2="671.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="304.2" y="666.0" text-anchor="middle">24⅜″ outside the casing</text>
+<line class="ext" x1="376.2" y1="126.1" x2="510.5" y2="152.0"/>
+<text class="n" x="513.5" y="156.0" text-anchor="start">9 segments A–I, one per stave, mitred 8.80° at each end</text>
+<text class="n" x="513.5" y="170.0" text-anchor="start">inner edge flat on each stave's inside face; joints fall on the stave joints</text>
+<text class="n" x="513.5" y="186.0" text-anchor="start">laps 1″ onto the wall; band 1¾″ wide</text>
+<line class="ext" x1="172.4" y1="223.0" x2="510.5" y2="247.0"/>
+<text class="n" x="513.5" y="251.0" text-anchor="start">leg casing top cut 10.8° to meet the end segment</text>
+<text class="n" x="312.2" y="252.7" text-anchor="start">same arc centre as the lining</text>
+<text class="h" x="600" y="271.0" text-anchor="start">One segment, cut from 1¾″-wide stock (1 in = 44 px)</text>
+<polygon class="oak" points="636.5,301.0 803.5,301.0 791.6,378.0 648.4,378.0"/>
+<text class="t" x="720.0" y="293.0" text-anchor="middle">outer edge, long point 3.80″</text>
+<text class="t" x="720.0" y="396.0" text-anchor="middle">inner edge, short point 3.25″</text>
+<text class="t" x="815.5" y="343.5" text-anchor="start">1¾″ wide</text>
+<text class="n" x="600" y="418.0" text-anchor="start">Both ends mitred 8.80° off square (in the plane of the board), cut in opposite</text>
+<text class="n" x="600" y="434.0" text-anchor="start">directions. Cut 11 (9 + 2 spares); flip the strip between cuts.</text>
+<text class="h" x="600" y="489.0" text-anchor="start">Section through the crown (1 in = 44 px)</text>
+<rect class="wall" x="508.00" y="505.00" width="132.00" height="66.00"/>
+<rect class="oak" x="508.00" y="571.00" width="132.00" height="33.00"/>
+<rect class="oak2" x="640.00" y="527.00" width="38.50" height="77.00"/>
+<text class="n" x="510.2" y="544.6" text-anchor="start">wall</text>
+<text class="n" x="510.2" y="590.8" text-anchor="start">stave</text>
+<text class="n" x="686.5" y="564.0" text-anchor="start">casing ⅞″ thick × 1¾″ wide</text>
+<text class="n" x="508.0" y="634.0" text-anchor="start">Adhesive on the wall side, brads through the casing into the stave edge.</text>
+<text class="n" x="20.0" y="723.0" text-anchor="start">Glue the 9 segments end to end on a flat 1:1 layout of the arc, one 5×30 Domino per joint, strap round the outside to close the mitres. Leg casing is straight stock.</text>
+</svg>
