@@ -14,6 +14,8 @@
     { label: '11 × 14, no mat', v: p({ artW: '14', artH: '11' }) },
     { label: '8 × 10, 2″ mat', v: p({ artW: '10', artH: '8', mat: true }) },
     { label: '11 × 14, 2½″ mat', v: p({ artW: '14', artH: '11', mat: true, bT: '2 1/2', bL: '2 1/2', bR: '2 1/2', bB: '3' }) },
+    // Stock only (no art size): kitchen PNW evergreen prints, maple or cherry, 1½″ deep × ¾″ face, ¼″ rabbet.
+    { label: 'Kitchen PNW prints: ¾″ face × 1½″ deep (maple or cherry)', v: p({ face: '3/4', thick: '1 1/2', rabW: '1/4' }) },
     { label: 'Custom', v: null }
   ];
 
