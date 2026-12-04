@@ -190,3 +190,26 @@ The [Coopered Fly-Rod Tube](/docs/woodworking/projects/rod-tube/) plan calls for
 ## Birdhouse hardware
 
 The [Western NC Birdhouses](/docs/woodworking/projects/birdhouse-plans/) plan uses printed entrance portals in three hole sizes (flush and tunnel versions), a quarter-turn door latch and pivot and fixed caps. Print them in ASA or PETG, not PLA. Their STLs and previews are listed on that page, and the source is [`generate_birdhouse_stls.py`](/static/woodworking-3d/generate_birdhouse_stls.py).
+
+## Rag-in-a-can oiler
+
+<img src="/static/woodworking-3d/previews/oiler_body.png" width="200" align="right">
+
+**For:** wiping a plane sole or saw plate across an oil-soaked rag that stands proud of the can, to lubricate and keep rust off (the Paul Sellers "rag in a can").
+
+A weighted cup with a screw lid. Printed in **PETG or ASA** (PLA can soften or craze with oil), **6 perimeters, 0.2 mm layers, 20–25% gyroid, no supports, no brim.**
+
+| Feature | Value |
+|---|---|
+| Body | 65 mm OD × 50 mm, 2.4 mm walls, 3 mm solid floor, no holes; foot flares to 75 mm |
+| Rag retention | 8 vertical ribs, 1.2 mm high, inside the wall; cavity 60.2 mm wide so a rag can stand 25 mm above the rim |
+| Weight | 34 mm × 2 mm pocket in the cavity floor for a 1¼″ fender washer or coins (3 mm of floor stays under it) |
+| Thread | 3 mm pitch right-hand buttress, 12 mm long (4 turns); 42° flank below the crest, 7° seating flank above |
+| Lid | 0.3 mm clearance per side (`LID_TOL`); 37 mm tall, so the rag squashes about 3 mm when it is closed; 12 grip flutes |
+| Bottom | Flat. A felt/rubber pad recess is optional (`PAD_RECESS_D`), but it bridges over air, so it is off by default; stick the pad on instead |
+
+Print the **body open end up** and the **lid top-down** (closed end on the bed). Nothing leans out more than 45° (the generator checks this layer by layer), so no supports are needed. The lid is a dust and evaporation cover, not a seal: there is no gasket, so don't carry it upside down. If the lid binds, raise `LID_TOL` to 0.35–0.4 and regenerate.
+
+<img src="/static/woodworking-3d/previews/oiler_lid.png" width="200" align="right">
+
+[`oiler_body.stl`](/static/woodworking-3d/oiler_body.stl) · print 1 + [`oiler_lid.stl`](/static/woodworking-3d/oiler_lid.stl) · print 1 · source [`generate_oiler_stls.py`](/static/woodworking-3d/generate_oiler_stls.py) (wall, diameter, height, rag standoff and lid tolerance are all named parameters at the top)
