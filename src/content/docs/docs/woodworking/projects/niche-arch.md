@@ -225,6 +225,65 @@ The casing is a **1¾″ band**, **⅞″ thick**, that lies flat on the wall: �
 
 **Fixing it.** The casing's back face is long grain on every segment, but the lining's front edge is stave end grain, a weak glue surface. Use **construction adhesive on the wall side** and fasten through the casing into the lining with a few **brads or small plugged screws**. Test-fit the whole casing on the niche before gluing it down.
 
+## Archived alternative: steam-bent laminated casing
+
+Kept for reference; the build now uses the flat mitred casing above. The first bending attempt failed (see the build log), so the notes below include what to change on a second try.
+
+[![Archived steam-bent casing: four strips (½″ + ½″ + ½″ + ¼″) laminated into a 1¾″ band on the same arc centre as the lining, with a section through the crown](/static/woodworking/niche-arch-casing-bent.svg)](/static/woodworking/niche-arch-casing-bent.svg)
+
+**The band.** Four strips, each **⅞″ wide** (the casing thickness, so no planing after) and laminated into a **1¾″** band: three at ½″ and one at ¼″ on the outside (design). The inner strip's inside edge sits on the lining's inside radius of **10⅝″**, so the strips share the lining's arc centre. Each strip spans the full **158.3°** arc.
+
+| Layer (inside to outside) | Thickness | Centreline length | Blank (+6″) |
+|---|---|---|---|
+| 1 | ½″ | 30⅛″ | 36⅛″ |
+| 2 | ½″ | 31½″ | 37½″ |
+| 3 | ½″ | 32⅞″ | 38⅞″ |
+| 4 | ¼″ | 33⅞″ | 39⅞″ |
+
+**Bend radius.** A ½″ strip on a ~10⅝″ radius is R/t ≈ 21, which is gentle for white oak; steamed oak routinely takes R/t of 8 to 12. The failure was not the radius. Make the form about **9½″** radius to allow for springback, then glue the strips up on a **10⅝″** form.
+
+**Method.**
+1. Cut strips from straight, quarter- or rift-sawn stock with **no grain runout** (the grain must run the full length of the strip with no lines leaving the edge). Cut spares.
+2. Steam for about **1 hour per inch of thickness, so ~30 to 45 minutes for ½″**. Steam, not soaking: kiln-dried wood needs steam to heat the lignin, and a water soak does not.
+3. Fit a **compression strap** (a stainless or thin steel band with solid end blocks) on the outside face so the strip cannot stretch, and bend with the strap on.
+4. Transfer to the form in under a minute, clamp from the centre outward, and leave it clamped for 24 to 48 hours.
+5. Unclamp, check springback against the glue-up form, and laminate the four strips with epoxy or a slow plastic-resin glue, clamped to the 10⅝″ form.
+6. Fix it as the mitred casing: construction adhesive on the wall side and a few brads or plugged screws, after a dry fit.
+
+**Steam-bending form.** A flat plate of two ¾″ plywood layers glued to 1½″, edge cut to R 9½″, lying flat on the bench. Cut a 2½″ × 1½″ **clamp window** through it every 24° (about 4″ of arc), with 1″ of web between each window and the edge. The C- or F-clamp's fixed jaw sits in the window against its back wall, the frame passes over the plate, and the moving jaw presses the strap. That is why the form has holes. Use 6″ clamps, since the jaws span the strap, strip, web and window.
+
+[![Plan view of the steam-bending form: a 1½″ plywood plate with R 9½″ edge, seven clamp windows, a ½″ strip with a steel strap on the outside and clamps through the windows](/static/woodworking/niche-arch-bend-form-steam.svg)](/static/woodworking/niche-arch-bend-form-steam.svg)
+
+### Cold-bent alternative
+
+Cold bending needs no steam. It laminates thin strips straight onto a form.
+
+| Layer (inside to outside) | Thickness | Centreline length | Blank (+6″) |
+|---|---|---|---|
+| 1 | 3⁄16″ | 29⅝″ | 35⅝″ |
+| 2 | 3⁄16″ | 30³⁄₁₆″ | 36³⁄₁₆″ |
+| 3 | 3⁄16″ | 30¾″ | 36¾″ |
+| 4 | 3⁄16″ | 31¼″ | 37¼″ |
+| 5 | 3⁄16″ | 31¾″ | 37¾″ |
+| 6 | 3⁄16″ | 32¼″ | 38¼″ |
+| 7 | 3⁄16″ | 32¾″ | 38¾″ |
+| 8 | 3⁄16″ | 33¼″ | 39¼″ |
+| 9 (outside) | ¼″ | 33⅞″ | 39⅞″ |
+
+- **Strips.** Resawing ½″ stock with a ⅛″ kerf leaves two strips of **3⁄16″** each ((½″ − ⅛″) ÷ 2). Eight of them plus one full ¼″ strip on the outside make **1¾″** (8 × 3⁄16″ + ¼″). Cut 4 resawn ½″ boards for the 8 thin strips, plus one board planed to ¼″. Planing off the saw marks takes another 0.01″ to 0.02″ per face, so measure your real strips before you commit to 8 + 1.
+- **R/t.** 3⁄16″ on a 10⅝″ radius is R/t ≈ 57, which dry white oak takes easily. The outer ¼″ strip is R/t ≈ 50 at the outside of the stack; bend one dry first.
+- **Glue.** Titebond III works, but PVA creeps slowly under load, so the casing can spring open a little over weeks. For no creep, use **slow-cure laminating epoxy** (for example West System 105 with 206 slow hardener, or the same resin with 207 clear hardener, or System Three or Total Boat slow). **Don't use 5-minute epoxy.** It sets in about 5 minutes, which is not enough to wet out and clamp nine layers. It is also brittle and creeps more. Slow epoxy gives you roughly 20–40 minutes, so glue **one complete lamination per session** and do the next one after the form is free.
+- **Form.** Same plate and window layout as the steam form but with the edge cut to R 10⅝″ (the lining's inside radius). Cover the edge with packing tape or paste wax so the epoxy cannot bond to it. Lay a ¼″ hardboard caul over the outside so the clamp pressure spreads between windows.
+
+[![Plan view of the cold-bend form: a 1½″ plywood plate with R 10⅝″ edge, seven clamp windows, nine glued strips with a hardboard caul and clamps through the windows](/static/woodworking/niche-arch-bend-form-cold.svg)](/static/woodworking/niche-arch-bend-form-cold.svg)
+
+**Method.**
+1. Dry-run the clamping with no glue: all nine strips, the caul and every clamp, so you know the order and that the clamps reach.
+2. Wet out the faces with epoxy (roller or brush) and stack all nine strips.
+3. Start at the centre window and tighten outward, one clamp at a time, checking that the strips don't slide.
+4. Wipe the squeeze-out, leave it on the form for 24 hours, then release and trim the ends square.
+5. Measure the springback against the lining. If it opens, remake the form at a slightly smaller radius.
+
 ## Smoothing the inside and finishing
 
 **What you are removing.** The staves are flat, so the inside is nine facets, not a true curve. Each facet's middle stands **about ⅛″ (0.12″) proud** of the circle through its corners, and the joints sit in shallow creases. You are sanding about ⅛″ off the middle of each stave and fading it into the joints, which leaves about ⅝″ of wall at the middle of a ¾″ stave. That is why 1″ stock gives more room. Do this **before** the lining goes into the niche, because you cannot reach the inside afterwards.
@@ -265,7 +324,7 @@ Notes from the build: dates, what changed, what to do differently next time.
 
 | Date | Completed | Feedback |
 |---|---|---|
-| | | |
+| 2026-12 | First steam-bending attempt, ⅞″ wide × ½″ thick kiln-dried white oak strips | Failed. Soaked about 4 hours, then about 45 minutes in a PVC pipe. The strips bent but snapped, probably from uneven pressure (no compression strap, no even clamping). Next time: steam rather than soak, add a compression strap with end blocks, bend quickly, clamp from the centre outward, and cut spares. |
 
 <!--
 machine-readable provenance (not rendered; kept for later regeneration/audit)

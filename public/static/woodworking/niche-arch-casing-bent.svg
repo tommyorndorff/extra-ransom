@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 731" width="1000" height="731" role="img" aria-label="Staved white oak niche arch, archived steam-bent casing">
+<title>Staved white oak niche arch, archived steam-bent casing</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e8d0a4;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .oak2{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ply{fill:#d9d2c3;stroke:#4a4538;stroke-width:1.4}
+  .wall{fill:url(#wallh);stroke:#555;stroke-width:1}
+  .strap{fill:none;stroke:#1f5fa8;stroke-width:3;stroke-linejoin:round}
+  .ctr{stroke:#b0452b;stroke-width:1;stroke-dasharray:6 3;fill:none}
+  .rad{stroke:#9a8a7a;stroke-width:.8;fill:none}
+</style>
+<defs>
+  <pattern id="wallh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1000" height="731"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Archived alternative: 4 steam-bent strips glued into a 1¾″ band — 1 in = 12 px</text>
+<polygon class="oak" points="170.0,223.0 184.0,183.6 192.0,187.9 178.8,224.7"/>
+<polygon class="oak" points="184.0,183.6 209.3,150.3 215.6,156.8 192.0,187.9"/>
+<polygon class="oak" points="209.3,150.3 243.5,126.2 247.5,134.3 215.6,156.8"/>
+<polygon class="oak" points="243.5,126.2 283.3,113.6 284.7,122.5 247.5,134.3"/>
+<polygon class="oak" points="283.3,113.6 325.2,113.6 323.8,122.5 284.7,122.5"/>
+<polygon class="oak" points="325.2,113.6 365.0,126.2 361.0,134.3 323.8,122.5"/>
+<polygon class="oak" points="365.0,126.2 399.2,150.3 392.9,156.8 361.0,134.3"/>
+<polygon class="oak" points="399.2,150.3 424.5,183.6 416.5,187.9 392.9,156.8"/>
+<polygon class="oak" points="424.5,183.6 438.5,223.0 429.7,224.7 416.5,187.9"/>
+<rect class="oak2" x="170.00" y="223.00" width="9.00" height="420.00"/>
+<rect class="oak2" x="429.50" y="223.00" width="9.00" height="420.00"/>
+<polygon fill="#f1dcb4" fill-opacity=".92" stroke="#4a3320" stroke-width="1" points="172.9,223.6 175.0,214.6 177.7,205.7 180.9,197.1 184.8,188.7 189.2,180.6 194.2,172.8 199.7,165.4 205.7,158.4 212.2,151.8 219.1,145.7 226.4,140.0 234.1,134.9 242.1,130.3 250.4,126.3 259.0,122.9 267.8,120.1 276.7,117.9 285.8,116.3 295.0,115.3 304.2,115.0 313.5,115.3 322.7,116.3 331.8,117.9 340.7,120.1 349.5,122.9 358.1,126.3 366.4,130.3 374.4,134.9 382.1,140.0 389.4,145.7 396.3,151.8 402.8,158.4 408.8,165.4 414.3,172.8 419.3,180.6 423.7,188.7 427.6,197.1 430.8,205.7 433.5,214.6 435.6,223.6 429.7,224.7 427.7,216.1 425.2,207.6 422.0,199.4 418.4,191.4 414.1,183.6 409.4,176.2 404.1,169.1 398.4,162.4 392.2,156.1 385.6,150.3 378.6,144.9 371.3,140.0 363.6,135.6 355.7,131.8 347.5,128.5 339.1,125.8 330.5,123.7 321.8,122.2 313.1,121.3 304.2,121.0 295.4,121.3 286.7,122.2 278.0,123.7 269.4,125.8 261.0,128.5 252.8,131.8 244.9,135.6 237.2,140.0 229.9,144.9 222.9,150.3 216.3,156.1 210.1,162.4 204.4,169.1 199.1,176.2 194.4,183.6 190.1,191.4 186.5,199.4 183.3,207.6 180.8,216.1 178.8,224.7"/>
+<polygon fill="#e2c58f" fill-opacity=".92" stroke="#4a3320" stroke-width="1" points="167.1,222.4 169.2,213.0 172.0,203.8 175.4,194.8 179.4,186.0 184.0,177.5 189.2,169.4 195.0,161.7 201.3,154.3 208.0,147.4 215.2,141.0 222.9,135.1 230.9,129.8 239.3,125.0 248.0,120.8 257.0,117.3 266.1,114.3 275.5,112.0 285.0,110.3 294.6,109.3 304.2,109.0 313.9,109.3 323.5,110.3 333.0,112.0 342.4,114.3 351.5,117.3 360.5,120.8 369.2,125.0 377.6,129.8 385.6,135.1 393.3,141.0 400.5,147.4 407.2,154.3 413.5,161.7 419.3,169.4 424.5,177.5 429.1,186.0 433.1,194.8 436.5,203.8 439.3,213.0 441.4,222.4 435.6,223.6 433.5,214.6 430.8,205.7 427.6,197.1 423.7,188.7 419.3,180.6 414.3,172.8 408.8,165.4 402.8,158.4 396.3,151.8 389.4,145.7 382.1,140.0 374.4,134.9 366.4,130.3 358.1,126.3 349.5,122.9 340.7,120.1 331.8,117.9 322.7,116.3 313.5,115.3 304.2,115.0 295.0,115.3 285.8,116.3 276.7,117.9 267.8,120.1 259.0,122.9 250.4,126.3 242.1,130.3 234.1,134.9 226.4,140.0 219.1,145.7 212.2,151.8 205.7,158.4 199.7,165.4 194.2,172.8 189.2,180.6 184.8,188.7 180.9,197.1 177.7,205.7 175.0,214.6 172.9,223.6"/>
+<polygon fill="#f1dcb4" fill-opacity=".92" stroke="#4a3320" stroke-width="1" points="161.2,221.3 163.4,211.5 166.3,201.9 169.9,192.4 174.1,183.3 178.9,174.5 184.3,166.0 190.3,157.9 196.8,150.3 203.9,143.1 211.4,136.4 219.4,130.3 227.8,124.7 236.5,119.7 245.6,115.3 254.9,111.6 264.5,108.5 274.3,106.1 284.2,104.4 294.2,103.3 304.2,103.0 314.3,103.3 324.3,104.4 334.2,106.1 344.0,108.5 353.6,111.6 362.9,115.3 372.0,119.7 380.7,124.7 389.1,130.3 397.1,136.4 404.6,143.1 411.7,150.3 418.2,157.9 424.2,166.0 429.6,174.5 434.4,183.3 438.6,192.4 442.2,201.9 445.1,211.5 447.3,221.3 441.4,222.4 439.3,213.0 436.5,203.8 433.1,194.8 429.1,186.0 424.5,177.5 419.3,169.4 413.5,161.7 407.2,154.3 400.5,147.4 393.3,141.0 385.6,135.1 377.6,129.8 369.2,125.0 360.5,120.8 351.5,117.3 342.4,114.3 333.0,112.0 323.5,110.3 313.9,109.3 304.2,109.0 294.6,109.3 285.0,110.3 275.5,112.0 266.1,114.3 257.0,117.3 248.0,120.8 239.3,125.0 230.9,129.8 222.9,135.1 215.2,141.0 208.0,147.4 201.3,154.3 195.0,161.7 189.2,169.4 184.0,177.5 179.4,186.0 175.4,194.8 172.0,203.8 169.2,213.0 167.1,222.4"/>
+<polygon fill="#e2c58f" fill-opacity=".92" stroke="#4a3320" stroke-width="1" points="158.2,220.7 160.5,210.7 163.5,200.9 167.1,191.3 171.4,182.0 176.3,172.9 181.8,164.3 188.0,156.0 194.6,148.2 201.8,140.9 209.5,134.1 217.6,127.8 226.2,122.1 235.1,117.1 244.4,112.6 253.9,108.8 263.7,105.6 273.7,103.2 283.8,101.4 294.0,100.4 304.2,100.0 314.5,100.4 324.7,101.4 334.8,103.2 344.8,105.6 354.6,108.8 364.1,112.6 373.4,117.1 382.3,122.1 390.9,127.8 399.0,134.1 406.7,140.9 413.9,148.2 420.5,156.0 426.7,164.3 432.2,172.9 437.1,182.0 441.4,191.3 445.0,200.9 448.0,210.7 450.3,220.7 447.3,221.3 445.1,211.5 442.2,201.9 438.6,192.4 434.4,183.3 429.6,174.5 424.2,166.0 418.2,157.9 411.7,150.3 404.6,143.1 397.1,136.4 389.1,130.3 380.7,124.7 372.0,119.7 362.9,115.3 353.6,111.6 344.0,108.5 334.2,106.1 324.3,104.4 314.3,103.3 304.2,103.0 294.2,103.3 284.2,104.4 274.3,106.1 264.5,108.5 254.9,111.6 245.6,115.3 236.5,119.7 227.8,124.7 219.4,130.3 211.4,136.4 203.9,143.1 196.8,150.3 190.3,157.9 184.3,166.0 178.9,174.5 174.1,183.3 169.9,192.4 166.3,201.9 163.4,211.5 161.2,221.3"/>
+<polygon fill="#f1dcb4" stroke="#4a3320" stroke-width="1.2" points="450.3,220.7 429.7,224.7 429.5,643.0 450.5,643.0"/>
+<polygon fill="#f1dcb4" stroke="#4a3320" stroke-width="1.2" points="158.2,220.7 178.8,224.7 179.0,643.0 158.0,643.0"/>
+<circle cx="304.2" cy="248.7" r="3" fill="#b0452b"/>
+<line class="ctr" x1="170.0" y1="223.0" x2="438.5" y2="223.0"/>
+<text class="n" x="312.2" y="252.7" text-anchor="start">same arc centre as the lining</text>
+<line class="ext" x1="158.0" y1="671.0" x2="158.0" y2="643.0"/>
+<line class="ext" x1="450.5" y1="671.0" x2="450.5" y2="643.0"/>
+<line class="dim" x1="158.0" y1="671.0" x2="450.5" y2="671.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="304.2" y="666.0" text-anchor="middle">24⅜″ outside the casing</text>
+<line class="ext" x1="376.2" y1="126.1" x2="510.5" y2="152.0"/>
+<text class="n" x="513.5" y="156.0" text-anchor="start">4 strips: ½″ + ½″ + ½″ + ¼″ thick × ⅞″ wide</text>
+<text class="n" x="513.5" y="170.0" text-anchor="start">inner edge flush with the lining's inside face (R 10⅝″)</text>
+<text class="n" x="513.5" y="186.0" text-anchor="start">outer edge R 12⅜″; laps 1″ onto the wall</text>
+<line class="ext" x1="172.4" y1="223.0" x2="510.5" y2="247.0"/>
+<text class="n" x="513.5" y="251.0" text-anchor="start">leg casing top cut 10.8° to meet the square-cut bent end</text>
+<text class="h" x="620" y="345.0" text-anchor="start">Section through the crown (1 in = 44 px)</text>
+<text class="n" x="706.5" y="392.5" text-anchor="start">layer 4 (¼″) outside</text>
+<text class="n" x="706.5" y="409.0" text-anchor="start">layer 3 (½″)</text>
+<text class="n" x="706.5" y="431.0" text-anchor="start">layer 2 (½″)</text>
+<text class="n" x="706.5" y="453.0" text-anchor="start">layer 1 (½″) inside</text>
+<rect class="wall" x="528.00" y="361.00" width="132.00" height="66.00"/>
+<rect class="oak" x="528.00" y="427.00" width="132.00" height="33.00"/>
+<rect class="oak" x="660.00" y="383.00" width="38.50" height="11.00"/>
+<rect class="oak2" x="660.00" y="394.00" width="38.50" height="22.00"/>
+<rect class="oak" x="660.00" y="416.00" width="38.50" height="22.00"/>
+<rect class="oak2" x="660.00" y="438.00" width="38.50" height="22.00"/>
+<text class="n" x="530.2" y="400.6" text-anchor="start">wall</text>
+<text class="n" x="530.2" y="446.8" text-anchor="start">stave</text>
+<text class="n" x="528.0" y="494.0" text-anchor="start">Strip lengths along the centreline, layer 1 to 4: 30⅛″, 31½″, 32⅞″, 33⅞″</text>
+<text class="n" x="528.0" y="510.0" text-anchor="start">Cut blanks about 6″ longer for clamping and trim.</text>
+<text class="n" x="20.0" y="723.0" text-anchor="start">Bend each strip on a ~9½″-radius form (allowing for springback) with a compression strap, dry it clamped, then laminate on a 10⅝″-radius form.</text>
+</svg>
