@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Staved white oak niche arch, glue-up form">
+<title>Staved white oak niche arch, glue-up form</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e8d0a4;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .oak2{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ply{fill:#d9d2c3;stroke:#4a4538;stroke-width:1.4}
+  .wall{fill:url(#wallh);stroke:#555;stroke-width:1}
+  .strap{fill:none;stroke:#1f5fa8;stroke-width:3;stroke-linejoin:round}
+  .ctr{stroke:#b0452b;stroke-width:1;stroke-dasharray:6 3;fill:none}
+  .rad{stroke:#9a8a7a;stroke-width:.8;fill:none}
+</style>
+<defs>
+  <pattern id="wallh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1200" height="700"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Glue-up form: two plywood ribs on a base — 1 in = 28 px (end view; the ribs run into the page)</text>
+<rect class="ply" x="90.00" y="439.93" width="672.00" height="21.00"/>
+<polygon class="ply" points="133.4,341.9 136.3,328.5 139.8,315.3 143.9,302.2 148.6,289.3 153.9,276.6 159.8,264.2 166.2,252.1 173.2,240.3 180.7,228.8 188.8,217.7 197.3,207.0 206.3,196.7 215.8,186.8 225.8,177.3 236.2,168.3 246.9,159.8 258.1,151.8 269.6,144.4 281.4,137.4 293.6,131.0 306.0,125.2 318.7,120.0 331.6,115.4 344.7,111.3 358.0,107.9 371.4,105.0 385.0,102.8 398.6,101.3 412.3,100.3 426.0,100.0 439.7,100.3 453.4,101.3 467.0,102.8 480.6,105.0 494.0,107.9 507.3,111.3 520.4,115.4 533.3,120.0 546.0,125.2 558.4,131.0 570.6,137.4 582.4,144.4 593.9,151.8 605.1,159.8 615.8,168.3 626.2,177.3 636.2,186.8 645.7,196.7 654.7,207.0 663.2,217.7 671.3,228.8 678.8,240.3 685.8,252.1 692.2,264.2 698.1,276.6 703.4,289.3 708.1,302.2 712.2,315.3 715.7,328.5 718.6,341.9 718.6,439.9 133.4,439.9"/>
+<polygon class="oak" points="112.8,338.0 145.5,246.1 164.0,256.1 133.4,341.9"/>
+<polygon class="oak" points="145.5,246.1 204.5,168.4 219.1,183.6 164.0,256.1"/>
+<polygon class="oak" points="204.5,168.4 284.2,112.2 293.6,131.0 219.1,183.6"/>
+<polygon class="oak" points="284.2,112.2 377.2,82.8 380.4,103.5 293.6,131.0"/>
+<polygon class="oak" points="377.2,82.8 474.8,82.8 471.6,103.5 380.4,103.5"/>
+<polygon class="oak" points="474.8,82.8 567.8,112.2 558.4,131.0 471.6,103.5"/>
+<polygon class="oak" points="567.8,112.2 647.5,168.4 632.9,183.6 558.4,131.0"/>
+<polygon class="oak" points="647.5,168.4 706.5,246.1 688.0,256.1 632.9,183.6"/>
+<polygon class="oak" points="706.5,246.1 739.2,338.0 718.6,341.9 688.0,256.1"/>
+<polyline class="strap" points="109.4,337.4 112.6,322.9 116.4,308.5 120.8,294.3 125.9,280.4 131.6,266.7 138.0,253.3 144.9,240.2 152.5,227.4 160.7,215.0 169.4,203.0 178.6,191.4 188.4,180.2 198.7,169.5 209.4,159.3 220.6,149.5 232.3,140.4 244.3,131.7 256.8,123.6 269.6,116.1 282.7,109.2 296.2,102.9 309.9,97.3 323.9,92.2 338.1,87.9 352.4,84.1 367.0,81.1 381.6,78.7 396.4,77.0 411.2,76.0 426.0,75.6 440.8,76.0 455.6,77.0 470.4,78.7 485.0,81.1 499.6,84.1 513.9,87.9 528.1,92.2 542.1,97.3 555.8,102.9 569.3,109.2 582.4,116.1 595.2,123.6 607.7,131.7 619.7,140.4 631.4,149.5 642.6,159.3 653.3,169.5 663.6,180.2 673.4,191.4 682.6,203.0 691.3,215.0 699.5,227.4 707.1,240.2 714.0,253.3 720.4,266.7 726.1,280.4 731.2,294.3 735.6,308.5 739.4,322.9 742.6,337.4 749.6,343.0 771.8,431.5 771.8,470.7 80.2,470.7 80.2,431.5 102.4,343.0 109.4,337.4"/>
+<circle cx="426.0" cy="397.9" r="3" fill="#b0452b"/>
+<line class="ctr" x1="426.0" y1="100.0" x2="426.0" y2="439.9"/>
+<line class="ext" x1="50.0" y1="100.0" x2="133.4" y2="100.0"/>
+<line class="ext" x1="50.0" y1="439.9" x2="133.4" y2="439.9"/>
+<line class="dim" x1="50.0" y1="100.0" x2="50.0" y2="439.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(44.0,270.0) rotate(-90)" text-anchor="middle">12⅛″ to the crown</text>
+<line class="ext" x1="822.0" y1="397.9" x2="426.0" y2="397.9"/>
+<line class="ext" x1="822.0" y1="439.9" x2="426.0" y2="439.9"/>
+<line class="dim" x1="822.0" y1="397.9" x2="822.0" y2="439.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(816.0,418.9) rotate(-90)" text-anchor="middle">centre 1½″ up</text>
+<line class="ext" x1="125.4" y1="341.9" x2="133.4" y2="341.9"/>
+<line class="ext" x1="125.4" y1="439.9" x2="133.4" y2="439.9"/>
+<line class="dim" x1="125.4" y1="341.9" x2="125.4" y2="439.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(119.4,390.9) rotate(-90)" text-anchor="middle">3½″</text>
+<line class="ext" x1="133.4" y1="501.9" x2="133.4" y2="460.9"/>
+<line class="ext" x1="718.6" y1="501.9" x2="718.6" y2="460.9"/>
+<line class="dim" x1="133.4" y1="501.9" x2="718.6" y2="501.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="426.0" y="496.9" text-anchor="middle">rib 20⅞″ wide</text>
+<line class="ext" x1="90.0" y1="539.9" x2="90.0" y2="460.9"/>
+<line class="ext" x1="762.0" y1="539.9" x2="762.0" y2="460.9"/>
+<line class="dim" x1="90.0" y1="539.9" x2="762.0" y2="539.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="426.0" y="534.9" text-anchor="middle">base 24″ × 7″</text>
+<line class="ext" x1="526.0" y1="109.8" x2="832.0" y2="133.6"/>
+<text class="n" x="835.0" y="137.6" text-anchor="start">strap over the staves, under the base (one per rib)</text>
+<line class="ext" x1="667.3" y1="191.9" x2="832.0" y2="232.0"/>
+<text class="n" x="835.0" y="236.0" text-anchor="start">staves: narrow inside face on the plywood</text>
+<line class="ext" x1="430.0" y1="401.9" x2="832.0" y2="417.9"/>
+<text class="n" x="835.0" y="421.9" text-anchor="start">rib arc radius 10⅝″ = 11⅜″ − ¾″</text>
+<text class="n" x="832.0" y="435.9" text-anchor="start">spans 158°, centre on the rib centreline</text>
+<text class="n" x="20.0" y="589.9" text-anchor="start">Two ribs, ¾″ plywood. Put packing tape or wax paper on the arc edges so squeeze-out does not bond.</text>
+<text class="n" x="20.0" y="607.9" text-anchor="start">Ribs stand 3¼″ apart centre to centre, each 1½″ in from a stave end (6¼″ blanks). Screw up through the base.</text>
+<text class="n" x="20.0" y="625.9" text-anchor="start">Staves lie wide (outside) face up, taped across the joints on that face; the tape is the hinge.</text>
+<text class="n" x="20.0" y="643.9" text-anchor="start">Lay out one rib with a trammel: nail at the arc centre (1½″ above the bottom edge), swing 10⅝″, drop the sides 3½″.</text>
+<text class="n" x="20.0" y="661.9" text-anchor="start">A 20⅞″ rib will not swing past a 14″ bandsaw's column. Jigsaw one, sand it fair, then trace or flush-trim the second from it.</text>
+</svg>
