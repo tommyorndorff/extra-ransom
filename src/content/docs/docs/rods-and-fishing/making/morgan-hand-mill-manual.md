@@ -16,7 +16,7 @@ Carlson, Manhattan, MT).
 > **Note.** This page is a **derived, factual digest** — specs, procedures, and
 > the taper-setting model summarized in my own words for reference and education.
 > The manual itself is copyrighted and is **not** reproduced here. Source machine
-> and maker contact: [troutrods.com](https://www.troutrods.com).
+> and maker contact: [troutrods.com](https://web.archive.org/web/20250209085145/http://troutrods.com/) (archived; the live site did not respond).
 >
 > It is the human-readable companion to the caneDNA `mhm_kb.json` knowledge base,
 > which grounds caneDNA's Mill Settings and anvil-position visualizer in the
@@ -249,7 +249,7 @@ No book covers the Hand Mill itself. The manual recommends:
 - Ray Gould; and the Stoner / McLane encyclopedias
 
 Tom Morgan runs a private owners' list server (join by email via
-[troutrods.com](https://www.troutrods.com)). Free taper sources with Hand Mill
+[troutrods.com](https://web.archive.org/web/20250209085145/http://troutrods.com/) (archived; the live site did not respond)). Free taper sources with Hand Mill
 station settings (including quads and pentas):
 [RodDNA.com](https://www.roddna.com) and
 [hexrod.net](https://www.hexrod.net).

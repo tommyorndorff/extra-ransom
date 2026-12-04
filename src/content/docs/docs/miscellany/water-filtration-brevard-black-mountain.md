@@ -82,10 +82,10 @@ Notes:
 
 Utility reports:
 
-- [Brevard 2025 Consumer Confidence Report](https://www.cityofbrevard.com/DocumentCenter/View/6302/2025-Consumer-Confidence-Reportpdf) ([archive](https://web.archive.org/web/2024/https://www.cityofbrevard.com/DocumentCenter/View/6302/2025-Consumer-Confidence-Reportpdf))
-- [Town of Black Mountain 2025 water quality report, combined with Asheville](https://www.townofblackmountain.org/DocumentCenter/View/4605/2024-Water-Quality-Reports-TOBM--City-of-Asheville-combined) ([archive](https://web.archive.org/web/2024/https://www.townofblackmountain.org/DocumentCenter/View/4605/2024-Water-Quality-Reports-TOBM--City-of-Asheville-combined))
-- [TapWaterData: Brevard](https://www.tapwaterdata.com/utilities/nc/brevard-city-of) ([archive](https://web.archive.org/web/2024/https://www.tapwaterdata.com/utilities/nc/brevard-city-of)): PFAS screening and hardness (secondary source)
-- [TapWaterData: Black Mountain](https://www.tapwaterdata.com/utilities/nc/black-mountain-town-of) ([archive](https://web.archive.org/web/2024/https://www.tapwaterdata.com/utilities/nc/black-mountain-town-of)): confirms no PFAS on file
+- [Brevard 2025 Consumer Confidence Report](https://www.cityofbrevard.com/DocumentCenter/View/6302/2025-Consumer-Confidence-Reportpdf)
+- [Town of Black Mountain 2025 water quality report, combined with Asheville](https://www.townofblackmountain.org/DocumentCenter/View/4605/2024-Water-Quality-Reports-TOBM--City-of-Asheville-combined)
+- [TapWaterData: Brevard](https://www.tapwaterdata.com/utilities/nc/brevard-city-of): PFAS screening and hardness (secondary source)
+- [TapWaterData: Black Mountain](https://www.tapwaterdata.com/utilities/nc/black-mountain-town-of): confirms no PFAS on file
 
 Shopping list (product links, unpaired):
 

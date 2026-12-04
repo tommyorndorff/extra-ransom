@@ -4,7 +4,7 @@ sidebar:
   order: 15
 ---
 
-The tool list from Christopher Schwarz's [Naturally Curved Armbow Stick Chair](https://workshopcovington.com/natural-arm-bow/) ([archive](https://web.archive.org/web/2024/https://workshopcovington.com/natural-arm-bow/)) class at Workshop Covington, with product links where I could find them. The class page lists the tools without links, so the links below are my own searches. Prices and stock were read on 2026-12-02 and change, and a few pages (Lee Valley and Highland) rate-limited me, so those links come from search results and I haven't opened them.
+The tool list from Christopher Schwarz's [Naturally Curved Armbow Stick Chair](https://workshopcovington.com/natural-arm-bow/) class at Workshop Covington, with product links where I could find them. The class page lists the tools without links, so the links below are my own searches. Prices and stock were read on 2026-12-02 and change, and a few pages (Lee Valley and Highland) rate-limited me, so those links come from search results and I haven't opened them.
 
 The class is for experienced chairmakers: Jan 11–15, 2027, $2,300 with materials and lunches, and you send photos of three chairs you've made when you register. When I looked the page offered a waitlist. Tools must arrive sharp and ready, and wooden-body spokeshaves aren't recommended because the class works dry wood. It is a useful shopping list for any stick chair, and this site's [stick stool](/docs/woodworking/vernacular-furniture/stick-stool/), [milk stool](/docs/woodworking/vernacular-furniture/milk-stool/) and [creepie](/docs/woodworking/vernacular-furniture/creepie/) need many of the same tools.
 

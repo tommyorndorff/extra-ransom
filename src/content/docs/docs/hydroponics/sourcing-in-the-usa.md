@@ -46,9 +46,9 @@ Two 3/4" OD, 6 ft candidates. **The Everbilt tube is the better fit**: its thinn
 | Alloy | Not stated on the listing | 6061-T6, extruded |
 | Length | 6 ft (3 ft and 4 ft also sold) | 6 ft |
 
-[Everbilt 3/4 in x 6 ft aluminum round tube](https://www.homedepot.com/pep/Everbilt-3-4-in-x-6-ft-Aluminum-Round-Tube-Metal-Stock-6712/340451329) ([archive](https://web.archive.org/web/2024/https://www.homedepot.com/pep/Everbilt-3-4-in-x-6-ft-Aluminum-Round-Tube-Metal-Stock-6712/340451329)): specs from a screenshot of the listing (retail page, in stock for store pickup on 2026-11-12). Measure the real OD with calipers; the thinner wall is more flexible, so handle it carefully.
+[Everbilt 3/4 in x 6 ft aluminum round tube](https://www.homedepot.com/pep/Everbilt-3-4-in-x-6-ft-Aluminum-Round-Tube-Metal-Stock-6712/340451329): specs from a screenshot of the listing (retail page, in stock for store pickup on 2026-11-12). Measure the real OD with calipers; the thinner wall is more flexible, so handle it carefully.
 
-[Grainger 6061 aluminum round tube, item 795AP1](https://www.grainger.com/product/Aluminum-Round-Tube-6061-795AP1) ([archive](https://web.archive.org/web/2024/https://www.grainger.com/product/Aluminum-Round-Tube-6061-795AP1)):
+[Grainger 6061 aluminum round tube, item 795AP1](https://www.grainger.com/product/Aluminum-Round-Tube-6061-795AP1):
 
 | | |
 |---|---|
