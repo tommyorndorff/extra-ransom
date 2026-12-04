@@ -69,3 +69,13 @@ test('validation', () => {
   assert.ok(compute({ ...base, mat: true, artW: 0.4, artH: 5, overlap: 0.25 }).errors.length);
   assert.ok(compute({ ...base, rabW: 1.5, artW: 5, artH: 7 }).errors.length);
 });
+
+test('kitchen PNW profile: 3/4 face x 1 1/2 deep, ¼ rabbet', () => {
+  const kitchen = { ...base, face: 0.75, thick: 1.5, rabW: 0.25 };
+  const r = compute({ ...kitchen, artW: 8, artH: 10 });
+  assert.deepStrictEqual(r.errors, []);
+  assert.strictEqual(r.lip, 1);
+  assert.strictEqual(r.wall, 0.5);
+  // sight = 8 + 2*(1/16) - 2*(1/4) = 7.625; outside = sight + 2*(3/4) = 9.125
+  assert.strictEqual(r.outside.w, 9.125);
+});
