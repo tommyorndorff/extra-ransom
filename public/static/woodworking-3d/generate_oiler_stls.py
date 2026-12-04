@@ -13,7 +13,7 @@ Printability rules the geometry follows (checked in main() on the actual meshes)
   * the only horizontal faces over air are none by default (see PAD_RECESS_D);
   * edges that would overhang are chamfered, never rounded.
 
-Thread: single-start, 3 mm pitch buttress (one ~42 deg flank, one ~7 deg flank),
+Thread: single-start, 3 mm pitch buttress (shallow ~42 deg flank below the crest, steep ~7 deg seating flank above),
 right-handed. The lid's thread is the body's thread offset outward by LID_TOL, so the
 clearance is LID_TOL (~0.3 mm) on every surface, flanks included.
 
@@ -36,14 +36,14 @@ BODY_H = 50.0             # overall body height, floor to rim
 WALL = 2.4                # side wall: 6 perimeters at a 0.4 mm nozzle
 FLOOR = 3.0               # solid floor under everything (under the weight pocket too)
 RAG_STANDOFF = 25.0       # how far the packed rag stands above the rim
-RAG_SQUASH = 10.0         # how much of that the lid is allowed to squash it when closed
+RAG_SQUASH = 3.0          # how much of that the lid squashes the rag when closed (0 = full clearance)
 LID_TOL = 0.3             # clearance per side, lid to body (radial and along the thread flanks)
 
 # -- stability / base ----------------------------------------------------------
 FOOT_FLARE = 5.0          # foot is this much wider per side than the body at the bed
 FOOT_BAND = 2.0           # straight vertical band at the bottom of the foot
 BOTTOM_CHAMFER = 0.8      # first-layer (elephant-foot) chamfer on the bed edge
-WEIGHT_POCKET_D = 32.0    # pocket in the cavity floor for a coin / 1-1/4" fender washer (0 = none)
+WEIGHT_POCKET_D = 34.0    # pocket in the cavity floor for a coin / 1-1/4" fender washer, +2 mm slack (0 = none)
 WEIGHT_POCKET_DEPTH = 2.0 # raises the floor by this much around the pocket; 3 mm stays under it
 PAD_RECESS_D = 0.0        # felt/rubber pad recess in the bottom (0 = none). It is a bridge over
 PAD_RECESS_DEPTH = 0.8    # air (not a 45 deg overhang), so it is OFF by default; set e.g. 50
@@ -59,8 +59,8 @@ RIM_CHAMFER = 0.8         # lead-in chamfer on the inside edge of the rim
 THREAD_PITCH = 3.0
 THREAD_DEPTH = 1.2        # radial tooth height on the body
 THREAD_CREST = 0.4        # flat at the tooth tip
-THREAD_FLANK_RUN = 1.1    # axial run per radial mm on the load-bearing flank (>1 = under 45 deg)
-THREAD_STEEP_DEG = 7.0    # angle of the steep flank from the axis
+THREAD_FLANK_RUN = 1.1    # axial run per radial mm on the shallow printing flank (>1 = under 45 deg)
+THREAD_STEEP_DEG = 7.0    # angle of the steep (seating) flank from the radial plane, i.e. 83 deg from the axis
 THREAD_LEN = 12.0         # threaded length at the top of the body (4 turns)
 LID_WALL = 2.4
 LID_TOP = 3.0             # closed-end thickness
@@ -90,6 +90,10 @@ Z_FLANGE = Z_THREAD0 - FLANGE_H                 # where the flange cone starts o
 R_FL_TOP = R_LID
 
 assert BODY_OD - 2 * WALL >= 55, "opening too narrow to stand a rag in"
+_u = THREAD_DEPTH * math.tan(math.radians(THREAD_STEEP_DEG))
+assert THREAD_DEPTH * THREAD_FLANK_RUN + THREAD_CREST + _u < THREAD_PITCH - 0.8, "tooth too wide for the pitch"
+assert THREAD_FLANK_RUN >= 1.0, "thread flank would overhang past 45 deg"
+assert PAD_RECESS_D == 0 or FLOOR - PAD_RECESS_DEPTH >= 2.0, "pad recess leaves too thin a floor"
 assert Z_FLANGE > FOOT_BAND + FOOT_FLARE * 1.1, "body too short for foot + flange"
 
 
@@ -187,7 +191,7 @@ def _detect_twist_sign():
     for z in (0.3 * THREAD_PITCH, 0.4 * THREAD_PITCH):
         pts = np.vstack(m.slice(z).to_polygons())
         hi = pts[np.hypot(pts[:, 0], pts[:, 1]) > R0 + 0.9 * THREAD_DEPTH]   # the crest
-        ang.append(math.degrees(math.atan2(hi[:, 1].mean() / len(hi) * len(hi), hi[:, 0].mean())))
+        ang.append(math.degrees(math.atan2(hi[:, 1].mean(), hi[:, 0].mean())))
     d = (ang[1] - ang[0] + 180) % 360 - 180
     TWIST_SIGN = 1 if d > 0 else -1     # right-hand: tooth advances counter-clockwise going up
     return d
@@ -287,10 +291,10 @@ def overhang_report(man, limit_deg=45.0, step=LAYER):
     prev = man.slice(step / 2)
     for z in np.arange(step * 1.5, zmax, step):
         cur = man.slice(z)
-        over = cur - prev.offset(allow + 0.03, join_type=JoinType.Round, circular_segments=64)
+        over = cur - prev.offset(allow + 0.01, join_type=JoinType.Round, circular_segments=64)
         if over.area() > 0.5:                      # real overhang, not slicing noise
             bad_area += over.area()
-            for d in np.arange(allow + 0.03, 5 * allow, 0.02):
+            for d in np.arange(allow + 0.01, 5 * allow, 0.02):
                 if (cur - prev.offset(d, join_type=JoinType.Round, circular_segments=64)).area() <= 0.5:
                     break
             worst = max(worst, math.degrees(math.atan(d / step)))
@@ -367,6 +371,7 @@ def main():
     print(f"\nfit check (lid seated on flange, rotation scan): "
           f"{len(free)}/{len(res)} rotation steps of 6 deg interference-free "
           f"({'window ' + str(min(free)) + '-' + str(max(free)) + ' deg' if free else 'NONE'})")
+    ok &= len(free) > 0 and (max(free) - min(free)) >= 30   # at least a 30 deg seating window
     print(f"closed height {Z_THREAD0 + LID_DEPTH + LID_TOP:.1f} mm, lid OD {2*R_LID:.1f}, "
           f"foot OD {2*R_FOOT:.1f}, cavity ID {2*R_ID:.1f}, rag headroom {LID_HEADROOM:.1f}")
     print("\nAll parts watertight and support-free." if ok else "\nSOME CHECKS FAILED")
