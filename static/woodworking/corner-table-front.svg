@@ -47,13 +47,13 @@
 <rect class="bg" width="820" height="560"/>
 <text class="hd" x="20.0" y="28.0" text-anchor="start">Corner table, front elevation (from the room, looking into the corner)</text>
 <text class="sm" x="20.0" y="46.0" text-anchor="start">12 px = 1 in. The corner leg C is plumb; the front legs A and B splay 5° outward in the plane of their wall.</text>
-<polygon class="lg" points="422.6,520.0 437.4,520.0 442.7,124.0 417.3,124.0"/>
+<polygon class="lg" points="421.0,520.0 439.0,520.0 439.0,124.0 421.0,124.0"/>
 <line class="arr" x1="430.0" y1="124.0" x2="430.0" y2="520.0"/>
-<polygon class="lg" points="313.0,520.0 327.9,520.0 357.7,124.0 332.2,124.0"/>
-<line class="arr" x1="344.9" y1="124.0" x2="320.4" y2="520.0"/>
-<polygon class="lg" points="532.1,520.0 547.0,520.0 527.8,124.0 502.3,124.0"/>
-<line class="arr" x1="515.1" y1="124.0" x2="539.6" y2="520.0"/>
-<rect class="stk" x="329.0" y="376.0" width="202.0" height="10.5"/>
+<polygon class="lg" points="318.7,520.0 336.7,520.0 361.2,124.0 343.2,124.0"/>
+<line class="arr" x1="352.2" y1="124.0" x2="327.7" y2="520.0"/>
+<polygon class="lg" points="523.3,520.0 541.3,520.0 516.8,124.0 498.8,124.0"/>
+<line class="arr" x1="507.8" y1="124.0" x2="532.3" y2="520.0"/>
+<rect class="stk" x="336.3" y="376.0" width="187.5" height="10.5"/>
 <rect class="endg" x="424.8" y="376.0" width="10.5" height="5.2"/>
 <rect class="slab" x="294.2" y="112.0" width="271.5" height="12.0"/>
 <line class="floor" x1="40" y1="520" x2="800" y2="520"/>
@@ -61,12 +61,12 @@
 <text class="lab" transform="translate(46,316.0) rotate(-90)" text-anchor="middle">34″</text>
 <line class="dim" x1="82" y1="376.0" x2="82" y2="520.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="lab" transform="translate(76,448.0) rotate(-90)" text-anchor="middle">sticks: top at 12″</text>
-<line class="dim" x1="320.4" y1="540" x2="539.6" y2="540" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="lab" x="430.0" y="536.0" text-anchor="middle">feet of A and B 18¼″ apart (across the front)</text>
-<line class="dim" x1="344.9" y1="92.8" x2="515.1" y2="92.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="lab" x="430.0" y="87.8" text-anchor="middle">tops of A and B 14 3/16″ apart</text>
-<line class="ext" x1="545.4" y1="220.0" x2="603.0" y2="184.0"/>
-<text class="sm" x="607.0" y="188.0" text-anchor="start">legs 1½″ → ⅞″, all four faces tapered</text>
+<line class="dim" x1="327.7" y1="540" x2="532.3" y2="540" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="430.0" y="536.0" text-anchor="middle">feet of A and B 17 1/16″ apart (across the front)</text>
+<line class="dim" x1="352.2" y1="92.8" x2="507.8" y2="92.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="430.0" y="87.8" text-anchor="middle">tops of A and B 13″ apart</text>
+<line class="ext" x1="538.1" y1="220.0" x2="595.7" y2="184.0"/>
+<text class="sm" x="599.7" y="188.0" text-anchor="start">legs 1½″ across flats, straight, octagonal</text>
 <line class="ext" x1="428.8" y1="378.6" x2="322.0" y2="416.8"/>
 <text class="sm" x="318.0" y="420.8" text-anchor="end">stem half-lapped into the crossbar,</text>
 <text class="sm" x="318.0" y="433.8" text-anchor="end">its end showing flush in the front face</text>

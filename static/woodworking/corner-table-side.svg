@@ -48,17 +48,17 @@
 <text class="hd" x="20.0" y="28.0" text-anchor="start">Corner table, side elevation (looking at the back wall; the other wall is at the right)</text>
 <text class="sm" x="20.0" y="46.0" text-anchor="start">12 px = 1 in. Leg B stands exactly behind leg C in this view. Only A leans here, so there is no compound angle.</text>
 <line x1="700.0" y1="60" x2="700.0" y2="520" stroke="#9a9a9a" stroke-width="6"/>
-<polygon class="lg" points="688.0,124.0 670.0,124.0 673.8,520 684.2,520"/>
-<polygon class="lg" points="567.7,124.0 549.7,124.0 518.8,520 529.3,520"/>
-<rect class="stk" x="536.2" y="376.0" width="142.8" height="10.5" opacity="0.9"/>
-<rect class="stk" x="603.9" y="376.0" width="71.9" height="10.5" opacity="0.9"/>
+<polygon class="lg" points="685.0,124.0 667.0,124.0 667.0,520 685.0,520"/>
+<polygon class="lg" points="574.9,124.0 556.9,124.0 522.3,520 540.3,520"/>
+<rect class="stk" x="543.4" y="376.0" width="132.6" height="10.5" opacity="0.9"/>
+<rect class="stk" x="606.0" y="376.0" width="63.6" height="10.5" opacity="0.9"/>
 <rect class="slab" x="508.0" y="112.0" width="192.0" height="12.0"/>
 <line class="floor" x1="40" y1="520" x2="810" y2="520"/>
-<line class="cen" x1="558.7" y1="124.0" x2="558.7" y2="520"/>
-<line class="dim" x1="558.7" y1="538" x2="524.1" y2="538" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="lab" x="541.4" y="556.0" text-anchor="middle">foot 2⅞″ out (5°)</text>
-<line class="ext" x1="558.7" y1="256.0" x2="498.7" y2="246.0"/>
-<text class="sm" x="494.7" y="250.0" text-anchor="end">5° from plumb, in the wall's plane</text>
+<line class="cen" x1="565.9" y1="124.0" x2="565.9" y2="520"/>
+<line class="dim" x1="565.9" y1="538" x2="531.3" y2="538" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="lab" x="548.6" y="556.0" text-anchor="middle">foot 2⅞″ out (5°)</text>
+<line class="ext" x1="565.9" y1="256.0" x2="505.9" y2="246.0"/>
+<text class="sm" x="501.9" y="250.0" text-anchor="end">5° from plumb, in the wall's plane</text>
 <line class="ext" x1="679.0" y1="280.0" x2="709.0" y2="298.0"/>
 <text class="sm" x="713.0" y="302.0" text-anchor="start">C and B plumb</text>
 <line class="dim" x1="52" y1="112.0" x2="52" y2="520" marker-start="url(#a)" marker-end="url(#a)"/>
