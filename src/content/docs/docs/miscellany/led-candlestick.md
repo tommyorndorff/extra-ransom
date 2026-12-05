@@ -51,10 +51,10 @@ All sizes are millimetres. **(stated)** is from the shop listing, **(est.)** is 
 | Part | Qty | Source | Notes |
 |---|---|---|---|
 | Round brass tube, 3/8″ OD × 0.014″ wall, 12″ long | 1 | K&S Precision Metals, at hobby and hardware shops | Makes the 178 mm stem and the 12 mm collar with plenty spare. Inside diameter 8.81 mm; the printed spigots are sized to it. |
-| ESP32 board with LiPo charger and USB-C | 1 | [DFRobot FireBeetle 2 ESP32-E (DFR0654)](https://www.dfrobot.com/product-2195.html) | 60 × 25.4 mm, no headers soldered. |
+| ESP32 board with LiPo charger and USB-C | 1 | [DFRobot FireBeetle 2 ESP32-E (DFR0654)](https://www.dfrobot.com/product-2195.html) | 60 × 25.4 mm, no headers soldered. Also at [Mouser (426-DFR0654)](https://www.mouser.com/en/ProductDetail/DFRobot/DFR0654); don't order the -F version, which has headers and won't fit the bowl. |
 | LiPo pouch cell, 3.7 V, about 7 × 50 × 60 mm | 1 | "705060", about 2000 mAh, **with protection circuit** and a PH2.0 lead | **Check the lead polarity against the FireBeetle's socket before plugging in.** |
 | LED filament, 3 V, 25 mm, warm white, single-ended | 1 | [Adafruit 6141](https://www.adafruit.com/product/6141) | Both leads at one end; the one with the small hole is the anode. Buy a spare. |
-| NPN transistor, 2N3904 (or 2N2222) | 1 | | Q1. |
+| NPN transistor, 2N3904 (or 2N2222) | 1 | [Mouser 512-2N3904BU](https://www.mouser.com/en/ProductDetail/onsemi/2N3904BU) (bulk, TO-92) | Q1. Buy a few. |
 | Resistors, ¼ W | | | R1 22 Ω to start (have 10 Ω, 15 Ω and 33 Ω to hand), R2 1 kΩ, R3 10 kΩ. |
 | Wire-wrap wire, 30 AWG, three colours | about 1.5 m | | Four runs of about 350 mm up the stem. |
 | M3 heat-set inserts, 5 mm long or shorter | 3 | | 4.0 mm holes in the cap. |
