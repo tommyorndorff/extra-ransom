@@ -2,7 +2,7 @@
 """Drawings for the three-legged cherry corner table ("Open fan" with a bowed front and a T of sticks).
 
 A 16 in x 16 in right-triangle top with a front edge bowed out 1 1/2 in, 34 in tall. Three legs of 1 1/2 in
-square stock tapered to 7/8 in at the foot, round tenons into blind round mortises in the top. The corner
+square stock cut to straight octagons (no taper), round tenons into blind round mortises in the top. The corner
 leg C is plumb; the two front legs A and B splay 5 degrees outward in the plane of their wall (no compound
 angles). A T of two 7/8 in sticks joins the legs: a crossbar A-B and a stem from C to the middle of the
 crossbar, half-lapped where they meet. The sticks have round tenons into stopped chamfers on the legs'
@@ -32,9 +32,10 @@ H = 34.0                       # overall height (stated: "something like 34 in")
 TOP_T = 1.0                    # top thickness (chosen; 5/4 stock planed to 1 in)
 BOW = 1.5                      # front edge bowed out this far beyond the straight chord (chosen, from concept D)
 Z_UNDER = H - TOP_T            # underside of the top, 33 in (vertical rise of every leg)
-LEG_TOP, LEG_FOOT = 1.5, 0.875 # 1 1/2 in square stock (stated), tapered on all four faces to this at the foot (chosen)
+LEG_TOP, LEG_FOOT = 1.5, 1.5     # across flats: 1 1/2 in square stock (stated), straight (no taper), cut to an octagon (chosen)
+OCT = 2 * (math.sqrt(2) - 1)   # area of a regular octagon = OCT x (across-flats width)^2 = 0.828 of the square
 SPLAY = 5.0                    # degrees, front legs, in the plane of their wall (chosen)
-M = 1.75                       # leg centre in from every edge it sits near (chosen)
+M = 2.0                        # leg centre in from every edge it sits near (chosen)
 BASEBOARD = 1.0                # assumed baseboard + shoe thickness (user has baseboard; thickness is est.)
 TAN_HALF = math.tan(math.radians(22.5))
 TS = math.tan(math.radians(SPLAY))
@@ -48,8 +49,7 @@ STICK = 7 / 8                  # square section (chosen)
 STICK_TOP = 12.0               # top of the sticks above the floor (chosen)
 STICK_Z = STICK_TOP - STICK / 2
 ST_TEN_D, ST_TEN_L = 3 / 8, 3 / 4   # stick round tenons
-CHAM = 0.8                     # width of the stopped chamfer flat on each leg's inside arris
-CHAM_Z0, CHAM_Z1 = 9.0, 14.0   # the chamfer is stopped between these heights above the floor
+FLAT_K = math.sqrt(2) - 1      # an octagon's flat is this x its across-flats width (0.414); the diagonal flats face the other legs
 
 CHERRY = 35 / 1728             # lb per cubic inch
 
@@ -101,8 +101,15 @@ def width_at(leg, z):
 
 
 def flat_dist(w):
-    """Distance from the leg axis to the chamfer flat on an arris, for a square of side w and a flat CHAM wide."""
-    return w / R2 - CHAM / 2
+    """Distance from the leg axis to a flat of an octagon w across flats (all eight flats are w/2 out)."""
+    return w / 2
+
+
+def octagon(center, w):
+    """Octagon w across flats, flats parallel to the walls (so the diagonal flats face the other legs)."""
+    cx, cy = center
+    r = w / 2 / math.cos(math.radians(22.5))
+    return [(cx + r * math.cos(math.radians(22.5 + 45 * k)), cy + r * math.sin(math.radians(22.5 + 45 * k))) for k in range(8)]
 
 
 def top_outline(n=40):
@@ -178,16 +185,14 @@ def main():
         assert min(d_wall, d_bow) - TENON_D / 2 >= 0.75, (l["n"], d_wall, d_bow)
     # a tilted flat-bottomed hole is deeper by radius*tan(splay) on its low side
     assert TOP_T - (BLIND * 1.0 + TENON_D / 2 * TS) >= 0.125, "mortise too deep for the top"
-    # stick tenon leaves wood on the chamfer flat
-    assert (CHAM - ST_TEN_D) / 2 >= 0.2
-    # the flat is on the arris: it must leave original face on each side
-    assert W_A - CHAM / R2 >= 0.4 and W_C - CHAM / R2 >= 0.4
+    # the diagonal flat at the sticks must be wider than the stick tenon, with a little wood each side
+    assert (W_A * FLAT_K - ST_TEN_D) / 2 >= 0.03 and (W_C * FLAT_K - ST_TEN_D) / 2 >= 0.03
     # the tenon must fit the 7/8 stick with a shoulder, and the legs must be wider than the tenon
     assert (STICK - ST_TEN_D) / 2 >= 0.2 and LEG_FOOT - TENON_D >= -0.2
 
     # --- mass and balance --------------------------------------------------------
     m_top = area * TOP_T * CHERRY - 3 * math.pi * (TENON_D / 2) ** 2 * BLIND * CHERRY * 0   # mortises ignored
-    m_leg = {l["n"]: (LEG_TOP ** 2 + LEG_TOP * LEG_FOOT + LEG_FOOT ** 2) / 3 * l["axis"] * CHERRY for l in LEGS}
+    m_leg = {l["n"]: OCT * (LEG_TOP ** 2 + LEG_TOP * LEG_FOOT + LEG_FOOT ** 2) / 3 * l["axis"] * CHERRY for l in LEGS}
     m_cross, m_stem = STICK ** 2 * CROSS_LEN * CHERRY, STICK ** 2 * STEM_LEN * CHERRY
     mids = {l["n"]: ((l["top"][0] + l["foot"][0]) / 2, (l["top"][1] + l["foot"][1]) / 2) for l in LEGS}
     cross_c = ((A_Z[0] + B_Z[0]) / 2, (A_Z[1] + B_Z[1]) / 2)
@@ -246,6 +251,7 @@ def main():
     p("foot face from wall (min)", f"{foot_face:.3f} in (baseboard {BASEBOARD})")
     p("leg width at stick height A, C", f"{W_A:.3f}, {W_C:.3f}")
     p("flat distance from axis A, C", f"{D_A:.3f}, {D_C:.3f}")
+    p("diagonal flat width at sticks A, C; top; foot", f"{W_A * FLAT_K:.3f}, {W_C * FLAT_K:.3f}; {LEG_TOP * FLAT_K:.3f}; {LEG_FOOT * FLAT_K:.3f}")
     p("flat lean on A and B", f"{FLAT_LEAN:.2f} deg")
     p("crossbar: cc, shoulder, long", f"{CROSS_CC:.3f}, {CROSS_SHOULDER:.3f}, {CROSS_LEN:.3f} in")
     p("stem: shoulder, long", f"{STEM_SHOULDER:.3f}, {STEM_LEN:.3f} in")
@@ -336,7 +342,7 @@ def plan(path, D):
     d = Drawing(900, 640, 0, 0)
     v = V(d, 450, 70, s)
     txt(d, 20, 28, "Corner table, plan: looking down, corner at the top, front (bowed) at the bottom", "hd", "start")
-    txt(d, 20, 46, f"Scale 1 square ≈ {frac(1)}: {s:.0f} px = 1 in. Dark squares = leg tops at the underside of the top; light squares = feet; blue dashed = the triangle the feet make.", "sm", "start")
+    txt(d, 20, 46, f"Scale 1 square ≈ {frac(1)}: {s:.0f} px = 1 in. Dark octagons = leg tops at the underside of the top; light octagons = feet; blue dashed = the triangle the feet make.", "sm", "start")
     for end in ((SIDE + 5, 0), (0, SIDE + 5)):
         a, b = v.P((0, 0)), v.P(end)
         d.add(f'<line class="wall" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}"/>')
@@ -367,8 +373,8 @@ def plan(path, D):
         if l["top"] != l["foot"]:
             a, b = v.P(l["top"]), v.P(l["foot"])
             d.add(f'<line class="arr" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}"/>')
-        d.add(f'<polygon class="lf" points="{v.pts(sq(l["foot"], LEG_FOOT))}"/>')
-        d.add(f'<polygon class="lt" points="{v.pts(sq(l["top"], LEG_TOP))}"/>')
+        d.add(f'<polygon class="lf" points="{v.pts(octagon(l["foot"], LEG_FOOT))}"/>')
+        d.add(f'<polygon class="lt" points="{v.pts(octagon(l["top"], LEG_TOP))}"/>')
         a = v.P(l["top"])
         d.add(f'<circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="{TENON_D / 2 * s:.1f}" fill="none" stroke="#f1dcb8" stroke-width="1.2"/>')
         txt(d, a[0], a[1] + 4, l["n"], "sm")
@@ -417,13 +423,13 @@ def front(path, D):
     order = [LC, LA, LB]
     for l in order:
         if l["n"] == "C":
-            d.add(f'<polygon class="lg" points="{leg_quad(se, E, l, 0, Z_UNDER, R2)}"/>')
+            d.add(f'<polygon class="lg" points="{leg_quad(se, E, l, 0, Z_UNDER, 1.0)}"/>')
             a, b = E(uv(pos_at(l, Z_UNDER))[0], Z_UNDER), E(uv(pos_at(l, 0))[0], 0)
             d.add(f'<line class="arr" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}"/>')
     # stem is behind the crossbar: its end shows as the half-lap in the crossbar's face
     ua, ub = uv(A_Z)[0], uv(B_Z)[0]
     for l in (LA, LB):
-        d.add(f'<polygon class="lg" points="{leg_quad(se, E, l, 0, Z_UNDER, R2)}"/>')
+        d.add(f'<polygon class="lg" points="{leg_quad(se, E, l, 0, Z_UNDER, 1.0)}"/>')
         a, b = E(uv(pos_at(l, Z_UNDER))[0], Z_UNDER), E(uv(pos_at(l, 0))[0], 0)
         d.add(f'<line class="arr" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}"/>')
     # crossbar (in front of C, between A and B)
@@ -451,7 +457,7 @@ def front(path, D):
     ta, tb = uv(A_TOP)[0], uv(B_TOP)[0]
     d.add(f'<line class="dim" x1="{E(ta, 0)[0]:.1f}" y1="{E(0, H + 1.6)[1]:.1f}" x2="{E(tb, 0)[0]:.1f}" y2="{E(0, H + 1.6)[1]:.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
     txt(d, ox, E(0, H + 1.6)[1] - 5, f"tops of A and B {frac(2 * abs(ta))} apart", "lab")
-    arrow_label(d, E(ub + 1.2, 25), (E(ub + 6, 28)[0], E(ub + 6, 28)[1]), f"legs {frac(LEG_TOP)} → {frac(LEG_FOOT)}, all four faces tapered", "start")
+    arrow_label(d, E(ub + 1.2, 25), (E(ub + 6, 28)[0], E(ub + 6, 28)[1]), f"legs {frac(LEG_TOP)} across flats, straight, octagonal", "start")
     arrow_label(d, E(-0.1, STICK_TOP - LAP / 2), (E(-9, 8.6)[0], E(-9, 8.6)[1]), "stem half-lapped into the crossbar,", "end")
     txt(d, E(-9, 8.6)[0] - 4, E(-9, 8.6)[1] + 17, "its end showing flush in the front face", "sm", "end")
     arrow_label(d, E(xs and max(xs) - 0.2, H + 0.5), (E(max(xs) + 1.5, H + 3)[0], E(max(xs) + 1.5, H + 3)[1]), f"top {frac(TOP_T)} thick, front bowed {frac(BOW)}", "start")
@@ -515,18 +521,15 @@ def details(path, D):
     d.add('<polygon class="lg" points="' + " ".join(f"{a_:.1f},{b_:.1f}" for a_, b_ in pts) + '"/>')
     d.add(f'<line class="cen" x1="{cx}" y1="{y(-TENON_L) - 14:.1f}" x2="{cx}" y2="{y(L) + 14:.1f}"/>')
     d.add(f'<rect class="endg" x="{cx - TENON_D / 2 * s:.1f}" y="{y(-TENON_L):.1f}" width="{TENON_D * s:.1f}" height="{TENON_L * s:.1f}"/>')
-    zc0, zc1 = (Z_UNDER - CHAM_Z1) / CS, (Z_UNDER - CHAM_Z0) / CS
     zs = (Z_UNDER - STICK_Z) / CS
-    wh = lambda z: (LEG_TOP + (LEG_FOOT - LEG_TOP) * z / L) / 2
-    d.add(f'<rect class="flat" x="{cx - wh(zc0) * s * 0.55:.1f}" y="{y(zc0):.1f}" width="{wh(zc0) * s * 1.1:.1f}" height="{(zc1 - zc0) * s:.1f}" opacity="0.5"/>')
     d.add(f'<circle class="hole" cx="{cx}" cy="{y(zs):.1f}" r="{ST_TEN_D / 2 * s:.1f}"/>')
     lx = cx + 60
     arrow_label(d, (cx + 8, y(zs)), (lx, y(zs)), f"⅜″ mortise, {frac(ST_TEN_L)} deep, centred {frac(STICK_Z)} above the floor", "start")
-    arrow_label(d, (cx + 8, y(zc0) + 6), (lx, y(zc0) - 14), f"stopped chamfer flat, {frac(CHAM)} wide, from {frac(CHAM_Z0)} to {frac(CHAM_Z1)} above the floor", "start")
-    arrow_label(d, (cx + 6, y(-TENON_L / 2)), (lx, y(-TENON_L / 2) - 4), f"round tenon {frac(TENON_D)} dia × {frac(TENON_L)}", "start")
+    arrow_label(d, (cx + 8, y(zs) - 40), (lx, y(zs) - 60), f"the diagonal flats run the full length, {frac(LEG_TOP * FLAT_K)} wide", "start")
+    arrow_label(d, (cx + 6, y(-TENON_L / 2)), (lx, y(-TENON_L / 2) - 4), f"round tenon {frac(TENON_D)} dia × {frac(TENON_L)}, from a {frac(TENON_D)} octagon", "start")
     arrow_label(d, (cx + hw0 * s - 2, y(drop(cx + hw0 * s)) + 1), (lx, y(0) + 30), f"shoulder cut {SPLAY:g}° off square; the foot is cut the same, parallel", "start")
-    txt(d, lx, y(L * 0.8), f"leg A or B, seen from the wall: {frac(LEG_TOP)} at the top → {frac(LEG_FOOT)} at the foot,", "sm", "start")
-    txt(d, lx, y(L * 0.8) + 15, f"all four faces tapered; {frac(L)} shoulder to foot along the axis.", "sm", "start")
+    txt(d, lx, y(L * 0.8), f"leg A or B, seen from the wall: {frac(LEG_TOP)} across flats, straight (no taper),", "sm", "start")
+    txt(d, lx, y(L * 0.8) + 15, f"an octagon; {frac(L)} shoulder to foot along the axis.", "sm", "start")
     txt(d, lx, y(L * 0.8) + 30, f"Leg C is the same, but plumb: axis {frac(LC['axis'])}, both ends square.", "sm", "start")
     d.add(f'<line class="dim" x1="{cx - 50}" y1="{y(0):.1f}" x2="{cx - 50}" y2="{y(L):.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
     d.add(f'<text class="lab" transform="translate({cx - 56},{y(L / 2):.1f}) rotate(-90)" text-anchor="middle">{frac(L)}</text>')
@@ -535,16 +538,16 @@ def details(path, D):
     bx, by = 700, 200
     w = W_A
     h = w / 2
-    cut = CHAM / R2
-    txt(d, 560, 82, f"Section at the stick mortise (leg A, {w:.2f}″ wide there), 90 px = 1 in", "hd", "start")
-    sqp = [(-h, -h), (h, -h), (h, h - cut), (h - cut, h), (-h, h)]
-    d.add('<polygon class="endg" points="' + " ".join(f"{bx + a_ * s2:.1f},{by + b_ * s2:.1f}" for a_, b_ in sqp) + '"/>')
-    fx = fy = (2 * h - cut) / 2
+    ff = w * FLAT_K
+    octp = [(h / math.cos(math.radians(22.5)) * math.cos(math.radians(22.5 + 45 * k)), h / math.cos(math.radians(22.5)) * math.sin(math.radians(22.5 + 45 * k))) for k in range(8)]
+    txt(d, 560, 82, f"Section at the stick mortise, leg A, 90 px = 1 in", "hd", "start")
+    d.add('<polygon class="endg" points="' + " ".join(f"{bx + a_ * s2:.1f},{by + b_ * s2:.1f}" for a_, b_ in octp) + '"/>')
+    fx = fy = h / R2
     d.add(f'<circle class="hole" cx="{bx + fx * s2:.1f}" cy="{by + fy * s2:.1f}" r="{ST_TEN_D / 2 * s2:.1f}"/>')
     d.add(f'<line class="cen" x1="{bx + (fx - 0.5) * s2:.1f}" y1="{by + (fy - 0.5) * s2:.1f}" x2="{bx + (fx + 0.5) * s2:.1f}" y2="{by + (fy + 0.5) * s2:.1f}"/>')
-    arrow_label(d, (bx + fx * s2 + 20, by + fy * s2 + 20), (bx + fx * s2 + 60, by + fy * s2 + 56), f"flat {frac(CHAM)} wide, facing the other legs", "start")
-    arrow_label(d, (bx + fx * s2 + 14, by + fy * s2 - 14), (bx + 110, by + 10), f"⅜″ hole: {frac((CHAM - ST_TEN_D) / 2)} of wood each side", "start")
-    arrow_label(d, (bx - h * s2 + 6, by - h * s2 + 20), (bx - 150, by - h * s2 + 20), f"{w:.2f}″ square here", "end")
+    arrow_label(d, (bx + fx * s2 + 20, by + fy * s2 + 20), (bx + fx * s2 - 10, by + fy * s2 + 56), f"diagonal flat {frac(ff)} wide, facing the others", "start")
+    arrow_label(d, (bx + fx * s2 + 14, by + fy * s2 - 14), (bx + 110, by + 10), f"⅜″ hole: {(ff - ST_TEN_D) / 2:.2f}″ of flat each side", "start")
+    arrow_label(d, (bx - h * s2 + 6, by - h * s2 + 20), (bx - 150, by - h * s2 + 20), f"{w:.2f}″ across flats here", "end")
     txt(d, 560, by + 120, f"Flat leans {FLAT_LEAN:.1f}° off vertical on A and B (the 5° splay seen across a 45° face),", "sm", "start")
     txt(d, 560, by + 135, f"so bevel each stick shoulder {FLAT_LEAN:.1f}° or plane it to fit; C's flat is plumb.", "sm", "start")
     # (c) the T half-lap: plan and end view, 18 px/in

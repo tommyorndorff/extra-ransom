@@ -85,17 +85,17 @@
 <line class="ext" x1="541.5" y1="40" x2="541.5" y2="347.5"/>
 <line class="ext" x1="565.5" y1="40" x2="565.5" y2="347.5"/>
 <line class="ext" x1="589.5" y1="40" x2="589.5" y2="347.5"/>
-<circle cx="301.5" cy="99.4" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
-<path d="M293.5,99.4h16M301.5,91.4v16" stroke="#c0392b" stroke-width="1.2"/>
-<text class="sm" x="301.5" y="125.4" text-anchor="middle">C</text>
-<circle cx="131.4" cy="269.5" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
-<path d="M123.4,269.5h16M131.4,261.5v16" stroke="#c0392b" stroke-width="1.2"/>
-<text class="sm" x="131.4" y="295.5" text-anchor="middle">A</text>
-<circle cx="471.7" cy="269.5" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
-<path d="M463.7,269.5h16M471.7,261.5v16" stroke="#c0392b" stroke-width="1.2"/>
-<text class="sm" x="471.7" y="295.5" text-anchor="middle">B</text>
+<circle cx="301.5" cy="107.9" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<path d="M293.5,107.9h16M301.5,99.9v16" stroke="#c0392b" stroke-width="1.2"/>
+<text class="sm" x="301.5" y="133.9" text-anchor="middle">C</text>
+<circle cx="145.9" cy="263.5" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<path d="M137.9,263.5h16M145.9,255.5v16" stroke="#c0392b" stroke-width="1.2"/>
+<text class="sm" x="145.9" y="289.5" text-anchor="middle">A</text>
+<circle cx="457.2" cy="263.5" r="12.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<path d="M449.2,263.5h16M457.2,255.5v16" stroke="#c0392b" stroke-width="1.2"/>
+<text class="sm" x="457.2" y="289.5" text-anchor="middle">B</text>
 <text class="hd" x="301.5" y="24.0" text-anchor="middle">Top, 1:1: 1 square = 1 in, corner at the top, grain across the page</text>
-<text class="sm" x="301.5" y="387.5" text-anchor="middle">Round mortises: 1″ dia × 13/16″ deep, centres 1¾″ from the walls.</text>
+<text class="sm" x="301.5" y="387.5" text-anchor="middle">Round mortises: 1″ dia × 13/16″ deep, centres 2″ from the walls.</text>
 <text class="sm" x="301.5" y="403.5" text-anchor="middle">A and B lean 5°: the blind end of the hole is toward the corner.</text>
 <text class="sm" x="301.5" y="419.5" text-anchor="middle">Bow: an arc of radius 43 7/16″ through both front corners, 1½″ out at the middle.</text>
 <text class="sm" x="301.5" y="435.5" text-anchor="middle">Print at 100% with print_tiles.py --ppi 24 --crop 0,0,604,368.</text>
