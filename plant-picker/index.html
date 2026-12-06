@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Tower Plant Picker</title>
+<meta name="description" content="Pick plants for a vertical hydroponic tower: filter by leafy greens, herbs, fruiting vegetables or flowers, drag them onto the tower, and see whether their pH and nutrient ranges overlap.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/styles.css?v=20261205">
+</head>
+<body>
+<header class="top">
+  <a href="/docs/hydroponics/plant-selection/">&larr; Plant selection table</a>
+  <h1>Tower Plant Picker</h1>
+  <p class="lede">Filter by kind of plant, drag plants onto the tower, and see whether they can share one nutrient solution. Data from the <a href="/docs/hydroponics/plant-selection/">plant selection table</a>.</p>
+</header>
+
+<main>
+  <div class="filters" aria-label="Filters">
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="chips" id="seasons" role="group" aria-label="Season"></div>
+  </div>
+
+  <div class="layout">
+    <section aria-labelledby="pl">
+      <h2 id="pl">Plants <span class="muted" id="count"></span></h2>
+      <p class="hint">Drag a card onto a tier, or click it to add it to its first suggested tier.</p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <aside aria-labelledby="tw">
+      <h2 id="tw">Your tower</h2>
+      <div id="tower" class="tower"></div>
+      <div id="verdict" class="verdict" aria-live="polite"></div>
+      <div class="actions">
+        <button type="button" id="surprise" class="primary">Surprise me</button>
+        <button type="button" id="clear">Clear tower</button>
+      </div>
+      <p class="hint">Surprise me adds a random plant from the current filter that fits the plants already on the tower.</p>
+    </aside>
+  </div>
+
+  <p class="hint foot">Plants that appear on several slides are merged: pH and PPM use the overlap of their ranges, days to maturity and tower positions use the union. The numbers come from one video and are a starting point, not a reference.</p>
+</main>
+<script src="js/data.js?v=20261205"></script>
+<script src="js/app.js?v=20261205"></script>
+</body>
+</html>
