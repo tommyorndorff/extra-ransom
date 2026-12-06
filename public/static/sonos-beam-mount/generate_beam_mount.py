@@ -47,6 +47,12 @@ SLANT_START = 60.0      # strap stays vertical this far below the VESA hole (cle
 SHELF_T = 5.0           # shelf under the Beam; #10-32 x 1/2 bites 12.7 - 5 = 7.7 mm
 GUSSET = 25.0           # gusset legs, under the shelf
 GUSSET_T = 5.0
+STIFF_T = 5.0           # glue-on stiffener, back-to-back with the strap (doubles its thickness: ~8x the stiffness)
+STIFF_START = 50.8      # stiffener top edge, below the VESA hole (2 in): no added thickness behind the TV
+STIFF_ROUND = 2.0       # corner radius of the cut top edge
+RIB_W = 5.0             # T-profile rib along the stiffener's centreline (stands off the back, away from the strap)
+RIB_H = 6.0             # rib height above the plate
+RIB_RAMP = 24.0         # the rib grows from nothing to RIB_H over this length at the top (no stress step)
 
 # -- derived ----------------------------------------------------------------------------------
 X_TV = VESA_W / 2
@@ -86,6 +92,31 @@ def right_bracket():
     tri = CrossSection([[(Z_BEAM_BOTTOM + SHELF_T, 0), (Z_BEAM_BOTTOM + SHELF_T + GUSSET, 0),
                          (Z_BEAM_BOTTOM + SHELF_T, GUSSET)]])
     return plate + shelf + gusset_from(tri)
+
+
+def stiffener():
+    """T-profile stiffener, print orientation: glue face on the bed (z = 0), plate z 0..STIFF_T, rib
+    standing up from it (z STIFF_T..STIFF_T+RIB_H).  Same outline as the strap from STIFF_START down
+    to the foot (same width, same slant), glued to the strap's back (wall-side) face, rib outward.
+    Returns the right-hand part; the left one is its mirror."""
+    r = W / 2
+    y_foot = Z_BEAM_BOTTOM + SHELF_T + GUSSET
+
+    def chain(rad):
+        return (capsule((X_TV, 0), (X_TV, SLANT_START), rad)
+                + capsule((X_TV, SLANT_START), (X_BEAM, DROP), rad)
+                + capsule((X_BEAM, DROP), (X_BEAM, y_foot - r), rad))
+    keep = CrossSection.square((4 * W + 2 * X_TV, y_foot - STIFF_START + 50), center=False).translate((-2 * W - X_TV, STIFF_START))
+    cut = (chain(r) ^ keep).offset(-STIFF_ROUND, 1, 2.0, SEG).offset(STIFF_ROUND, 1, 2.0, SEG).simplify(0.01)
+    plate = Manifold.extrude(cut, STIFF_T)
+    # rib: the strap's centreline, kept inside the plate, sunk 1 mm into it so the union is solid
+    rib_cs = (chain(RIB_W / 2) ^ keep).simplify(0.01)
+    rib = Manifold.extrude(rib_cs, RIB_H + 1).translate((0, 0, STIFF_T - 1))
+    # ramp the rib's top end: keep the side of the plane  RIB_H*(y-START)/RAMP - (z-STIFF_T) >= 0
+    n = np.array([0.0, RIB_H / RIB_RAMP, -1.0]); L = np.linalg.norm(n)
+    off = (RIB_H * STIFF_START / RIB_RAMP - STIFF_T) / L
+    rib = rib.trim_by_plane(tuple(n / L), off)
+    return plate + rib
 
 
 def gusset_from(tri):
@@ -171,6 +202,17 @@ def main():
         tm.export(os.path.join(HERE, f"{name}.stl"))
         print(f"{name}: {tm.extents.round(1)} mm  {tm.volume / 1000:.1f} cm3  watertight={tm.is_watertight}")
         render_preview([(tm, (0.85, 0.8, 0.7))], name, elev=40, azim=115)
+    st = stiffener()
+    for name, man in (("beam_mount_stiffener_right", st), ("beam_mount_stiffener_left", st.mirror((1, 0, 0)))):
+        tm = to_trimesh(man)
+        assert tm.is_watertight and tm.is_winding_consistent and tm.volume > 0, name
+        tm.export(os.path.join(HERE, f"{name}.stl"))
+        print(f"{name}: {tm.extents.round(1)} mm  {tm.volume / 1000:.1f} cm3  top edge y = {tm.bounds[0][1]:.1f}")
+        render_preview([(tm, (0.7, 0.8, 0.85))], name, elev=40, azim=115)
+    # glue face flat on the bed, rib on top, nothing above the strap's top edge limit
+    stm = to_trimesh(st)
+    assert abs(stm.bounds[0][2]) < 1e-6 and abs(stm.bounds[1][2] - (STIFF_T + RIB_H)) < 1e-4
+    assert abs(stm.bounds[0][1] - STIFF_START) < 0.05
     # fit checks
     tm = to_trimesh(right)
     assert abs(2 * X_BEAM - 152.4) < 1e-6

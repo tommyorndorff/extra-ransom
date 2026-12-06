@@ -36,8 +36,20 @@ All sizes are millimetres. **(stated)** is from a spec or from a measurement of 
 | TV-side slot | Ø6.6, 24 long | M6 clearance, height-adjustable. |
 | Shelf under the Beam | 28 wide × 5 thick, 65 deep | Ø5.0 hole for the #10-32 screw, through the shelf from below. The Beam's bottom sits on it. |
 | Gusset | 25 × 25, 5 thick | Under the shelf, against the strap's foot. |
+| Stiffener | 28 wide × 5 thick plate + 5 wide × 6 high centre rib, from 50.8 (2″) below the VESA hole to the foot **(chosen)** | T profile, glued to the strap's back face; see below. |
 
 **How it carries the load.** The Beam weighs 2.9 kg, so each shelf holds about 14 N, about 50 mm out from the strap. That is roughly 0.7 N·m at the shelf's root, or about 6 MPa across the layers. PETG's layer bond is several times that, but it is the weakest point of the part, because the shelf prints standing up. The gusset and six walls are there for that reason. Print one and load it with something heavy before you hang the Beam on it.
+
+**Stiffeners.** The straps flex under the Beam, since a 5 mm strap is thin for its 245 mm length. Two glue-on plates with the strap's own outline (same width, same slant) go on the **back** face, the side away from the Beam. Each has a centred **rib, 5 wide × 6 high**, running its whole length, so the section is a T: the plate is the flange and the rib is the stem. Bending stiffness of the glued strap + plate + rib, compared with the strap alone (calculated, not tested):
+
+| Section | Thickness | Stiffness |
+|---|---|---|
+| Strap alone | 5 | 1× |
+| Strap + 5 mm flat plate | 10 | 8× |
+| Strap + 5 mm plate + 5 × 6 rib | 16 | 14× |
+| Strap + 4 mm plate + 5 × 6 rib | 15 | 11× |
+
+The rib adds about 75% over the flat plate for 8 cm³ of plastic, and puts the material where a bend loads it most. The rib tapers to nothing over its first 24 mm so there is no sharp step at the plate's top edge. The plates start **50.8 mm (2″) below the VESA hole**, so there is no added thickness where the strap sits between the TV and the wall mount. The Beam's back face and the shelf are on the strap's front face, so they are not affected. Set `STIFF_T`, `RIB_W`, `RIB_H` or `STIFF_START` to change it. If it is still not stiff enough, the fallback is an aluminium flat bar or a wood strip along the same face.
 
 **The Beam's back sits at the TV's back plane.** The strap lies behind the TV (y from −5 to 0) and the Beam's back face rests against it, so the Beam is 100 deep under a TV that is about 47 deep at its lower edge. Expect the Beam to stand about 50 mm proud of the TV's bottom edge. The Thangs mount puts it flush because its wall gap is bigger. Your wall-mount's depth sets what is possible here.
 
@@ -55,6 +67,8 @@ Edit the parameter block at the top of the generator and re-run it. It re-checks
 |---|---|---|
 | [`beam_mount_right.stl`](/static/sonos-beam-mount/beam_mount_right.stl) | 1 | Strap down, shelf standing up. |
 | [`beam_mount_left.stl`](/static/sonos-beam-mount/beam_mount_left.stl) | 1 | Mirror image. |
+| [`beam_mount_stiffener_right.stl`](/static/sonos-beam-mount/beam_mount_stiffener_right.stl) | 1 | T-profile plate, glued to the right strap's back face. |
+| [`beam_mount_stiffener_left.stl`](/static/sonos-beam-mount/beam_mount_stiffener_left.stl) | 1 | Mirror image. |
 | [`generate_beam_mount.py`](/static/sonos-beam-mount/generate_beam_mount.py) | | Parameters, STLs, previews, elevation SVG (`pip install manifold3d trimesh numpy matplotlib`). |
 
 [![Preview of the right strap](/static/sonos-beam-mount/previews/beam_mount_right.png)](/static/sonos-beam-mount/previews/beam_mount_right.png)
@@ -65,6 +79,9 @@ Edit the parameter block at the top of the generator and re-run it. It re-checks
 
 - 2× #10-32 × ½″ pan-head screws, for the Beam. The shelf is 5 thick, so they bite 7.7 mm into the insert.
 - 2× M6 screws, 5 mm longer than the ones they replace, for the TV.
+- Cyanoacrylate (superglue), preferably gel, for the stiffeners. Scuff both faces with 120-grit and wipe with isopropyl first; PETG is a poor surface for glue.
+
+**Stiffeners:** print as shipped, glue face on the bed and the rib up, no supports, same settings. Glue each plate to its strap's back face before hanging anything, lining up the edges, and clamp while it cures. The plate must be on the face **away from the shelf** (the shelf stands up from the front face). Check that there are 11 mm of clear space between the strap and the wall below the TV's edge; the plate and rib take it.
 
 ## Hang it
 
@@ -77,6 +94,8 @@ Edit the parameter block at the top of the generator and re-run it. It re-checks
 
 - Does the TV's HDMI/optical panel sit where the Beam would block it? Sanus-style soundbar brackets are reported to cover the ports on LG OLEDs.
 - Does the wall-mount leave 5 mm between the TV and its rail?
+- Is there 11 mm of clearance behind the strap, below the TV, for the plate and rib? If not, lower `RIB_H` or `STIFF_T`.
+- Is a glued PETG stiffener enough, or does the strap still creep under the Beam? Not tested.
 - Is the Beam's touch-control top reachable with a 25 mm gap? Sonos asks for at least 25 mm above it.
 
 <!--
