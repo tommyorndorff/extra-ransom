@@ -14,6 +14,7 @@ Notes on growing food hydroponically through the winter in an unheated-ish garag
 
 - [The Tower: Parts, Pot, and Pump](/docs/hydroponics/the-tower/) — what the MakerWorld design needs besides printed parts, pot and pump requirements, assembly order, print notes, and what its commenters changed
 - [Tower Sourcing in the USA: Pot and Center Pipe](/docs/hydroponics/sourcing-in-the-usa/) — what US builders used for the 20 mm center pipe and the pot, with sizing checks, joining and epoxy notes, and print gotchas from the comments
+- [Tower Section Joiners: Glued Pads and Bolted Bridges](/docs/hydroponics/tower-section-joiners/) — printable saddle pads with heat-set inserts and bolt-on bridge plates for locking the stacked sections of a 177 mm PETG tower, with epoxy advice, assembly order and fit checks
 - [Hydroponics 101](/docs/hydroponics/hydroponics-101/) — how a tower works, how often to run the pump and feed, pH/EC targets, weekly upkeep, and the best crops to start with
 - [Seed Starting for Hydroponics](/docs/hydroponics/seed-starting/) — rockwool and plug starts, germination temperatures, lighting, and when to move seedlings into the tower
 - [Plant Selection for the Tower](/docs/hydroponics/plant-selection/) — cool- and warm-season plants with pH, PPM, days to maturity and tower position, plus a [drag-and-drop picker](/plant-picker/)
