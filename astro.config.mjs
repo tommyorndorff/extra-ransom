@@ -37,7 +37,7 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       plugins: [starlightLinksValidator({
         // standalone pages and assets served verbatim from public/ (not Starlight content)
-        exclude: ['/warbirds/**', '/salamanders/**', '/norway/**', '/frame-calc/**', '/static/**', '/goat/**'],
+        exclude: ['/warbirds/**', '/salamanders/**', '/norway/**', '/frame-calc/**', '/plant-picker/**', '/static/**', '/goat/**'],
       })],
       sidebar: [
         // Equipment (docs/equipment) is draft: true, so it is left out of the sidebar and the build; add it back when un-drafted.
