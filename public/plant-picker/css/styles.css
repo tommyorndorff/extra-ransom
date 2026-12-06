@@ -1,0 +1,61 @@
+:root {
+  --bg: #fbfaf7; --ink: #1f2328; --muted: #667; --card: #fff; --line: #d9d6cc; --accent: #2f6b3a; --ok: #2f6b3a; --bad: #b3261e; --warn: #9a6a00; --chip: #eef0e8;
+  --leafy: #5a9a47; --herb: #3f8f8a; --fruiting: #c4572f; --flower: #a9559a; --other: #8a6a3a;
+  --head: "Fraunces", Georgia, serif; --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16181b; --ink: #e8e6e1; --muted: #9a9ca3; --card: #1f2226; --line: #34383d; --accent: #8fd19a; --ok: #8fd19a; --bad: #f2867f; --warn: #e0b34f; --chip: #2a2e33; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--body); }
+.top, main { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+.top { padding-top: 10px; }
+a { color: var(--accent); }
+h1, h2 { font-family: var(--head); line-height: 1.2; }
+h1 { margin: .2em 0 .1em; font-size: 1.6rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .3em; }
+.lede, .hint, .muted { color: var(--muted); }
+.lede { margin: .2em 0 .6em; font-size: .9rem; }
+.hint { font-size: .8rem; margin: .2em 0 .6em; }
+.foot { margin: 24px 0 32px; }
+
+.filters { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font: inherit; font-size: .88rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 20px; align-items: start; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } aside { order: -1; } }
+aside { position: sticky; top: 8px; }
+@media (max-width: 760px) { aside { position: static; } }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.plant { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--c, var(--line)); border-radius: 8px; padding: 6px 9px; cursor: grab; user-select: none; text-align: left; font: inherit; color: inherit; }
+.plant:hover { border-color: var(--c); }
+.plant.on { opacity: .45; }
+.plant.dragging { opacity: .3; }
+.plant .n { font-weight: 600; font-size: .95rem; }
+.plant .m { font-size: .75rem; color: var(--muted); line-height: 1.35; }
+.plant[data-cat=leafy] { --c: var(--leafy); } .plant[data-cat=herb] { --c: var(--herb); } .plant[data-cat=fruiting] { --c: var(--fruiting); }
+.plant[data-cat=flower] { --c: var(--flower); } .plant[data-cat=other] { --c: var(--other); }
+
+.tower { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); }
+.tier { min-height: 76px; border: 2px dashed var(--line); border-radius: 10px; padding: 4px 8px 6px; }
+.tier.over { border-color: var(--accent); background: var(--chip); }
+.tier h3 { margin: 0 0 3px; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.slot { display: flex; align-items: center; gap: 6px; background: var(--chip); border-left: 4px solid var(--c); border-radius: 6px; padding: 2px 6px; margin: 3px 0; font-size: .88rem; }
+.slot .t { flex: 1; }
+.slot .flag { font-size: .7rem; color: var(--warn); }
+.slot.bad { outline: 2px solid var(--bad); }
+.slot button { border: 0; background: none; color: var(--muted); font-size: 1rem; cursor: pointer; padding: 0 4px; }
+.slot[data-cat=leafy] { --c: var(--leafy); } .slot[data-cat=herb] { --c: var(--herb); } .slot[data-cat=fruiting] { --c: var(--fruiting); }
+.slot[data-cat=flower] { --c: var(--flower); } .slot[data-cat=other] { --c: var(--other); }
+
+.verdict { margin: 10px 0; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); font-size: .88rem; }
+.verdict.ok { border-color: var(--ok); } .verdict.bad { border-color: var(--bad); }
+.verdict strong.ok { color: var(--ok); } .verdict strong.bad { color: var(--bad); }
+.verdict p { margin: .2em 0; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+button.primary, #clear { font: inherit; padding: 6px 14px; border-radius: 6px; cursor: pointer; border: 1px solid var(--accent); }
+button.primary { background: var(--accent); color: var(--bg); }
+#clear { background: none; color: var(--accent); }

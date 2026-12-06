@@ -16,6 +16,7 @@ Notes on growing food hydroponically through the winter in an unheated-ish garag
 - [Tower Sourcing in the USA: Pot and Center Pipe](/docs/hydroponics/sourcing-in-the-usa/) — what US builders used for the 20 mm center pipe and the pot, with sizing checks, joining and epoxy notes, and print gotchas from the comments
 - [Hydroponics 101](/docs/hydroponics/hydroponics-101/) — how a tower works, how often to run the pump and feed, pH/EC targets, weekly upkeep, and the best crops to start with
 - [Seed Starting for Hydroponics](/docs/hydroponics/seed-starting/) — rockwool and plug starts, germination temperatures, lighting, and when to move seedlings into the tower
+- [Plant Selection for the Tower](/docs/hydroponics/plant-selection/) — cool- and warm-season plants with pH, PPM, days to maturity and tower position, plus a [drag-and-drop picker](/plant-picker/)
 - [Garage Grow Setup](/docs/hydroponics/garage-grow-setup/) — lights, heat, timers, meters, and a shopping list for a winter garage
 - [Build Log](/docs/hydroponics/build-log/) — running notes from the build, including the seedling water and nutrient plan and a notes section for the hydroponics work
 - [Continuous pH and EC Meter (ESP32)](/docs/hydroponics/ph-ec-meter/) — an ESP32 build that shows pH, EC and temperature on a small OLED; parts, wiring, firmware, calibration
