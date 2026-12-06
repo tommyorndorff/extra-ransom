@@ -61,7 +61,19 @@ If the seam on your tower has a lip or a larger gap, change `JOINT_GAP` and rege
 
 **Yes, epoxy works on PETG.** PETG is not a low-surface-energy plastic like polyethylene or polypropylene, so it can be bonded, but it needs a clean, scuffed surface. A published study on single-lap PETG joints found that surface treatment plus epoxy raised shear strength well above solvent-cleaned or abraded surfaces, and the joint failed in the plastic rather than the bond ([Springer](https://link.springer.com/article/10.1007/s40194-025-02048-9) ([archive](https://web.archive.org/web/2024/https://link.springer.com/article/10.1007/s40194-025-02048-9))). Epoxy is also the usual hobbyist recommendation for strength and for filling a small gap, which is what a curved pad on a not-quite-round tube needs.
 
-What to buy:
+**What I'm using: 3M Scotch-Weld DP2216 B/A Gray.** It is a toughened, flexible, paste-type structural epoxy, which suits this joint because peel at the pad edges is the weak link. It does not sag on a vertical tube, and its working time is long (roughly 90 minutes; confirm on the datasheet), so a pad pair can be placed and bolted up without a rush. Expect about a day before handling and about a week to full strength at room temperature, longer in a cold garage. It is not rated for drinking-water contact, which is acceptable because the pads are on the outside of the tube; keep squeeze-out away from the inside of the seam. I have not yet confirmed that 3M lists PETG for it, so run the peel test below before trusting it. It is a 2:1 product, so it needs a 2:1 dispenser; a 1:1 dispenser will not meter it correctly.
+
+**Budget alternatives that fit the same dispenser.** I could not find a verified cheaper third-party cartridge, so treat these as criteria, not recommendations:
+
+- The cartridge must be the **same mix ratio as your dispenser** (EPX-style plungers are ratio-specific), and the same cartridge size.
+- Pick a **toughened or flexible** formulation with 30 minutes or more of working time. Skip anything sold as "5-minute" or "rapid".
+- Generic 50 mL "AB structural epoxy" cartridges sold online are far cheaper than 3M's, but their strength, working time and filler are unverified. Treat them as unproven until they pass the peel test.
+- 3M's rigid DP420 (2:1, about 20 minutes working time) fits a 2:1 dispenser but is not cheaper, so it is a different option, not a budget one.
+- The cheapest dependable route is a **hand-mixed syringe epoxy** with a 30-minute working time, such as Devcon 2 Ton Clear. It needs no dispenser, but you mix it yourself at the stated ratio.
+
+General selection notes, whichever you use:
+
+What to look for in any epoxy:
 
 - **A structural two-part epoxy with a 30–60 minute working time.** You need the time to place three or four pads and bolt the jig on. Avoid 5-minute epoxy: it sets before you finish, and it is brittle.
 - **Gap-filling** with a bond line up to about 0.5 mm, because the pads are drawn with a 0.35 mm line and a printed tube is never perfectly round. Thickened or putty-style epoxy is fine; avoid metal-filled putties in a hydroponic system.
