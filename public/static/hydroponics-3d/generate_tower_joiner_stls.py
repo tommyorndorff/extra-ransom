@@ -10,10 +10,10 @@ Usage:         python3 generate_tower_joiner_stls.py
 Geometry (tower axis = Z, pad sticks out along +X):
 
     pad (lower section)      glued to the OUTSIDE of the section, concave face
-    gap  (JOINT_GAP)         mates the tube; flat outer face; two inserts.
+    gap  (JOINT_GAP)         mates the tube; flat outer face; one insert.
     pad (upper section)      The SAME pad part is used top and bottom.
-    bridge plate             bolts on the flat faces of both pads with four
-                             M4 screws.  It is also the assembly jig: bolt it
+    bridge plate             bolts on the flat faces of both pads with two
+                             M4 screws (one per pad).  It is also the assembly jig: bolt it
                              to both pads dry, glue the pads to the tube with
                              the plate in place, then the pads are exactly
                              JOINT_GAP apart and coplanar.
@@ -39,12 +39,12 @@ GLUE_GAP = 0.35              # radial epoxy bond line, pad face radius = OD/2 + 
 TUBE_WALL = 3.0              # only used for the preview stub, not in any printed part
 
 # -- pad ---------------------------------------------------------------------
-PAD_W = 38.0                 # width around the tube (chord)
-PAD_H = 56.0                 # height along the tube (taller = less peel stress at the pad ends)
-PAD_CHAMFER = 4.0            # 45-degree corner cuts (no overhang when printed upright)
+PAD_W = 26.0                 # width around the tube (chord)
+PAD_H = 26.0                 # height along the tube (taller = less peel stress at the pad ends; ~1/3 the old 38 x 56 face)
+PAD_CHAMFER = 3.0            # 45-degree corner cuts (no overhang when printed upright)
 PAD_T = 12.0                 # flat outer face to the tube's OUTER SURFACE (OD/2); the
                              # concave face sits GLUE_GAP further out
-HOLE_DX = 10.0               # inserts sit this far either side of the centre line
+HOLE_XS = (0.0,)             # insert positions across the pad width (centre line); one insert per pad
 
 # -- heat-set insert, M4 x 0.7 (CHECK YOUR DATASHEET; e.g. CNC Kitchen / Ruthex
 #    M4 x 8.1 is OD ~6.3 and wants a ~5.6-5.7 mm hole in PETG: print a test coupon)
@@ -91,8 +91,8 @@ def part_pad():
     tube = Manifold.cylinder(PAD_H + 4, R_FACE, R_FACE, SEG).translate((0, 0, -2))
     pad = body - tube
     depth = INS_LEN + INS_RELIEF
-    for s in (-1, 1):
-        pad = pad - hole_x(INS_HOLE_D, depth, X_OUT, s * HOLE_DX, PAD_H / 2)
+    for hx in HOLE_XS:
+        pad = pad - hole_x(INS_HOLE_D, depth, X_OUT, hx, PAD_H / 2)
     return pad
 
 
@@ -105,8 +105,7 @@ def part_bridge():
     plate = Manifold.extrude(CrossSection([pts]), PLATE_T)
     for sy in (-1, 1):
         yc = sy * (JOINT_GAP / 2 + PAD_H / 2)
-        for sx in (-1, 1):
-            xc = sx * HOLE_DX
+        for xc in HOLE_XS:
             thru = Manifold.cylinder(PLATE_T + 2, SCREW_D_CLEAR / 2, SCREW_D_CLEAR / 2, 48).translate((xc, yc, -1))
             cb = Manifold.cylinder(CB_DEPTH + 1, CB_D / 2, CB_D / 2, 48).translate((xc, yc, PLATE_T - CB_DEPTH))
             plate = plate - thru - cb
@@ -161,9 +160,9 @@ def fit_checks():
     def tube_x(y):
         return math.sqrt(R_FACE ** 2 - y ** 2)
     x_bottom = X_OUT - depth
-    floor_min = min(x_bottom - tube_x(HOLE_DX + s * INS_HOLE_D / 2) for s in (-1, 1))
-    edge_wall = PAD_W / 2 - HOLE_DX - INS_HOLE_D / 2
-    web = 2 * HOLE_DX - INS_HOLE_D               # material between the two holes
+    floor_min = min(x_bottom - tube_x(abs(hx) + s * INS_HOLE_D / 2) for hx in HOLE_XS for s in (-1, 1))
+    edge_wall = PAD_W / 2 - max(abs(h) for h in HOLE_XS) - INS_HOLE_D / 2
+    end_wall = PAD_H / 2 - INS_HOLE_D / 2        # hole to the pad's top/bottom edge
     cb_left = PLATE_T - CB_DEPTH
     engage = SCREW_LEN - cb_left
     rows = [
@@ -172,7 +171,7 @@ def fit_checks():
         ("pad edge thickness (mm)", X_OUT - tube_x(PAD_W / 2), None),
         ("insert floor to glue face, min (mm)", floor_min, 2.0),
         ("hole to pad edge wall (mm)", edge_wall, 4.0),
-        ("web between the two holes (mm)", web, 4.0),
+        ("hole to pad top/bottom edge (mm)", end_wall, 4.0),
         ("plate under counterbore (mm)", cb_left, 4.0),
         ("screw thread in insert (mm)", engage, 5.0),
         ("insert bottom clearance (mm)", INS_LEN + INS_RELIEF - engage, 1.0),
