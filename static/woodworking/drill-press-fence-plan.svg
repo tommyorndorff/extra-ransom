@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 650" width="1080" height="650" role="img" aria-label="Drill press fence table, plan view">
+<title>Drill press fence table, plan view</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .dpc{fill:#e9e9e9;stroke:#777;stroke-width:1.2}
+  .dpk{fill:#bdbdbd;stroke:#555;stroke-width:1}
+  .dpb{fill:#8a8a8a;stroke:#333;stroke-width:1}
+  .dpw{fill:#fff;stroke:#333;stroke-width:1.2}
+  .dpt{fill:#fff7c9;stroke:#8a7a20;stroke-width:1}
+</style>
+<rect class="bg" width="1080" height="650"/>
+<text class="h" x="20.0" y="24.0" text-anchor="start">Plan view, operator at the bottom — 1 in = 30 px</text>
+<polygon class="face" points="190.0,110.0 400.0,110.0 400.0,170.0 580.0,170.0 580.0,110.0 790.0,110.0 790.0,500.0 190.0,500.0"/>
+<rect class="hid" x="375.62" y="177.50" width="228.75" height="195.00"/>
+<rect class="hid" x="422.3" y="207.5" width="9.4" height="135.0" rx="4.7"/>
+<rect class="hid" x="548.3" y="207.5" width="9.4" height="135.0" rx="4.7"/>
+<rect class="dpk" x="268.75" y="125.00" width="22.50" height="360.00"/>
+<line class="hid" x1="280.0" y1="131.0" x2="280.0" y2="479.0"/>
+<rect class="dpk" x="688.75" y="125.00" width="22.50" height="360.00"/>
+<line class="hid" x1="700.0" y1="131.0" x2="700.0" y2="479.0"/>
+<circle class="hid" cx="427.0" cy="275.0" r="11.2"/>
+<circle class="dpw" cx="427.0" cy="275.0" r="4.2"/>
+<circle class="hid" cx="553.0" cy="275.0" r="11.2"/>
+<circle class="dpw" cx="553.0" cy="275.0" r="4.2"/>
+<circle class="dpw" cx="490.0" cy="275.0" r="18.8"/>
+<line class="ext" x1="475.0" y1="275.0" x2="505.0" y2="275.0"/>
+<line class="ext" x1="490.0" y1="260.0" x2="490.0" y2="290.0"/>
+<rect class="wood" x="190.00" y="185.00" width="600.00" height="45.00"/>
+<line class="hid" x1="190.0" y1="207.5" x2="790.0" y2="207.5"/>
+<rect class="leg" x="242.50" y="140.00" width="75.00" height="45.00"/>
+<circle class="dpb" cx="280.0" cy="162.5" r="13.5"/>
+<rect class="leg" x="662.50" y="140.00" width="75.00" height="45.00"/>
+<circle class="dpb" cx="700.0" cy="162.5" r="13.5"/>
+<rect class="hid" x="445.00" y="230.00" width="240.00" height="120.00"/>
+<rect class="dpt" x="385.00" y="230.00" width="60.00" height="22.50"/>
+<circle class="pull" cx="490.0" cy="275.0" r="4.7"/>
+<line class="ext" x1="737.5" y1="162.5" x2="804.0" y2="146.0"/>
+<text class="n" x="807.0" y="150.0" text-anchor="start">foot + T-bolt knob</text>
+<line class="ext" x1="790.0" y1="203.0" x2="804.0" y2="197.0"/>
+<text class="n" x="807.0" y="201.0" text-anchor="start">fence, 2 layers</text>
+<line class="ext" x1="711.2" y1="350.0" x2="804.0" y2="335.0"/>
+<text class="n" x="807.0" y="339.0" text-anchor="start">T-track in the table</text>
+<line class="ext" x1="655.0" y1="341.0" x2="804.0" y2="407.0"/>
+<text class="n" x="807.0" y="411.0" text-anchor="start">workpiece (example)</text>
+<line class="ext" x1="400.0" y1="140.0" x2="176.0" y2="140.0"/>
+<text class="n" x="173.0" y="144.0" text-anchor="end">column notch</text>
+<line class="ext" x1="385.0" y1="242.0" x2="176.0" y2="242.0"/>
+<text class="n" x="173.0" y="246.0" text-anchor="end">stop block</text>
+<line class="ext" x1="415.0" y1="275.0" x2="176.0" y2="287.0"/>
+<text class="n" x="173.0" y="291.0" text-anchor="end">mount bolt in cast slot</text>
+<text class="n" x="490.0" y="392.0" text-anchor="middle">1 1/4″ bit hole at the spindle</text>
+<text class="n" x="378.6" y="365.0" text-anchor="start">cast table, dashed</text>
+<line class="ext" x1="190.0" y1="530.0" x2="190.0" y2="500.0"/>
+<line class="ext" x1="790.0" y1="530.0" x2="790.0" y2="500.0"/>
+<line class="dim" x1="190.0" y1="530.0" x2="790.0" y2="530.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="490.0" y="525.0" text-anchor="middle">20″ wide</text>
+<line class="ext" x1="40.0" y1="110.0" x2="190.0" y2="110.0"/>
+<line class="ext" x1="40.0" y1="275.0" x2="190.0" y2="275.0"/>
+<line class="dim" x1="40.0" y1="110.0" x2="40.0" y2="275.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(34.0,192.5) rotate(-90)" text-anchor="middle">5 1/2″ rear</text>
+<line class="ext" x1="40.0" y1="275.0" x2="190.0" y2="275.0"/>
+<line class="ext" x1="40.0" y1="500.0" x2="190.0" y2="500.0"/>
+<line class="dim" x1="40.0" y1="275.0" x2="40.0" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(34.0,387.5) rotate(-90)" text-anchor="middle">7 1/2″ front</text>
+<line class="ext" x1="754.0" y1="230.0" x2="724.0" y2="230.0"/>
+<line class="ext" x1="754.0" y1="275.0" x2="724.0" y2="275.0"/>
+<line class="dim" x1="754.0" y1="230.0" x2="754.0" y2="275.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(748.0,252.5) rotate(-90)" text-anchor="middle">d = 1 1/2″</text>
+<line class="ext" x1="700.0" y1="275.0" x2="763.0" y2="275.0"/>
+<line class="ext" x1="700.0" y1="230.0" x2="763.0" y2="230.0"/>
+<line class="ext" x1="400.0" y1="96.0" x2="400.0" y2="110.0"/>
+<line class="ext" x1="580.0" y1="96.0" x2="580.0" y2="110.0"/>
+<line class="dim" x1="400.0" y1="96.0" x2="580.0" y2="96.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="490.0" y="91.0" text-anchor="middle">6″ × 2″ notch</text>
+<line class="ext" x1="490.0" y1="478.0" x2="490.0" y2="492.0"/>
+<line class="ext" x1="700.0" y1="478.0" x2="700.0" y2="492.0"/>
+<line class="dim" x1="490.0" y1="478.0" x2="700.0" y2="478.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="595.0" y="473.0" text-anchor="middle">7″</text>
+<line class="ext" x1="490.0" y1="478.0" x2="490.0" y2="335.0"/>
+<line class="ext" x1="553.0" y1="478.0" x2="553.0" y2="335.0"/>
+<line class="dim" x1="490.0" y1="478.0" x2="553.0" y2="478.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="521.5" y="473.0" text-anchor="middle"></text>
+<text class="n" x="521.5" y="472.0" text-anchor="middle">2.1</text>
+<text class="n" x="20.0" y="562.0" text-anchor="start">d (fence face to the bit's centre line) runs 0 to 2 1/2″ (the limit is the feet reaching the rear edge). Example: d = 1 1/2″, hole 1 1/2″ from the end.</text>
+<text class="n" x="20.0" y="578.0" text-anchor="start">Cast table: 7 5/8 × 6 1/2 (maker); slot positions are read off a photo (est.). Dashed = hidden under the jig table. Tracks are 12 long, the fence track is 18.</text>
+</svg>
