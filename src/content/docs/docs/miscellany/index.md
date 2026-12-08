@@ -27,6 +27,7 @@ Stuff that doesn't fit the fly rod bench, the shop, the roaster, or the water �
 - [Sonos Beam (Gen 2) Under-TV Hanger for an LG B6E](/docs/miscellany/sonos-beam-under-tv-mount/) — two printed straps that hang a Beam from the TV's bottom VESA screws, with a shelf under the Beam; STLs and generator
 - [Barn Lamp Shade: 3D-Printed, 12″ for a UNO Fitter](/docs/miscellany/barn-lamp-shade/) — parametric outdoor barn shade for a UNO-fitter socket, split into 9 pieces for a P1S; ASA recommended; STLs and generator script
 - [Water Filtration: Brevard and Black Mountain, NC](/docs/miscellany/water-filtration-brevard-black-mountain/) — what the two towns' water reports say and a whole-house plus kitchen-sink filter plan for two homes, with current prices
+- [Drift Boat Build: Hull First, Buy the Seats](/docs/miscellany/drift-boat-build/) — first boat build: a flat-bottomed fly-fishing drift boat, planning stage; hull, flotation and rowing frame built, seats bought
 - [Queens-Style Pizza Screens: Project Plan](/docs/miscellany/queens-pizza-screens/) — buying, cutting to 16″, folding and seasoning a fine stainless mesh screen, plus a bake plan and log
 
 - [Converting a Threaded SodaStream/Drinkmate to a 5 lb CO2 Tank](/docs/miscellany/drinkmate-sodastream-5lb-co2/) — parts, sourcing, and safety notes for ditching the small exchange cylinders
