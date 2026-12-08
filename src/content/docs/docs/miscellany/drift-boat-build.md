@@ -5,6 +5,8 @@ sidebar:
   order: 60
 ---
 
+**Draft · research doc.** Planning notes, not a build guide. Prices, availability and access rules change, and items marked **unverified** have not been confirmed.
+
 My first boat build: a flat-bottomed drift boat for fly fishing on moving water. The plan is to build the body (hull, transom and rowing frame) myself and buy the seats rather than make them.
 
 > **Status (2026-12-07):** planning. No plan chosen, no wood bought. Everything under [Open questions](#open-questions) needs an answer before the first cut.
