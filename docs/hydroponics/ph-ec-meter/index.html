@@ -70,7 +70,7 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="the-two-things-that-make-cheap-probes-misbehave">The two things that make cheap probes misbehave</h2><a class="sl-anchor-link" href="#the-two-things-that-make-cheap-probes-misbehave"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The two things that make cheap probes misbehave”</span></a></div>
 <ol>
 <li><strong>Don’t read the ESP32’s own ADC.</strong> It is noisy and noticeably non-linear. An ADS1115 (16-bit, I2C, about $5 on a breakout) fixes that and keeps the analog wiring short.</li>
-<li><strong>Don’t run a pH probe and an EC probe in the same water at the same time.</strong> The EC board drives current through the water, and the pH electrode picks it up, so the pH reading jumps whenever EC is powered. The cheap fix used here is time-sharing: the firmware powers the EC board from a GPIO only while it reads EC, waits for the pH reading to settle after it turns off, and reads pH with EC off. A galvanic isolator between the boards is the “proper” fix. I haven’t tried either yet, so whether the time-sharing is clean enough is the first thing to check on the bench (see <a href="#verify-before-trusting-it">Verify before trusting it</a>).</li>
+<li><strong>Don’t run a pH probe and an EC probe in the same water at the same time.</strong> The EC board drives current through the water, and the pH electrode picks it up, so the pH reading jumps whenever EC is powered. The cheap fix used here is time-sharing: the firmware powers the EC board from a GPIO only while it reads EC, waits for the pH reading to settle after it turns off, and reads pH with EC off. DFRobot’s wiki says the EC board “seriously disturbs” a pH sensor in the same container, though their forum does endorse switching the EC meter off while reading pH. Time-sharing doesn’t cover everything: the EC probe stays tied to ground through the unpowered board, and the pump and heater (plus an earth-grounded laptop on USB) can form a ground loop through the pH reference electrode. So the build also puts a galvanic isolator on the pH channel (see <a href="#wiring">Wiring</a>). I haven’t tried either yet, so whether the combination is clean enough is the first thing to check on the bench (see <a href="#verify-before-trusting-it">Verify before trusting it</a>).</li>
 </ol>
 <div class="sl-heading-wrapper level-h2"><h2 id="bill-of-materials">Bill of materials</h2><a class="sl-anchor-link" href="#bill-of-materials"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Bill of materials”</span></a></div>
 <p><strong>Read this first: lab-grade probes are not meant to live in the tank.</strong> DFRobot sells the cheap pH kit (SEN0161-V2) as intended for laboratory testing, with drift after extended measurement, and says of the cheap EC probe (DFR0300) that it is for intermittent sampling and that long immersion shortens its life, because the platinum-black coating on a lab-grade EC probe can be permanently damaged. A meter that is “continuous” has to either use probes rated for continuous immersion or accept replacing the cheap ones often. The table lists both.</p>
@@ -100,18 +100,18 @@
 <td>Address 0x48. Power it from 3.3 V so its inputs (limit: supply + 0.3 V) can’t be over-driven.</td>
 </tr>
 <tr>
-<td>pH probe + board, budget</td>
-<td>1</td>
+<td>pH probe + board, budget (alternative)</td>
+<td>0 or 1</td>
 <td><a href="https://www.dfrobot.com/product-1782.html">DFRobot Gravity Lab Grade Analog pH Sensor Kit V2 (SEN0161-V2)</a></td>
 <td>$39.50</td>
-<td>Output 0–3.0 V on a 3.3–5.5 V supply. Lab grade: fine for dipping, drifts if left in. Comes with calibration solutions.</td>
+<td>Output 0–3.0 V on a 3.3–5.5 V supply. Lab grade: fine for dipping, drifts if left in. Comes with calibration solutions. <strong>Buy this or the industrial kit below, not both</strong>; for a meter that lives in the tank, buy the industrial one.</td>
 </tr>
 <tr>
-<td>pH probe + board, continuous</td>
+<td>pH probe + board, continuous (recommended)</td>
 <td>1</td>
 <td><a href="https://www.dfrobot.com/product-2069.html">DFRobot Gravity Industrial Analog pH Sensor Kit V2 (SEN0169-V2)</a></td>
 <td>$64.90</td>
-<td>Rated for 24/7 immersion. I haven’t checked that its board has the same output range and constants as the lab-grade one, so check its page and <code dir="auto">raw</code> readings before trusting the defaults.</td>
+<td>Rated for 24/7 immersion. DFRobot’s wiki lists the same 3.3–5.5 V supply, 0–3 V output, “Signal Conversion Board V2” and DFRobot_PH library as the lab-grade kit, but no source says the boards are identical, so check <code dir="auto">raw</code> in pH 7 buffer (expect about 1.5 V) before trusting the defaults.</td>
 </tr>
 <tr>
 <td>EC probe + board</td>
@@ -132,21 +132,49 @@
 <td>1</td>
 <td><a href="https://www.dfrobot.com/product-689.html">DFRobot DS18B20 waterproof (DFR0198)</a> or <a href="https://www.sparkfun.com/temperature-sensor-waterproof-ds18b20.html">SparkFun SEN-11050</a></td>
 <td>$6.90 / $10.95</td>
-<td>Needs a 4.7 kΩ pull-up between data and 3.3 V; the DFRobot one doesn’t include it.</td>
+<td>Needs a 4.7 kΩ pull-up between data and 3.3 V (listed below); the DFRobot one doesn’t include it.</td>
 </tr>
 <tr>
 <td>OLED, I2C, 128×64</td>
 <td>1</td>
 <td><a href="https://www.adafruit.com/product/326">Adafruit monochrome 0.96″ 128×64 OLED (326)</a></td>
 <td>$17.50</td>
-<td>Generic SSD1306 modules from any electronics store are much cheaper. A 1.3″ SH1106 works with a one-line change in <code dir="auto">main.cpp</code>. OLEDs burn in over months of a static image, so switch it off when idle.</td>
+<td>Generic SSD1306 modules from any electronics store are much cheaper. A 1.3″ SH1106 works with a one-line change in <code dir="auto">main.cpp</code>. OLEDs burn in over months of a static image, so switch it off when idle with the <code dir="auto">display off</code> command.</td>
+</tr>
+<tr>
+<td>Analog signal isolator</td>
+<td>1</td>
+<td><a href="https://www.dfrobot.com/product-1621.html">DFRobot DFR0504</a></td>
+<td>$19.90</td>
+<td>Recommended; order with the rest. Goes on the pH channel (see <a href="#wiring">Wiring</a>).</td>
 </tr>
 <tr>
 <td>High-side switch for the EC board</td>
 <td>1</td>
-<td>A P-channel MOSFET or small load switch</td>
+<td>P-channel logic-level MOSFET such as an AO3401A (turns on fully at 3.3 V gate drive), or a load-switch breakout</td>
 <td>cents</td>
 <td>See <a href="#wiring">Wiring</a>. Optional but recommended.</td>
+</tr>
+<tr>
+<td>100 kΩ resistor</td>
+<td>1</td>
+<td>Any 1/4 W</td>
+<td>cents</td>
+<td>Gate pull-up to 3V3, so the EC board stays off while GPIO25 floats during reset and boot.</td>
+</tr>
+<tr>
+<td>4.7 kΩ resistor</td>
+<td>1</td>
+<td>Any 1/4 W</td>
+<td>cents</td>
+<td>DS18B20 data pull-up to 3V3.</td>
+</tr>
+<tr>
+<td>1–10 kΩ resistor</td>
+<td>1</td>
+<td>Any 1/4 W</td>
+<td>cents</td>
+<td>Series resistor between the isolator output and ADS1115 A0.</td>
 </tr>
 <tr>
 <td>pH buffers, 4.01 and 7.01</td>
@@ -195,7 +223,7 @@
 </tr>
 <tr>
 <td>ADS1115 A0</td>
-<td>pH board analog out</td>
+<td>isolator output, through a 1–10 kΩ series resistor (isolator input: pH board analog out)</td>
 <td></td>
 </tr>
 <tr>
@@ -205,12 +233,12 @@
 </tr>
 <tr>
 <td>EC board VCC</td>
-<td>switched 3.3 V (see below)</td>
+<td>P-MOSFET drain; source to 3V3, gate to GPIO25 with a 100 kΩ pull-up to 3V3 (see below)</td>
 <td>25</td>
 </tr>
 <tr>
 <td>DS18B20 data</td>
-<td></td>
+<td>4.7 kΩ pull-up to 3V3</td>
 <td>4</td>
 </tr>
 <tr>
@@ -223,21 +251,28 @@
 <td></td>
 <td>3V3</td>
 </tr>
+<tr>
+<td>Isolator MCU-side supply</td>
+<td>5 V</td>
+<td>5V (DevKit pin)</td>
+</tr>
 </tbody>
 </table>
 <p>Notes:</p>
 <ul>
-<li><strong>Switch the EC board’s supply with a high-side P-MOSFET (or load switch) rather than straight from the GPIO.</strong> DFRobot doesn’t state the board’s supply current, and the ESP32’s datasheet only guarantees a pin’s high level down to 2.64 V under load, below the EC board’s 3.0 V minimum. If the board is switched by a P-MOSFET whose gate is on GPIO25, the logic is inverted: set <code dir="auto">EC_POWER_ON</code> to <code dir="auto">LOW</code> in <code dir="auto">config.h</code>. Driving the board directly from the pin (<code dir="auto">HIGH</code>) is fine for a first bench test with a short wire, but check the supply voltage at the board while it’s on.</li>
+<li><strong>Switch the EC board’s supply with a high-side P-MOSFET (or load switch) rather than straight from the GPIO.</strong> DFRobot doesn’t state the board’s supply current, and the ESP32’s datasheet only guarantees a pin’s high level down to 2.64 V under load, below the EC board’s 3.0 V minimum. Use a logic-level part that is fully on at 3.3 V gate drive (AO3401A-class): source to 3V3, drain to the EC board’s VCC, gate to GPIO25. <strong>Add a ~100 kΩ pull-up from the gate to 3V3</strong>: GPIO25 floats during reset and boot, and without the pull-up the EC board powers up uncontrolled.</li>
+<li><strong><code dir="auto">EC_POWER_ON</code> is <code dir="auto">LOW</code> by default</strong>, because the P-MOSFET inverts the logic (gate low = EC on). If you drive the board directly from the pin instead (fine for a first bench test with a short wire; check the supply voltage at the board while it’s on), set <code dir="auto">EC_POWER_ON</code> to <code dir="auto">HIGH</code> in <code dir="auto">config.h</code>. With the wrong value EC is on during the pH reads and off during the EC reads, so EC shows <code dir="auto">--</code>.</li>
 <li>Run the ground wire of the pH and EC boards back to one point.</li>
 <li>Use the ADS1115’s single-ended mode on A0 and A1 (the firmware does).</li>
-<li>Switching only the supply leaves the EC probe still tied to ground through the unpowered board. Whether that disturbs the pH reading is untested; see the bench checks below. DFRobot sells a signal isolator (<a href="https://www.dfrobot.com/product-1621.html">DFR0504</a>, $19.90) for exactly this problem, but it needs a 5 V supply on the microcontroller side and adds about ±20 mV of error, roughly 0.12 mS/cm of EC, so you’d calibrate EC through it.</li>
+<li>Switching only the supply leaves the EC probe still tied to ground through the unpowered board, and the pump, heater and an earth-grounded laptop on USB can form a ground loop through the pH reference electrode. That is why the pH channel goes through the DFRobot isolator (<a href="https://www.dfrobot.com/product-1621.html">DFR0504</a>, $19.90). It must sit on the <strong>pH</strong> board, which is always powered, not the power-cycled EC channel: its typical response time is about 4 seconds, far longer than the firmware’s 500 ms EC settle. No firmware change is needed. It adds about ±20 mV of error (roughly 0.11 pH), but a stable offset calibrates out, so calibrate pH through it.</li>
+<li>The isolator’s MCU side needs 5 V from the DevKit’s 5V pin, and DFRobot says that supply’s accuracy sets the output precision. USB 5 V is loose, so calibrate on the same power source the meter will run on. Its output can exceed the 3.3 V-powered ADS1115’s input limit (supply + 0.3 V) in a fault, so keep the 1–10 kΩ series resistor on A0.</li>
 <li>Pins are in <a href="https://github.com/tommyorndorff/extra-ransom/blob/main/firmware/ph-ec-meter/include/config.h"><code dir="auto">include/config.h</code></a> if you need to move them.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="firmware">Firmware</h2><a class="sl-anchor-link" href="#firmware"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Firmware”</span></a></div>
 <p>Code: <a href="https://github.com/tommyorndorff/extra-ransom/tree/main/firmware/ph-ec-meter"><code dir="auto">firmware/ph-ec-meter/</code></a> (PlatformIO, Arduino framework). <code dir="auto">pio run -t upload</code> builds and flashes; <code dir="auto">pio device monitor</code> opens the console.</p>
 <p>Each 3-second cycle:</p>
 <ol>
-<li>Make sure the EC board is off, wait 300 ms, take 9 ADC reads from A0 and keep the median (the median throws out spikes from pump or heater switching). The ADC runs at a slow 16 samples per second, which rejects 50/60 Hz mains pickup. The EC board has been off since the previous cycle, so the pH probe has had about a second to settle.</li>
+<li>Make sure the EC board is off, wait 300 ms, take 9 ADC reads from A0 and keep the median (the median throws out spikes from pump or heater switching). The ADC runs at a slow 16 samples per second, which attenuates mains pickup somewhat (its filter notches fall at multiples of 16 Hz, so 50 and 60 Hz are only partly suppressed); the median does most of the work. The EC board has been off since the previous cycle, so the pH probe has had about a second to settle.</li>
 <li>Turn the EC board on, wait 500 ms, take the median of 9 reads from A1, turn it off.</li>
 <li>Read the DS18B20 (the conversion started on the previous cycle, so it never blocks). This works even if the ADC is missing; the firmware keeps retrying the ADC.</li>
 <li>Convert and draw. Print <code dir="auto">ms,ph,ec_mS_cm,temp_c</code>.</li>
@@ -275,6 +310,14 @@
 <td>Prints the raw probe voltages, useful when something looks off.</td>
 </tr>
 <tr>
+<td><code dir="auto">ec off</code> / <code dir="auto">ec on</code></td>
+<td>Stops / resumes powering the EC board in the normal cycle (EC shows <code dir="auto">--</code> while off). For bench check 1(b) below.</td>
+</tr>
+<tr>
+<td><code dir="auto">display off</code> / <code dir="auto">display on</code></td>
+<td>Turns the OLED off or on, to avoid burn-in when idle.</td>
+</tr>
+<tr>
 <td><code dir="auto">reset</code></td>
 <td>Clears the stored calibration.</td>
 </tr>
@@ -284,7 +327,8 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="verify-before-trusting-it">Verify before trusting it</h2><a class="sl-anchor-link" href="#verify-before-trusting-it"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Verify before trusting it”</span></a></div>
 <p>Things I’d check on the bench, in this order:</p>
 <ol>
-<li><strong>Probes in the same bucket,</strong> in three runs: (a) EC probe out of the water; (b) EC probe in the water but its board unpowered; (c) the normal cycle. Each run, does the pH value stay put (within about 0.05) over a few minutes and match a pen meter or pH 7 buffer? A difference between (a) and (b) means the ground path through the unpowered EC board is the problem (switch the EC ground and probe leads too, or use the isolator); a difference between (b) and (c) means the excitation is, so lengthen <code dir="auto">PH_SETTLE_MS</code>.</li>
+<li><strong>Probes in the same bucket,</strong> in three runs: (a) EC probe out of the water; (b) EC probe in the water but its board unpowered (send <code dir="auto">ec off</code>, then <code dir="auto">ec on</code> afterwards); (c) the normal cycle. Each run, does the pH value stay put (within about 0.05) over a few minutes and match a pen meter or pH 7 buffer? A difference between (a) and (b) means the ground path through the unpowered EC board is the problem (switch the EC ground and probe leads too; the isolator should already be in the pH path, so also check its supply and grounding); a difference between (b) and (c) means the excitation is, so lengthen <code dir="auto">PH_SETTLE_MS</code>.</li>
+<li><strong>EC settle time.</strong> Compare <code dir="auto">raw</code> EC readings with <code dir="auto">EC_SETTLE_MS</code> at 500 against 3000. If they differ, lengthen it.</li>
 <li><strong>EC against a second standard,</strong> e.g. 2.76 mS/cm after calibrating on 1.413. DFRobot’s own library uses two constants, switching at about 2.0–2.5 mS/cm, which suggests the response isn’t perfectly linear across the range. A single-point calibration assumes the probe is linear through zero; if the second standard is off by more than a few percent, EC at nutrient strength isn’t trustworthy and a better probe (or the two-constant approach) is the fix. Also note the board’s own spec of ±5% of full scale: the output at 1.413 mS/cm is only about 0.23 V, so noise matters.</li>
 <li><strong>Temperature:</strong> the DS18B20 against a thermometer you trust.</li>
 <li><strong>Drift after a week in the tank.</strong> The budget probes are lab grade and not meant to stay submerged (see the BOM), so expect drift and shortened probe life; the continuous-rated pH probe should do better. If the reading wanders, take the probe out for a pen-meter cross-check, and recalibrate.</li>
@@ -293,7 +337,7 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="ideas-for-later">Ideas for later</h2><a class="sl-anchor-link" href="#ideas-for-later"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Ideas for later”</span></a></div>
 <ul>
 <li><strong>Wi-Fi logging:</strong> post readings to a Cloudflare Worker and D1 table like the other sensor builds on this site, with pH/EC trend charts and an alert when pH leaves 5.5–6.5.</li>
-<li><strong>Isolated pH board</strong> if time-sharing proves too noisy.</li>
+<li><strong>Isolating the EC channel too</strong> (a second isolator or a separate supply) if time-sharing plus the pH isolator still proves too noisy.</li>
 <li>A small <strong>dosing pump</strong> for pH-down. Not recommended until the readings have proven themselves; a stuck-on acid pump will kill a tank.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="safety">Safety</h2><a class="sl-anchor-link" href="#safety"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Safety”</span></a></div>
