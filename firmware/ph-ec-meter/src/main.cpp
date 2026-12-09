@@ -35,6 +35,8 @@ struct Cal {
 
 float tempC = NAN;  // last good temperature; NAN until the sensor answers
 bool adsOk = false;
+bool ecEnabled = true;  // 'ec off' skips powering the EC board (bench check)
+bool displayOn = true;
 
 // ---------------------------------------------------------------- measurement
 
@@ -172,9 +174,18 @@ void handleCommand(String cmd) {
     saveCal();
     Serial.println("calibration cleared");
   } else if (cmd == "raw") {
-    Serial.printf("pH %.4f V, EC %.4f V, T %.2f C\n", readPhVolts(), readEcVolts(), tempC);
+    float phV = readPhVolts();  // pH first, with EC off long enough to settle
+    float ecV = readEcVolts();
+    Serial.printf("pH %.4f V, EC %.4f V, T %.2f C\n", phV, ecV, tempC);
+  } else if (cmd == "ec off" || cmd == "ec on") {
+    ecEnabled = cmd == "ec on";
+    Serial.println(ecEnabled ? "EC board enabled" : "EC board stays unpowered (EC shows --)");
+  } else if (cmd == "display off" || cmd == "display on") {
+    displayOn = cmd == "display on";
+    oled.setPowerSave(!displayOn);
+    Serial.println(displayOn ? "display on" : "display off");
   } else if (cmd.length()) {
-    Serial.println("commands: cal7 [pH] | cal4 [pH] | calec <mS/cm> | raw | reset");
+    Serial.println("commands: cal7 [pH] | cal4 [pH] | calec <mS/cm> | raw | ec on|off | display on|off | reset");
     Serial.println("Put the probe in the buffer, let the reading settle for a minute, then send the command.");
     Serial.println("Optional [pH] is the buffer's real value, e.g. cal7 7.01.");
   }
@@ -190,9 +201,10 @@ void draw(float ph, float ec, bool ecDry) {
   oled.drawStr(68, 9, "EC mS/cm");
 
   oled.setFont(u8g2_font_logisoso20_tn);
-  if (ph >= 0 && ph <= 14) { snprintf(buf, sizeof buf, "%.2f", ph); } else { strcpy(buf, "--"); }
+  // Two decimals below 10; one at 10 and above so five characters don't clip or hit the next column.
+  if (ph >= 0 && ph <= 14) { snprintf(buf, sizeof buf, ph >= 10 ? "%.1f" : "%.2f", ph); } else { strcpy(buf, "--"); }
   oled.drawStr(0, 40, buf);
-  if (!ecDry && ec < 99) { snprintf(buf, sizeof buf, "%.2f", ec); } else { strcpy(buf, "--"); }
+  if (!ecDry && ec < 99) { snprintf(buf, sizeof buf, ec >= 10 ? "%.1f" : "%.2f", ec); } else { strcpy(buf, "--"); }
   oled.drawStr(68, 40, buf);
 
   oled.setFont(u8g2_font_6x10_tr);
@@ -213,7 +225,7 @@ void setup() {
   oled.begin();
   adsOk = ads.begin(0x48, &Wire);
   ads.setGain(GAIN_ONE);  // +/-4.096 V full scale; inputs must stay below the ADS1115's own supply (3.3 V)
-  ads.setDataRate(RATE_ADS1115_16SPS);  // slow rate = good 50/60 Hz mains rejection
+  ads.setDataRate(RATE_ADS1115_16SPS);  // slow rate attenuates 50/60 Hz somewhat; the median does most of the work
   tempSensor.begin();
   tempSensor.setWaitForConversion(false);
   tempSensor.requestTemperatures();
@@ -236,9 +248,11 @@ void loop() {
   bool ecDry = true;
   if (adsOk) {
     ph = phFromVolts(readPhVolts());
-    float ecV = readEcVolts();
-    ecDry = ecV < 0.02f;  // below ~20 mV the EC probe is dry or unplugged
-    ec = ecFromVolts(ecV);
+    if (ecEnabled) {
+      float ecV = readEcVolts();
+      ecDry = ecV < 0.02f;  // below ~20 mV the EC probe is dry or unplugged
+      ec = ecFromVolts(ecV);
+    }
   }
   updateTemp();  // temperature works even if the ADC is missing
   draw(ph, ec, ecDry);

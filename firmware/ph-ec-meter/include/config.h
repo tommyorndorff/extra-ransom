@@ -11,14 +11,15 @@ constexpr int PIN_EC_POWER = 25; // powers the EC board only while it is being r
 constexpr uint8_t ADS_CH_PH = 0; // ADS1115 input for the pH board's analog out
 constexpr uint8_t ADS_CH_EC = 1; // ADS1115 input for the EC board's analog out
 
-// Level that turns the EC board's supply ON. HIGH when GPIO25 feeds the board directly;
-// use LOW if a high-side P-MOSFET (gate on GPIO25) switches it, which is the better build.
-constexpr int EC_POWER_ON = HIGH;
+// Level on GPIO25 that turns the EC board's supply ON. LOW for the recommended build: a
+// high-side P-MOSFET (gate on GPIO25, ~100 k pull-up to 3V3). Set HIGH only if GPIO25 feeds
+// the board directly. The wrong value makes EC read "--" (EC on during pH, off during EC).
+constexpr int EC_POWER_ON = LOW;
 
 constexpr uint32_t CYCLE_MS = 3000;     // one pH + EC + temperature pass
 constexpr uint32_t PH_SETTLE_MS = 300;  // wait after EC power-down before reading pH
 constexpr uint32_t EC_SETTLE_MS = 500;  // wait after EC power-up before reading EC
-constexpr int SAMPLES = 9;              // ADC reads per value (16 SPS each, rejects 50/60 Hz); the median is used
+constexpr int SAMPLES = 9;              // ADC reads per value (16 SPS each, partly attenuates 50/60 Hz); the median is used
 
 // Placeholder calibration, used until you calibrate (display shows "UNCAL").
 // pH: DFRobot Gravity pH v2 sample values (mV at pH 7 and pH 4).

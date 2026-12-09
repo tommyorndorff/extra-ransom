@@ -7,6 +7,6 @@ pio run -t upload     # build and flash
 pio device monitor    # 115200 baud; CSV lines, plus calibration commands
 ```
 
-Pins and tuning are in `include/config.h`. Calibration (`cal7 [pH]`, `cal4 [pH]`, `calec <mS/cm>`, `raw`, `reset`) is typed into the serial monitor and stored in flash.
+Pins and tuning are in `include/config.h`. `EC_POWER_ON` defaults to `LOW` for the P-MOSFET build; set `HIGH` if GPIO25 drives the EC board directly. Calibration (`cal7 [pH]`, `cal4 [pH]`, `calec <mS/cm>`, `raw`, `reset`; plus `ec on|off` and `display on|off`) is typed into the serial monitor and stored in flash.
 
 Status: compiles; not yet run on hardware.
