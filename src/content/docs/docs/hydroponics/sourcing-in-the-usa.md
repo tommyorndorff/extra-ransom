@@ -6,7 +6,7 @@ sidebar:
   order: 6
 ---
 
-The [tower](/docs/hydroponics/the-tower/) is designed around European parts: a 38 × 38 × 40 cm square planter and a **20 mm OD** center pipe. Neither is easy to find in the US. This page collects what builders in the MakerWorld comments (about 1,200 ratings; read through 2026-11-12) actually used, plus my own sizing checks. Claims are marked **(commenter)** where a builder reported them, and **(calc)** where I worked them out from standard sizes. Nothing here has been built or tested by me yet.
+The [tower](/docs/hydroponics/the-tower/) is designed around European parts: a 38 × 38 × 40 cm square planter and a **20 mm OD** center pipe. Neither is easy to find in the US. This page collects what builders in the MakerWorld comments (about 1,200 ratings; read through 2026-11-12) actually used, plus my own sizing checks. Claims are marked **(commenter)** where a builder reported them, and **(calc)** where I worked them out from standard sizes. I have since bought the pot, pipe, pump and timer (see [What I bought](/docs/hydroponics/garage-grow-setup/#what-i-bought)), but nothing here has been assembled or tested by me yet.
 
 ## Center pipe (20 mm OD)
 
@@ -34,9 +34,9 @@ The pipe carries water up the middle and, per the designer, also adds stability.
 
 So **3/4" OD tube is the closest US match**. A metric 20 mm tube from a supplier such as McMaster-Carr is another route, but I have not checked stock.
 
-### The aluminum tubes I am considering
+### The aluminum tubes I considered
 
-Two 3/4" OD, 6 ft candidates. **The Everbilt tube is the better fit**: its thinner wall leaves a 16.6 mm ID, about 70% more flow area than the Grainger tube's 12.7 mm ID **(calc)**, and it is close to the roughly 17 mm ID of a 20 × 1.5 mm tube.
+I bought the pipe from Home Depot, about $30 with free delivery. The two 3/4" OD, 6 ft candidates were these. **The Everbilt tube is the better fit**: its thinner wall leaves a 16.6 mm ID, about 70% more flow area than the Grainger tube's 12.7 mm ID **(calc)**, and it is close to the roughly 17 mm ID of a 20 × 1.5 mm tube.
 
 | | Everbilt (Home Depot) | Grainger 795AP1 |
 |---|---|---|
@@ -82,9 +82,9 @@ The "Rings V4" print profile needs four 1 m uprights of **16 mm OD** pipe. In th
 
 ## Pump
 
-Commenters used the **Sicce Syncra Silent 2.0** (designer's pick), a 700 GPH "WUCIOOO" pump, and a 40 W, 3000 L/h pump. The pump I plan to use:
+Commenters used the **Sicce Syncra Silent 2.0** (designer's pick), a 700 GPH "WUCIOOO" pump, and a 40 W, 3000 L/h pump. The pump I bought:
 
-[VIVOSUN 660GPH submersible pump, size 6"×4"-660](https://www.amazon.com/dp/B097HF98WF) ([archive](https://web.archive.org/web/2024/https://www.amazon.com/dp/B097HF98WF)), from a screenshot of the listing on 2026-11-12:
+[VIVOSUN 660GPH submersible pump, size 6"×4"-660](https://www.amazon.com/dp/B097HF98WF), from a screenshot of the listing on 2026-11-12:
 
 | | |
 |---|---|
@@ -108,7 +108,7 @@ The designer's requirements: at least 40 L (10 gal), **square**, thick upper rim
 | **Two 27-gal totes under a plywood top** | Commenter (4 towers, 2 reservoirs) | Spray-painted the black totes white against heat. Got leaks between layers and at the board; plans silicone between each layer. Plants got crowded at two towers per 4 ft. |
 | **Plywood board between base and any pot** | Designer-endorsed (highest-liked tip, 39) | Screw the round or square base to a board, then adapt the board to the pot. One builder clamped it with a gasket. |
 | **Step2 Lakewood planter box** | Three commenters | Needs a modified base (STEP and STL shared by commenters in Google Drive). It is a **self-watering planter**; the inner basin cannot be removed, so usable volume is less. One builder refills about every 2 weeks at two 15-minute waterings a day. Hold the base plates carefully; they are tight against the rings. |
-| **Allen + Roth 14 in self-watering planter (Lowe's)** | Commenter | Extended the base edges by a few mm; no leaks. |
+| **Allen + Roth 14 in self-watering planter (Lowe's)** | Commenter | Extended the base edges by a few mm; no leaks. **This is the pot I bought**: 14.02 × 14.02 × 14.96 in (35.6 × 35.6 × 38.0 cm), Lowe's item #5113958, model PLGX715TNH. |
 | **Tusco MSQT23BK square planter (Amazon)** | Commenter | Reported only as purchased. |
 | **IKEA Sortera 60 L** | Several EU builders | Needs printed adapter parts (MakerWorld model 1594718). A high-tensile pipe was added to carry weight. I have not confirmed the US IKEA sells it. |
 
@@ -156,4 +156,4 @@ Reservoir size matters. One builder says a 40+ L pot lasts about 4 days in summe
 - Whether the VIVOSUN plug fits the lid's cable hole.
 - Alloy of the Everbilt tube (not stated on the listing).
 - Whether the printed pump connector can be re-sized for a 19.05 mm pipe, or whether tape is enough.
-- Which US pot to use. The 27-gal tote and a plywood adapter is the most reported without custom CAD.
+- How the printed base fits the Allen + Roth planter (the commenter extended the base edges by a few mm), and its usable volume with the self-watering insert.
