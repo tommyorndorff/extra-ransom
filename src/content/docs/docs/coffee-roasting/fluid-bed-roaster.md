@@ -26,6 +26,8 @@ The SR800 is a good roaster for its size, and the first roast logged here shows 
 
 The other reason is control. The SR800's heat and fan are knobs; Artisan can only watch. Here Artisan sets both, so a roast can be repeated from a saved profile, and the logs on this site will record what the machine was told to do as well as what the beans did.
 
+Until this is built, the SR800 is the roaster in use. What can be done to it in the meantime (an extension tube, less fan noise, and a route to ESP32 control) is on the [SR800 upgrades](/docs/coffee-roasting/sr800-upgrades/) page.
+
 ## Sizing
 
 Numbers are labelled the way the [furniture plans](/docs/woodworking/furniture-plans/) are: **(stated)** comes from a source (listed in [Sources](#sources)), **(derived)** is calculated here, and **(est.)** is my judgement. All of it is theory until the [airflow sweep and loft test](#verify-before-trusting-it) are done.
