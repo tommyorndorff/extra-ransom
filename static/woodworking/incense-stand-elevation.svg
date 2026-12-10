@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 700" width="1020" height="700" role="img" aria-label="Front elevation and end view: the cradle's rails 4 inches above the base, its loop over the tea light, and the leaning incense stick">
+<title>Front elevation and end view: the cradle's rails 4 inches above the base, its loop over the tea light, and the leaning incense stick</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .brass{fill:#e0b85a;stroke:#6b4e14;stroke-width:1.1}
+  .steel{fill:#d5dadf;stroke:#4b5560;stroke-width:1.1}
+  .dish{fill:#d8b48a;stroke:#4a3320;stroke-width:1}
+  .pocket{fill:#c9a273;stroke:#4a3320;stroke-width:1}
+  .flame{fill:#f6b74a;stroke:#c0532b;stroke-width:.8}
+  .stick{fill:#ead1a2;stroke:#7a5a2a;stroke-width:1.1}
+  .ghost{fill:none;stroke:#b08d3a;stroke-width:1.3;stroke-dasharray:5 3}
+  .print{fill:#d6e6f3;stroke:#2f5d84;stroke-width:1.2}
+  .printcut{fill:#ffffff;stroke:#2f5d84;stroke-width:1}
+  .pin{fill:#9aa4ad;stroke:#2d3338;stroke-width:1.1}
+  .ash{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:2 2}
+  .arr{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#b03a2e"/>
+  </marker>
+</defs>
+<rect class="bg" width="1020" height="700"/>
+<text class="h" x="360.0" y="28.0" text-anchor="middle">Front elevation</text>
+<polygon class="wood" points="60.0,646.0 676.0,646.0 676.0,604.0 675.7,601.3 674.9,598.6 673.6,596.2 671.9,594.1 669.8,592.4 667.4,591.1 664.7,590.3 662.0,590.0 74.0,590.0 71.3,590.3 68.6,591.1 66.2,592.4 64.1,594.1 62.4,596.2 61.1,598.6 60.3,601.3 60.0,604.0"/>
+<path d="M140.5,590.0 L148.9,593.3 L157.3,596.5 L165.7,599.5 L174.1,602.3 L182.5,604.8 L190.9,607.0 L199.3,608.7 L207.7,610.0 L216.1,610.7 L224.5,611.0 L232.9,610.7 L241.3,610.0 L249.7,608.7 L258.1,607.0 L266.5,604.8 L274.9,602.3 L283.3,599.5 L291.7,596.5 L300.1,593.3 L308.5,590.0" class="hid"/>
+<path d="M350.5,590.0 L350.5,611.0 L441.5,611.0 L441.5,590.0" class="hid"/>
+<path d="M628.8,590.0 L628.8,604.0 L639.2,604.0 L639.2,590.0" class="hid"/>
+<rect class="steel" x="354.00" y="590.00" width="84.00" height="0.00"/>
+<rect class="steel" x="354.0" y="575.7" width="84.0" height="14.3"/>
+<line stroke="#222" stroke-width="1.4" x1="396.0" y1="578.5" x2="396.0" y2="568.4"/>
+<path class="flame" d="M396.0,522.5 C403.8,547.2 406.2,564.0 396.0,571.8 C385.8,564.0 388.2,547.2 396.0,522.5 Z"/>
+<path class="brass" d="M616.5,590.0 A17.5,17.5 0 0 1 651.5,590.0 Z"/>
+<line stroke="#b88a4a" stroke-width="2" x1="631.8" y1="575.3" x2="608.5" y2="465.7"/>
+<line stroke="#7b3f2a" stroke-width="4" stroke-linecap="round" x1="608.5" y1="465.7" x2="527.0" y2="82.3"/>
+<path class="ash" d="M529.2,586.0 L529.2,578.0 L610.7,578.0 L610.7,586.0"/>
+<text class="n" x="570.0" y="573.0" text-anchor="middle">ash falls here</text>
+<line class="ext" x1="538.2" y1="127.1" x2="588.6" y2="115.9"/>
+<text class="n" x="591.6" y="119.9" text-anchor="start">stick incense, 9″ (est.)</text>
+<path class="arr" d="M634.0,482.9 A78.4,78.4 0 0 0 613.8,485.7" marker-end="url(#r)"/>
+<line class="ext" x1="634.0" y1="572.5" x2="634.0" y2="466.1"/>
+<text class="red" x="640.0" y="474.5" text-anchor="start">12°</text>
+<path d="M102.0,590.0 L102.0,632.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M102.0,590.0 L102.0,380.0 L102.0,380.0 L102.1,378.4 L102.5,376.8 L103.1,375.2 L104.0,373.8 L105.1,372.6 L106.3,371.5 L107.7,370.6 L109.3,370.0 L110.9,369.6 L112.5,369.5 L112.5,369.5 L413.5,369.5 L413.5,369.5 L415.1,369.4 L416.7,369.0 L418.3,368.4 L419.7,367.5 L420.9,366.4 L422.0,365.2 L422.9,363.8 L423.5,362.2 L423.9,360.6 L424.0,359.0 L424.0,359.0 L424.0,310.0 L424.0,310.0 L424.0,306.8 L424.0,303.8 L424.0,301.5 L424.0,300.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round"/>
+<path d="M102.0,590.0 L102.0,380.0 L102.0,380.0 L102.1,378.4 L102.5,376.8 L103.1,375.2 L104.0,373.8 L105.1,372.6 L106.3,371.5 L107.7,370.6 L109.3,370.0 L110.9,369.6 L112.5,369.5 L112.5,369.5 L413.5,369.5 L413.5,369.5 L415.1,369.4 L416.7,369.0 L418.3,368.4 L419.7,367.5 L420.9,366.4 L422.0,365.2 L422.9,363.8 L423.5,362.2 L423.9,360.6 L424.0,359.0 L424.0,359.0 L424.0,310.0 L424.0,310.0 L424.0,306.8 L424.0,303.8 L424.0,301.5 L424.0,300.0" fill="none" stroke="#e7c25e" stroke-width="5.8" stroke-linejoin="round"/>
+<line stroke="#6b4e14" stroke-width="9.0" x1="424.0" y1="310.0" x2="424.0" y2="296.0"/>
+<line stroke="#e7c25e" stroke-width="5.8" x1="424.0" y1="310.0" x2="424.0" y2="297.0"/>
+<rect class="stick" x="196.5" y="338.0" width="224.0" height="28.0" rx="3"/>
+<text class="n" x="308.5" y="356.0" text-anchor="middle">palo santo, ~4″ × ½″</text>
+<line class="ext" x1="36.0" y1="590.0" x2="60.0" y2="590.0"/>
+<line class="ext" x1="36.0" y1="646.0" x2="60.0" y2="646.0"/>
+<line class="dim" x1="36.0" y1="590.0" x2="36.0" y2="646.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(30.0,618.0) rotate(-90)" text-anchor="middle">1″</text>
+<line class="ext" x1="72.0" y1="366.0" x2="102.0" y2="366.0"/>
+<line class="ext" x1="72.0" y1="590.0" x2="102.0" y2="590.0"/>
+<line class="dim" x1="72.0" y1="366.0" x2="72.0" y2="590.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(66.0,478.0) rotate(-90)" text-anchor="middle">4″ rails' top</text>
+<line class="ext" x1="458.0" y1="296.0" x2="424.0" y2="296.0"/>
+<line class="ext" x1="458.0" y1="366.0" x2="424.0" y2="366.0"/>
+<line class="dim" x1="458.0" y1="296.0" x2="458.0" y2="366.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="463.0" y="335.0" text-anchor="start">1¼″</text>
+<line class="ext" x1="340.0" y1="366.0" x2="396.0" y2="366.0"/>
+<line class="ext" x1="340.0" y1="522.5" x2="396.0" y2="522.5"/>
+<line class="dim" x1="340.0" y1="366.0" x2="340.0" y2="522.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="335.0" y="448.3" text-anchor="end">~2 13/16″</text>
+<text class="n" x="334.0" y="462.3" text-anchor="end">flame to stick (est.)</text>
+<line class="ext" x1="102.0" y1="270.0" x2="102.0" y2="296.0"/>
+<line class="ext" x1="424.0" y1="270.0" x2="424.0" y2="296.0"/>
+<line class="dim" x1="102.0" y1="270.0" x2="424.0" y2="270.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="263.0" y="265.0" text-anchor="middle">5¾″ leg to loop, on centre</text>
+<line class="dim" x1="120.0" y1="590.0" x2="120.0" y2="632.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="125.0" y="615.0" text-anchor="start">¾″ in the hole</text>
+<text class="h" x="820.0" y="28.0" text-anchor="middle">End view, from the right</text>
+<polygon class="wood" points="722.0,646.0 918.0,646.0 918.0,604.0 917.7,601.3 916.9,598.6 915.6,596.2 913.9,594.1 911.8,592.4 909.4,591.1 906.7,590.3 904.0,590.0 736.0,590.0 733.3,590.3 730.6,591.1 728.2,592.4 726.1,594.1 724.4,596.2 723.1,598.6 722.3,601.3 722.0,604.0"/>
+<rect class="stick" x="806.0" y="338.0" width="28.0" height="28.0" rx="2"/>
+<path d="M830.5,590.0 L830.5,359.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round"/>
+<path d="M830.5,590.0 L830.5,359.0" fill="none" stroke="#e7c25e" stroke-width="5.8" stroke-linejoin="round"/>
+<path d="M830.5,590.0 L830.5,632.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M809.5,590.0 L809.5,359.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round"/>
+<path d="M809.5,590.0 L809.5,359.0" fill="none" stroke="#e7c25e" stroke-width="5.8" stroke-linejoin="round"/>
+<path d="M809.5,590.0 L809.5,632.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M830.5,359.0 L830.5,359.0 L830.5,310.0 L830.5,310.0 L830.0,306.8 L828.5,303.8 L826.2,301.5 L823.2,300.0 L820.0,299.5 L816.8,300.0 L813.8,301.5 L811.5,303.8 L810.0,306.8 L809.5,310.0 L809.5,310.0 L809.5,359.0 L809.5,359.0" fill="none" stroke="#6b4e14" stroke-width="9.0" stroke-linejoin="round"/>
+<path d="M830.5,359.0 L830.5,359.0 L830.5,310.0 L830.5,310.0 L830.0,306.8 L828.5,303.8 L826.2,301.5 L823.2,300.0 L820.0,299.5 L816.8,300.0 L813.8,301.5 L811.5,303.8 L810.0,306.8 L809.5,310.0 L809.5,310.0 L809.5,359.0 L809.5,359.0" fill="none" stroke="#e7c25e" stroke-width="5.8" stroke-linejoin="round"/>
+<path class="brass" d="M802.5,590.0 A17.5,17.5 0 0 1 837.5,590.0 Z"/>
+<rect class="steel" x="778.0" y="575.7" width="84.0" height="14.3" opacity=".5"/>
+<line class="ext" x1="809.5" y1="270.0" x2="809.5" y2="312.8"/>
+<line class="dim" x1="793.5" y1="274.0" x2="809.5" y2="274.0" marker-end="url(#a)"/>
+<line class="ext" x1="830.5" y1="270.0" x2="830.5" y2="312.8"/>
+<line class="dim" x1="846.5" y1="274.0" x2="830.5" y2="274.0" marker-end="url(#a)"/>
+<text class="t" x="850.5" y="278.0" text-anchor="start">⅜″ on centre</text>
+<line class="dim" x1="722.0" y1="672.0" x2="918.0" y2="672.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="820.0" y="668.0" text-anchor="middle">3½″</text>
+<text class="n" x="820.0" y="698.0" text-anchor="middle">¼″ gap between the rails; sticks ⅜″+ wide</text>
+<text class="n" x="820.0" y="712.0" text-anchor="middle">(the incense stick is left off this view)</text>
+</svg>

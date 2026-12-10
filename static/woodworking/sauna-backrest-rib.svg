@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1224" width="820" height="1224" role="img" aria-label="Backrest rib template: front edge carries the slats, back edge follows the barrel wall">
+<title>Backrest rib template: front edge carries the slats, back edge follows the barrel wall</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wall{fill:#efe6d8;stroke:#7a5a3a;stroke-width:1.6}
+  .bench{fill:#e4cfa8;stroke:#6b5136;stroke-width:1.2}
+  .ced{fill:#e3b48a;stroke:#5a3a22;stroke-width:1.2}
+  .cedl{fill:#efcaa4;stroke:#5a3a22;stroke-width:1.2}
+  .oak{fill:#d8bc8c;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.2;stroke-dasharray:6 4}
+  .screw{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="820" height="1224"/>
+<text class="h" x="16.0" y="28.0" text-anchor="start">Backrest rib (make 2) — 1 in = 48 px, print 1:1</text>
+<text class="n" x="16.0" y="46.0" text-anchor="start">Front (slats) on the left, wall side on the right, as it stands</text>
+<polygon class="ced" points="120.0,1092.0 122.3,1075.6 124.6,1059.2 126.9,1042.8 129.2,1026.4 131.5,1010.0 133.8,993.6 136.1,977.2 138.4,960.8 139.9,944.4 138.3,928.0 136.9,911.6 135.5,895.2 134.2,878.8 133.1,862.4 132.3,846.0 131.7,829.6 131.4,813.2 131.4,796.8 131.8,780.4 132.5,764.0 133.6,747.6 135.1,731.2 137.0,714.8 139.4,698.4 142.1,682.0 145.3,665.6 148.9,649.2 152.8,632.8 157.1,616.4 161.8,600.0 166.7,583.6 172.0,567.2 177.5,550.8 183.2,534.4 189.1,518.0 195.1,501.6 201.2,485.2 207.4,468.8 209.9,452.4 212.2,436.0 214.5,419.6 216.8,403.2 219.1,386.8 221.4,370.4 223.7,354.0 226.0,337.6 228.3,321.2 230.6,304.8 232.9,288.4 235.2,272.0 237.5,255.6 239.9,239.2 242.2,222.8 244.5,206.4 246.8,190.0 249.1,173.6 251.4,157.2 253.7,140.8 256.0,124.4 258.3,108.0 427.6,108.0 430.4,124.4 433.0,140.8 435.5,157.2 437.8,173.6 439.9,190.0 441.9,206.4 443.7,222.8 443.9,239.2 441.5,255.6 439.2,272.0 436.9,288.4 434.6,304.8 432.3,321.2 430.0,337.6 427.7,354.0 425.4,370.4 423.1,386.8 420.8,403.2 418.5,419.6 416.2,436.0 413.9,452.4 411.4,468.8 405.2,485.2 399.1,501.6 393.1,518.0 387.2,534.4 381.5,550.8 376.0,567.2 370.7,583.6 365.8,600.0 361.1,616.4 356.8,632.8 352.9,649.2 349.3,665.6 346.1,682.0 343.4,698.4 341.0,714.8 339.1,731.2 337.6,747.6 336.5,764.0 335.8,780.4 335.4,796.8 335.4,813.2 335.7,829.6 336.3,846.0 337.1,862.4 338.2,878.8 339.5,895.2 340.9,911.6 342.3,928.0 343.9,944.4 342.4,960.8 340.1,977.2 337.8,993.6 335.2,1010.0 328.6,1026.4 321.7,1042.8 314.7,1059.2 307.5,1075.6 300.0,1092.0"/>
+<line x1="-9.2" y1="60.0" x2="-9.2" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="38.8" y1="60.0" x2="38.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="86.8" y1="60.0" x2="86.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="134.8" y1="60.0" x2="134.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="182.8" y1="60.0" x2="182.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="230.8" y1="60.0" x2="230.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="278.8" y1="60.0" x2="278.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="326.8" y1="60.0" x2="326.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="374.8" y1="60.0" x2="374.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="422.8" y1="60.0" x2="422.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="470.8" y1="60.0" x2="470.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="518.8" y1="60.0" x2="518.8" y2="1116.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="1140.0" x2="518.8" y2="1140.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="1092.0" x2="518.8" y2="1092.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="1044.0" x2="518.8" y2="1044.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="996.0" x2="518.8" y2="996.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="948.0" x2="518.8" y2="948.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="900.0" x2="518.8" y2="900.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="852.0" x2="518.8" y2="852.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="804.0" x2="518.8" y2="804.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="756.0" x2="518.8" y2="756.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="708.0" x2="518.8" y2="708.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="660.0" x2="518.8" y2="660.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="612.0" x2="518.8" y2="612.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="564.0" x2="518.8" y2="564.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="516.0" x2="518.8" y2="516.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="468.0" x2="518.8" y2="468.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="420.0" x2="518.8" y2="420.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="372.0" x2="518.8" y2="372.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="324.0" x2="518.8" y2="324.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="276.0" x2="518.8" y2="276.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="228.0" x2="518.8" y2="228.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="180.0" x2="518.8" y2="180.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="132.0" x2="518.8" y2="132.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="84.0" x2="518.8" y2="84.0" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-9.2" y1="36.0" x2="518.8" y2="36.0" stroke="#d9e3ef" stroke-width=".6"/>
+<polygon class="ced" fill-opacity=".85" points="120.0,1092.0 122.3,1075.6 124.6,1059.2 126.9,1042.8 129.2,1026.4 131.5,1010.0 133.8,993.6 136.1,977.2 138.4,960.8 139.9,944.4 138.3,928.0 136.9,911.6 135.5,895.2 134.2,878.8 133.1,862.4 132.3,846.0 131.7,829.6 131.4,813.2 131.4,796.8 131.8,780.4 132.5,764.0 133.6,747.6 135.1,731.2 137.0,714.8 139.4,698.4 142.1,682.0 145.3,665.6 148.9,649.2 152.8,632.8 157.1,616.4 161.8,600.0 166.7,583.6 172.0,567.2 177.5,550.8 183.2,534.4 189.1,518.0 195.1,501.6 201.2,485.2 207.4,468.8 209.9,452.4 212.2,436.0 214.5,419.6 216.8,403.2 219.1,386.8 221.4,370.4 223.7,354.0 226.0,337.6 228.3,321.2 230.6,304.8 232.9,288.4 235.2,272.0 237.5,255.6 239.9,239.2 242.2,222.8 244.5,206.4 246.8,190.0 249.1,173.6 251.4,157.2 253.7,140.8 256.0,124.4 258.3,108.0 427.6,108.0 430.4,124.4 433.0,140.8 435.5,157.2 437.8,173.6 439.9,190.0 441.9,206.4 443.7,222.8 443.9,239.2 441.5,255.6 439.2,272.0 436.9,288.4 434.6,304.8 432.3,321.2 430.0,337.6 427.7,354.0 425.4,370.4 423.1,386.8 420.8,403.2 418.5,419.6 416.2,436.0 413.9,452.4 411.4,468.8 405.2,485.2 399.1,501.6 393.1,518.0 387.2,534.4 381.5,550.8 376.0,567.2 370.7,583.6 365.8,600.0 361.1,616.4 356.8,632.8 352.9,649.2 349.3,665.6 346.1,682.0 343.4,698.4 341.0,714.8 339.1,731.2 337.6,747.6 336.5,764.0 335.8,780.4 335.4,796.8 335.4,813.2 335.7,829.6 336.3,846.0 337.1,862.4 338.2,878.8 339.5,895.2 340.9,911.6 342.3,928.0 343.9,944.4 342.4,960.8 340.1,977.2 337.8,993.6 335.2,1010.0 328.6,1026.4 321.7,1042.8 314.7,1059.2 307.5,1075.6 300.0,1092.0"/>
+<polygon class="ghost" points="90.7,1044.0 102.1,925.0 137.9,928.4 126.6,1047.4"/>
+<circle class="screw" cx="161.5" cy="984.5" r="4"/>
+<polygon class="ghost" points="100.4,906.7 95.6,786.7 131.5,785.3 136.4,905.3"/>
+<circle class="screw" cx="158.7" cy="846.7" r="4"/>
+<polygon class="ghost" points="96.3,768.5 112.8,649.4 148.5,654.4 131.9,773.4"/>
+<circle class="screw" cx="164.2" cy="709.0" r="4"/>
+<polygon class="ghost" points="117.1,631.7 153.5,517.0 187.8,527.8 151.4,642.6"/>
+<circle class="screw" cx="196.1" cy="574.3" r="4"/>
+<polygon class="ghost" points="159.8,499.7 183.7,382.6 219.0,389.7 195.1,506.9"/>
+<circle class="screw" cx="237.9" cy="441.1" r="4"/>
+<polygon class="ghost" points="186.3,364.3 203.0,245.3 238.6,250.3 221.9,369.3"/>
+<circle class="screw" cx="257.0" cy="304.8" r="4"/>
+<polygon class="ghost" points="205.6,227.0 222.3,108.0 257.9,113.0 241.2,232.1"/>
+<circle class="screw" cx="276.3" cy="167.5" r="4"/>
+<text class="n" x="296.0" y="1110.0" text-anchor="end">foot: flat on the bench</text>
+<text class="n" x="16.0" y="1174.0" text-anchor="start">Back edge bears on the wall 0″–1 11/16″ and 17 15/16″–20½″ above the bench, and stands off it in between.</text>
+<text class="n" x="258.3" y="100.0" text-anchor="start">top</text>
+<text class="n" x="16.0" y="1190.0" text-anchor="start">Dashed: the slats. Circles: screw positions (stainless, from the slat face, counterbored and plugged).</text>
+<text class="n" x="16.0" y="1206.0" text-anchor="start">Grid: 1 inch. Check one printed square with a ruler; cut a cardboard copy and try it against your wall first.</text>
+</svg>

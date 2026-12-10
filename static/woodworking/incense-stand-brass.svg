@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" role="img" aria-label="The cradle rod laid out straight with its bends, and the turned brass incense holder">
+<title>The cradle rod laid out straight with its bends, and the turned brass incense holder</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .brass{fill:#e0b85a;stroke:#6b4e14;stroke-width:1.1}
+  .steel{fill:#d5dadf;stroke:#4b5560;stroke-width:1.1}
+  .dish{fill:#d8b48a;stroke:#4a3320;stroke-width:1}
+  .pocket{fill:#c9a273;stroke:#4a3320;stroke-width:1}
+  .flame{fill:#f6b74a;stroke:#c0532b;stroke-width:.8}
+  .stick{fill:#ead1a2;stroke:#7a5a2a;stroke-width:1.1}
+  .ghost{fill:none;stroke:#b08d3a;stroke-width:1.3;stroke-dasharray:5 3}
+  .print{fill:#d6e6f3;stroke:#2f5d84;stroke-width:1.2}
+  .printcut{fill:#ffffff;stroke:#2f5d84;stroke-width:1}
+  .pin{fill:#9aa4ad;stroke:#2d3338;stroke-width:1.1}
+  .ash{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:2 2}
+  .arr{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#b03a2e"/>
+  </marker>
+</defs>
+<rect class="bg" width="900" height="570"/>
+<text class="h" x="450.0" y="28.0" text-anchor="middle">Cradle rod, laid out straight (one 1/8″ C260 brass rod)</text>
+<line stroke="#6b4e14" stroke-width="7" x1="54.5" y1="120" x2="845.5" y2="120"/>
+<line stroke="#e7c25e" stroke-width="4.5" x1="54.5" y1="120" x2="845.5" y2="120"/>
+<rect x="450.0" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<rect x="440.0" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<rect x="489.8" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<rect x="400.2" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<rect x="682.5" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<rect x="207.5" y="114" width="10.0" height="12" fill="#b03a2e" opacity=".55"/>
+<line stroke="#b03a2e" stroke-width="1.5" x1="450" y1="98" x2="450" y2="142"/>
+<text class="red" x="450.0" y="90.0" text-anchor="middle">① loop 180°</text>
+<text class="red" x="450.0" y="164.0" text-anchor="middle">centre mark</text>
+<text class="n" x="474.9" y="146.0" text-anchor="middle">⅞″</text>
+<text class="n" x="425.1" y="146.0" text-anchor="middle">⅞″</text>
+<text class="red" x="494.8" y="106.0" text-anchor="middle">② 90°</text>
+<text class="red" x="405.2" y="106.0" text-anchor="middle">② 90°</text>
+<text class="n" x="591.2" y="146.0" text-anchor="middle">rail 5⅜″</text>
+<text class="n" x="308.8" y="146.0" text-anchor="middle">rail 5⅜″</text>
+<text class="red" x="687.5" y="106.0" text-anchor="middle">③ 90°</text>
+<text class="red" x="212.5" y="106.0" text-anchor="middle">③ 90°</text>
+<text class="n" x="769.0" y="146.0" text-anchor="middle">leg 4½″</text>
+<text class="n" x="131.0" y="146.0" text-anchor="middle">leg 4½″</text>
+<line class="ext" x1="54.5" y1="196.0" x2="54.5" y2="128.0"/>
+<line class="ext" x1="845.5" y1="196.0" x2="845.5" y2="128.0"/>
+<line class="dim" x1="54.5" y1="196.0" x2="845.5" y2="196.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.0" y="191.0" text-anchor="middle">23¼″ developed (centreline); cut 23½″ and trim the legs after bending</text>
+<text class="n" x="450.0" y="232.0" text-anchor="middle">Bend order: ① the loop round the vertical pin, ② both loop-to-rail bends together, ③ both rail-to-leg bends together.</text>
+<text class="n" x="450.0" y="248.0" text-anchor="middle">The jig's stops set ② and ③. Red bands are the bends (inside radius 1/8″): mark them from the centre to anneal.</text>
+<text class="h" x="260.0" y="312.0" text-anchor="middle">Brass incense holder, 4:1</text>
+<path class="brass" d="M190.0,450.0 A70.0,70.0 0 0 1 330.0,450.0 Z"/>
+<rect class="brass" x="239.0" y="450.0" width="42.0" height="56.0"/>
+<polygon fill="#fff" stroke="#3a2a10" stroke-width="1" stroke-dasharray="4 2" points="270.3,382.2 281.9,437.0 261.4,432.6 249.7,377.8"/>
+<line class="ext" x1="178.0" y1="450.0" x2="400.0" y2="450.0"/>
+<text class="n" x="402.0" y="454.0" text-anchor="start">base top</text>
+<line class="dim" x1="190.0" y1="358.0" x2="330.0" y2="358.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="260.0" y="352.0" text-anchor="middle">⅝″ Ø dome</text>
+<line class="dim" x1="346.0" y1="450.0" x2="346.0" y2="380.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="352.0" y="419.0" text-anchor="start">5/16″</text>
+<line class="ext" x1="281.0" y1="483.6" x2="355.0" y2="502.0"/>
+<text class="n" x="358.0" y="506.0" text-anchor="start">tenon 3/16″ Ø × ¼″, press fit</text>
+<line class="ext" x1="276.1" y1="409.6" x2="220.0" y2="490.0"/>
+<text class="n" x="217.0" y="494.0" text-anchor="end">3/32″ hole, ¼″ deep, 12° off vertical</text>
+<text class="n" x="260.0" y="546.0" text-anchor="middle">Turn from ⅝″ brass rod (C360 is fine here: it is machined, not bent).</text>
+<text class="h" x="520.0" y="312.0" text-anchor="start">Numbers</text>
+<text class="n" x="520.0" y="338.0" text-anchor="start">Rod: ⅛″ C260 brass, 23½″ cut (from a 36″ length)</text>
+<text class="n" x="520.0" y="356.0" text-anchor="start">Inside radius every bend: ⅛″ (round a ¼″ steel pin)</text>
+<text class="n" x="520.0" y="374.0" text-anchor="start">Rails ⅜″ apart on centre, ¼″ gap</text>
+<text class="n" x="520.0" y="392.0" text-anchor="start">Upturn straight: ⅞″; rail straight: 5⅜″</text>
+<text class="n" x="520.0" y="410.0" text-anchor="start">Leg straight: 4½″ (trim to 4¾″ below the rails' top)</text>
+<text class="n" x="520.0" y="428.0" text-anchor="start">Jig stops: vertical pin ⅞″, back edge 5½″</text>
+<text class="n" x="520.0" y="446.0" text-anchor="start">behind the nose pin's centre (both derived)</text>
+</svg>

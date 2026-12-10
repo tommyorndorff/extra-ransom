@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 720" width="480" height="720" role="img" aria-label="Option B folded: the two frames closed together into a bundle of sticks">
+<title>Option B folded: the two frames closed together into a bundle of sticks</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .hinge{fill:#c9a640;stroke:#6b5420;stroke-width:1}
+  .mag{fill:#6b7480;stroke:#2f353c;stroke-width:1}
+  .rail{fill:#d9b080;stroke:#4a3320;stroke-width:1.3}
+  .legI{fill:#e9cfa6;stroke:#4a3320;stroke-width:1.3}
+  .sling{fill:#e9e4d6;stroke:#8a8270;stroke-width:1.3}
+  .slingl{fill:none;stroke:#8a8270;stroke-width:2.2}
+  .cord{fill:none;stroke:#b0452b;stroke-width:1.6}
+  .bolt{fill:#9aa4ad;stroke:#2f353c;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .mort{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:3 2}
+</style>
+<rect class="bg" width="480" height="720"/>
+<text class="h" x="20.0" y="28.0" text-anchor="start">Option B, folded, end view — 1 in = 40 px</text>
+<polygon class="legI" points="220.9,596.8 220.1,197.7 185.7,155.0 150.1,183.8 150.7,509.8"/>
+<polygon class="rail" points="153.1,194.2 178.2,225.4 217.1,194.0 192.0,162.8"/>
+<polygon class="leg" points="150.8,117.5 150.0,558.7 220.1,492.3 220.8,112.1 190.4,80.0"/>
+<polygon class="rail" points="188.5,150.7 217.5,123.2 183.2,86.9 154.1,114.4"/>
+<line class="ext" x1="260.9" y1="80.0" x2="220.9" y2="80.0"/>
+<line class="ext" x1="260.9" y1="596.8" x2="220.9" y2="596.8"/>
+<line class="dim" x1="260.9" y1="80.0" x2="260.9" y2="596.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(254.9,338.4) rotate(-90)" text-anchor="middle">12 15/16″</text>
+<line class="ext" x1="150.0" y1="626.8" x2="150.0" y2="596.8"/>
+<line class="ext" x1="220.9" y1="626.8" x2="220.9" y2="596.8"/>
+<line class="dim" x1="150.0" y1="626.8" x2="220.9" y2="626.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="185.4" y="621.8" text-anchor="middle">1¾″</text>
+<text class="n" x="185.4" y="666.8" text-anchor="middle">folded: 19″ long × 12 15/16″ × 1¾″</text>
+<text class="n" x="185.4" y="682.8" text-anchor="middle">the sling folds between the rails; wrap the cord round the bundle</text>
+</svg>
