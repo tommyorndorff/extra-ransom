@@ -23,4 +23,5 @@ The setup here uses [Artisan](https://artisan-scope.org/) roaster scope software
 
 - [Artisan on Headless Linux](/docs/coffee-roasting/artisan-linux-setup/) — install, configure, and run Artisan on Ubuntu with a Phidget VINT over USB; remote access from macOS
 - [Logging Roasts to This Site](/docs/coffee-roasting/logging-roasts/) — how to export from Artisan and add a roast profile page
+- [FreshRoast SR800 Upgrades](/docs/coffee-roasting/sr800-upgrades/) — a measure-first plan for the roaster in use now: a DIY extension tube, less fan noise, and the teardown record that ESP32 control will be designed from (designed, not built)
 - [DIY 1 lb Fluid-Bed Roaster](/docs/coffee-roasting/fluid-bed-roaster/) — a 240 V, 4.7 kW spouted-bed roaster with an ESP32 controller, a hardware safety chain and Artisan control over the TC4 protocol (designed, not built)
