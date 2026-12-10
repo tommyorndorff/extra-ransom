@@ -65,6 +65,6 @@ Working notes for the hydroponics build, kept here rather than in the reference 
 - **Units.** The seedling plan above is in µS/cm; the reference pages use mS/cm. 1 mS/cm = 1000 µS/cm, so the lettuce range in [Hydroponics 101](/docs/hydroponics/hydroponics-101/) (1.2–1.6 mS/cm) is 1200–1600 µS/cm.
 - **Target mismatch to resolve.** The full-grown target above (800–1200 µS/cm) is lower than the lettuce EC in Hydroponics 101 (1.2–1.6 mS/cm). Pick one range before transplanting into the tower. Until then, the plan above is the working number.
 - **Check frequency.** The plan says check pH and EC daily; Hydroponics 101 says daily for the first few weeks, then every 2–3 days once readings are stable. Both are reasonable for a new tower.
-- **Temperature.** The plan's 65–72 °F reservoir range is a little wider at the low end than Hydroponics 101's 68–72 °F. Keep the reservoir above about 65 °F in the garage; see [Garage Grow Setup](/docs/hydroponics/garage-grow-setup/) for heat options.
+- **Temperature.** The plan's 65–72 °F reservoir range is a little wider at the low end than Hydroponics 101's 68–72 °F. Keep the reservoir above about 65 °F; the garage is heated, so no reservoir heater is in use.
 - **Water source.** Tap water is very soft at 75 µS/cm, so the calcium comes almost entirely from FloraMicro. Check the water report for chloramine before relying on the 24-hour off-gassing rule.
 - **Seed starting.** Once plugs are moved into the tower, use the seedling recipe. See [Seed Starting for Hydroponics](/docs/hydroponics/seed-starting/).
