@@ -6,7 +6,7 @@ sidebar:
   order: 30
 ---
 
-A winter garage changes three things: **there is no sunlight, it is cold, and there is moisture around electricity.** All three have fixes.
+A winter garage changes two things: **there is no sunlight, and there is moisture around electricity.** Both have fixes. Ours is heated, so cold is not on the list.
 
 ## Light
 
@@ -25,18 +25,6 @@ The tower stands up to **180 cm (about 6 ft)** with all three pot sizes stacked,
 - **T5 high-output fluorescents** — work well for seedlings, cheaper but bulkier and less efficient.
 
 Look for a manufacturer-stated PPFD (or PAR) figure at a stated distance, not just "equivalent to 1000 W" claims. Give the light its **own timer** (14–16 h on). The pump runs its interval cycle around the clock on a **separate** timer.
-
-## Heat
-
-> Our garage turned out to be heated, so we did not buy an aquarium heater. The rest of this section applies to an unheated garage.
-
-Unheated garage lows will drop the reservoir towards freezing, which stops growth and can split pumps and fittings.
-
-1. **Insulate** — wrap or place the reservoir in foam board or a cooler-style enclosure; keep it off the cold concrete floor on a pallet or foam.
-2. **Aquarium heater** (adjustable) in the reservoir, set about 68 °F, plugged into a GFCI. This is the single most useful heat item. It must stay **fully submerged**: a heater exposed by a falling water level gets very hot very fast.
-3. **Freeze protection for everything else** — the reservoir heater only protects the tank. The tower column, tubing, net-cup roots, and pump all sit in garage air. If the forecast is near 32 °F, bring the tower inside or drain the column and lines, and keep the plants somewhere warm.
-4. **Room-level heat** — insulation plus the reservoir heater is the preferred plan. If you add an electric space heater, plug it **directly into a wall outlet** (never a power strip or extension cord), keep 3 ft of clearance, use one with tip-over shutoff, and don't leave it running unattended; NFPA advises unplugging it when you leave. **No fuel-burning heaters** in the garage (carbon monoxide), and keep fuels and solvents away from any heater.
-5. **Seedling heat mat** with a thermostat for germination.
 
 ## Timers and power
 
@@ -69,14 +57,14 @@ The tower parts actually bought, as of 2026-12-10. Where a row here differs from
 |---|---|---|---|
 | Reservoir pot | allen + roth 14.02 × 14.02 × 14.96 in blue resin square indoor/outdoor self-watering planter (Lowe's item #5113958, model PLGX715TNH) | 35.6 × 35.6 × 38.0 cm outside, a little under the designer's 38 × 38 × 40 cm pot. The same planter a MakerWorld commenter used; see [Tower Sourcing in the USA](/docs/hydroponics/sourcing-in-the-usa/). Usable volume not measured yet. | Not recorded |
 | Tower pump | [VIVOSUN 660GPH submersible pump](https://www.amazon.com/dp/B097HF98WF) | 660 GPH at zero lift, 8.2 ft (2.5 m) max lift, 35 W. Sizing notes are on the sourcing page. | $19.99 (listing, 2026-11-12) |
-| Center pipe | Aluminum tube from Home Depot | 3/4″ OD in place of 20 mm; see the sourcing page. | About $30, free delivery |
-| Pump timer | [N-LINK short period repeat cycle intermittent timer](https://www.amazon.com/dp/B0184CG9K0) | Set to **15 min on, 45 min off**. It has a photocell with day, night and 24-hour modes. | Not recorded |
+| Center pipe | [Aluminum tube from Home Depot](https://www.homedepot.com/pep/Everbilt-3-4-in-x-6-ft-Aluminum-Round-Tube-Metal-Stock-6712/340451329) | 3/4″ OD in place of 20 mm; see the sourcing page. | About $30, free delivery |
+| Pump timer | [BN-LINK short period repeat cycle intermittent timer](https://www.amazon.com/dp/B0184CG9K0) | Set to **15 min on, 45 min off**. It has a photocell with day, night and 24-hour modes. | $29 |
 | Lid filter | Generic aquarium filter from Amazon | | Not recorded |
 | pH and EC meters | VIVOSUN digital pH meter and TDS/EC meter set | Budget pens for now. Listed as ±0.01 pH, ATC, auto calibration, hold function. | About $15–20 |
 | Grow lights | Spider Farmer 3 ft T5 LED grow light strips, full spectrum, 8-pack (Amazon) | Using **4 of the 8** strips so far. | $103 |
-| Seedling light | VIVOSUN T5 grow lights, 5000K full spectrum, 1 ft, 4-pack (4 × 7 W, 28 W) | Linkable strips with a timer and dimming controller, on a 3D-printed stand. | Not recorded |
+| Seedling light | VIVOSUN T5 grow lights, 5000K full spectrum, 1 ft, 4-pack (4 × 7 W, 28 W) | Linkable strips with a timer and dimming controller, on a 3D-printed stand. | $32 |
 | Starter plugs | Rockwool cubes | The designer's choice; not the peat/bark Rapid Rooter plugs in the list below. | Not recorded |
-| Aquarium heater | None | The garage is heated, so the reservoir heater in the Heat section and the list below was not needed. | — |
+| Aquarium heater | None | The garage is heated, so the reservoir heater in the list below was not needed. | — |
 
 ## Shopping list
 
