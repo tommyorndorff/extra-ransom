@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 816" width="820" height="816" role="img" aria-label="Headrest rib template: front edge carries the slats, back edge follows the barrel wall">
+<title>Headrest rib template: front edge carries the slats, back edge follows the barrel wall</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wall{fill:#efe6d8;stroke:#7a5a3a;stroke-width:1.6}
+  .bench{fill:#e4cfa8;stroke:#6b5136;stroke-width:1.2}
+  .ced{fill:#e3b48a;stroke:#5a3a22;stroke-width:1.2}
+  .cedl{fill:#efcaa4;stroke:#5a3a22;stroke-width:1.2}
+  .oak{fill:#d8bc8c;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.2;stroke-dasharray:6 4}
+  .screw{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="820" height="816"/>
+<text class="h" x="16.0" y="28.0" text-anchor="start">Headrest rib (make 2) — 1 in = 48 px, print 1:1</text>
+<text class="n" x="16.0" y="46.0" text-anchor="start">Front (slats) on the left, wall side on the right, as it stands</text>
+<polygon class="ced" points="156.6,684.5 156.9,682.1 157.3,679.7 157.6,677.3 157.9,674.9 158.3,672.5 158.6,670.1 158.9,667.7 159.3,665.3 159.6,662.9 160.0,660.5 160.3,658.1 160.6,655.7 161.0,653.3 161.3,650.9 161.6,648.5 162.0,646.1 162.3,643.7 162.7,641.3 163.0,638.9 163.3,636.5 163.7,634.1 164.0,631.7 164.3,629.3 164.7,626.9 165.0,624.5 165.4,622.1 165.7,619.7 166.0,617.3 166.4,614.9 166.7,612.5 167.0,610.1 167.4,607.7 167.7,605.3 168.1,602.9 168.4,600.5 168.7,598.1 169.1,595.7 169.4,593.3 169.7,590.9 170.1,588.5 120.0,588.5 120.0,108.0 176.2,108.0 183.6,122.4 190.9,136.8 198.0,151.2 204.9,165.6 211.6,180.1 218.2,194.5 224.6,208.9 230.8,223.3 236.9,237.7 242.8,252.1 248.6,266.5 254.2,280.9 259.6,295.4 264.9,309.8 270.1,324.2 275.1,338.6 279.9,353.0 284.7,367.4 289.2,381.8 293.6,396.2 297.9,410.7 302.1,425.1 306.1,439.5 309.9,453.9 313.6,468.3 317.2,482.7 320.7,497.1 324.0,511.5 327.2,525.9 330.2,540.4 333.1,554.8 335.9,569.2 338.5,583.6 341.0,598.0 343.4,612.4 345.7,626.8 347.8,641.2 349.8,655.7 351.7,670.1 353.4,684.5"/>
+<line x1="-1.5" y1="60.0" x2="-1.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="46.5" y1="60.0" x2="46.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="94.5" y1="60.0" x2="94.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="142.5" y1="60.0" x2="142.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="190.5" y1="60.0" x2="190.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="238.5" y1="60.0" x2="238.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="286.5" y1="60.0" x2="286.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="334.5" y1="60.0" x2="334.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="382.5" y1="60.0" x2="382.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="430.5" y1="60.0" x2="430.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="708.5" x2="430.5" y2="708.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="660.5" x2="430.5" y2="660.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="612.5" x2="430.5" y2="612.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="564.5" x2="430.5" y2="564.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="516.5" x2="430.5" y2="516.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="468.5" x2="430.5" y2="468.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="420.5" x2="430.5" y2="420.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="372.5" x2="430.5" y2="372.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="324.5" x2="430.5" y2="324.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="276.5" x2="430.5" y2="276.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="228.5" x2="430.5" y2="228.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="180.5" x2="430.5" y2="180.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="132.5" x2="430.5" y2="132.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="84.5" x2="430.5" y2="84.5" stroke="#d9e3ef" stroke-width=".6"/>
+<line x1="-1.5" y1="36.5" x2="430.5" y2="36.5" stroke="#d9e3ef" stroke-width=".6"/>
+<polygon class="ced" fill-opacity=".85" points="156.6,684.5 156.9,682.1 157.3,679.7 157.6,677.3 157.9,674.9 158.3,672.5 158.6,670.1 158.9,667.7 159.3,665.3 159.6,662.9 160.0,660.5 160.3,658.1 160.6,655.7 161.0,653.3 161.3,650.9 161.6,648.5 162.0,646.1 162.3,643.7 162.7,641.3 163.0,638.9 163.3,636.5 163.7,634.1 164.0,631.7 164.3,629.3 164.7,626.9 165.0,624.5 165.4,622.1 165.7,619.7 166.0,617.3 166.4,614.9 166.7,612.5 167.0,610.1 167.4,607.7 167.7,605.3 168.1,602.9 168.4,600.5 168.7,598.1 169.1,595.7 169.4,593.3 169.7,590.9 170.1,588.5 120.0,588.5 120.0,108.0 176.2,108.0 183.6,122.4 190.9,136.8 198.0,151.2 204.9,165.6 211.6,180.1 218.2,194.5 224.6,208.9 230.8,223.3 236.9,237.7 242.8,252.1 248.6,266.5 254.2,280.9 259.6,295.4 264.9,309.8 270.1,324.2 275.1,338.6 279.9,353.0 284.7,367.4 289.2,381.8 293.6,396.2 297.9,410.7 302.1,425.1 306.1,439.5 309.9,453.9 313.6,468.3 317.2,482.7 320.7,497.1 324.0,511.5 327.2,525.9 330.2,540.4 333.1,554.8 335.9,569.2 338.5,583.6 341.0,598.0 343.4,612.4 345.7,626.8 347.8,641.2 349.8,655.7 351.7,670.1 353.4,684.5"/>
+<polygon class="ghost" points="84.0,432.5 84.0,336.5 120.0,336.5 120.0,432.5"/>
+<circle class="screw" cx="146.4" cy="384.5" r="4"/>
+<polygon class="ghost" points="84.0,318.2 84.0,222.2 120.0,222.2 120.0,318.2"/>
+<circle class="screw" cx="146.4" cy="270.2" r="4"/>
+<polygon class="ghost" points="84.0,204.0 84.0,108.0 120.0,108.0 120.0,204.0"/>
+<circle class="screw" cx="146.4" cy="156.0" r="4"/>
+<text class="n" x="124.0" y="604.5" text-anchor="start">ledge: sits on the backrest's top slat</text>
+<text class="n" x="160.6" y="700.5" text-anchor="start">tongue</text>
+<text class="n" x="16.0" y="782.5" text-anchor="start">Dashed: the slats. Circles: screw positions (stainless, from the slat face, counterbored and plugged).</text>
+<text class="n" x="16.0" y="798.5" text-anchor="start">Grid: 1 inch. Check one printed square with a ruler; cut a cardboard copy and try it against your wall first.</text>
+</svg>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" role="img" aria-label="Option A leg: a 7/8 inch board with plumb front and back edges, a top edge sloped to match the seat, an arched bottom, hinge and magnet positions">
+<title>Option A leg: a 7/8 inch board with plumb front and back edges, a top edge sloped to match the seat, an arched bottom, hinge and magnet positions</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .hinge{fill:#c9a640;stroke:#6b5420;stroke-width:1}
+  .mag{fill:#6b7480;stroke:#2f353c;stroke-width:1}
+  .rail{fill:#d9b080;stroke:#4a3320;stroke-width:1.3}
+  .legI{fill:#e9cfa6;stroke:#4a3320;stroke-width:1.3}
+  .sling{fill:#e9e4d6;stroke:#8a8270;stroke-width:1.3}
+  .slingl{fill:none;stroke:#8a8270;stroke-width:2.2}
+  .cord{fill:none;stroke:#b0452b;stroke-width:1.6}
+  .bolt{fill:#9aa4ad;stroke:#2f353c;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .mort{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:3 2}
+</style>
+<rect class="bg" width="820" height="600"/>
+<text class="h" x="20.0" y="28.0" text-anchor="start">Option A leg (make 2), inside face — 1 in = 70 px; grain runs up and down</text>
+<polygon class="leg" points="136.2,158.5 136.2,527.8 223.8,527.8 223.7,527.8 235.5,523.6 247.3,519.8 259.3,516.4 271.3,513.3 283.5,510.5 295.7,508.1 308.0,506.1 320.3,504.5 332.7,503.2 345.1,502.3 357.5,501.7 370.0,501.5 382.4,501.7 394.9,502.3 407.3,503.2 419.7,504.5 432.0,506.1 444.3,508.1 456.5,510.5 468.6,513.3 480.7,516.4 492.6,519.8 504.5,523.6 516.2,527.8 516.2,527.8 603.7,527.8 603.7,91.0"/>
+<polygon class="hinge" points="188.8,150.9 293.8,135.7 293.8,177.7 188.8,192.9"/>
+<polygon class="hinge" points="446.2,113.7 551.2,98.6 551.2,140.6 446.2,155.7"/>
+<circle class="mag" cx="370.0" cy="405.3" r="17.5"/>
+<circle class="mort" cx="370.0" cy="128.7" r="5"/>
+<line class="ext" x1="136.2" y1="561.8" x2="136.2" y2="527.8"/>
+<line class="ext" x1="603.7" y1="561.8" x2="603.7" y2="527.8"/>
+<line class="dim" x1="136.2" y1="561.8" x2="603.7" y2="561.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="370.0" y="556.8" text-anchor="middle">6 11/16″</text>
+<line class="ext" x1="136.2" y1="591.8" x2="136.2" y2="527.8"/>
+<line class="ext" x1="223.8" y1="591.8" x2="223.8" y2="527.8"/>
+<line class="dim" x1="136.2" y1="591.8" x2="223.8" y2="591.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="180.0" y="586.8" text-anchor="middle">1¼″</text>
+<line class="ext" x1="516.2" y1="591.8" x2="516.2" y2="527.8"/>
+<line class="ext" x1="603.7" y1="591.8" x2="603.7" y2="527.8"/>
+<line class="dim" x1="516.2" y1="591.8" x2="603.7" y2="591.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="560.0" y="586.8" text-anchor="middle">1¼″</text>
+<line class="ext" x1="110.2" y1="158.5" x2="136.2" y2="158.5"/>
+<line class="ext" x1="110.2" y1="527.8" x2="136.2" y2="527.8"/>
+<line class="dim" x1="110.2" y1="158.5" x2="110.2" y2="527.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(104.2,343.1) rotate(-90)" text-anchor="middle">5¼″ front</text>
+<line class="ext" x1="633.7" y1="91.0" x2="603.7" y2="91.0"/>
+<line class="ext" x1="633.7" y1="527.8" x2="603.7" y2="527.8"/>
+<line class="dim" x1="633.7" y1="91.0" x2="633.7" y2="527.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(627.7,309.4) rotate(-90)" text-anchor="middle">6¼″ back</text>
+<line class="ext" x1="440.0" y1="405.3" x2="370.0" y2="405.3"/>
+<line class="ext" x1="440.0" y1="527.8" x2="370.0" y2="527.8"/>
+<line class="dim" x1="440.0" y1="405.3" x2="440.0" y2="527.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="445.0" y="470.5" text-anchor="start">1¾″</text>
+<text class="n" x="370.0" y="493.5" text-anchor="middle">arch, ⅜″ rise</text>
+<text class="angt" x="370.0" y="81.0" text-anchor="middle">top edge 8.2° off square (it sits on the tilted seat)</text>
+<text class="n" x="142.2" y="210.5" text-anchor="start">hinge leaves on this face,</text>
+<text class="n" x="142.2" y="224.5" text-anchor="start">knuckle at the top edge; ¾″ in from each edge</text>
+<text class="n" x="370.0" y="439.3" text-anchor="middle">½″ × ⅛″ magnet, flush (fold detent)</text>
+<line class="ext" x1="374.0" y1="132.7" x2="380.0" y2="257.7"/>
+<text class="n" x="380.0" y="261.7" text-anchor="middle">small circle: ½″ magnet in the top end grain (open detent)</text>
+</svg>

@@ -9,6 +9,8 @@ Builds that aren't furniture: things for the house, the yard and the rod bench.
 
 ## Pages
 
+- [Palo Santo, Tea Light and Incense Stand](/docs/woodworking/projects/palo-santo-incense-stand/) — an 11″ cherry base with an ash dish, a tea-light pocket and a turned brass incense holder, plus a bent ⅛″ brass-rod cradle that holds a palo santo stick over the flame; a printed bending jig makes the cradle's five bends square and symmetrical — designed, not yet built
+- [Barrel Sauna Backrest, Headrest and Foot Pad](/docs/woodworking/projects/barrel-sauna-backrest/) — for a 6′ barrel (Almost Heaven 4-person): a cedar backrest whose ribs follow the curved wall, reclined 8° with a lumbar bulge, a headrest that hooks over its top slat, and a white-oak duckboard for outside the door; no glue or finish inside, 1:1 rib templates attached — designed, not yet built
 - [Staved White Oak Niche Arch](/docs/woodworking/projects/niche-arch/) — nine ripped and glued white oak staves forming the 23″ × 9″ segmental arch of a 44″ niche lining, with a two-rib plywood glue-up form, mitered legs and a table-saw setup; drawings attached
 - [Coopered Fly-Rod Tube](/docs/woodworking/projects/rod-tube/) — octagonal cherry tube from eight tape-rolled staves (22.5° rips) with a 2″ clear bore for a sock'd 9′ 4-piece rod, a welted end, a magnet-held lid with a tether, and a list of 3D-printed glue-up aids; drawings attached
 - [Western NC Birdhouses](/docs/woodworking/projects/birdhouse-plans/) — a bluebird house and a chickadee/titmouse house for Brevard, NC: 8:12 gabled boxes of white oak or cedar with a side door, vent slots and a drained floor, plus printed entrance portals, a quarter-turn latch and pivot caps; drawings and STLs attached

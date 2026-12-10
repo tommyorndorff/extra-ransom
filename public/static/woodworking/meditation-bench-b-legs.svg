@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" role="img" aria-label="Option B legs laid flat: straight bars with parallel angled ends, a pivot hole, a cord hole and a Domino mortise">
+<title>Option B legs laid flat: straight bars with parallel angled ends, a pivot hole, a cord hole and a Domino mortise</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .hinge{fill:#c9a640;stroke:#6b5420;stroke-width:1}
+  .mag{fill:#6b7480;stroke:#2f353c;stroke-width:1}
+  .rail{fill:#d9b080;stroke:#4a3320;stroke-width:1.3}
+  .legI{fill:#e9cfa6;stroke:#4a3320;stroke-width:1.3}
+  .sling{fill:#e9e4d6;stroke:#8a8270;stroke-width:1.3}
+  .slingl{fill:none;stroke:#8a8270;stroke-width:2.2}
+  .cord{fill:none;stroke:#b0452b;stroke-width:1.6}
+  .bolt{fill:#9aa4ad;stroke:#2f353c;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .mort{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:3 2}
+</style>
+<rect class="bg" width="820" height="640"/>
+<text class="h" x="20.0" y="28.0" text-anchor="start">Option B legs, laid flat, inside face up (make 2 of each) — 1 in = 48 px</text>
+<polygon class="leg" points="589.4,108.0 60.0,108.0 139.7,192.0 596.0,192.0 634.5,155.5"/>
+<circle class="bolt" cx="311.0" cy="150.0" r="6.0"/>
+<circle class="mort" cx="166.0" cy="150.0" r="6.0"/>
+<rect class="mort" x="567.1" y="142.4" width="41.6" height="15.1" transform="rotate(-43.5 587.9 150.0)"/>
+<polygon class="hid" points="549.7,153.2 582.7,188.1 626.2,146.8 593.2,111.9"/>
+<text class="h" x="20.0" y="88.0" text-anchor="start">Outer leg (carries the back rail): 1″ × 1¾″ × 11 15/16″ overall</text>
+<text class="n" x="60.0" y="220.0" text-anchor="start">Pivot hole (drill to fit the bolt's barrel) 4⅜″ from the foot centre; ¼″ cord hole 1″ above the floor; foot and top cut 43.5° off square, parallel.</text>
+<text class="n" x="60.0" y="236.0" text-anchor="start">Dashed box: where the rail end lands. Slot: the 8×40 Domino mortise, long axis plumb when the leg stands.</text>
+<polygon class="legI" points="60.0,462.0 538.9,462.0 590.2,420.8 555.7,378.0 164.5,378.0"/>
+<circle class="bolt" cx="356.8" cy="420.0" r="6.0"/>
+<circle class="mort" cx="188.9" cy="420.0" r="6.0"/>
+<rect class="mort" x="522.5" y="412.4" width="41.6" height="15.1" transform="rotate(51.2 543.3 420.0)"/>
+<polygon class="hid" points="543.2,381.6 505.8,411.6 543.4,458.4 580.8,428.4"/>
+<text class="h" x="20.0" y="358.0" text-anchor="start">Inner leg (carries the front rail): 1″ × 1¾″ × 11 1/16″ overall</text>
+<text class="n" x="60.0" y="490.0" text-anchor="start">Pivot hole (drill to fit the bolt's barrel) 5⅛″ from the foot centre; ¼″ cord hole 1″ above the floor; foot and top cut 51.2° off square, parallel.</text>
+<text class="n" x="60.0" y="506.0" text-anchor="start">Dashed box: where the rail end lands. Slot: the 8×40 Domino mortise, long axis plumb when the leg stands.</text>
+<text class="n" x="20.0" y="615.0" text-anchor="start">Foot at the left of each leg. The short plumb cut at the top end trims the point off beside the rail.</text>
+</svg>
