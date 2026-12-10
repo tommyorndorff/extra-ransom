@@ -1,0 +1,739 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>FreshRoast SR800 Upgrades: Extension Tube, Quieter Fan, ESP32 Control | extra-ransom</title><link rel="canonical" href="https://www.extra-ransom.net/docs/coffee-roasting/sr800-upgrades/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.1"/><meta property="og:title" content="FreshRoast SR800 Upgrades: Extension Tube, Quieter Fan, ESP32 Control"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.extra-ransom.net/docs/coffee-roasting/sr800-upgrades/"/><meta property="og:locale" content="en"/><meta property="og:site_name" content="extra-ransom"/><meta name="twitter:card" content="summary_large_image"/><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/common.DVuEKtrL.css"><script type="module" src="/_astro/page.cNngjUgL.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/" class="site-title sl-flex" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>extra-ransom</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/_astro/Search.astro_astro_type_script_index_0_lang.CibB10mu.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj><a href="https://github.com/tommyorndorff/extra-ransom" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="0b2ocp9" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Rods &amp; fishing</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Making rods</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/morgan-hand-mill/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Morgan Hand Mill</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/morgan-hand-mill-manual/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Morgan Hand Mill Manual</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/tapers/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Rod Tapers &amp; Tools</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/printable-rod-tools/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>3D-Printed Rodmaking Tools</span></a></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Binders</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/printed-garrison-binder/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>3D-Printed Garrison Binder</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/garrison-binder/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Garrison Binder</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/new-smithwick-binder/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>&#39;New&#39; Smithwick Binder</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/rod-binder-notes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Rod Binder Notes</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/binders/ring-flyer-binder/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Ring-Flyer Orbit Binder (Design Study)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Builds</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/builds/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/builds/001-sir-d-taper/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Rod 001: Sir D 7&#39; 2pc 4wt</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/builds/002-french-broad-spinning-rod/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Rod 002: 6&#39;6&quot; 2pc Light Spinning (French Broad)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/builds/machining-a-spinning-reel-seat-and-grip/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Machining a Spinning Reel Seat and Building a Grip</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/making/builds/chopsticks/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Bamboo Chopsticks</span></a></li></ul></details></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Trips</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/2026-fips-mouche-yellowstone-dossier/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026 FIPS-Mouche Dossier: Greater Yellowstone</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/2026-colorado-summit-carbondale-dossier/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026 Colorado Dossier: Summit County &amp; Carbondale</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/2026-brevard-dupont-highlands-dossier/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026 Western NC Dossier: Brevard, DuPont &amp; the Highlands Plateau</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/2026-harbor-island-surf-fishing-dossier/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026 Harbor Island Dossier: Surf Fishing &amp; Blue Crab</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/rods-and-fishing/trips/2026-harbor-island-dolphin-watching-dossier/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026 Harbor Island Dossier: Dolphin Watching &amp; Strand Feeding</span></a></li></ul></details></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Woodworking</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="5"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/printed-tools/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>3D-Printed Shop Tools</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/tool-links/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tool Links</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/market-products/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Top Ten Market Products</span></a></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Furniture plans</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="6"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/cherry-hallway-console/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Cherry Hallway Console</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/cherry-console-with-bench/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Cherry Console + Slide-Under Chest Bench</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/modern-craftsman-console/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Modern Craftsman 2-Drawer Console</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/heartwood-shaker-nightstand/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Heartwood Shaker 3-Drawer Nightstand</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/jewelers-tool-chest/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Jeweler&#39;s Traveling Tool Chest</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/picture-frame/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Mitered Picture Frame, 1¼″ × ⅞″ Profile</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/shaker-coffee-table/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Shaker 2-Drawer Coffee Table</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/water-filter-stand/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Gravity Water-Filter Floor Stand</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/split-top-roubo-outfeed-bench/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Split-Top Roubo Bench + Table-Saw Outfeed</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/plant-hanger-bracket/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Plant-Hanger Wall Bracket</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/swing-arm-plant-hanger/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Swing-Arm Plant Hanger</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/swoop-plant-hanger/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Fixed Swoop Plant Hanger</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/photo-mantle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Cherry Photo Mantle</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/furniture-plans/cherry-corner-table/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Cherry Three-Leg Corner Table</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Shop projects</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="7"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/woggle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Turned Woggle (Scarf Ring)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/serving-tray/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Serving Tray 6″ × 16″</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/cutting-boards/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Cutting Boards</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/birdhouse-plans/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Western NC Birdhouses</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/niche-arch/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Staved White Oak Niche Arch</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/rod-tube/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Coopered Fly-Rod Tube</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/projects/stair-railing/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stair Railing (In Progress)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Shop jigs &amp; tools</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="8"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/taper-jig/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Fence-Riding Taper Jig</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/scarf-jig/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Adjustable Scarf Jig</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/tenoning-jig/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Miter-Slot Tenoning Jig</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/overarm-dust-arm/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overarm Dust-Collection Arm</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/shop-jigs/drill-press-fence/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drill Press Fence Table (Ryobi 10″)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Vernacular furniture</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="9"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/research/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Vernacular Furniture: Research</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/tools/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tools for Stick Chairs</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/stick-stool/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stick Stool (First Build)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/milk-stool/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Milk Stool (First Build)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/creepie/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Creepie / Five-Boarded Stool</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/woodworking/vernacular-furniture/next-up/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Next Up: a Welsh Stick Chair</span></a></li></ul></details></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Coffee roasting</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="10"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/artisan-linux-setup/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Artisan on Headless Linux</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/logging-roasts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Logging Roasts to This Site</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/sr800-upgrades/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>FreshRoast SR800 Upgrades: Extension Tube, Quieter Fan, ESP32 Control</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/fluid-bed-roaster/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>DIY 1 lb Fluid-Bed Roaster (240 V, Artisan-Controlled)</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/coffee-roasting/2026-07-05-honduras-finca-el-conejo-catuai-organic/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>2026-07-05 Honduras Finca El Conejo, Catuaí (Organic)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Hydroponics</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="11"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/the-tower/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>The Tower: Parts, Pot, and Pump</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/sourcing-in-the-usa/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tower Sourcing in the USA: Pot and Center Pipe</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/tower-section-joiners/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tower Section Joiners: Glued Pads and Bolted Bridges</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/hydroponics-101/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Hydroponics 101</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/seed-starting/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Seed Starting for Hydroponics</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/plant-selection/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Plant Selection for the Tower</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/garage-grow-setup/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Garage Grow Setup</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/build-log/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Build Log</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/hydroponics/ph-ec-meter/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Continuous pH and EC Meter (ESP32)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Miscellany</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="12"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/queens-pizza-screens/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Queens-Style Pizza Screens: Project Plan</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/eink-gift-frames/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>E-ink Poem Frames: Gift Build</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/water-filtration-brevard-black-mountain/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Water Filtration: Brevard and Black Mountain, NC</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/barn-lamp-shade/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Barn Lamp Shade: 3D-Printed, 12″ for a UNO Fitter</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/led-candlestick/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>LED Candlestick: Brass Stem, Printed Base, Touch Collar</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/mocktails/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Six Mocktails: Coconut, Citrus, a Not-a-Mule, and Three for the Beach</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/sonos-beam-under-tv-mount/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Sonos Beam (Gen 2) Under-TV Hanger for an LG B6E</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/dog-biscuits-pumpkin-peanut-butter/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Dog Biscuits: Pumpkin and Peanut Butter</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/drinkmate-sodastream-5lb-co2/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Converting a Threaded SodaStream/Drinkmate to a 5 lb CO2 Tank</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/barrel-sauna-roof-and-porch/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Barrel Sauna Roof and Porch Plan</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/dog-chews-banana-oat/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Dog Chews: Banana and Oat</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/fall-vegetable-soup-tiny-pasta/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Fall Vegetable Soup with Tiny Pasta</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/naan-bread/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Naan Bread</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/drift-boat-build/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drift Boat Build: Hull First, Buy the Seats</span></a></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Meal prep</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="13"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2026-11-30-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Nov 30, 2026</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2026-12-07-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Dec 7, 2026</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2026-12-14-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Dec 14, 2026</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2026-12-21-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Dec 21, 2026</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2026-12-28-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Dec 28, 2026</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2027-01-04-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Jan 4, 2027</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2027-01-11-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Jan 11, 2027</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2027-01-18-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Jan 18, 2027</span></a></li><li data-astro-cid-rmhv4bp6><a href="/docs/miscellany/meal-prep/2027-01-25-week/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meal Prep: Week of Jan 25, 2027</span></a></li></ul></details></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><a href="https://github.com/tommyorndorff/extra-ransom" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#what-is-known-about-the-sr800" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>What is known about the SR800</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#order-of-work" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Order of work</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#measure-first-outside" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Measure first (outside)</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#bean-probe" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Bean probe</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#extension-tube" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Extension tube</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#what-an-extension-does-and-does-not-do" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>What an extension does and does not do</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#commercial-references" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Commercial references</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#geometry" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Geometry</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#materials" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Materials</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#joints" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Joints</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#test-sequence" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Test sequence</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#noise" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Noise</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#measuring" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Measuring</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#interventions-least-to-most-invasive" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Interventions, least to most invasive</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#must-not" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Must not</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#teardown-record" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Teardown record</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#esp32-control-what-the-teardown-decides" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ESP32 control: what the teardown decides</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#prior-work-and-how-little-of-it-applies" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Prior work, and how little of it applies</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#decision-tree-keyed-on-the-teardown" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Decision tree, keyed on the teardown</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#fixed-rules-whatever-the-answers" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Fixed rules, whatever the answers</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#firmware-later" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Firmware, later</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#bill-of-materials-draft" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Bill of materials (draft)</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#measuring-and-test" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Measuring and test</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#probe-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Probe parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#tube-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Tube parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#noise-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Noise parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#control-after-teardown" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Control (after teardown)</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#safety" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Safety</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#verify-before-trusting-it" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Verify before trusting it</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#open-questions" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Open questions</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#sources" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sources</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#build-log" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Build log</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#what-is-known-about-the-sr800" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>What is known about the SR800</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#order-of-work" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Order of work</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#measure-first-outside" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Measure first (outside)</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#bean-probe" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Bean probe</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#extension-tube" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Extension tube</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#what-an-extension-does-and-does-not-do" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>What an extension does and does not do</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#commercial-references" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Commercial references</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#geometry" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Geometry</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#materials" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Materials</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#joints" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Joints</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#test-sequence" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Test sequence</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#noise" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Noise</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#measuring" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Measuring</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#interventions-least-to-most-invasive" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Interventions, least to most invasive</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#must-not" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Must not</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#teardown-record" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Teardown record</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#esp32-control-what-the-teardown-decides" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ESP32 control: what the teardown decides</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#prior-work-and-how-little-of-it-applies" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Prior work, and how little of it applies</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#decision-tree-keyed-on-the-teardown" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Decision tree, keyed on the teardown</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#fixed-rules-whatever-the-answers" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Fixed rules, whatever the answers</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#firmware-later" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Firmware, later</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#bill-of-materials-draft" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Bill of materials (draft)</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#measuring-and-test" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Measuring and test</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#probe-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Probe parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#tube-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Tube parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#noise-parts" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Noise parts</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#control-after-teardown" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Control (after teardown)</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#safety" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Safety</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#verify-before-trusting-it" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Verify before trusting it</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#open-questions" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Open questions</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#sources" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sources</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#build-log" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Build log</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>FreshRoast SR800 Upgrades: Extension Tube, Quieter Fan, ESP32 Control</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>A plan for improving the FreshRoast SR800 (120 V) that roasts the coffee here today, while the <a href="/docs/coffee-roasting/fluid-bed-roaster/">DIY fluid-bed roaster</a> remains unbuilt. Three things are on the list: a taller chamber (an extension tube) so the chaff has somewhere to go and the fan and heat can run lower late in the roast, less fan noise, and later, ESP32 control of the heater and fan under Artisan. The page is deliberately a measure-first plan. Research on this roaster was thin, so most of what follows is a list of things to measure, with blank tables to fill in at the bench.</p>
+<blockquote>
+<p><strong>Status (2026-12-09):</strong> designed, not built. Nothing has been opened, measured or bought. The SR800’s internals are unknown. There is deliberately no schematic, pin map, firmware or drawing here: the control design is a second pass, after the roaster has been opened and the <a href="#teardown-record">teardown record</a> filled in. Prices in the <a href="#bill-of-materials-draft">bill of materials</a> were checked on 2026-12-09; the custom glass tube could not be priced.</p>
+</blockquote>
+<p>Evidence tags used on this page: <strong>(stated)</strong> a maker’s or vendor’s own figure; <strong>(derived)</strong> calculated from other numbers on the page; <strong>(est.)</strong> engineering judgement; <strong>(SR500)</strong> from a teardown of the older SR500, not confirmed for the SR800; <strong>(unverified)</strong> seen only in a search-result snippet, page not read. A number with no tag is a measurement or fact from this site’s own logs.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="what-is-known-about-the-sr800">What is known about the SR800</h2><a class="sl-anchor-link" href="#what-is-known-about-the-sr800"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “What is known about the SR800”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supply</td>
+<td>120 V</td>
+<td>the SR800 as sold in the US</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>1750 W</td>
+<td>retailer listings <strong>(unverified)</strong></td>
+</tr>
+<tr>
+<td>Practical batch</td>
+<td>220 g, the one logged roast</td>
+<td><a href="/docs/coffee-roasting/2026-07-05-honduras-finca-el-conejo-catuai-organic/">2026-07-05 Honduras roast</a></td>
+</tr>
+<tr>
+<td>Probe</td>
+<td>one 1.5 × 100 mm K-type in a 1/8 NPT compression fitting, read by a Phidget VINT hub and TMP1101 input</td>
+<td><a href="/docs/coffee-roasting/">equipment list</a></td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>about 75-80 dB</td>
+<td>one review site <strong>(unverified)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The one logged roast showed three problems. It ran too dark, chaff matted at the top of the chamber and did not pass into the lid (a chaff collector extension is already on order), and the bean probe read negative after the charge and spiked for the first three minutes.</p>
+<p>What is not known, and what this page therefore treats as unknown:</p>
+<ul>
+<li>Every chamber and chaff collector dimension.</li>
+<li>The heater arrangement: how many coils, and their resistance.</li>
+<li>The fan type (AC or DC), how it is powered, and its intake path.</li>
+<li>Which protection devices are fitted, their ratings and where they sit.</li>
+<li>Joint and glass temperatures at any point in a roast.</li>
+<li>Whether anyone has documented a DIY SR800 extension tube, a noise fix, or an ESP32 or Artisan control build for this roaster. No such write-up was found.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="order-of-work">Order of work</h2><a class="sl-anchor-link" href="#order-of-work"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Order of work”</span></a></div>
+<ol>
+<li><strong>Outside measurements and a noise baseline.</strong> Calipers and a sound meter; nothing is opened.</li>
+<li><strong>Bean probe.</strong> The cheapest improvement, and every later step depends on a bean temperature that can be trusted.</li>
+<li><strong>Extension tube.</strong></li>
+<li><strong>Teardown record.</strong> Open the base, record, close it again. Nothing is changed.</li>
+<li><strong>Control design,</strong> as a later and separate change, from the teardown answers.</li>
+</ol>
+<p>Steps 1 to 3 need no opening of the base and give the most benefit for the least risk: the mains wiring, the heater and the stock protection are untouched, and the roaster can be put back to stock at any point. Control is last because it is the only step that can make the roaster less safe than it is now, and because its design depends entirely on facts that are not known until step 4.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="measure-first-outside">Measure first (outside)</h2><a class="sl-anchor-link" href="#measure-first-outside"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Measure first (outside)”</span></a></div>
+<p>Do this unplugged and cold, with calipers. Record to the nearest 0.1 mm where the caliper allows. The tube design in the <a href="#extension-tube">extension tube section</a> is parametric on these numbers; none are assumed.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What to measure</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chamber</td>
+<td>outside diameter, top</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chamber</td>
+<td>outside diameter, bottom</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chamber</td>
+<td>inside diameter, top and bottom</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chamber</td>
+<td>wall thickness</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chamber</td>
+<td>overall height, and whether the bore tapers</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Base seat</td>
+<td>how the chamber seats on the base (rim, step, gasket), diameter and depth</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chaff collector</td>
+<td>lower lip outside and inside diameter</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chaff collector</td>
+<td>depth the lip enters the chamber, or overlap</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Seals</td>
+<td>how each joint seats, and the cross-section of any seal</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Stack</td>
+<td>height from the base seat to the underside of the collector</td>
+<td>to measure</td>
+</tr>
+</tbody>
+</table>
+<p>The chaff collector extension on order (see the Honduras log) changes the collector’s lower lip. Measure the collector actually in use when the tube is built, and design the tube around that one.</p>
+<p>Take the noise baseline now, so it is on record before anything changes. The method is in <a href="#noise">Noise</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="bean-probe">Bean probe</h2><a class="sl-anchor-link" href="#bean-probe"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Bean probe”</span></a></div>
+<p>The logged roast shows the problem: after the charge the bean probe went negative, then spiked to 350-370°F twice, too fast to be real bean-mass heating. Two likely causes are on record, neither confirmed.</p>
+<ul>
+<li><strong>Polarity.</strong> A Home-Barista thread on a probe in an SR800 reports a user’s negative readings suspected to be reversed polarity <strong>(unverified)</strong>: <a href="https://www.home-barista.com/roasting/thermocouple-probe-in-sr800-t91623.html">thermocouple probe in SR800</a>. Check the probe’s connections against the TMP1101’s channel markings, and confirm by warming the tip in a hand and watching the sign.</li>
+<li><strong>Placement.</strong> The same thread reports that a probe near the chaff collector read the collector, not the beans, and that a 200 mm probe pushed into the bean mass works and is just long enough with the OEM tube <strong>(unverified)</strong>. The existing 100 mm probe is likely too short once a tube is added <strong>(est.)</strong>.</li>
+</ul>
+<p>The probe’s entry point and length are derived from the measured stack height, not stated: once the stack row of the table above is filled in, the probe has to reach the bean mass with its tip clear of the collector, and the fitting has to enter below the point where the tube joins. Do not drill the chamber glass. Keep the probe’s present entry point if a longer probe from there still reaches the beans; if it does not, the alternative the thread describes is a long probe from the top, down into the bean mass. The choice waits on the measurements.</p>
+<p>Check the thermocouple connection and seating before the next roast either way, as the Honduras log already says.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="extension-tube">Extension tube</h2><a class="sl-anchor-link" href="#extension-tube"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Extension tube”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="what-an-extension-does-and-does-not-do">What an extension does and does not do</h3><a class="sl-anchor-link" href="#what-an-extension-does-and-does-not-do"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “What an extension does and does not do”</span></a></div>
+<p>Sweet Maria’s, which sells Fresh Roast’s own glass extension tube for the SR540 and SR800, says it does not increase batch size, that it allows lower fan and heat settings late in the roast, and that overfilling can plug the chaff basket and cause a chaff fire <strong>(unverified)</strong>: <a href="https://www.sweetmarias.com/products/freshroast-coffee-roaster-glass-extension-tube-sr800">Sweet Maria’s listing</a>. One Home-Barista owner reports the roaster is much quieter at the lower fan speed an extended chamber allows, and that first crack is easier to hear <strong>(unverified)</strong> (see <a href="#noise">Noise</a>). A tube is therefore a way to give the beans and chaff more room, not a way to roast a bigger batch. Keep the batch at 220 g or less <strong>(est.)</strong>.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="commercial-references">Commercial references</h3><a class="sl-anchor-link" href="#commercial-references"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Commercial references”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Detail</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fresh Roast glass extension tube, SR540/SR800</td>
+<td>$79.00 <strong>(stated)</strong> at <a href="https://burmancoffee.com/product/accessories/roaster-parts/freshroast-sr-540-800-extension-tube/">Burman Coffee</a>, whose page gives no dimensions. Other listings describe it as 10.25″ tall with high-temperature silicone base bands and a double-lip mid seal <strong>(unverified)</strong></td>
+<td><a href="https://www.sweetmarias.com/products/freshroast-coffee-roaster-glass-extension-tube-sr800">Sweet Maria’s</a>, <a href="https://morebeer.com/products/glass-extension-tube-fresh-roast-coffee-roasters-sr540-sr800">MoreBeer</a></td>
+</tr>
+<tr>
+<td>Razzo Roasting chambers</td>
+<td>9.5″ and 12″ versions; no dimensions found</td>
+<td><strong>(unverified)</strong></td>
+</tr>
+<tr>
+<td>Home Roasting Supplies</td>
+<td>lists Fresh Roast extension tubes and, separately, replacement silicone bands for them at $8.00; no dimensions or temperature rating found</td>
+<td><a href="https://homeroastingsupplies.com/products/sr800-and-sr540-extension-tube">Home Roasting Supplies</a> <strong>(unverified)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The OEM tube may well cost less than a custom-cut borosilicate tube plus joints, and buying it is a legitimate outcome of the measuring step. On 2026-12-09 no US supplier was found selling single cut-to-length pieces of borosilicate tube in this size range, so the custom tube is a quote from a scientific glassblower or a tubing distributor, and the comparison waits on that quote. No stock-chamber diameters, no documented DIY SR800 tube and no joint temperatures were found, so the design below is built from the owner’s own measurements.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="geometry">Geometry</h3><a class="sl-anchor-link" href="#geometry"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Geometry”</span></a></div>
+<p>The extension sits between the stock chamber and the chaff collector. Three rules fix its shape:</p>
+<ul>
+<li><strong>Lower end:</strong> reproduces the seat the chaff collector presents to the chamber rim, so the tube sits on the stock chamber the way the collector does.</li>
+<li><strong>Upper end:</strong> reproduces the chamber rim, so the stock chaff collector fits on the tube unchanged.</li>
+<li><strong>Bore:</strong> the tube’s inner diameter matches the measured chamber inner diameter, so the air column has no step. A step is a place for chaff to catch.</li>
+</ul>
+<p>Length is <strong>(est.)</strong>, anchored on the OEM tube’s 10.25″ <strong>(unverified)</strong>. Start from that figure, and let the measured stack height, the collector clearance and the probe length decide whether to go shorter. A taller column also needs a longer probe, so settle length and probe together.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="materials">Materials</h3><a class="sl-anchor-link" href="#materials"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Materials”</span></a></div>
+<p>First choice is borosilicate glass cut and fire-polished by the supplier, so the cut ends are not sharp and are less likely to start a crack. Second choice is stainless tube, which loses the view of the beans but is robust.</p>
+<p>Do not use any of these in the hot air path:</p>
+<ul>
+<li>Any thermoplastic or 3D-printed part.</li>
+<li>Soda-lime glass: jars, bottles, and lamp chimneys of unknown glass.</li>
+<li>Galvanised or plated tube.</li>
+<li>Foam, rubber or neoprene gaskets.</li>
+<li>Adhesive tapes as a seal.</li>
+</ul>
+<div class="sl-heading-wrapper level-h3"><h3 id="joints">Joints</h3><a class="sl-anchor-link" href="#joints"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Joints”</span></a></div>
+<p>The OEM tube uses high-temperature silicone bands at its base and a double-lip seal at its middle <strong>(unverified)</strong>. A DIY tube can use the same kind of part. The silicone’s rating must be read from the part’s own datasheet and must exceed the measured joint temperature with margin. No joint temperature is quoted here because none was found: measure the stock chamber’s joints and glass surface first, as the first test below, with a surface thermocouple.</p>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Temperature, hot empty</th>
+<th>Temperature, full batch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Glass surface, mid-chamber</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Glass surface, near top</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Chamber to base joint</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>Collector to chamber joint</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="test-sequence">Test sequence</h3><a class="sl-anchor-link" href="#test-sequence"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Test sequence”</span></a></div>
+<p>Run these in order; do not move on until each passes. Stop at once if any stop condition appears.</p>
+<ol>
+<li><strong>Cold, air only.</strong> Fan on, heat off, no beans. Check the stack seats squarely, nothing rattles, nothing leaks at the joints, and the tube does not walk. Stop if any joint is loose or the stack tilts.</li>
+<li><strong>Hot and empty.</strong> Heat on, no beans, while logging joint and glass surface temperatures. Compare each with the rating of the part at that joint. Stop if any part approaches its rating, if a seal softens or smells, or if the glass shows a crack or chip.</li>
+<li><strong>Half batch.</strong> About 110 g <strong>(est.)</strong>, attended. Watch that the chaff leaves the beans and reaches the collector rather than matting. Stop if chaff packs against the collector.</li>
+<li><strong>Full batch.</strong> The usual 220 g, attended. Check the collector afterwards for how much chaff is in it and whether the bean mass reached the top.</li>
+</ol>
+<p>Empty the chaff collector after every roast.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="noise">Noise</h2><a class="sl-anchor-link" href="#noise"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Noise”</span></a></div>
+<p>Plausible sources, by judgement <strong>(est.)</strong>: the blower itself, air turbulence in the intake, and the base and table resonating. The one published figure is about 75-80 dB from a review site <strong>(unverified)</strong>. An owner in a <a href="https://www.home-barista.com/roasting/is-fresh-roast-sr-800-extremely-loud-t73668.html">Home-Barista thread</a> reports the roaster is much quieter at the lower fan speed an extended chamber allows, and that first crack is easier to hear <strong>(unverified)</strong>. No SR800-specific muffler or enclosure write-up was found.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="measuring">Measuring</h3><a class="sl-anchor-link" href="#measuring"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Measuring”</span></a></div>
+<p>Use the same method before and after every change. A-weighted, fast response, 1 m from the roaster at a fixed height and position, in the same room with the same door and window state, at each fan setting. A phone app is only indicative; use it for comparison, not as an absolute figure. Measure with the fan running and the heat off if the roaster allows it (the cool cycle), so the test does not need beans in the chamber.</p>
+<table>
+<thead>
+<tr>
+<th>Fan setting</th>
+<th>dBA before</th>
+<th>dBA after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lowest</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>mid</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>highest</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td>ambient (roaster off)</td>
+<td>to measure</td>
+<td>to measure</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="interventions-least-to-most-invasive">Interventions, least to most invasive</h3><a class="sl-anchor-link" href="#interventions-least-to-most-invasive"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Interventions, least to most invasive”</span></a></div>
+<ol>
+<li><strong>Run the fan lower.</strong> With the stock controls this is within what the roaster is designed to do, and it is the only fix an owner reports. The tube is what makes it practical late in the roast. The hazard of low fan with heat applies once the stock control is replaced, and that is what the interlocks in <a href="#esp32-control-what-the-teardown-decides">ESP32 control</a> are for.</li>
+<li><strong>An isolation pad under the base,</strong> to stop the table acting as a sounding board. Keep it away from vents and anything that could get hot.</li>
+<li><strong>Move the roaster</strong> off resonant or reflective surfaces.</li>
+<li><strong>A free-standing baffle</strong> that deflects sound without enclosing the roaster.</li>
+<li><strong>Intake ducting or a muffler,</strong> only after the teardown has identified where the intake is and how air reaches it.</li>
+<li><strong>Fan-speed control</strong> as part of the later control change.</li>
+<li><strong>Replace the blower,</strong> last, and only with the teardown’s fan answers in hand.</li>
+</ol>
+<div class="sl-heading-wrapper level-h3"><h3 id="must-not">Must not</h3><a class="sl-anchor-link" href="#must-not"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Must not”</span></a></div>
+<ul>
+<li>No restricted intake: the fan must get its full free air.</li>
+<li>No enclosure that traps heat or recirculates exhaust.</li>
+<li>No foam or fabric where chaff or hot air can reach it.</li>
+</ul>
+<p>Crack audibility is part of the goal: a change that makes the roaster quieter but hides first crack is not an improvement.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="teardown-record">Teardown record</h2><a class="sl-anchor-link" href="#teardown-record"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Teardown record”</span></a></div>
+<p>This is a record, not a repair. Opening the base is the first step that exposes mains wiring, and it may affect any warranty.</p>
+<p>Rules for the whole teardown:</p>
+<ul>
+<li>Unplugged, and never powered while the case is open.</li>
+<li>Discharge any filter capacitor through a resistor before touching the board.</li>
+<li>Photograph every board and connector before disturbing anything, and again after.</li>
+<li>Heater resistance is measured at the element terminals inside. The SR800’s controls are electronic, so measuring at the plug tells you nothing.</li>
+</ul>
+<p>The SR500 column is for comparison only. Every entry in it is <strong>(SR500)</strong> from the <a href="https://www.roastgeek.com/wordpress/tag/teardown">roastgeek SR500 teardown</a> (<a href="https://web.archive.org/web/2024/https://www.roastgeek.com/wordpress/tag/teardown">archive</a>) and is not confirmed for the SR800.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What to record</th>
+<th>SR500 for comparison</th>
+<th>SR800 (to fill in)</th>
+<th>What it decides</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nameplate</td>
+<td>voltage, current, power as printed</td>
+<td>about 1520 W measured at 120 V <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>real current, and the rating the heater control must carry</td>
+</tr>
+<tr>
+<td>Heater</td>
+<td>number of coils and any taps; cold resistance of each, at the element terminals</td>
+<td>a main outer coil plus a small centre coil that is always on <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>real wattage and current; whether the fan supply comes off a heater coil</td>
+</tr>
+<tr>
+<td>Fan motor</td>
+<td>label, AC or DC, how it is fed</td>
+<td>DC blower fed about 20 V DC from the centre coil through a bridge rectifier and a capacitor on the motor <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>whether the fan can be driven independently of the heater at all</td>
+</tr>
+<tr>
+<td>Thermal fuse</td>
+<td>marking, rating, where it sits in the circuit</td>
+<td>ThermoDisc Microtemp G4A01216C, 216 °C, one-shot <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>what stays in series with the heater</td>
+</tr>
+<tr>
+<td>Bimetal switch</td>
+<td>marking, rating, where it sits</td>
+<td>Klixon YS10, 150 °C <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Temperature sensor</td>
+<td>type and location</td>
+<td>an NTC on the heater housing <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>whether the stock sensor can be reused or must be added to</td>
+</tr>
+<tr>
+<td>Power board</td>
+<td>triac and optoisolator part numbers, any zero-cross circuit, board markings</td>
+<td>BTA08 and BTA16 triacs, MOC3043 optoisolator <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>whether the stock power stage can be driven by an ESP32</td>
+</tr>
+<tr>
+<td>Fan-speed control</td>
+<td>how the fan setting reaches the board</td>
+<td>a fan-speed pot on connector JP2 <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>where a controller can inject a fan command</td>
+</tr>
+<tr>
+<td>Logic board</td>
+<td>microcontroller marking, how knobs and buttons reach it</td>
+<td>a separate Atmel logic board <strong>(SR500)</strong></td>
+<td>to measure</td>
+<td>keep or replace the stock board</td>
+</tr>
+<tr>
+<td>Air intake</td>
+<td>location, path, any filter</td>
+<td>not recorded</td>
+<td>to measure</td>
+<td>feeds the <a href="#noise">noise</a> section</td>
+</tr>
+</tbody>
+</table>
+<p>Record the board markings you cannot read as photographs, not guesses.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="esp32-control-what-the-teardown-decides">ESP32 control: what the teardown decides</h2><a class="sl-anchor-link" href="#esp32-control-what-the-teardown-decides"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “ESP32 control: what the teardown decides”</span></a></div>
+<p>This section is a decision tree and a set of fixed rules. It contains no pin map or wiring, because there is nothing yet to wire to.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="prior-work-and-how-little-of-it-applies">Prior work, and how little of it applies</h3><a class="sl-anchor-link" href="#prior-work-and-how-little-of-it-applies"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Prior work, and how little of it applies”</span></a></div>
+<ul>
+<li><strong>SR500:</strong> the same roastgeek author rebuilt an SR500 with an Arduino, an H11AA1 zero-cross detector, two Q4015L5 triacs driven by MOC3052 optoisolators, and moved the fan to a separate 25 VAC transformer <strong>(SR500)</strong>. That is a useful pattern, not a recipe for the SR800.</li>
+<li><strong>SR800:</strong> no SR800 teardown and no open-source SR800 ESP32 or Artisan build was found. <a href="https://docs.artisan.tools/desktop/machines/">Artisan’s machine list</a> names only the SR900 among Fresh Roast machines.</li>
+<li><strong>Other roasters on ESP32:</strong> a <a href="https://sites.google.com/view/coffee4randy/roaster/esp32">coffee4randy ESP32 roaster</a> (<a href="https://web.archive.org/web/2024/https://sites.google.com/view/coffee4randy/roaster/esp32">archive</a>) uses an ESP32, a MAX6675, an SSR on PWM and the TC4 protocol to Artisan over USB serial or Bluetooth, and notes the loop has to answer inside Artisan’s serial timeout. A <a href="https://hackaday.io/project/186852-automated-coffee-bean-roaster">Hackaday.io automated roaster</a> (<a href="https://web.archive.org/web/2024/https://hackaday.io/project/186852-automated-coffee-bean-roaster">archive</a>) uses an ESP32 and an SSR, forces the fan to full and stops if heat is on without fan, and checks for over-temperature. The <a href="https://github.com/lerebel103/hottop-sidecar-firmware">hottop-sidecar firmware</a> keeps the stock board, adds a hardware watchdog and a thermocouple cut-off, and its author warns of fire risk. None is an SR800.</li>
+<li><strong>Commercial:</strong> RoastLink CORE, a WiFi dual-probe controller aimed at the SR800 and SR540, was listed as a preorder at around $290 and described as beta <strong>(unverified)</strong>. It is an alternative to building any of this, and worth a look before committing to a custom controller.</li>
+</ul>
+<div class="sl-heading-wrapper level-h3"><h3 id="decision-tree-keyed-on-the-teardown">Decision tree, keyed on the teardown</h3><a class="sl-anchor-link" href="#decision-tree-keyed-on-the-teardown"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Decision tree, keyed on the teardown”</span></a></div>
+<p>Read the teardown record top to bottom. The first question that is not yet answered is the one that blocks the design.</p>
+<ol>
+<li><strong>Is the fan independent of the heater?</strong> If the blower runs from its own supply or its own winding, the fan can be controlled on its own. If it runs from a rectified tap off a heater coil, as on the SR500 <strong>(SR500)</strong>, then the fan and that coil are one circuit: the fan cannot run without that coil heating, and changing the fan speed changes that coil’s heat. A controller that needs heat fully off with the fan on, or a fan it can set freely, would first have to move the fan to its own supply, as the SR500 author did. That is the single most consequential unknown.</li>
+<li><strong>Is the fan DC or AC?</strong> DC: PWM from a separate supply, the SR500 author’s route. AC: phase control.</li>
+<li><strong>Keep the stock board or replace it?</strong> Keeping it means injecting commands where the stock knobs do. Replacing it means taking over the power stage entirely, which makes the fixed rules below the only protection besides the stock devices.</li>
+<li><strong>What current does the heater draw?</strong> Measured resistance gives the real current (derived from the record), which sizes the switching device.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Teardown answer</th>
+<th>What it points to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fan fed from a heater coil tap, no independent supply</td>
+<td>Decide first whether the fan moves to its own supply; until it does, only the main coil can be switched and the fan cannot be set independently</td>
+</tr>
+<tr>
+<td>Fan on its own supply, DC</td>
+<td>PWM or voltage control of the fan from a separate supply</td>
+</tr>
+<tr>
+<td>Fan on its own supply, AC</td>
+<td>Phase control of the fan</td>
+</tr>
+<tr>
+<td>Heater on a triac with a zero-cross stage</td>
+<td>Burst-fire the heater as the fluid-bed design does, sized from the measured current</td>
+</tr>
+<tr>
+<td>Stock logic board present and driveable</td>
+<td>Inject at the stock control points and keep the board</td>
+</tr>
+<tr>
+<td>Stock logic board not usable</td>
+<td>Replace it, and rely on the fixed rules and the stock protection</td>
+</tr>
+<tr>
+<td>Stock sensor on the heater housing</td>
+<td>Keep it as a stock protection input</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="fixed-rules-whatever-the-answers">Fixed rules, whatever the answers</h3><a class="sl-anchor-link" href="#fixed-rules-whatever-the-answers"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Fixed rules, whatever the answers”</span></a></div>
+<ul>
+<li><strong>Every stock over-temperature device stays in series with the heater.</strong> On the SR500 that is a thermal fuse and a bimetal switch <strong>(SR500)</strong>; on the SR800 it is whatever the teardown finds. None is removed, bypassed or relocated.</li>
+<li><strong>No heat without the fan proven running.</strong> Proven means measured, not commanded.</li>
+<li><strong>A minimum fan for any heat,</strong> set from measurement and not from a guess.</li>
+<li><strong>Latched over-temperature trips</strong> on the bean and air probes. A trip stays tripped until a person resets it.</li>
+<li><strong>A watchdog.</strong> If the control loop stops, heat goes off.</li>
+<li><strong>Loss of Artisan communication forces cool-down.</strong></li>
+<li><strong>Reset state is heat off and fan on.</strong> The hardware must default to that when the ESP32 resets, is flashing, or loses power.</li>
+<li><strong>One over-temperature cut-out that does not depend on the ESP32.</strong> In addition to the stock devices, an independent device watches the air temperature.</li>
+</ul>
+<p>Firmware is not the safety system, as on the <a href="/docs/coffee-roasting/fluid-bed-roaster/#safety">fluid-bed page</a>. A firmware trip is a convenience; the protection that matters is the hardware that works when the firmware does not.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="firmware-later">Firmware, later</h3><a class="sl-anchor-link" href="#firmware-later"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Firmware, later”</span></a></div>
+<p>The firmware would be a port of <code dir="auto">firmware/fluid-bed-roaster/</code>, not new code. Nothing is written here. From reading that firmware’s README and <code dir="auto">config.h</code>:</p>
+<ul>
+<li><strong>Carries over:</strong> the state machine and fault latch; the MAX31856 thermocouple path; the TC4 serial parser for Artisan, with its <code dir="auto">READ</code>, <code dir="auto">CHAN</code>, <code dir="auto">UNITS</code>, <code dir="auto">FILT</code>, <code dir="auto">OT1</code>, <code dir="auto">OT2</code> and <code dir="auto">PID</code> commands and the <code dir="auto">ARM</code>, <code dir="auto">CHARGE</code>, <code dir="auto">COOL</code>, <code dir="auto">IDLE</code>, <code dir="auto">RESET</code> and <code dir="auto">STATUS</code> actions; the PID loop; the burst-fire heater window; the comms timeout that forces cool-down; the watchdog.</li>
+<li><strong>Re-derived for the SR800:</strong> the pin map; the drivers for whatever the heater and fan stages turn out to be; every threshold in <code dir="auto">config.h</code> (fan limits, the fan-to-heat cap, over-temperature trips, the no-rise and shorted-output windows, PID gains); the heater and fan timing for a 120 V machine with a different heater and blower (the fluid-bed design is 240 V); and the hardware fail-safe state, which on the fluid-bed design holds the blower on when the ESP32 resets and would need its own answer here.</li>
+<li><strong>Not applicable:</strong> the fluid-bed’s 24 VAC safety chain, contactor and airflow switch. The SR800’s equivalent is whatever the teardown shows it already has, plus the one independent cut-out above.</li>
+</ul>
+<p>Artisan would see this as a TC4 machine, alongside or instead of the Phidget path. Artisan’s own machine list only covers the SR900, so expect to configure it as a generic TC4 device.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="bill-of-materials-draft">Bill of materials (draft)</h2><a class="sl-anchor-link" href="#bill-of-materials-draft"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Bill of materials (draft)”</span></a></div>
+<p>Prices in USD, checked 2026-12-09, before tax and shipping. <strong>†</strong> marks a price seen only in a search result, because the retailer’s page would not load. Nothing here has been bought. Control parts are not priced at all until the teardown says what is needed.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="measuring-and-test">Measuring and test</h3><a class="sl-anchor-link" href="#measuring-and-test"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Measuring and test”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Qty</th>
+<th>Example</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digital caliper, 6″</td>
+<td>1</td>
+<td>iGaging IP54, 0–6″</td>
+<td>$46.49†</td>
+<td>for the outside measurements</td>
+</tr>
+<tr>
+<td>Sound level meter</td>
+<td>1</td>
+<td>TOPTES TS-501B, 30–130 dB, A-weighted</td>
+<td>$29.99†</td>
+<td>for the noise table</td>
+</tr>
+<tr>
+<td>K-type bead thermocouple</td>
+<td>2</td>
+<td><a href="https://www.adafruit.com/product/270">Adafruit #270</a>, glass braid, 1 m</td>
+<td>$19.90</td>
+<td>$9.95 each; good to 500 °C <strong>(stated)</strong>. Taped to the glass and a joint for the temperature table; the TMP1101 has spare channels</td>
+</tr>
+<tr>
+<td>Polyimide (Kapton) tape</td>
+<td>1</td>
+<td><a href="https://www.uline.com/Product/Detail/S-11730/High-Temperature-Tape/Kapton-Tape-1-Mil-1-x-36-yds">Uline S-11730</a>, 1 mil, 1″ × 36 yd</td>
+<td>$42.00</td>
+<td>rated to 500 °F (260 °C) <strong>(stated)</strong>; holds the bead probes. A shorter roll would do; none was priced</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Measuring and test subtotal: $138.38</strong>, of which $76.48 is from search results only.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="probe-parts">Probe parts</h3><a class="sl-anchor-link" href="#probe-parts"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Probe parts”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Qty</th>
+<th>Example</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-type probe, 1/16″ × 8″ (203 mm), ungrounded, stainless sheath</td>
+<td>1</td>
+<td><a href="https://zotsupply.com/Omega-CASS-116U-8">Omega TJ36-CASS-116U-8</a></td>
+<td>$77.36</td>
+<td>rated to 920 °C <strong>(stated)</strong>. The compression fitting already on hand is for 1/16″ probes. Buy only after the stack height confirms 200 mm is the right length</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Probe subtotal: $77.36.</strong></p>
+<div class="sl-heading-wrapper level-h3"><h3 id="tube-parts">Tube parts</h3><a class="sl-anchor-link" href="#tube-parts"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Tube parts”</span></a></div>
+<p>Two routes. Only the first could be priced.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Qty</th>
+<th>Example</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OEM glass extension tube</td>
+<td>1</td>
+<td><a href="https://burmancoffee.com/product/accessories/roaster-parts/freshroast-sr-540-800-extension-tube/">Fresh Roast SR540/SR800 extension tube</a></td>
+<td>$79.00</td>
+<td>Burman Coffee; the same price appeared at MoreBeer and Sweet Maria’s†</td>
+</tr>
+<tr>
+<td>Custom borosilicate tube, cut to length, ends fire-polished</td>
+<td>1</td>
+<td>quote from a scientific glassblower or tubing distributor</td>
+<td>not priced</td>
+<td>no single-piece supplier found; diameter, wall and length come from the measurements</td>
+</tr>
+<tr>
+<td>Silicone bands for the joints</td>
+<td>1 set</td>
+<td>Home Roasting Supplies, SR540/800 extension tube silicone bands</td>
+<td>$8.00†</td>
+<td>made for the OEM tube; temperature rating not stated, so check it against the measured joint temperature</td>
+</tr>
+<tr>
+<td>Silicone strip, for a seat or gasket</td>
+<td>1</td>
+<td><a href="https://www.mcmaster.com/product/8622K51/">McMaster-Carr 8622K51</a>, 1/2″ × 10′ × 1/32″</td>
+<td>not priced</td>
+<td>rated −100 to 500 °F <strong>(stated)</strong>; the price would not load</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tube subtotal: $79.00 for the OEM route.</strong> The custom route is not priced.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="noise-parts">Noise parts</h3><a class="sl-anchor-link" href="#noise-parts"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Noise parts”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Qty</th>
+<th>Example</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rubber-cork anti-vibration pad, 12″ × 12″ × 7/8″</td>
+<td>1</td>
+<td><a href="https://www.supplyhouse.com/Bluefin-VPRC-1200-Rubber-Cork-Anti-Vibration-Pad-12-x-12-x-7-8">Bluefin VPRC 1200</a></td>
+<td>$10.18†</td>
+<td>under the base; not foam</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Noise subtotal: $10.18.</strong></p>
+<p><strong>Total with the OEM tube: $304.92</strong>, of which $86.66 is from search results only. The calipers, sound meter and tape are general shop tools and may already be on hand.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="control-after-teardown">Control (after teardown)</h3><a class="sl-anchor-link" href="#control-after-teardown"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Control (after teardown)”</span></a></div>
+<p>Part categories only, with no prices until the teardown decides what is needed:</p>
+<ul>
+<li>An ESP32 board and thermocouple amplifiers, as on the fluid-bed design.</li>
+<li>A power switching stage for the heater, sized from the measured current.</li>
+<li>A fan drive stage matching the fan type found in the teardown, and a separate fan supply if the stock one is tied to a heater coil.</li>
+<li>A zero-cross detector, if the heater stage needs one.</li>
+<li>An independent over-temperature cut-out for the air path.</li>
+<li>Fuses and an enclosure, with strain relief and mains-rated terminals.</li>
+<li>A USB serial or Bluetooth link to Artisan.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="safety">Safety</h2><a class="sl-anchor-link" href="#safety"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Safety”</span></a></div>
+<p>This is a mains appliance that heats a combustible material in a glass chamber with a blower behind it. None of the changes here are listed or approved by Fresh Roast.</p>
+<ul>
+<li><strong>Mains and stored charge.</strong> Unplug before opening anything. A filter capacitor can hold charge after unplugging; discharge it through a resistor and confirm with a meter before touching the board.</li>
+<li><strong>Never bypass stock protection.</strong> Whatever thermal fuse, bimetal switch or sensor the roaster has stays as it is. A one-shot fuse that has blown means something was already wrong; replace it with the same part, do not jumper it.</li>
+<li><strong>Chaff fire and overfilling.</strong> Overfilling can plug the chaff basket and cause a chaff fire <strong>(unverified)</strong>. Keep the batch at or below the stock batch, empty the collector after every roast, and never leave the roaster running unattended.</li>
+<li><strong>Glass.</strong> Handle borosilicate with care; chips and scratches start cracks. Do not use glass of unknown type in the hot path. Wear safety glasses when cutting or fitting, and replace any piece that is chipped or crazed.</li>
+<li><strong>Ventilation and fire.</strong> Roast where smoke is vented outdoors, keep an extinguisher in reach, and keep the roaster on a non-combustible surface.</li>
+<li><strong>Hot parts.</strong> The chamber, tube and collector stay hot after a roast.</li>
+<li><strong>Warranty.</strong> Opening the case or modifying the roaster may void it.</li>
+<li><strong>The firmware is not the safety system.</strong> See <a href="#fixed-rules-whatever-the-answers">the control rules</a>.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="verify-before-trusting-it">Verify before trusting it</h2><a class="sl-anchor-link" href="#verify-before-trusting-it"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Verify before trusting it”</span></a></div>
+<p>In this order. Each stage adds one change, and nothing goes on to the next until the current one passes. Record the numbers in the tables above.</p>
+<ol>
+<li><strong>Outside measurements</strong> are filled in, and the noise baseline is on record.</li>
+<li><strong>Bean probe:</strong> polarity checked; at room temperature the reading is plausible; warming the tip in a hand raises it; the tip sits in the bean mass and clear of the collector.</li>
+<li><strong>Joint and glass temperatures</strong> are measured on the stock chamber, hot and empty and with a batch, and each silicone or seal part chosen has a datasheet rating above its joint’s measured temperature with margin.</li>
+<li><strong>Tube:</strong> the four test stages above pass in order.</li>
+<li><strong>Noise:</strong> the table is repeated after each intervention, with the same method.</li>
+<li><strong>Teardown:</strong> every row filled in, with photographs. No change to the roaster is made at this stage.</li>
+<li><strong>Control:</strong> nothing is built until the decision tree has an answer for every row, and the fixed rules can be met in hardware.</li>
+</ol>
+<div class="sl-heading-wrapper level-h2"><h2 id="open-questions">Open questions</h2><a class="sl-anchor-link" href="#open-questions"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Open questions”</span></a></div>
+<ul>
+<li><strong>Everything about the SR800’s internals</strong> is unknown until the teardown record is filled in. The SR500 column is comparison only.</li>
+<li><strong>Chamber and collector dimensions,</strong> and therefore the tube’s bore and ends.</li>
+<li><strong>Joint and glass temperatures,</strong> and so which silicone parts and which glass are acceptable.</li>
+<li><strong>Whether the OEM tube is the better buy</strong> once the custom tube and its joints are priced.</li>
+<li><strong>Probe length and entry point</strong> once the stack height is known.</li>
+<li><strong>The SR800’s power:</strong> 1750 W is a retailer listing <strong>(unverified)</strong> and the SR500 measured about 1520 W at 120 V <strong>(SR500)</strong>; neither is the SR800’s measured figure.</li>
+<li><strong>Fan arrangement:</strong> whether the blower is fed from a heater coil, and so whether it can run without heat.</li>
+<li><strong>Where the intake is,</strong> and so which noise interventions are possible.</li>
+<li><strong>Artisan:</strong> how a TC4-style device sits alongside the Phidget path for an SR800.</li>
+<li><strong>Forum claims</strong> about the probe, the noise and the tube rest on search snippets and need checking against the owner’s own roaster.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="sources">Sources</h2><a class="sl-anchor-link" href="#sources"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Sources”</span></a></div>
+<ul>
+<li><strong>SR500 teardown and rebuild:</strong> <a href="https://www.roastgeek.com/wordpress/tag/teardown">roastgeek</a> (<a href="https://web.archive.org/web/2024/https://www.roastgeek.com/wordpress/tag/teardown">archive</a>); opened and read. Every <strong>(SR500)</strong> figure comes from here.</li>
+<li><strong>ESP32 roaster builds on other machines:</strong> <a href="https://sites.google.com/view/coffee4randy/roaster/esp32">coffee4randy</a> (<a href="https://web.archive.org/web/2024/https://sites.google.com/view/coffee4randy/roaster/esp32">archive</a>), <a href="https://hackaday.io/project/186852-automated-coffee-bean-roaster">Hackaday.io</a> (<a href="https://web.archive.org/web/2024/https://hackaday.io/project/186852-automated-coffee-bean-roaster">archive</a>) and <a href="https://github.com/lerebel103/hottop-sidecar-firmware">hottop-sidecar-firmware</a>; all opened.</li>
+<li><strong>Artisan machine list:</strong> <a href="https://docs.artisan.tools/desktop/machines/">Artisan docs</a>; opened.</li>
+<li><strong>Extension tubes:</strong> <a href="https://www.sweetmarias.com/products/freshroast-coffee-roaster-glass-extension-tube-sr800">Sweet Maria’s</a>, <a href="https://morebeer.com/products/glass-extension-tube-fresh-roast-coffee-roasters-sr540-sr800">MoreBeer</a> and <a href="https://homeroastingsupplies.com/products/sr800-and-sr540-extension-tube">Home Roasting Supplies</a>; search snippets only <strong>(unverified)</strong>. Razzo Roasting’s chambers and RoastLink CORE are known from snippets only.</li>
+<li><strong>Noise and bean probe:</strong> two Home-Barista threads, <a href="https://www.home-barista.com/roasting/is-fresh-roast-sr-800-extremely-loud-t73668.html">noise</a> and <a href="https://www.home-barista.com/roasting/thermocouple-probe-in-sr800-t91623.html">probe</a>; search snippets only <strong>(unverified)</strong>. The site returns 403 to automated clients.</li>
+<li><strong>This site:</strong> the <a href="/docs/coffee-roasting/2026-07-05-honduras-finca-el-conejo-catuai-organic/">Honduras roast log</a> (batch size, the chaff note, the probe glitch), the <a href="/docs/coffee-roasting/">equipment list</a> (probe and fitting), the <a href="/docs/coffee-roasting/fluid-bed-roaster/">fluid-bed roaster page</a>, and <code dir="auto">firmware/fluid-bed-roaster/</code> (README and <code dir="auto">include/config.h</code>) for what a later port would reuse. Roast logging is covered in <a href="/docs/coffee-roasting/logging-roasts/">Logging Roasts</a>.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="build-log">Build log</h2><a class="sl-anchor-link" href="#build-log"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Build log”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Completed</th>
+<th>Feedback</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [stated, derived, est., SR500, unverified]
+  generators: none
+  firmware:
+    - planned port of firmware/fluid-bed-roaster/ (not started; second pass after the teardown record is filled in)
+  sources:
+    opened_and_read:
+      - https://www.roastgeek.com/wordpress/tag/teardown (SR500 teardown and rebuild)
+      - https://sites.google.com/view/coffee4randy/roaster/esp32
+      - https://hackaday.io/project/186852-automated-coffee-bean-roaster
+      - https://github.com/lerebel103/hottop-sidecar-firmware
+      - https://docs.artisan.tools/desktop/machines/
+    search_snippet_only:
+      - https://www.sweetmarias.com/products/freshroast-coffee-roaster-glass-extension-tube-sr800
+      - https://morebeer.com/products/glass-extension-tube-fresh-roast-coffee-roasters-sr540-sr800
+      - https://homeroastingsupplies.com/products/sr800-and-sr540-extension-tube
+      - https://www.home-barista.com/roasting/is-fresh-roast-sr-800-extremely-loud-t73668.html
+      - https://www.home-barista.com/roasting/thermocouple-probe-in-sr800-t91623.html
+      - Razzo Roasting 9.5 in and 12 in chambers; RoastLink CORE; SR800 1750 W retailer listing; 75-80 dB review figure
+  notes: |
+    (stated) = a maker's or vendor's own figure. (derived) = calculated from other numbers on the page.
+    (est.) = engineering judgement. (SR500) = from the SR500 teardown, not confirmed for the SR800.
+    (unverified) = seen only in a search-result snippet, page not read.
+    No SR800 dimension, temperature, resistance, internal part number or pin appears on this page; blank tables are filled from the owner's measurements.
+    BOM prices checked 2026-12-09; a dagger marks a price seen only in a search result. Keep the table rows summing to the printed subtotals.
+-->
+</div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/tommyorndorff/extra-ransom/edit/main/src/content/docs/docs/coffee-roasting/sr800-upgrades.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>Edit page</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/docs/coffee-roasting/logging-roasts/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Previous<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Logging Roasts to This Site</span></span></a><a href="/docs/coffee-roasting/fluid-bed-roaster/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Next<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>DIY 1 lb Fluid-Bed Roaster (240 V, Artisan-Controlled)</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
