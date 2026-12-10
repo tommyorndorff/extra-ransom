@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 830" width="980" height="830" role="img" aria-label="Bending sequence in the printed jig: the loop round the vertical pin, then both loop-to-rail bends, then both rail-to-leg bends">
+<title>Bending sequence in the printed jig: the loop round the vertical pin, then both loop-to-rail bends, then both rail-to-leg bends</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .brass{fill:#e0b85a;stroke:#6b4e14;stroke-width:1.1}
+  .steel{fill:#d5dadf;stroke:#4b5560;stroke-width:1.1}
+  .dish{fill:#d8b48a;stroke:#4a3320;stroke-width:1}
+  .pocket{fill:#c9a273;stroke:#4a3320;stroke-width:1}
+  .flame{fill:#f6b74a;stroke:#c0532b;stroke-width:.8}
+  .stick{fill:#ead1a2;stroke:#7a5a2a;stroke-width:1.1}
+  .ghost{fill:none;stroke:#b08d3a;stroke-width:1.3;stroke-dasharray:5 3}
+  .print{fill:#d6e6f3;stroke:#2f5d84;stroke-width:1.2}
+  .printcut{fill:#ffffff;stroke:#2f5d84;stroke-width:1}
+  .pin{fill:#9aa4ad;stroke:#2d3338;stroke-width:1.1}
+  .ash{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:2 2}
+  .arr{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#b03a2e"/>
+  </marker>
+</defs>
+<rect class="bg" width="980" height="830"/>
+<text class="h" x="490.0" y="26.0" text-anchor="middle">Bending the cradle in the printed jig (schematic, mm)</text>
+<text class="h" x="250.0" y="64.0" text-anchor="middle">① Loop: wrap the rod's centre round the vertical pin</text>
+<rect class="print" x="98.7" y="141.2" width="328.2" height="87.6"/>
+<rect fill="#fff" stroke="#2f5d84" stroke-width=".7" x="98.7" y="191.6" width="328.2" height="8.8"/>
+<rect class="print" x="392.4" y="212.6" width="50.6" height="16.2" opacity=".9"/>
+<rect fill="#fff" stroke="#2f5d84" stroke-width=".7" x="98.7" y="169.7" width="328.2" height="8.8"/>
+<rect class="print" x="392.4" y="141.2" width="50.6" height="16.2" opacity=".9"/>
+<rect class="ghost" x="412.7" y="141.2" width="14.6" height="87.6"/>
+<text class="n" x="424.0" y="136.7" text-anchor="start">nose pin out (dashed)</text>
+<line class="ghost" x1="379.8" y1="81.5" x2="379.8" y2="288.5"/>
+<path d="M48.1,196.0 L368.9,196.0 L371.0,195.7 L373.1,195.1 L375.0,194.1 L376.6,192.7 L378.0,191.1 L379.0,189.2 L379.6,187.1 L379.8,185.0 L379.6,182.9 L379.0,180.8 L378.0,178.9 L376.6,177.3 L375.0,175.9 L373.1,174.9 L371.0,174.3 L368.9,174.0 L48.1,174.0" fill="none" stroke="#6b4e14" stroke-width="9.3" stroke-linejoin="round"/>
+<path d="M48.1,196.0 L368.9,196.0 L371.0,195.7 L373.1,195.1 L375.0,194.1 L376.6,192.7 L378.0,191.1 L379.0,189.2 L379.6,187.1 L379.8,185.0 L379.6,182.9 L379.0,180.8 L378.0,178.9 L376.6,177.3 L375.0,175.9 L373.1,174.9 L371.0,174.3 L368.9,174.0 L48.1,174.0" fill="none" stroke="#e7c25e" stroke-width="6.1" stroke-linejoin="round"/>
+<circle class="pin" cx="368.9" cy="185.0" r="7.3"/>
+<path class="arr" d="M371.2,281.6 Q299.9,277.0 253.9,212.1" marker-end="url(#r)"/>
+<path class="arr" d="M371.2,88.4 Q299.9,93.0 253.9,157.9" marker-end="url(#r)"/>
+<text class="n" x="102.7" y="244.8" text-anchor="start">← legs run out the back</text>
+<line class="ext" x1="366.9" y1="177.7" x2="308.9" y2="119.0"/>
+<text class="n" x="305.9" y="123.0" text-anchor="end">vertical pin (¼″ × 1″ dowel)</text>
+<text class="n" x="250.0" y="297.0" text-anchor="start">Press both legs into the grooves: they come out parallel, 3/8″ apart.</text>
+<text class="n" x="250.0" y="313.0" text-anchor="start">Lift the hairpin off and turn it end for end for ②.</text>
+<text class="h" x="440.0" y="372.0" text-anchor="middle">② Loop-to-rail bends: legs under the nose pin, loop on the vertical pin</text>
+<polygon class="print" points="343.5,524.8 564.6,524.8 564.6,500.0 352.3,500.0 343.5,508.8"/>
+<polygon class="ghost" style="stroke:#2f5d84" points="541.4,501.6 575.5,501.6 575.5,458.6 541.4,458.6"/>
+<polygon class="print" points="563.9,474.1 563.1,458.6 553.8,458.6 554.6,474.1"/>
+<rect class="pin" x="520.6" y="485.3" width="9.8" height="36.4"/>
+<path class="ghost" d="M560.0,500.5 L668.5,500.5"/>
+<path d="M518.2,500.5 L560.0,500.5 L560.0,500.5 L561.2,500.4 L562.4,500.1 L563.5,499.6 L564.6,499.0 L565.5,498.2 L566.3,497.3 L566.9,496.2 L567.4,495.1 L567.7,493.9 L567.8,492.7 L567.8,384.2" fill="none" stroke="#6b4e14" stroke-width="6.9" stroke-linejoin="round"/>
+<path d="M518.2,500.5 L560.0,500.5 L560.0,500.5 L561.2,500.4 L562.4,500.1 L563.5,499.6 L564.6,499.0 L565.5,498.2 L566.3,497.3 L566.9,496.2 L567.4,495.1 L567.7,493.9 L567.8,492.7 L567.8,384.2" fill="none" stroke="#e7c25e" stroke-width="3.7" stroke-linejoin="round"/>
+<rect class="print" x="556.9" y="393.5" width="21.7" height="46.5" rx="2"/>
+<text class="n" x="550.9" y="420.8" text-anchor="end">sleeve</text>
+<path class="arr" d="M646.8,495.8 A76.0,76.0 0 0 0 572.4,414.6" marker-end="url(#r)"/>
+<circle class="pin" cx="560.0" cy="492.7" r="4.9"/>
+<line class="ext" x1="560.0" y1="488.1" x2="467.0" y2="438.0"/>
+<text class="n" x="464.0" y="442.0" text-anchor="end">nose pin (1/4″ × 1-1/2″ dowel)</text>
+<line class="ext" x1="525.6" y1="486.1" x2="443.8" y2="461.2"/>
+<text class="n" x="440.8" y="465.2" text-anchor="end">loop hooked on the vertical pin</text>
+<line class="ext" x1="561.5" y1="466.4" x2="606.5" y2="481.4"/>
+<text class="n" x="609.5" y="485.4" text-anchor="start">stop bar: 3° overbend</text>
+<text class="n" x="343.5" y="546.8" text-anchor="start">vertical pin 22.2 mm behind the nose pin (centres)</text>
+<text class="h" x="440.0" y="607.0" text-anchor="middle">③ Rail-to-leg bends: rails in the grooves, upturn hanging off the back</text>
+<polygon class="print" points="343.5,759.8 564.6,759.8 564.6,735.0 352.3,735.0 343.5,743.8"/>
+<polygon class="ghost" style="stroke:#2f5d84" points="541.4,736.5 575.5,736.5 575.5,693.6 541.4,693.6"/>
+<polygon class="print" points="563.9,709.1 563.1,693.6 553.8,693.6 554.6,709.1"/>
+<path class="ghost" d="M560.0,735.5 L668.5,735.5"/>
+<path d="M341.0,777.3 L341.0,742.9 L341.1,741.7 L341.4,740.6 L341.8,739.5 L342.4,738.5 L343.2,737.6 L344.0,736.9 L345.0,736.3 L346.1,735.8 L347.2,735.6 L348.4,735.5 L560.0,735.5 L560.0,735.5 L561.2,735.4 L562.4,735.1 L563.5,734.6 L564.6,734.0 L565.5,733.2 L566.3,732.3 L566.9,731.2 L567.4,730.1 L567.7,728.9 L567.8,727.7 L567.8,619.2" fill="none" stroke="#6b4e14" stroke-width="6.9" stroke-linejoin="round"/>
+<path d="M341.0,777.3 L341.0,742.9 L341.1,741.7 L341.4,740.6 L341.8,739.5 L342.4,738.5 L343.2,737.6 L344.0,736.9 L345.0,736.3 L346.1,735.8 L347.2,735.6 L348.4,735.5 L560.0,735.5 L560.0,735.5 L561.2,735.4 L562.4,735.1 L563.5,734.6 L564.6,734.0 L565.5,733.2 L566.3,732.3 L566.9,731.2 L567.4,730.1 L567.7,728.9 L567.8,727.7 L567.8,619.2" fill="none" stroke="#e7c25e" stroke-width="3.7" stroke-linejoin="round"/>
+<rect class="print" x="556.9" y="628.5" width="21.7" height="46.5" rx="2"/>
+<text class="n" x="550.9" y="655.8" text-anchor="end">sleeve</text>
+<path class="arr" d="M646.8,730.8 A76.0,76.0 0 0 0 572.4,649.6" marker-end="url(#r)"/>
+<circle class="pin" cx="560.0" cy="727.7" r="4.9"/>
+<line class="ext" x1="340.4" y1="769.1" x2="312.5" y2="769.1"/>
+<text class="n" x="309.5" y="773.1" text-anchor="end">upturn butts on the back face</text>
+<text class="n" x="363.5" y="781.8" text-anchor="start">back face 139.7 mm behind the nose pin's centre</text>
+<text class="h" x="640.0" y="90.0" text-anchor="start">Before you start:</text>
+<text class="n" x="640.0" y="108.0" text-anchor="start">• Cut the rod 23½″ long; mark its centre.</text>
+<text class="n" x="640.0" y="126.0" text-anchor="start">• Anneal the bend zones (marked from the centre):</text>
+<text class="n" x="640.0" y="144.0" text-anchor="start">  heat to a dull red, let it cool.</text>
+<text class="n" x="640.0" y="162.0" text-anchor="start">• Lift both rods together with the sleeve, its</text>
+<text class="n" x="640.0" y="180.0" text-anchor="start">  lower end 1″ above the nose pin, to the bar.</text>
+<text class="n" x="640.0" y="198.0" text-anchor="start">  Let go: they spring back to about 90°.</text>
+<text class="n" x="640.0" y="216.0" text-anchor="start">  Check with a square; nudge by hand.</text>
+<text class="h" x="640.0" y="234.0" text-anchor="start">After ③:</text>
+<text class="n" x="640.0" y="252.0" text-anchor="start">• Trim the legs to 4¾″ below the rails' top.</text>
+<text class="n" x="640.0" y="270.0" text-anchor="start">• Push the nose pin out to free the part.</text>
+<text class="n" x="640.0" y="288.0" text-anchor="start">• Lay each side flat: no twist; bends square?</text>
+</svg>

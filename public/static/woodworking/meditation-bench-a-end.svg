@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="Option A end view: seat tilted forward over a leg with plumb front and back edges, a sloped top, an arched foot, two hinges and two magnets">
+<title>Option A end view: seat tilted forward over a leg with plumb front and back edges, a sloped top, an arched foot, two hinges and two magnets</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .hinge{fill:#c9a640;stroke:#6b5420;stroke-width:1}
+  .mag{fill:#6b7480;stroke:#2f353c;stroke-width:1}
+  .rail{fill:#d9b080;stroke:#4a3320;stroke-width:1.3}
+  .legI{fill:#e9cfa6;stroke:#4a3320;stroke-width:1.3}
+  .sling{fill:#e9e4d6;stroke:#8a8270;stroke-width:1.3}
+  .slingl{fill:none;stroke:#8a8270;stroke-width:2.2}
+  .cord{fill:none;stroke:#b0452b;stroke-width:1.6}
+  .bolt{fill:#9aa4ad;stroke:#2f353c;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .mort{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:3 2}
+</style>
+<rect class="bg" width="760" height="560"/>
+<text class="h" x="20.0" y="28.0" text-anchor="start">Option A, end view, open — 1 in = 52 px (front / knees on the left)</text>
+<polygon class="leg" points="162.1,180.5 162.1,454.8 227.1,454.8 227.1,454.8 235.8,451.7 244.6,448.9 253.5,446.3 262.4,444.0 271.4,442.0 280.5,440.2 289.6,438.7 298.8,437.5 308.0,436.5 317.2,435.8 326.5,435.4 335.7,435.3 344.9,435.4 354.2,435.8 363.4,436.5 372.6,437.5 381.8,438.7 390.9,440.2 400.0,442.0 409.0,444.0 417.9,446.3 426.8,448.9 435.6,451.7 444.3,454.8 444.3,454.8 509.3,454.8 509.3,130.3"/>
+<polygon class="wood" points="150.0,142.8 510.3,90.8 515.8,129.4 155.6,181.4"/>
+<polygon class="hinge" points="201.1,174.8 279.1,163.6 279.1,180.2 201.1,191.5"/>
+<polygon class="hinge" points="392.3,147.2 470.3,136.0 470.3,152.6 392.3,163.9"/>
+<rect class="mag" x="322.70" y="148.90" width="26.00" height="13.00"/>
+<circle class="mag" cx="335.7" cy="363.8" r="13.0"/>
+<line class="floor" x1="98.0" y1="454.8" x2="562.3" y2="454.8"/>
+<line class="ext" x1="80.0" y1="142.8" x2="150.0" y2="142.8"/>
+<line class="ext" x1="80.0" y1="454.8" x2="150.0" y2="454.8"/>
+<line class="dim" x1="80.0" y1="142.8" x2="80.0" y2="454.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(74.0,298.8) rotate(-90)" text-anchor="middle">6″ front</text>
+<line class="ext" x1="120.0" y1="180.5" x2="162.1" y2="180.5"/>
+<line class="ext" x1="120.0" y1="454.8" x2="162.1" y2="454.8"/>
+<line class="dim" x1="120.0" y1="180.5" x2="120.0" y2="454.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(114.0,317.6) rotate(-90)" text-anchor="middle">5¼″</text>
+<line class="ext" x1="595.8" y1="90.8" x2="510.3" y2="90.8"/>
+<line class="ext" x1="595.8" y1="454.8" x2="510.3" y2="454.8"/>
+<line class="dim" x1="595.8" y1="90.8" x2="595.8" y2="454.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(589.8,272.8) rotate(-90)" text-anchor="middle">7″ back</text>
+<line class="ext" x1="555.8" y1="130.3" x2="509.3" y2="130.3"/>
+<line class="ext" x1="555.8" y1="454.8" x2="509.3" y2="454.8"/>
+<line class="dim" x1="555.8" y1="130.3" x2="555.8" y2="454.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(549.8,292.6) rotate(-90)" text-anchor="middle">6¼″</text>
+<line class="ext" x1="162.1" y1="488.8" x2="162.1" y2="454.8"/>
+<line class="ext" x1="509.3" y1="488.8" x2="509.3" y2="454.8"/>
+<line class="dim" x1="162.1" y1="488.8" x2="509.3" y2="488.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="335.7" y="483.8" text-anchor="middle">leg 6 11/16″ wide, front and back edges plumb</text>
+<line class="ext" x1="162.1" y1="518.8" x2="162.1" y2="454.8"/>
+<line class="ext" x1="227.1" y1="518.8" x2="227.1" y2="454.8"/>
+<line class="dim" x1="162.1" y1="518.8" x2="227.1" y2="518.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="194.6" y="513.8" text-anchor="middle">1¼″ foot</text>
+<text class="n" x="335.7" y="451.3" text-anchor="middle">⅜″ arch</text>
+<text class="angt" x="330.1" y="72.8" text-anchor="middle">seat 8.2° forward; 7″ × ¾″ board</text>
+<line class="ext" x1="240.1" y1="179.2" x2="217.6" y2="304.0"/>
+<text class="n" x="220.6" y="308.0" text-anchor="start">two 1½″ butt hinges per leg, on its inside face</text>
+<line class="ext" x1="343.7" y1="161.4" x2="378.8" y2="231.2"/>
+<text class="n" x="381.8" y="235.2" text-anchor="start">½″ magnet: holds the leg open</text>
+<line class="ext" x1="345.7" y1="363.8" x2="378.8" y2="387.2"/>
+<text class="n" x="381.8" y="391.2" text-anchor="start">½″ magnet: holds it folded</text>
+</svg>

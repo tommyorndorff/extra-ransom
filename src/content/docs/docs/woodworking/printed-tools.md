@@ -191,6 +191,10 @@ The [Coopered Fly-Rod Tube](/docs/woodworking/projects/rod-tube/) plan calls for
 
 The [Western NC Birdhouses](/docs/woodworking/projects/birdhouse-plans/) plan uses printed entrance portals in three hole sizes (flush and tunnel versions), a quarter-turn door latch and pivot and fixed caps. Print them in ASA or PETG, not PLA. Their STLs and previews are listed on that page, and the source is [`generate_birdhouse_stls.py`](/static/woodworking-3d/generate_birdhouse_stls.py).
 
+## Brass-rod bending jig
+
+The [Palo Santo, Tea Light and Incense Stand](/docs/woodworking/projects/palo-santo-incense-stand/) plan uses a printed rod brake to bend its ⅛″ brass cradle. Two ¼″ steel dowel pins form every bend, and stops on the deck set where they fall. There are two parts, a jig body and a sleeve that lifts both rods together. Their STLs and previews are listed on that page, and the source is [`generate_incense_jig_stls.py`](/static/woodworking-3d/generate_incense_jig_stls.py).
+
 ## Rag-in-a-can oiler
 
 <img src="/static/woodworking-3d/previews/oiler_body.png" width="200" align="right">
