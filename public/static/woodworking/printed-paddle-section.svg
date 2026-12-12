@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 560" width="1340" height="560" role="img" aria-label="Section through the head showing the two shells, skins, flared walls, vents, weld line and TPU edge guard">
+<title>Section through the head showing the two shells, skins, flared walls, vents, weld line and TPU edge guard</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .asa{fill:#3f5a6b;stroke:#1c2a33;stroke-width:1.4;stroke-linejoin:round}
+  .asa2{fill:#6f8a9b;stroke:#1c2a33;stroke-width:1.2;stroke-linejoin:round}
+  .tpu{fill:#d9822b;stroke:#7a3f0c;stroke-width:1.2;stroke-linejoin:round}
+  .tpug{fill:url(#fuzz);stroke:#7a3f0c;stroke-width:1.2}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .pocket{fill:#fff;stroke:#55606b;stroke-width:1.2}
+  .tongue{fill:#a9bccb;stroke:#1c2a33;stroke-width:1.3;stroke-linejoin:round}
+  .weld{fill:none;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 3}
+  .dowel{fill:#fff;stroke:#c0392b;stroke-width:1.2}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .wall{fill:#6f8a9b;stroke:none}
+  .void{fill:#fff;stroke:#1c2a33;stroke-width:1;stroke-dasharray:4 3}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="fuzz" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#d9822b"/>
+    <circle cx="2" cy="2" r="1.2" fill="#b8661a"/><circle cx="6" cy="6" r="1.2" fill="#b8661a"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1340" height="560"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Section through the head at the edge, 20:1 (true proportions)</text>
+<text class="n" x="30.0" y="50.0" text-anchor="start">Two identical shells, the upper one turned over; their cell walls meet on the weld line</text>
+<polygon class="asa" points="60.0,130.0 796.0,130.0 820.0,154.0 820.0,154.0 60.0,154.0"/>
+<rect class="asa" x="784.00" y="154.00" width="36.00" height="120.00"/>
+<polygon class="asa2" points="101.0,154.0 119.0,154.0 116.8,162.0 114.5,170.0 114.5,258.0 117.0,262.0 119.5,266.0 122.0,266.0 122.0,274.0 98.0,274.0 98.0,266.0 100.5,266.0 103.0,262.0 105.5,258.0 105.5,170.0 103.2,162.0"/>
+<rect class="void" x="94.00" y="174.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="301.0,154.0 319.0,154.0 316.8,162.0 314.5,170.0 314.5,258.0 317.0,262.0 319.5,266.0 322.0,266.0 322.0,274.0 298.0,274.0 298.0,266.0 300.5,266.0 303.0,262.0 305.5,258.0 305.5,170.0 303.2,162.0"/>
+<rect class="void" x="294.00" y="174.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="501.0,154.0 519.0,154.0 516.8,162.0 514.5,170.0 514.5,258.0 517.0,262.0 519.5,266.0 522.0,266.0 522.0,274.0 498.0,274.0 498.0,266.0 500.5,266.0 503.0,262.0 505.5,258.0 505.5,170.0 503.2,162.0"/>
+<rect class="void" x="494.00" y="174.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="691.0,154.0 709.0,154.0 706.8,162.0 704.5,170.0 704.5,258.0 707.0,262.0 709.5,266.0 712.0,266.0 712.0,274.0 688.0,274.0 688.0,266.0 690.5,266.0 693.0,262.0 695.5,258.0 695.5,170.0 693.2,162.0"/>
+<polygon class="asa" points="60.0,418.0 796.0,418.0 820.0,394.0 820.0,394.0 60.0,394.0"/>
+<rect class="asa" x="784.00" y="274.00" width="36.00" height="120.00"/>
+<polygon class="asa2" points="101.0,394.0 119.0,394.0 116.8,386.0 114.5,378.0 114.5,290.0 117.0,286.0 119.5,282.0 122.0,282.0 122.0,274.0 98.0,274.0 98.0,282.0 100.5,282.0 103.0,286.0 105.5,290.0 105.5,378.0 103.2,386.0"/>
+<rect class="void" x="94.00" y="350.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="301.0,394.0 319.0,394.0 316.8,386.0 314.5,378.0 314.5,290.0 317.0,286.0 319.5,282.0 322.0,282.0 322.0,274.0 298.0,274.0 298.0,282.0 300.5,282.0 303.0,286.0 305.5,290.0 305.5,378.0 303.2,386.0"/>
+<rect class="void" x="294.00" y="350.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="501.0,394.0 519.0,394.0 516.8,386.0 514.5,378.0 514.5,290.0 517.0,286.0 519.5,282.0 522.0,282.0 522.0,274.0 498.0,274.0 498.0,282.0 500.5,282.0 503.0,286.0 505.5,290.0 505.5,378.0 503.2,386.0"/>
+<rect class="void" x="494.00" y="350.00" width="32.00" height="24.00"/>
+<polygon class="asa2" points="691.0,394.0 709.0,394.0 706.8,386.0 704.5,378.0 704.5,290.0 707.0,286.0 709.5,282.0 712.0,282.0 712.0,274.0 688.0,274.0 688.0,282.0 690.5,282.0 693.0,286.0 695.5,290.0 695.5,378.0 693.2,386.0"/>
+<line class="weld" x1="60.0" y1="274.0" x2="820.0" y2="274.0"/>
+<polygon class="tpu" points="776.0,114.0 802.0,114.0 844.0,156.0 844.0,392.0 802.0,434.0 776.0,434.0 776.0,418.0 796.0,418.0 820.0,394.0 820.0,154.0 796.0,130.0 776.0,130.0"/>
+<line class="ext" x1="460.0" y1="142.0" x2="890.0" y2="140.0"/>
+<text class="n" x="893.0" y="144.0" text-anchor="start">face skin 1.2 mm (6 layers), printed on the textured plate</text>
+<line class="ext" x1="706.0" y1="160.0" x2="890.0" y2="184.0"/>
+<text class="n" x="893.0" y="188.0" text-anchor="start">walls flare to 0.9 mm where they rise from the skin</text>
+<line class="ext" x1="526.0" y1="186.0" x2="890.0" y2="228.0"/>
+<text class="n" x="893.0" y="232.0" text-anchor="start">vent window in every wall, 2.2 to 3.4 mm up</text>
+<line class="ext" x1="522.0" y1="274.0" x2="890.0" y2="272.0"/>
+<text class="n" x="893.0" y="276.0" text-anchor="start">weld line: walls flare to 1.2 mm, joined with ASA slurry</text>
+<line class="ext" x1="460.0" y1="406.0" x2="890.0" y2="316.0"/>
+<text class="n" x="893.0" y="320.0" text-anchor="start">the other shell: the same part, turned over</text>
+<line class="ext" x1="844.0" y1="378.0" x2="890.0" y2="360.0"/>
+<text class="n" x="893.0" y="364.0" text-anchor="start">TPU edge guard grips the 45° chamfers</text>
+<line class="dim" x1="34" y1="130" x2="34" y2="418.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(28,274.0) rotate(-90)" text-anchor="middle">14.4 mm (9/16″)</text>
+<text class="n" x="60.0" y="478.0" text-anchor="start">Cell walls on a 10 mm pitch; this cut runs across the cells, so wall spacing varies.</text>
+<text class="n" x="60.0" y="496.0" text-anchor="start">Nothing but ASA in the head: the weld is ASA dissolved in acetone, and the acetone leaves through the vents.</text>
+</svg>

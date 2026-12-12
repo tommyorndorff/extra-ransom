@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" width="1040" height="660" role="img" aria-label="Handle side section and cross-section: two ASA halves, tongue in the head, TPU sleeve and butt cap">
+<title>Handle side section and cross-section: two ASA halves, tongue in the head, TPU sleeve and butt cap</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .asa{fill:#3f5a6b;stroke:#1c2a33;stroke-width:1.4;stroke-linejoin:round}
+  .asa2{fill:#6f8a9b;stroke:#1c2a33;stroke-width:1.2;stroke-linejoin:round}
+  .tpu{fill:#d9822b;stroke:#7a3f0c;stroke-width:1.2;stroke-linejoin:round}
+  .tpug{fill:url(#fuzz);stroke:#7a3f0c;stroke-width:1.2}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .pocket{fill:#fff;stroke:#55606b;stroke-width:1.2}
+  .tongue{fill:#a9bccb;stroke:#1c2a33;stroke-width:1.3;stroke-linejoin:round}
+  .weld{fill:none;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 3}
+  .dowel{fill:#fff;stroke:#c0392b;stroke-width:1.2}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .wall{fill:#6f8a9b;stroke:none}
+  .void{fill:#fff;stroke:#1c2a33;stroke-width:1;stroke-dasharray:4 3}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="fuzz" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#d9822b"/>
+    <circle cx="2" cy="2" r="1.2" fill="#b8661a"/><circle cx="6" cy="6" r="1.2" fill="#b8661a"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1040" height="660"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Handle: side section along the centreline, and cross-section at 3:1</text>
+<rect class="asa" x="390.00" y="152.99" width="195.00" height="2.83"/>
+<rect class="asa" x="390.00" y="184.17" width="195.00" height="2.83"/>
+<rect class="core" x="526.80" y="155.83" width="58.20" height="28.35"/>
+<polygon class="tongue" points="60.0,170.0 60.0,138.5 345.0,138.5 390.0,153.0 390.0,153.0 390.0,156.1 525.0,156.1 525.0,170.0"/>
+<polygon class="tongue" points="60.0,170.0 60.0,201.5 345.0,201.5 390.0,187.0 390.0,187.0 390.0,183.9 525.0,183.9 525.0,170.0"/>
+<line class="weld" x1="60.0" y1="170.0" x2="585.0" y2="170.0"/>
+<rect class="tpug" x="60.00" y="134.72" width="255.00" height="3.78"/>
+<rect class="tpug" x="60.00" y="201.50" width="255.00" height="3.78"/>
+<rect class="asa2" x="52.91" y="134.72" width="7.09" height="70.56"/>
+<rect class="dowel" x="117.90" y="160.40" width="4.20" height="19.20"/>
+<rect class="dowel" x="237.90" y="160.40" width="4.20" height="19.20"/>
+<rect class="dowel" x="447.90" y="160.40" width="4.20" height="19.20"/>
+<line class="ext" x1="60.0" y1="104.7" x2="60.0" y2="130.7"/>
+<line class="ext" x1="315.0" y1="104.7" x2="315.0" y2="130.7"/>
+<line class="dim" x1="60.0" y1="104.7" x2="315.0" y2="104.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="187.5" y="99.7" text-anchor="middle">TPU sleeve 4¼″</text>
+<line class="ext" x1="60.0" y1="74.7" x2="60.0" y2="104.7"/>
+<line class="ext" x1="390.0" y1="74.7" x2="390.0" y2="104.7"/>
+<line class="dim" x1="60.0" y1="74.7" x2="390.0" y2="74.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="225.0" y="69.7" text-anchor="middle">handle 5½″</text>
+<line class="ext" x1="390.0" y1="74.7" x2="390.0" y2="153.0"/>
+<line class="ext" x1="525.0" y1="74.7" x2="525.0" y2="153.0"/>
+<line class="dim" x1="390.0" y1="74.7" x2="525.0" y2="74.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="457.5" y="69.7" text-anchor="middle">tongue in the head 2¼″</text>
+<line class="ext" x1="345.0" y1="245.3" x2="345.0" y2="201.5"/>
+<line class="ext" x1="390.0" y1="245.3" x2="390.0" y2="201.5"/>
+<line class="dim" x1="345.0" y1="245.3" x2="390.0" y2="245.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="367.5" y="260.3" text-anchor="middle">ramp ¾″</text>
+<line class="ext" x1="24.0" y1="138.5" x2="60.0" y2="138.5"/>
+<line class="ext" x1="24.0" y1="201.5" x2="60.0" y2="201.5"/>
+<line class="dim" x1="24.0" y1="138.5" x2="24.0" y2="201.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(18.0,170.0) rotate(-90)" text-anchor="middle">1.05″</text>
+<line class="ext" x1="609.0" y1="153.0" x2="585.0" y2="153.0"/>
+<line class="ext" x1="609.0" y1="187.0" x2="585.0" y2="187.0"/>
+<line class="dim" x1="609.0" y1="153.0" x2="609.0" y2="187.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(623.0,170.0) rotate(-90)" text-anchor="middle">head 14.4 mm</text>
+<line class="ext" x1="174.0" y1="170.0" x2="144.0" y2="275.3"/>
+<text class="n" x="147.0" y="279.3" text-anchor="start">weld line: two identical halves, filament dowels, slurry</text>
+<line class="ext" x1="462.0" y1="154.4" x2="474.0" y2="120.7"/>
+<text class="n" x="477.0" y="124.7" text-anchor="start">shell skins cover the tongue</text>
+<line class="ext" x1="561.0" y1="173.0" x2="531.0" y2="245.3"/>
+<text class="n" x="534.0" y="249.3" text-anchor="start">honeycomb</text>
+<line class="ext" x1="56.5" y1="205.3" x2="48.0" y2="305.3"/>
+<text class="n" x="51.0" y="309.3" text-anchor="start">ASA butt cap holds the sleeve</text>
+<polygon class="tpug" points="188.1,394.2 311.9,394.2 373.8,457.2 373.8,542.8 311.9,605.8 188.1,605.8 126.2,542.8 126.2,457.2"/>
+<polygon class="tongue" points="193.8,405.5 306.2,405.5 362.5,461.8 362.5,538.2 306.2,594.5 193.8,594.5 137.5,538.2 137.5,461.8"/>
+<line class="weld" x1="137.5" y1="500.0" x2="362.5" y2="500.0"/>
+<line class="ext" x1="137.5" y1="372.2" x2="137.5" y2="461.8"/>
+<line class="ext" x1="362.5" y1="372.2" x2="362.5" y2="461.8"/>
+<line class="dim" x1="137.5" y1="372.2" x2="362.5" y2="372.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="367.2" text-anchor="middle">1¼″ bare</text>
+<line class="ext" x1="102.2" y1="405.5" x2="193.8" y2="405.5"/>
+<line class="ext" x1="102.2" y1="594.5" x2="193.8" y2="594.5"/>
+<line class="dim" x1="102.2" y1="405.5" x2="102.2" y2="594.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(96.2,500.0) rotate(-90)" text-anchor="middle">1.05″</text>
+<line class="ext" x1="306.2" y1="629.8" x2="306.2" y2="538.2"/>
+<line class="ext" x1="362.5" y1="629.8" x2="362.5" y2="538.2"/>
+<line class="dim" x1="306.2" y1="629.8" x2="362.5" y2="629.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="334.4" y="644.8" text-anchor="middle">chamfer 5/16″</text>
+<text class="h" x="412.5" y="440.0" text-anchor="start">Cross-section through the sleeve, 3:1</text>
+<text class="n" x="412.5" y="460.0" text-anchor="start">two ASA halves (15 % gyroid inside), TPU sleeve over them</text>
+<text class="n" x="412.5" y="480.0" text-anchor="start">bare ASA measures 3.87″ round</text>
+<text class="n" x="412.5" y="500.0" text-anchor="start">with the 1.6 mm sleeve: about 4.26″ (aim 4.25″)</text>
+<text class="n" x="412.5" y="520.0" text-anchor="start">an overgrip adds about ⅛″</text>
+</svg>
