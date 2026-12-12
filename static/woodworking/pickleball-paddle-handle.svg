@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="Handle side section and cross-section: tongue, skins, scales and leather wrap">
+<title>Handle side section and cross-section: tongue, skins, scales and leather wrap</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .maple{fill:url(#curl);stroke:#4a3320;stroke-width:1.4;stroke-linejoin:round}
+  .scale{fill:#8a5a3a;stroke:#3a2414;stroke-width:1.3;stroke-linejoin:round}
+  .wrap{fill:url(#wrap);stroke:#2b1a0f;stroke-width:1.2}
+  .tongue{fill:#c99a6a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .seam{fill:none;stroke:#c0392b;stroke-width:1.6}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:4 3}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .glass{fill:#bcd9ea;stroke:#4f7f9a;stroke-width:1}
+  .glue{fill:#e9c46a;stroke:#9a7b1c;stroke-width:1}
+  .varn{fill:#f6e7a8;stroke:#a58a2a;stroke-width:1}
+  .ven{fill:#f0dcae;stroke:#4a3320;stroke-width:1}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="curl" width="46" height="400" patternUnits="userSpaceOnUse">
+    <rect width="46" height="400" fill="#f0dcae"/>
+    <rect x="3" width="9" height="400" fill="#e2c78f" opacity=".75"/>
+    <rect x="17" width="5" height="400" fill="#f8ebc8" opacity=".9"/>
+    <rect x="27" width="11" height="400" fill="#e6cc97" opacity=".7"/>
+    <rect x="41" width="3" height="400" fill="#dcbf85" opacity=".6"/>
+  </pattern>
+  <pattern id="wrap" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(62)">
+    <rect width="16" height="16" fill="#3b2a20"/>
+    <rect width="2" height="16" fill="#22160f"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1000" height="640"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Handle: side section along the centreline, and cross-section at 3:1</text>
+<rect class="tongue" x="60.00" y="135.00" width="450.00" height="30.00"/>
+<rect class="void" x="90.00" y="135.00" width="210.00" height="30.00"/>
+<rect class="core" x="510.00" y="135.00" width="60.00" height="30.00"/>
+<rect class="ven" x="60.00" y="133.11" width="510.00" height="1.89"/>
+<polygon class="scale" points="60.0,133.1 330.0,133.1 300.0,118.1 60.0,118.1"/>
+<rect class="wrap" x="90.00" y="113.91" width="210.00" height="4.20"/>
+<rect class="ven" x="60.00" y="165.00" width="510.00" height="1.89"/>
+<polygon class="scale" points="60.0,166.9 330.0,166.9 300.0,181.9 60.0,181.9"/>
+<rect class="wrap" x="90.00" y="181.89" width="210.00" height="4.20"/>
+<line class="ext" x1="60.0" y1="78.1" x2="60.0" y2="112.1"/>
+<line class="ext" x1="330.0" y1="78.1" x2="330.0" y2="112.1"/>
+<line class="dim" x1="60.0" y1="78.1" x2="330.0" y2="78.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="73.1" text-anchor="middle">scales 4½″</text>
+<line class="ext" x1="60.0" y1="50.1" x2="60.0" y2="78.1"/>
+<line class="ext" x1="375.0" y1="50.1" x2="375.0" y2="78.1"/>
+<line class="dim" x1="60.0" y1="50.1" x2="375.0" y2="50.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="217.5" y="45.1" text-anchor="middle">handle 5¼″</text>
+<line class="ext" x1="375.0" y1="50.1" x2="375.0" y2="135.0"/>
+<line class="ext" x1="510.0" y1="50.1" x2="510.0" y2="135.0"/>
+<line class="dim" x1="375.0" y1="50.1" x2="510.0" y2="50.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="442.5" y="45.1" text-anchor="middle">tongue in the head 2¼″</text>
+<line class="ext" x1="90.0" y1="215.9" x2="90.0" y2="165.0"/>
+<line class="ext" x1="300.0" y1="215.9" x2="300.0" y2="165.0"/>
+<line class="dim" x1="90.0" y1="215.9" x2="300.0" y2="215.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="230.9" text-anchor="middle">slot 3½″</text>
+<line class="ext" x1="90.0" y1="247.9" x2="90.0" y2="187.9"/>
+<line class="ext" x1="300.0" y1="247.9" x2="300.0" y2="187.9"/>
+<line class="dim" x1="90.0" y1="247.9" x2="300.0" y2="247.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="262.9" text-anchor="middle">leather wrap 3½″</text>
+<line class="ext" x1="38.0" y1="118.1" x2="60.0" y2="118.1"/>
+<line class="ext" x1="38.0" y1="181.9" x2="60.0" y2="181.9"/>
+<line class="dim" x1="38.0" y1="118.1" x2="38.0" y2="181.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(32.0,150.0) rotate(-90)" text-anchor="middle">1.06″</text>
+<line class="ext" x1="393.0" y1="134.1" x2="405.0" y2="106.1"/>
+<text class="n" x="408.0" y="110.1" text-anchor="start">skin runs unbroken from head to butt</text>
+<line class="ext" x1="546.0" y1="153.0" x2="474.0" y2="221.9"/>
+<text class="n" x="477.0" y="225.9" text-anchor="start">honeycomb</text>
+<line class="ext" x1="315.0" y1="174.4" x2="336.0" y2="201.9"/>
+<text class="n" x="339.0" y="205.9" text-anchor="start">scale ramps out over ½″</text>
+<polygon class="scale" points="193.8,384.3 306.2,384.3 362.5,440.6 362.5,519.4 306.2,575.7 193.8,575.7 137.5,519.4 137.5,440.6"/>
+<rect class="ven" x="137.50" y="429.33" width="225.00" height="101.34"/>
+<rect class="tongue" x="137.50" y="435.00" width="225.00" height="90.00"/>
+<rect class="void" x="182.50" y="435.00" width="135.00" height="90.00"/>
+<polygon class="ol" points="193.8,384.3 306.2,384.3 362.5,440.6 362.5,519.4 306.2,575.7 193.8,575.7 137.5,519.4 137.5,440.6"/>
+<line class="ext" x1="137.5" y1="362.3" x2="137.5" y2="440.6"/>
+<line class="ext" x1="362.5" y1="362.3" x2="362.5" y2="440.6"/>
+<line class="dim" x1="137.5" y1="362.3" x2="362.5" y2="362.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="357.3" text-anchor="middle">1¼″</text>
+<line class="ext" x1="113.5" y1="384.3" x2="193.8" y2="384.3"/>
+<line class="ext" x1="113.5" y1="575.7" x2="193.8" y2="575.7"/>
+<line class="dim" x1="113.5" y1="384.3" x2="113.5" y2="575.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(107.5,480.0) rotate(-90)" text-anchor="middle">1.06″</text>
+<line class="ext" x1="306.2" y1="599.7" x2="306.2" y2="519.4"/>
+<line class="ext" x1="362.5" y1="599.7" x2="362.5" y2="519.4"/>
+<line class="dim" x1="306.2" y1="599.7" x2="362.5" y2="599.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="334.4" y="614.7" text-anchor="middle">chamfer 5/16″</text>
+<text class="h" x="402.5" y="425.0" text-anchor="start">Cross-section through the wrapped part, 3:1</text>
+<text class="n" x="402.5" y="445.0" text-anchor="start">scale ¼″ / skin / tongue ½″ / skin / scale ¼″</text>
+<text class="n" x="402.5" y="465.0" text-anchor="start">tongue is hollow here: the ¾″ slot leaves two ¼″ rails</text>
+<text class="n" x="402.5" y="485.0" text-anchor="start">bare wood measures 3.89″ round</text>
+<text class="n" x="402.5" y="505.0" text-anchor="start">with a 1.5 mm leather wrap: about 4.26″ (aim 4.25″)</text>
+</svg>

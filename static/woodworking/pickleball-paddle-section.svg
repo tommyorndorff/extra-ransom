@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" width="1040" height="470" role="img" aria-label="Section through the head showing varnish, veneer, glass cloth, bond film and the honeycomb core">
+<title>Section through the head showing varnish, veneer, glass cloth, bond film and the honeycomb core</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .maple{fill:url(#curl);stroke:#4a3320;stroke-width:1.4;stroke-linejoin:round}
+  .scale{fill:#8a5a3a;stroke:#3a2414;stroke-width:1.3;stroke-linejoin:round}
+  .wrap{fill:url(#wrap);stroke:#2b1a0f;stroke-width:1.2}
+  .tongue{fill:#c99a6a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .seam{fill:none;stroke:#c0392b;stroke-width:1.6}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:4 3}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .glass{fill:#bcd9ea;stroke:#4f7f9a;stroke-width:1}
+  .glue{fill:#e9c46a;stroke:#9a7b1c;stroke-width:1}
+  .varn{fill:#f6e7a8;stroke:#a58a2a;stroke-width:1}
+  .ven{fill:#f0dcae;stroke:#4a3320;stroke-width:1}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="curl" width="46" height="400" patternUnits="userSpaceOnUse">
+    <rect width="46" height="400" fill="#f0dcae"/>
+    <rect x="3" width="9" height="400" fill="#e2c78f" opacity=".75"/>
+    <rect x="17" width="5" height="400" fill="#f8ebc8" opacity=".9"/>
+    <rect x="27" width="11" height="400" fill="#e6cc97" opacity=".7"/>
+    <rect x="41" width="3" height="400" fill="#dcbf85" opacity=".6"/>
+  </pattern>
+  <pattern id="wrap" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(62)">
+    <rect width="16" height="16" fill="#3b2a20"/>
+    <rect width="2" height="16" fill="#22160f"/>
+  </pattern>
+</defs>
+<rect class="bg" width="1040" height="470"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Section through the head (thicknesses exaggerated; not to scale)</text>
+<rect class="varn" x="60" y="70" width="460" height="8"/>
+<rect class="ven" x="60" y="78" width="460" height="26"/>
+<rect class="glass" x="60" y="104" width="460" height="12"/>
+<rect class="glue" x="60" y="116" width="460" height="7"/>
+<polygon class="core" points="71.0,123.0 89.0,123.0 84.0,139.0 84.0,297.0 89.0,313.0 71.0,313.0 76.0,297.0 76.0,139.0"/>
+<polygon class="glue" points="71.0,123 62.0,123 74.6,134"/>
+<polygon class="glue" points="89.0,123 98.0,123 85.4,134"/>
+<polygon class="glue" points="71.0,313 62.0,313 74.6,302"/>
+<polygon class="glue" points="89.0,313 98.0,313 85.4,302"/>
+<polygon class="core" points="131.0,123.0 149.0,123.0 144.0,139.0 144.0,297.0 149.0,313.0 131.0,313.0 136.0,297.0 136.0,139.0"/>
+<polygon class="glue" points="131.0,123 122.0,123 134.6,134"/>
+<polygon class="glue" points="149.0,123 158.0,123 145.4,134"/>
+<polygon class="glue" points="131.0,313 122.0,313 134.6,302"/>
+<polygon class="glue" points="149.0,313 158.0,313 145.4,302"/>
+<polygon class="core" points="191.0,123.0 209.0,123.0 204.0,139.0 204.0,297.0 209.0,313.0 191.0,313.0 196.0,297.0 196.0,139.0"/>
+<polygon class="glue" points="191.0,123 182.0,123 194.6,134"/>
+<polygon class="glue" points="209.0,123 218.0,123 205.4,134"/>
+<polygon class="glue" points="191.0,313 182.0,313 194.6,302"/>
+<polygon class="glue" points="209.0,313 218.0,313 205.4,302"/>
+<polygon class="core" points="251.0,123.0 269.0,123.0 264.0,139.0 264.0,297.0 269.0,313.0 251.0,313.0 256.0,297.0 256.0,139.0"/>
+<polygon class="glue" points="251.0,123 242.0,123 254.6,134"/>
+<polygon class="glue" points="269.0,123 278.0,123 265.4,134"/>
+<polygon class="glue" points="251.0,313 242.0,313 254.6,302"/>
+<polygon class="glue" points="269.0,313 278.0,313 265.4,302"/>
+<polygon class="core" points="311.0,123.0 329.0,123.0 324.0,139.0 324.0,297.0 329.0,313.0 311.0,313.0 316.0,297.0 316.0,139.0"/>
+<polygon class="glue" points="311.0,123 302.0,123 314.6,134"/>
+<polygon class="glue" points="329.0,123 338.0,123 325.4,134"/>
+<polygon class="glue" points="311.0,313 302.0,313 314.6,302"/>
+<polygon class="glue" points="329.0,313 338.0,313 325.4,302"/>
+<polygon class="core" points="371.0,123.0 389.0,123.0 384.0,139.0 384.0,297.0 389.0,313.0 371.0,313.0 376.0,297.0 376.0,139.0"/>
+<polygon class="glue" points="371.0,123 362.0,123 374.6,134"/>
+<polygon class="glue" points="389.0,123 398.0,123 385.4,134"/>
+<polygon class="glue" points="371.0,313 362.0,313 374.6,302"/>
+<polygon class="glue" points="389.0,313 398.0,313 385.4,302"/>
+<polygon class="core" points="431.0,123.0 449.0,123.0 444.0,139.0 444.0,297.0 449.0,313.0 431.0,313.0 436.0,297.0 436.0,139.0"/>
+<polygon class="glue" points="431.0,123 422.0,123 434.6,134"/>
+<polygon class="glue" points="449.0,123 458.0,123 445.4,134"/>
+<polygon class="glue" points="431.0,313 422.0,313 434.6,302"/>
+<polygon class="glue" points="449.0,313 458.0,313 445.4,302"/>
+<polygon class="core" points="491.0,123.0 509.0,123.0 504.0,139.0 504.0,297.0 509.0,313.0 491.0,313.0 496.0,297.0 496.0,139.0"/>
+<polygon class="glue" points="491.0,123 482.0,123 494.6,134"/>
+<polygon class="glue" points="509.0,123 518.0,123 505.4,134"/>
+<polygon class="glue" points="491.0,313 482.0,313 494.6,302"/>
+<polygon class="glue" points="509.0,313 518.0,313 505.4,302"/>
+<rect class="glue" x="60" y="313" width="460" height="7"/>
+<rect class="glass" x="60" y="320" width="460" height="12"/>
+<rect class="ven" x="60" y="332" width="460" height="26"/>
+<rect class="varn" x="60" y="358" width="460" height="8"/>
+<line class="ext" x1="524.0" y1="74.0" x2="560.0" y2="74.0"/>
+<text class="n" x="563.0" y="78.0" text-anchor="start">spar varnish, 3 or 4 coats, last coat satin</text>
+<line class="ext" x1="524.0" y1="91.0" x2="560.0" y2="91.0"/>
+<text class="n" x="563.0" y="95.0" text-anchor="start">curly maple veneer, 1/42 in (0.6 mm), grain along the paddle</text>
+<line class="ext" x1="524.0" y1="110.0" x2="560.0" y2="116.0"/>
+<text class="n" x="563.0" y="120.0" text-anchor="start">4 oz glass cloth in epoxy</text>
+<line class="ext" x1="524.0" y1="119.5" x2="560.0" y2="145.5"/>
+<text class="n" x="563.0" y="149.5" text-anchor="start">thickened epoxy bond film, fillets at the cell walls</text>
+<line class="ext" x1="524.0" y1="218.0" x2="560.0" y2="218.0"/>
+<text class="n" x="563.0" y="222.0" text-anchor="start">printed ASA honeycomb, ½″ (12.7 mm)</text>
+<text class="n" x="563.0" y="240.0" text-anchor="start">0.45 mm walls, flared to 0.9 mm at both faces</text>
+<text class="n" x="563.0" y="342.0" text-anchor="start">the far face is the same stack, mirrored</text>
+<line class="dim" x1="38" y1="70" x2="38" y2="366" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(32,218.0) rotate(-90)" text-anchor="middle">about 9/16″ (14.3 mm) finished</text>
+<text class="n" x="60.0" y="406.0" text-anchor="start">Each skin is laid up flat on a plate, show face down on release film, and cured. Only then is it bonded to the core,</text>
+<text class="n" x="60.0" y="422.0" text-anchor="start">so no resin runs into the open cells and the cell pattern does not print through the veneer.</text>
+</svg>
