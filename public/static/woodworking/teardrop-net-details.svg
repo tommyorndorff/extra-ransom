@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 640" width="1060" height="640" role="img" aria-label="Sections through the handle's head at the throat and shoulder, and grip sections at the stations">
+<title>Sections through the handle's head at the throat and shoulder, and grip sections at the stations</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e3c48f;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .oakd{fill:#cfa76a;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .ply{fill:#efe2c4;stroke:#6b5434;stroke-width:1.2;stroke-linejoin:round}
+  .hard{fill:#d8b47c;stroke:#5a3f22;stroke-width:1.2;stroke-linejoin:round}
+  .base{fill:#f7f1e3;stroke:#a08a62;stroke-width:1}
+  .strap{fill:none;stroke:#5b6a78;stroke-width:3}
+  .stop{fill:#7d8b98;stroke:#3a444d;stroke-width:1}
+  .wrap{fill:url(#thread);stroke:#2f3e2a;stroke-width:1}
+  .bag{fill:none;stroke:#333;stroke-width:1.2;stroke-dasharray:6 4}
+  .cord{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .hole{fill:#fff;stroke:#b03a2e;stroke-width:1}
+  .tick{stroke:#b03a2e;stroke-width:1.4}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.3}
+  .thin{fill:none;stroke:#777;stroke-width:.9}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .clamp{fill:none;stroke:#2c5d8f;stroke-width:2.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+  .big{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <pattern id="thread" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(90)">
+    <rect width="5" height="5" fill="#3f6b3a"/><rect width="1.2" height="5" fill="#2a4a27"/>
+  </pattern>
+</defs>
+<style>.trim{stroke:#d9b55a;stroke-width:1.6}</style><rect class="bg" width="1060" height="640"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Details</text>
+<rect class="oakd" x="87.65" y="132.50" width="224.70" height="75.00"/>
+<rect class="oak" x="56.98" y="132.50" width="30.67" height="75.00"/>
+<rect class="oak" x="312.35" y="132.50" width="30.67" height="75.00"/>
+<line class="dim" x1="57.0" y1="231.5" x2="343.0" y2="231.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="200.0" y="246.5" text-anchor="middle">2 ⅜″</text>
+<line class="dim" x1="87.7" y1="120.5" x2="312.3" y2="120.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="200.0" y="115.5" text-anchor="middle">core 1 ⅞″</text>
+<text class="h" x="200.0" y="265.5" text-anchor="middle">Section at the throat, 3:1</text>
+<rect class="oakd" x="412.50" y="132.50" width="75.00" height="75.00"/>
+<rect class="oak" x="381.83" y="132.50" width="30.67" height="75.00"/>
+<rect class="oak" x="487.50" y="132.50" width="30.67" height="75.00"/>
+<line class="dim" x1="381.8" y1="231.5" x2="518.2" y2="231.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.0" y="246.5" text-anchor="middle">1 ⅛″</text>
+<line class="dim" x1="412.5" y1="120.5" x2="487.5" y2="120.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.0" y="115.5" text-anchor="middle">core ⅝″</text>
+<text class="h" x="450.0" y="265.5" text-anchor="middle">Section at the shoulder, 3:1</text>
+<text class="n" x="60.0" y="290.0" text-anchor="start">The legs converge at 12° each side, so the head tapers from</text>
+<text class="n" x="60.0" y="306.0" text-anchor="start">2 ⅜″ at the throat to 1 ⅛″ at the shoulder. Two ⅛″ dowels pin</text>
+<text class="n" x="60.0" y="322.0" text-anchor="start">legs to core; two thread wraps cover the joint. The bag crosses the throat</text>
+<text class="n" x="60.0" y="338.0" text-anchor="start">through one 3/32″ hole through the core's depth, 7/32″ below its top edge.</text>
+<text class="n" x="60.0" y="370.0" text-anchor="start">The hoop's section, groove and holes are the tamo's: see that page's details.</text>
+<text class="h" x="600.0" y="64.0" text-anchor="start">Grip sections at the stations, 2:1</text>
+<rect class="oakd" x="604.55" y="135.00" width="90.89" height="50.00"/>
+<text class="t" x="650.0" y="207.0" text-anchor="middle">A: s = 0″</text>
+<text class="n" x="650.0" y="223.0" text-anchor="middle">1 ⅛″ × ⅝″</text>
+<text class="n" x="650.0" y="238.0" text-anchor="middle">legs + core</text>
+<polygon class="oakd" points="842.4,160.0 842.1,166.7 841.3,171.3 839.9,175.3 838.0,178.8 835.5,181.8 832.5,184.5 828.9,186.8 824.9,188.6 820.3,190.1 815.0,191.2 808.9,191.8 800.0,192.0 791.1,191.8 785.0,191.2 779.7,190.1 775.1,188.6 771.1,186.8 767.5,184.5 764.5,181.8 762.0,178.8 760.1,175.3 758.7,171.3 757.9,166.7 757.6,160.0 757.9,153.3 758.7,148.7 760.1,144.7 762.0,141.2 764.5,138.2 767.5,135.5 771.1,133.2 775.1,131.4 779.7,129.9 785.0,128.8 791.1,128.2 800.0,128.0 808.9,128.2 815.0,128.8 820.3,129.9 824.9,131.4 828.9,133.2 832.5,135.5 835.5,138.2 838.0,141.2 839.9,144.7 841.3,148.7 842.1,153.3"/>
+<text class="t" x="800.0" y="214.0" text-anchor="middle">B: s = 1 ¼″</text>
+<text class="n" x="800.0" y="230.0" text-anchor="middle">1 1/16″ × 13/16″</text>
+<text class="n" x="800.0" y="245.0" text-anchor="middle">3.08″ round</text>
+<polygon class="oakd" points="994.8,160.0 994.5,167.7 993.6,173.0 992.2,177.6 990.1,181.6 987.5,185.1 984.3,188.2 980.6,190.8 976.3,192.9 971.4,194.6 965.8,195.8 959.4,196.6 950.0,196.8 940.6,196.6 934.2,195.8 928.6,194.6 923.7,192.9 919.4,190.8 915.7,188.2 912.5,185.1 909.9,181.6 907.8,177.6 906.4,173.0 905.5,167.7 905.2,160.0 905.5,152.3 906.4,147.0 907.8,142.4 909.9,138.4 912.5,134.9 915.7,131.8 919.4,129.2 923.7,127.1 928.6,125.4 934.2,124.2 940.6,123.4 950.0,123.2 959.4,123.4 965.8,124.2 971.4,125.4 976.3,127.1 980.6,129.2 984.3,131.8 987.5,134.9 990.1,138.4 992.2,142.4 993.6,147.0 994.5,152.3"/>
+<text class="t" x="950.0" y="218.8" text-anchor="middle">C: s = 3″</text>
+<text class="n" x="950.0" y="234.8" text-anchor="middle">1 ⅛″ × 15/16″</text>
+<text class="n" x="950.0" y="249.8" text-anchor="middle">3.37″ round</text>
+<polygon class="oakd" points="690.8,330.0 690.5,337.2 689.7,342.2 688.4,346.4 686.5,350.2 684.1,353.5 681.3,356.3 677.9,358.8 673.9,360.8 669.5,362.4 664.4,363.5 658.5,364.2 650.0,364.4 641.5,364.2 635.6,363.5 630.5,362.4 626.1,360.8 622.1,358.8 618.7,356.3 615.9,353.5 613.5,350.2 611.6,346.4 610.3,342.2 609.5,337.2 609.2,330.0 609.5,322.8 610.3,317.8 611.6,313.6 613.5,309.8 615.9,306.5 618.7,303.7 622.1,301.2 626.1,299.2 630.5,297.6 635.6,296.5 641.5,295.8 650.0,295.6 658.5,295.8 664.4,296.5 669.5,297.6 673.9,299.2 677.9,301.2 681.3,303.7 684.1,306.5 686.5,309.8 688.4,313.6 689.7,317.8 690.5,322.8"/>
+<text class="t" x="650.0" y="386.4" text-anchor="middle">D: s = 5 3/16″</text>
+<text class="n" x="650.0" y="402.4" text-anchor="middle">1″ × ⅞″</text>
+<text class="n" x="650.0" y="417.4" text-anchor="middle">3.10″ round</text>
+<polygon class="oakd" points="846.4,330.0 846.1,337.9 845.2,343.4 843.7,348.2 841.5,352.3 838.8,355.9 835.5,359.1 831.7,361.8 827.2,364.0 822.2,365.8 816.4,367.0 809.7,367.7 800.0,368.0 790.3,367.7 783.6,367.0 777.8,365.8 772.8,364.0 768.3,361.8 764.5,359.1 761.2,355.9 758.5,352.3 756.3,348.2 754.8,343.4 753.9,337.9 753.6,330.0 753.9,322.1 754.8,316.6 756.3,311.8 758.5,307.7 761.2,304.1 764.5,300.9 768.3,298.2 772.8,296.0 777.8,294.2 783.6,293.0 790.3,292.3 800.0,292.0 809.7,292.3 816.4,293.0 822.2,294.2 827.2,296.0 831.7,298.2 835.5,300.9 838.8,304.1 841.5,307.7 843.7,311.8 845.2,316.6 846.1,322.1"/>
+<text class="t" x="800.0" y="390.0" text-anchor="middle">E: s = 6″</text>
+<text class="n" x="800.0" y="406.0" text-anchor="middle">1 3/16″ × 15/16″</text>
+<text class="n" x="800.0" y="421.0" text-anchor="middle">3.48″ round</text>
+<text class="n" x="600.0" y="520.0" text-anchor="start">s is measured along the grip's centreline from the shoulder;</text>
+<text class="n" x="600.0" y="536.0" text-anchor="start">E is the butt, 6″ from it. Width is in the hoop's plane.</text>
+</svg>

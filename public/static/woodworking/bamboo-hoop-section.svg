@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 520" width="1060" height="520" role="img" aria-label="A Tonkin culm section showing where flat laminations come from, and the four-lamination hoop section">
+<title>A Tonkin culm section showing where flat laminations come from, and the four-lamination hoop section</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e3c48f;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .oakd{fill:#cfa76a;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .ply{fill:#efe2c4;stroke:#6b5434;stroke-width:1.2;stroke-linejoin:round}
+  .hard{fill:#d8b47c;stroke:#5a3f22;stroke-width:1.2;stroke-linejoin:round}
+  .base{fill:#f7f1e3;stroke:#a08a62;stroke-width:1}
+  .strap{fill:none;stroke:#5b6a78;stroke-width:3}
+  .stop{fill:#7d8b98;stroke:#3a444d;stroke-width:1}
+  .wrap{fill:url(#thread);stroke:#2f3e2a;stroke-width:1}
+  .bag{fill:none;stroke:#333;stroke-width:1.2;stroke-dasharray:6 4}
+  .cord{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .hole{fill:#fff;stroke:#b03a2e;stroke-width:1}
+  .tick{stroke:#b03a2e;stroke-width:1.4}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.3}
+  .thin{fill:none;stroke:#777;stroke-width:.9}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .clamp{fill:none;stroke:#2c5d8f;stroke-width:2.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+  .big{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <pattern id="thread" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(90)">
+    <rect width="5" height="5" fill="#3f6b3a"/><rect width="1.2" height="5" fill="#2a4a27"/>
+  </pattern>
+</defs>
+<style>
+  .cane{fill:#e8d39a;stroke:#6b5a2a;stroke-width:1}
+  .canep{fill:#f3e6c0;stroke:#6b5a2a;stroke-width:1}
+  .enamel{fill:none;stroke:#7a8a3a;stroke-width:2.4}
+  .glueline{fill:none;stroke:#b8860b;stroke-width:1.6}
+  .keep{fill:#f2c9c2;stroke:#b03a2e;stroke-width:1}
+  .ok{fill:#d9ead3;stroke:#5b8a4e;stroke-width:1}
+  .leg{fill:#e2e2e2;stroke:#777;stroke-width:1}
+  .node{stroke:#4a3320;stroke-width:2.2}
+</style><rect class="bg" width="1060" height="520"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Where the laminations come from, and how they stack</text>
+<circle class="canep" cx="210" cy="250" r="120.0"/>
+<circle cx="210" cy="250" r="111.6" style="fill:#e8d39a;stroke:none"/>
+<circle cx="210" cy="250" r="90.0" style="fill:#fff;stroke:#6b5a2a"/>
+<circle class="enamel" cx="210" cy="250" r="120.0"/>
+<rect x="165.0" y="138.8" width="90.0" height="7.5" style="fill:none;stroke:#b03a2e;stroke-width:1.6"/>
+<rect x="165.0" y="149.9" width="90.0" height="7.5" style="fill:none;stroke:#b03a2e;stroke-width:1;stroke-dasharray:4 3"/>
+<line class="ext" x1="255.0" y1="142.8" x2="360.0" y2="98.8"/>
+<text class="n" x="363.0" y="102.8" text-anchor="start">first lamination: 1/16″ under the flattened enamel</text>
+<line class="ext" x1="255.0" y1="153.5" x2="360.0" y2="118.8"/>
+<text class="n" x="363.0" y="122.8" text-anchor="start">second (dashed): pith side, a middle lamination</text>
+<line class="ext" x1="126.0" y1="166.0" x2="40.0" y2="100.0"/>
+<text class="n" x="43.0" y="104.0" text-anchor="start">enamel and the dense power fibres</text>
+<text class="n" x="210.0" y="400.0" text-anchor="middle">Culm about 2″ across, 3:1. A ¾″-wide flat strip</text>
+<text class="n" x="210.0" y="416.0" text-anchor="middle">from a round wall loses 0.073″ of the crown when flattened (est.)</text>
+<rect class="cane" x="660.0" y="150.0" width="20.0" height="200.0"/>
+<rect class="canep" x="640.0" y="150.0" width="20.0" height="200.0"/>
+<rect class="canep" x="620.0" y="150.0" width="20.0" height="200.0"/>
+<rect class="cane" x="600.0" y="150.0" width="20.0" height="200.0"/>
+<line class="glueline" x1="660.0" y1="150.0" x2="660.0" y2="350.0"/>
+<line class="glueline" x1="640.0" y1="150.0" x2="640.0" y2="350.0"/>
+<line class="glueline" x1="620.0" y1="150.0" x2="620.0" y2="350.0"/>
+<rect x="660.0" y="235.0" width="21.0" height="30.0" style="fill:#fff;stroke:none"/>
+<rect class="void" x="600.0" y="235.0" width="60.0" height="30.0"/>
+<line class="ext" x1="670.0" y1="150.0" x2="670.0" y2="136.0"/>
+<text class="n" x="674.0" y="132.0" text-anchor="start">outer: densest strip, enamel side out</text>
+<line class="ext" x1="650.0" y1="150.0" x2="650.0" y2="114.0"/>
+<text class="n" x="654.0" y="110.0" text-anchor="start">middle: pith-side strip is fine</text>
+<line class="ext" x1="610.0" y1="350.0" x2="610.0" y2="384.0"/>
+<text class="n" x="606.0" y="380.0" text-anchor="end">inner: densest strip, enamel side in</text>
+<line class="ext" x1="666.0" y1="250.0" x2="740.0" y2="210.0"/>
+<text class="n" x="743.0" y="214.0" text-anchor="start">groove runs along the fibres, through the outer lamination</text>
+<line class="ext" x1="640.0" y1="265.0" x2="740.0" y2="290.0"/>
+<text class="n" x="743.0" y="294.0" text-anchor="start">hole: brad point, slow, then thin epoxy</text>
+<line class="ext" x1="660.0" y1="300.0" x2="740.0" y2="340.0"/>
+<text class="n" x="743.0" y="344.0" text-anchor="start">3 epoxy glue lines, enamel sanded off</text>
+<line class="dim" x1="600.0" y1="410.0" x2="680.0" y2="410.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="640.0" y="426.0" text-anchor="middle">4 × 1/16″ = ¼″</text>
+<text class="t" x="586.0" y="250.0" text-anchor="end">⅝″</text>
+<text class="h" x="580.0" y="64.0" text-anchor="start">Hoop section, 8:1 (inside face left)</text>
+</svg>

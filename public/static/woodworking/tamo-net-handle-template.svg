@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 359" width="500" height="359" role="img" aria-label="Full-size handle templates: side profile with the curve and plan profile with the tongue">
+<title>Full-size handle templates: side profile with the curve and plan profile with the tongue</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e3c48f;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .oakd{fill:#cfa76a;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .ply{fill:#efe2c4;stroke:#6b5434;stroke-width:1.2;stroke-linejoin:round}
+  .hard{fill:#d8b47c;stroke:#5a3f22;stroke-width:1.2;stroke-linejoin:round}
+  .base{fill:#f7f1e3;stroke:#a08a62;stroke-width:1}
+  .strap{fill:none;stroke:#5b6a78;stroke-width:3}
+  .stop{fill:#7d8b98;stroke:#3a444d;stroke-width:1}
+  .wrap{fill:url(#thread);stroke:#2f3e2a;stroke-width:1}
+  .bag{fill:none;stroke:#333;stroke-width:1.2;stroke-dasharray:6 4}
+  .cord{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .hole{fill:#fff;stroke:#b03a2e;stroke-width:1}
+  .tick{stroke:#b03a2e;stroke-width:1.4}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.3}
+  .thin{fill:none;stroke:#777;stroke-width:.9}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .clamp{fill:none;stroke:#2c5d8f;stroke-width:2.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+  .big{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <pattern id="thread" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(90)">
+    <rect width="5" height="5" fill="#3f6b3a"/><rect width="1.2" height="5" fill="#2a4a27"/>
+  </pattern>
+</defs>
+<rect class="bg" width="500" height="359"/>
+<text class="h" x="40.0" y="36.0" text-anchor="start">SIDE PROFILE, on the 3″ face: grip curves away from the bag</text>
+<rect class="thin" x="40.00" y="48.00" width="420.00" height="120.00"/>
+<polygon class="cut" points="60.0,131.0 64.8,131.0 69.5,131.0 74.2,131.0 79.0,131.0 83.8,131.0 88.5,131.0 93.2,131.0 98.0,131.0 102.8,131.0 107.5,131.0 112.2,131.0 117.0,131.0 121.8,131.0 126.5,131.0 131.2,131.0 136.0,131.0 140.8,131.0 145.5,131.0 150.2,131.0 155.0,131.0 159.8,131.0 164.5,131.0 169.2,131.0 174.0,131.0 178.8,131.0 180.0,131.0 183.4,131.0 188.1,130.8 192.7,130.5 197.4,130.1 202.0,129.6 206.6,129.1 211.2,128.4 215.8,127.8 220.4,127.1 225.0,126.4 229.6,125.7 234.2,125.0 238.8,124.3 243.3,123.6 247.9,122.9 252.5,122.1 257.0,121.4 261.5,120.5 266.1,119.7 270.6,118.8 275.1,117.9 279.6,117.0 284.2,116.0 288.7,115.0 293.1,114.0 297.6,112.9 302.1,111.9 306.6,110.8 311.1,109.7 315.5,108.6 320.0,107.5 324.4,106.3 328.9,105.2 333.4,104.0 337.8,102.9 342.3,101.7 346.7,100.5 351.1,99.3 355.6,98.1 360.0,96.8 364.4,95.5 368.9,94.2 373.3,92.8 377.7,91.4 382.0,89.9 386.4,88.4 390.7,86.8 395.1,85.2 399.4,83.5 403.6,81.8 407.8,79.8 411.9,77.7 416.0,75.4 420.0,73.2 424.1,71.2 439.5,104.2 435.0,106.1 430.4,107.8 425.8,109.4 421.2,111.0 416.6,112.8 412.1,114.7 407.6,116.5 403.1,118.4 398.5,120.3 394.0,122.1 389.5,123.9 384.9,125.7 380.4,127.5 375.8,129.2 371.2,130.9 366.6,132.6 362.0,134.2 357.3,135.8 352.7,137.3 348.0,138.7 343.3,140.1 338.6,141.5 333.9,142.7 329.1,143.9 324.3,145.1 319.6,146.2 314.8,147.2 310.0,148.2 305.2,149.1 300.3,149.9 295.5,150.7 290.7,151.5 285.8,152.2 281.0,152.9 276.1,153.5 271.3,154.0 266.4,154.6 261.5,155.0 256.7,155.5 251.8,155.9 246.9,156.2 242.0,156.6 237.2,156.8 232.3,157.0 227.4,157.0 222.5,157.0 217.6,157.0 212.7,156.8 207.9,156.7 203.0,156.5 198.1,156.4 193.3,156.2 188.4,156.1 183.6,156.0 180.0,156.0 178.8,156.0 174.0,156.0 169.2,156.0 164.5,156.0 159.8,156.0 155.0,156.0 150.2,156.0 145.5,156.0 140.8,156.0 136.0,156.0 131.2,156.0 126.5,156.0 121.8,156.0 117.0,156.0 112.2,156.0 107.5,156.0 102.8,156.0 98.0,156.0 93.2,156.0 88.5,156.0 83.8,156.0 79.0,156.0 74.2,156.0 69.5,156.0 64.8,156.0 60.0,156.0"/>
+<line class="tick" x1="180.0" y1="125.0" x2="180.0" y2="162.0"/>
+<text class="nb" x="180.0" y="175.0" text-anchor="middle">A</text>
+<line class="tick" x1="242.1" y1="118.4" x2="237.7" y2="162.6"/>
+<text class="nb" x="237.7" y="175.6" text-anchor="middle">B</text>
+<line class="tick" x1="334.6" y1="100.7" x2="322.2" y2="148.7"/>
+<text class="nb" x="322.2" y="161.7" text-anchor="middle">C</text>
+<line class="tick" x1="418.7" y1="76.3" x2="401.1" y2="118.4"/>
+<text class="nb" x="401.1" y="131.4" text-anchor="middle">D</text>
+<line class="tick" x1="442.1" y1="65.7" x2="421.6" y2="109.6"/>
+<text class="nb" x="421.6" y="122.6" text-anchor="middle">E</text>
+<circle class="cut" cx="413.6" cy="95.8" r="3.8"/>
+<line class="cl" x1="40.0" y1="143.5" x2="212.0" y2="143.5"/>
+<text class="n" x="120.0" y="125.0" text-anchor="middle">tongue, ⅝″ deep</text>
+<text class="h" x="40.0" y="220.0" text-anchor="start">PLAN PROFILE, on the 1 ⅜″ face, after the side cut with offcuts taped back</text>
+<rect class="thin" x="40.00" y="232.00" width="420.00" height="55.00"/>
+<polygon class="cut" points="60.0,272.0 180.0,272.0 180.0,282.0 183.5,282.0 188.2,282.0 193.0,282.0 197.7,282.0 202.5,282.0 207.2,282.0 212.0,282.0 216.7,282.0 221.5,282.0 226.2,282.0 230.9,282.0 235.7,282.0 240.4,282.0 245.1,282.0 249.8,282.0 254.6,282.1 259.3,282.2 264.0,282.2 268.7,282.3 273.4,282.4 278.1,282.5 282.7,282.6 287.4,282.7 292.1,282.8 296.7,282.9 301.4,283.0 306.0,283.1 310.7,283.2 315.3,283.2 319.9,283.3 324.5,283.3 329.1,283.3 333.7,283.3 338.3,283.2 342.9,283.1 347.5,283.0 352.0,282.9 356.6,282.8 361.1,282.6 365.6,282.4 370.1,282.3 374.6,282.1 379.1,282.0 383.6,281.8 388.0,281.7 392.5,281.5 396.9,281.4 401.3,281.4 405.7,281.3 410.1,281.3 414.5,281.5 418.8,281.8 423.2,282.2 427.5,282.6 431.8,282.7 431.8,236.3 427.5,236.4 423.2,236.8 418.8,237.2 414.5,237.5 410.1,237.7 405.7,237.7 401.3,237.6 396.9,237.6 392.5,237.5 388.0,237.3 383.6,237.2 379.1,237.0 374.6,236.9 370.1,236.7 365.6,236.6 361.1,236.4 356.6,236.2 352.0,236.1 347.5,236.0 342.9,235.9 338.3,235.8 333.7,235.7 329.1,235.7 324.5,235.7 319.9,235.7 315.3,235.8 310.7,235.8 306.0,235.9 301.4,236.0 296.7,236.1 292.1,236.2 287.4,236.3 282.7,236.4 278.1,236.5 273.4,236.6 268.7,236.7 264.0,236.8 259.3,236.8 254.6,236.9 249.8,237.0 245.1,237.0 240.4,237.0 235.7,237.0 230.9,237.0 226.2,237.0 221.5,237.0 216.7,237.0 212.0,237.0 207.2,237.0 202.5,237.0 197.7,237.0 193.0,237.0 188.2,237.0 183.5,237.0 180.0,237.0 180.0,247.0 60.0,247.0"/>
+<line class="tick" x1="180.0" y1="231.0" x2="180.0" y2="288.0"/>
+<line class="tick" x1="239.9" y1="231.0" x2="239.9" y2="288.0"/>
+<text class="nb" x="239.9" y="301.0" text-anchor="middle">B</text>
+<line class="tick" x1="328.4" y1="229.7" x2="328.4" y2="289.3"/>
+<text class="nb" x="328.4" y="302.3" text-anchor="middle">C</text>
+<line class="tick" x1="409.9" y1="231.7" x2="409.9" y2="287.3"/>
+<text class="nb" x="409.9" y="300.3" text-anchor="middle">D</text>
+<line class="tick" x1="431.8" y1="230.3" x2="431.8" y2="288.7"/>
+<text class="nb" x="431.8" y="301.7" text-anchor="middle">E</text>
+<line class="cl" x1="90.0" y1="235.0" x2="90.0" y2="284.0"/>
+<line class="cl" x1="150.0" y1="235.0" x2="150.0" y2="284.0"/>
+<text class="n" x="120.0" y="286.0" text-anchor="middle">tongue ⅝″ wide</text>
+<text class="n" x="120.0" y="300.0" text-anchor="middle">dowels at the dash-dot lines</text>
+<text class="n" x="184.0" y="321.0" text-anchor="start">A: shoulder, the legs butt here</text>
+<text class="n" x="40.0" y="349.0" text-anchor="start">Tamo handle, full size. Blank 1 ⅜″ × 3″ × 10 ½″, white oak, grain along it.</text>
+<text class="n" x="40.0" y="365.0" text-anchor="start">Print at 100 % and check the scale bar.</text>
+</svg>
