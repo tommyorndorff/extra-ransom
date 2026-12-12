@@ -52,9 +52,3 @@ I could not find Lost Art Press's own recipe online. They publish a book on the 
 - Kremer Pigmente, [lime-casein wall paint recipe](https://www.kremer-pigmente.com/en/information/recipes/wall-paint-lime-casein-wall-paint-white/) ([archive](https://web.archive.org/web/2024/https://www.kremer-pigmente.com/en/information/recipes/wall-paint-lime-casein-wall-paint-white/)) (lime-fast pigments, too-much-lime failure)
 - Fine Woodworking, [How to properly mix milk paint](https://finewoodworking.com/2020/02/27/how-to-properly-mix-milk-paint) ([archive](https://web.archive.org/web/2024/https://finewoodworking.com/2020/02/27/how-to-properly-mix-milk-paint)) (strain the mix)
 - Lee Valley, [Getting started with traditional milk paint](https://www.leevalley.com/en-us/discover/post-purchase/traditional-milk-paint/getting-started-with-traditional-milk-paint) ([archive](https://web.archive.org/web/2024/https://www.leevalley.com/en-us/discover/post-purchase/traditional-milk-paint/getting-started-with-traditional-milk-paint)) (powder route)
-
-## Changelog
-
-| Date | Change |
-|---|---|
-| 2026-12-12 | First version: starting ratios from the sources above, not yet tried. |
