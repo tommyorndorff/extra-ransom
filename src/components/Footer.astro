@@ -1,0 +1,56 @@
+---
+// Starlight's footer plus an automatic per-page changelog: the page's git history, newest first.
+// Needs full git history at build time (CI checks out with fetch-depth: 0).
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { execFileSync } from 'node:child_process';
+
+const REPO = 'https://github.com/tommyorndorff/extra-ransom';
+const MAX = 8;
+const file = Astro.locals.starlightRoute?.entry?.filePath;
+
+let history: { date: string; subject: string; pr?: string; sha: string }[] = [];
+if (file) {
+  try {
+    const out = execFileSync('git', ['log', '--follow', `-n${MAX}`, '--format=%h%x09%as%x09%s', '--', file], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    history = out.trim().split('\n').filter(Boolean).map((line) => {
+      const [sha, date, ...rest] = line.split('\t');
+      const m = rest.join('\t').match(/^(.*?)\s*\(#(\d+)\)$/);
+      return { sha, date, subject: m ? m[1] : rest.join('\t'), pr: m?.[2] };
+    });
+  } catch {
+    // no git available (e.g. a source tarball build): skip the history
+  }
+}
+---
+
+<Default {...Astro.props}><slot /></Default>
+
+{history.length > 0 && (
+  <details class="page-history">
+    <summary>Page history ({history.length === MAX ? `last ${MAX} changes` : `${history.length} ${history.length === 1 ? 'change' : 'changes'}`})</summary>
+    <ul>
+      {history.map((h) => (
+        <li>
+          <time datetime={h.date}>{h.date}</time>
+          {' '}{h.subject}
+          {' '}<a href={h.pr ? `${REPO}/pull/${h.pr}` : `${REPO}/commit/${h.sha}`}>{h.pr ? `#${h.pr}` : h.sha}</a>
+        </li>
+      ))}
+    </ul>
+  </details>
+)}
+
+<style>
+  .page-history {
+    margin-top: 1.5rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+  .page-history summary { cursor: pointer; }
+  .page-history ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+  .page-history li { padding: 0.15rem 0; }
+  .page-history time { color: var(--sl-color-gray-2); font-variant-numeric: tabular-nums; margin-inline-end: 0.5rem; }
+</style>
