@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" width="760" height="490" role="img" aria-label="Face view of the finished all-printed paddle: ASA head and handle, TPU grip sleeve and edge guard">
+<title>Face view of the finished all-printed paddle: ASA head and handle, TPU grip sleeve and edge guard</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .asa{fill:#3f5a6b;stroke:#1c2a33;stroke-width:1.4;stroke-linejoin:round}
+  .asa2{fill:#6f8a9b;stroke:#1c2a33;stroke-width:1.2;stroke-linejoin:round}
+  .tpu{fill:#d9822b;stroke:#7a3f0c;stroke-width:1.2;stroke-linejoin:round}
+  .tpug{fill:url(#fuzz);stroke:#7a3f0c;stroke-width:1.2}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .pocket{fill:#fff;stroke:#55606b;stroke-width:1.2}
+  .tongue{fill:#a9bccb;stroke:#1c2a33;stroke-width:1.3;stroke-linejoin:round}
+  .weld{fill:none;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 3}
+  .dowel{fill:#fff;stroke:#c0392b;stroke-width:1.2}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .wall{fill:#6f8a9b;stroke:none}
+  .void{fill:#fff;stroke:#1c2a33;stroke-width:1;stroke-dasharray:4 3}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="fuzz" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#d9822b"/>
+    <circle cx="2" cy="2" r="1.2" fill="#b8661a"/><circle cx="6" cy="6" r="1.2" fill="#b8661a"/>
+  </pattern>
+</defs>
+<rect class="bg" width="760" height="490"/>
+<text class="h" x="70.0" y="30.0" text-anchor="start">Finished paddle, face view: ASA head and handle, TPU sleeve and edge guard</text>
+<polygon class="tpu" points="288.1,130.0 288.4,123.7 289.2,117.5 290.6,111.4 292.4,105.4 294.8,99.6 297.7,94.1 301.1,88.8 304.9,83.8 309.2,79.2 313.8,74.9 318.8,71.1 324.1,67.7 329.6,64.8 335.4,62.4 341.4,60.6 347.5,59.2 353.7,58.4 360.0,58.1 570.0,58.1 578.9,58.5 587.7,59.7 596.4,61.6 604.8,64.3 613.1,67.7 620.9,71.8 628.4,76.5 635.5,81.9 642.0,88.0 648.1,94.5 653.5,101.6 658.2,109.1 662.3,116.9 665.7,125.2 668.4,133.6 670.3,142.3 671.5,151.1 671.9,160.0 671.9,280.0 671.5,288.9 670.3,297.7 668.4,306.4 665.7,314.8 662.3,323.1 658.2,330.9 653.5,338.4 648.1,345.5 642.0,352.0 635.5,358.1 628.4,363.5 620.9,368.2 613.1,372.3 604.8,375.7 596.4,378.4 587.7,380.3 578.9,381.5 570.0,381.9 360.0,381.9 353.7,381.6 347.5,380.8 341.4,379.4 335.4,377.6 329.6,375.2 324.1,372.3 318.8,368.9 313.8,365.1 309.2,360.8 304.9,356.2 301.1,351.2 297.7,345.9 294.8,340.4 292.4,334.6 290.6,328.6 289.2,322.5 288.4,316.3 288.1,310.0"/>
+<polygon class="asa" points="70.0,195.0 260.0,195.0 262.6,194.9 265.2,194.5 267.8,194.0 270.3,193.2 272.7,192.2 275.0,191.0 277.2,189.6 279.3,188.0 281.2,186.2 283.0,184.3 284.6,182.2 286.0,180.0 287.2,177.7 288.2,175.3 289.0,172.8 289.5,170.2 289.9,167.6 290.0,165.0 290.0,130.0 290.3,123.9 291.1,117.8 292.4,111.9 294.2,106.1 296.6,100.4 299.4,95.0 302.7,89.8 306.4,85.0 310.5,80.5 315.0,76.4 319.8,72.7 325.0,69.4 330.4,66.6 336.1,64.2 341.9,62.4 347.8,61.1 353.9,60.3 360.0,60.0 570.0,60.0 578.7,60.4 587.4,61.5 595.9,63.4 604.2,66.0 612.3,69.4 620.0,73.4 627.4,78.1 634.3,83.4 640.7,89.3 646.6,95.7 651.9,102.6 656.6,110.0 660.6,117.7 664.0,125.8 666.6,134.1 668.5,142.6 669.6,151.3 670.0,160.0 670.0,280.0 669.6,288.7 668.5,297.4 666.6,305.9 664.0,314.2 660.6,322.3 656.6,330.0 651.9,337.4 646.6,344.3 640.7,350.7 634.3,356.6 627.4,361.9 620.0,366.6 612.3,370.6 604.2,374.0 595.9,376.6 587.4,378.5 578.7,379.6 570.0,380.0 360.0,380.0 353.9,379.7 347.8,378.9 341.9,377.6 336.1,375.8 330.4,373.4 325.0,370.6 319.8,367.3 315.0,363.6 310.5,359.5 306.4,355.0 302.7,350.2 299.4,345.0 296.6,339.6 294.2,333.9 292.4,328.1 291.1,322.2 290.3,316.1 290.0,310.0 290.0,275.0 289.9,272.4 289.5,269.8 289.0,267.2 288.2,264.7 287.2,262.3 286.0,260.0 284.6,257.8 283.0,255.7 281.2,253.8 279.3,252.0 277.2,250.4 275.0,249.0 272.7,247.8 270.3,246.8 267.8,246.0 265.2,245.5 262.6,245.1 260.0,245.0 70.0,245.0"/>
+<rect class="asa2" x="65.28" y="192.48" width="4.72" height="55.04"/>
+<rect class="tpug" x="70.00" y="192.48" width="170.00" height="55.04"/>
+<line class="ext" x1="158.0" y1="247.4" x2="134.0" y2="291.0"/>
+<text class="n" x="137.0" y="295.0" text-anchor="start">TPU sleeve, fuzzy-skin outside</text>
+<line class="ext" x1="67.6" y1="193.0" x2="66.0" y2="155.0"/>
+<text class="n" x="69.0" y="159.0" text-anchor="start">ASA butt cap</text>
+<line class="ext" x1="252.0" y1="208.0" x2="216.0" y2="95.0"/>
+<text class="n" x="219.0" y="99.0" text-anchor="start">bare ASA at the neck</text>
+<line class="ext" x1="670.4" y1="268.0" x2="654.0" y2="410.0"/>
+<text class="n" x="651.0" y="414.0" text-anchor="end">TPU edge guard, optional: neck to neck round the tip</text>
+<line class="ext" x1="490.0" y1="180.0" x2="490.0" y2="46.0"/>
+<text class="nb" x="490.0" y="50.0" text-anchor="middle">face printed on the textured plate</text>
+<line class="ext" x1="70.0" y1="444.0" x2="70.0" y2="228.0"/>
+<line class="ext" x1="670.0" y1="444.0" x2="670.0" y2="228.0"/>
+<line class="dim" x1="70.0" y1="444.0" x2="670.0" y2="444.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="370.0" y="459.0" text-anchor="middle">15″ before cap and guard</text>
+<line class="ext" x1="704.0" y1="60.0" x2="642.0" y2="60.0"/>
+<line class="ext" x1="704.0" y1="380.0" x2="642.0" y2="380.0"/>
+<line class="dim" x1="704.0" y1="60.0" x2="704.0" y2="380.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(718.0,220.0) rotate(-90)" text-anchor="middle">8″</text>
+</svg>
