@@ -203,6 +203,25 @@ The [Curly Maple Pickleball Paddle](/docs/woodworking/projects/pickleball-paddle
 
 The [All-Printed Pickleball Paddle](/docs/woodworking/projects/printed-pickleball-paddle/) is printed entire: two identical ASA head shells that weld wall to wall, two handle halves, a butt cap, a TPU grip sleeve and an optional TPU edge guard, plus test coupons and fit tests for the guard and the sleeve. Their STLs and previews are listed on that page, and the source is [`generate_printed_paddle_stls.py`](/static/woodworking-3d/generate_printed_paddle_stls.py).
 
+## Dog-hole tool rack
+
+<img src="/static/woodworking-3d/previews/dog_rack.png" width="240" align="right">
+
+**For:** hanging 3/4″ round-shank bench-dog-hole tools (bench dogs, holdfasts, hold-down posts) on a wall, shank down, so they are always where you look for them.
+
+A row of four upright sleeves on a back plate that screws to the wall. Print **two** for eight slots (you need about six); each is 208 × 32 × 75 mm, so it fits a 220 mm bed. Print in **PETG** (or ASA), **4+ perimeters, 25% gyroid, no supports, no brim**, standing as exported: the bores are vertical, the lip is the first layers, and the only overhangs are the small screw holes.
+
+| Feature | Value |
+|---|---|
+| Bore | 20.0 mm (0.787″) for a 19.05 mm (3/4″) shank: 0.95 mm loose so nothing sticks. A printed hole runs 0.1–0.2 mm tight, so if a tool still grabs, raise `BORE_CLEAR` to 1.2 and regenerate |
+| Lip | 3 mm thick, opening 15 mm (0.59″): a shank rests on 2.5 mm of ledge and cannot fall through |
+| Mouth | 1.5 mm lead-in chamfer |
+| Sleeve | 28 mm OD, 75 mm tall (about four shank diameters, so tools stand upright), 52 mm centres so a bench-dog or holdfast head fits beside the next shank |
+| Plate | 10 mm thick, 75 mm tall; sleeve axes 18 mm off the wall |
+| Mounting | A pair of countersunk 4.5 mm holes (top and bottom) at each of the three gaps, for #8 flat-head screws, 2½″ long; any stud lands on at least one pair. Use anchors into drywall only for light tools |
+
+[`dog_rack.stl`](/static/woodworking-3d/dog_rack.stl) · print 2 · source [`generate_dog_rack_stls.py`](/static/woodworking-3d/generate_dog_rack_stls.py) (slot count, pitch, bore clearance, lip, height and screw positions are named parameters; it checks the lip against the shank and that the mesh is watertight)
+
 ## Rag-in-a-can oiler
 
 <img src="/static/woodworking-3d/previews/oiler_body.png" width="200" align="right">
