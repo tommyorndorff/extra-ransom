@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 330" width="1060" height="330" role="img" aria-label="Node map: keep-out zones at the throat curves and the glued legs, along each hoop's laminations">
+<title>Node map: keep-out zones at the throat curves and the glued legs, along each hoop's laminations</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .oak{fill:#e3c48f;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .oakd{fill:#cfa76a;stroke:#4a3320;stroke-width:1.2;stroke-linejoin:round}
+  .ply{fill:#efe2c4;stroke:#6b5434;stroke-width:1.2;stroke-linejoin:round}
+  .hard{fill:#d8b47c;stroke:#5a3f22;stroke-width:1.2;stroke-linejoin:round}
+  .base{fill:#f7f1e3;stroke:#a08a62;stroke-width:1}
+  .strap{fill:none;stroke:#5b6a78;stroke-width:3}
+  .stop{fill:#7d8b98;stroke:#3a444d;stroke-width:1}
+  .wrap{fill:url(#thread);stroke:#2f3e2a;stroke-width:1}
+  .bag{fill:none;stroke:#333;stroke-width:1.2;stroke-dasharray:6 4}
+  .cord{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .hole{fill:#fff;stroke:#b03a2e;stroke-width:1}
+  .tick{stroke:#b03a2e;stroke-width:1.4}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .cut{fill:none;stroke:#111;stroke-width:1.3}
+  .thin{fill:none;stroke:#777;stroke-width:.9}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .clamp{fill:none;stroke:#2c5d8f;stroke-width:2.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+  .big{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style>
+<defs>
+  <pattern id="thread" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(90)">
+    <rect width="5" height="5" fill="#3f6b3a"/><rect width="1.2" height="5" fill="#2a4a27"/>
+  </pattern>
+</defs>
+<style>
+  .cane{fill:#e8d39a;stroke:#6b5a2a;stroke-width:1}
+  .canep{fill:#f3e6c0;stroke:#6b5a2a;stroke-width:1}
+  .enamel{fill:none;stroke:#7a8a3a;stroke-width:2.4}
+  .glueline{fill:none;stroke:#b8860b;stroke-width:1.6}
+  .keep{fill:#f2c9c2;stroke:#b03a2e;stroke-width:1}
+  .ok{fill:#d9ead3;stroke:#5b8a4e;stroke-width:1}
+  .leg{fill:#e2e2e2;stroke:#777;stroke-width:1}
+  .node{stroke:#4a3320;stroke-width:2.2}
+</style><rect class="bg" width="1060" height="330"/>
+<text class="h" x="30.0" y="30.0" text-anchor="start">Where nodes may go, along each lamination (its left end at the left)</text>
+<text class="n" x="30.0" y="50.0" text-anchor="start">red: keep nodes out (each throat curve, ± ½″); grey: legs, glued to the handle; stagger nodes ≥ 2″ between neighbouring laminations</text>
+<rect class="ok" x="60.0" y="100.0" width="844.0" height="26"/>
+<rect class="keep" x="123.0" y="100.0" width="116.7" height="26"/>
+<rect class="keep" x="724.3" y="100.0" width="116.7" height="26"/>
+<rect class="leg" x="60.0" y="100.0" width="72.0" height="26"/>
+<rect class="leg" x="832.0" y="100.0" width="72.0" height="26"/>
+<line class="tick" x1="482.0" y1="94.0" x2="482.0" y2="132.0"/>
+<text class="n" x="482.0" y="90.0" text-anchor="middle">tip (middle mark)</text>
+<text class="h" x="60.0" y="90.0" text-anchor="start">tamo: hoop strip 46.9″ as cut</text>
+<text class="n" x="181.3" y="144.0" text-anchor="middle">3 ½″–10″</text>
+<text class="n" x="782.7" y="144.0" text-anchor="middle">36 15/16″–43 ⅜″</text>
+<line class="ext" x1="60.0" y1="126.0" x2="60.0" y2="132.0"/>
+<line class="ext" x1="168.0" y1="126.0" x2="168.0" y2="132.0"/>
+<line class="ext" x1="276.0" y1="126.0" x2="276.0" y2="132.0"/>
+<line class="ext" x1="384.0" y1="126.0" x2="384.0" y2="132.0"/>
+<line class="ext" x1="492.0" y1="126.0" x2="492.0" y2="132.0"/>
+<line class="ext" x1="600.0" y1="126.0" x2="600.0" y2="132.0"/>
+<line class="ext" x1="708.0" y1="126.0" x2="708.0" y2="132.0"/>
+<line class="ext" x1="816.0" y1="126.0" x2="816.0" y2="132.0"/>
+<rect class="ok" x="60.0" y="210.0" width="801.5" height="26"/>
+<rect class="keep" x="114.0" y="210.0" width="68.4" height="26"/>
+<rect class="keep" x="739.0" y="210.0" width="68.4" height="26"/>
+<rect class="leg" x="60.0" y="210.0" width="63.0" height="26"/>
+<rect class="leg" x="798.5" y="210.0" width="63.0" height="26"/>
+<line class="tick" x1="460.7" y1="204.0" x2="460.7" y2="242.0"/>
+<text class="n" x="460.7" y="200.0" text-anchor="middle">tip (middle mark)</text>
+<text class="h" x="60.0" y="200.0" text-anchor="start">teardrop: hoop strip 44.5″ as cut</text>
+<text class="n" x="148.2" y="254.0" text-anchor="middle">3″–6 13/16″</text>
+<text class="n" x="773.2" y="254.0" text-anchor="middle">37 ¾″–41 ½″</text>
+<line class="ext" x1="60.0" y1="236.0" x2="60.0" y2="242.0"/>
+<line class="ext" x1="168.0" y1="236.0" x2="168.0" y2="242.0"/>
+<line class="ext" x1="276.0" y1="236.0" x2="276.0" y2="242.0"/>
+<line class="ext" x1="384.0" y1="236.0" x2="384.0" y2="242.0"/>
+<line class="ext" x1="492.0" y1="236.0" x2="492.0" y2="242.0"/>
+<line class="ext" x1="600.0" y1="236.0" x2="600.0" y2="242.0"/>
+<line class="ext" x1="708.0" y1="236.0" x2="708.0" y2="242.0"/>
+<line class="ext" x1="816.0" y1="236.0" x2="816.0" y2="242.0"/>
+<text class="n" x="60.0" y="316.0" text-anchor="start">Cut every lamination 48″ and centre it on its middle mark; the map's ends sit inside the extra.</text>
+</svg>
