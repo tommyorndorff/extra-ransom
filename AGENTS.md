@@ -11,6 +11,7 @@ extra-ransom/
 ├── tsconfig.json
 ├── src/
 │   ├── content.config.ts     # Starlight docs collection + front-matter schema
+│   ├── components/Footer.astro # Starlight footer override: adds each page's git history ("Page history")
 │   ├── redirects.json        # old URL -> new URL (Hugo aliases, rodmaking/fishing merge)
 │   ├── styles/custom.css     # theme tweaks (palette, fonts, hero, white drawings in dark mode)
 │   └── content/docs/

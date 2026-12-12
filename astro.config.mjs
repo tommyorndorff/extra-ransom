@@ -35,6 +35,7 @@ export default defineConfig({
         baseUrl: 'https://github.com/tommyorndorff/extra-ransom/edit/main/',
       },
       customCss: ['./src/styles/custom.css'],
+      components: { Footer: './src/components/Footer.astro' },
       plugins: [starlightLinksValidator({
         // standalone pages and assets served verbatim from public/ (not Starlight content)
         exclude: ['/warbirds/**', '/salamanders/**', '/norway/**', '/frame-calc/**', '/plant-picker/**', '/static/**', '/goat/**'],
