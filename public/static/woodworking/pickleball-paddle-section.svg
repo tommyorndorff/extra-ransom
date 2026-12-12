@@ -105,9 +105,9 @@
 <rect class="ven" x="60" y="332" width="460" height="26"/>
 <rect class="varn" x="60" y="358" width="460" height="8"/>
 <line class="ext" x1="524.0" y1="74.0" x2="560.0" y2="74.0"/>
-<text class="n" x="563.0" y="78.0" text-anchor="start">spar varnish, 3 or 4 coats, last coat satin</text>
+<text class="n" x="563.0" y="78.0" text-anchor="start">wiping urethane varnish, 4 thin coats</text>
 <line class="ext" x1="524.0" y1="91.0" x2="560.0" y2="91.0"/>
-<text class="n" x="563.0" y="95.0" text-anchor="start">curly maple veneer, 1/42 in (0.6 mm), grain along the paddle</text>
+<text class="n" x="563.0" y="95.0" text-anchor="start">curly maple veneer, 1/32 in (0.8 mm), grain along the paddle</text>
 <line class="ext" x1="524.0" y1="110.0" x2="560.0" y2="116.0"/>
 <text class="n" x="563.0" y="120.0" text-anchor="start">4 oz glass cloth in epoxy</text>
 <line class="ext" x1="524.0" y1="119.5" x2="560.0" y2="145.5"/>
@@ -117,7 +117,7 @@
 <text class="n" x="563.0" y="240.0" text-anchor="start">0.45 mm walls, flared to 0.9 mm at both faces</text>
 <text class="n" x="563.0" y="342.0" text-anchor="start">the far face is the same stack, mirrored</text>
 <line class="dim" x1="38" y1="70" x2="38" y2="366" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(32,218.0) rotate(-90)" text-anchor="middle">about 9/16″ (14.3 mm) finished</text>
+<text class="t" transform="translate(32,218.0) rotate(-90)" text-anchor="middle">about 9/16″ (14.7 mm) finished</text>
 <text class="n" x="60.0" y="406.0" text-anchor="start">Each skin is laid up flat on a plate, show face down on release film, and cured. Only then is it bonded to the core,</text>
 <text class="n" x="60.0" y="422.0" text-anchor="start">so no resin runs into the open cells and the cell pattern does not print through the veneer.</text>
 </svg>

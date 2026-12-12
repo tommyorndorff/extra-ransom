@@ -67,10 +67,10 @@ CAP_T, CAP_LIP = 4.0, 1.5
 # -- weights (g/cm3, g/m2; all est.) --------------------------------------------------------
 ASA = 1.05                     # Bambu ASA data sheet
 WOOD = 0.60                    # cherry or walnut; hard maple is about 0.70
-SKIN_T = 0.8                   # veneer 0.6 + glass and epoxy
+SKIN_T = 1.0                   # veneer 0.8 (1/32 in) + glass and epoxy
 SKIN_GSM = {"bond film and fillets": 100, "4 oz glass": 135, "epoxy in glass and veneer": 150,
-            "0.6 mm maple veneer": 390, "varnish": 60}
-EDGE_BAND_T = 1.2              # two plies of veneer
+            "0.8 mm maple veneer": 516, "varnish": 40}
+EDGE_BAND_T = 1.6              # two plies of veneer
 WRAP_G, GLUE_G = 10.0, 4.0     # leather wrap as cut; epoxy round the tongue and under the scales
 
 # -- derived ----------------------------------------------------------------------------
