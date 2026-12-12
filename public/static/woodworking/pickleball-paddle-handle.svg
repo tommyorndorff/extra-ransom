@@ -59,62 +59,62 @@
 <rect class="tongue" x="60.00" y="135.00" width="450.00" height="30.00"/>
 <rect class="void" x="90.00" y="135.00" width="210.00" height="30.00"/>
 <rect class="core" x="510.00" y="135.00" width="60.00" height="30.00"/>
-<rect class="ven" x="60.00" y="133.11" width="510.00" height="1.89"/>
-<polygon class="scale" points="60.0,133.1 330.0,133.1 300.0,118.1 60.0,118.1"/>
-<rect class="wrap" x="90.00" y="113.91" width="210.00" height="4.20"/>
-<rect class="ven" x="60.00" y="165.00" width="510.00" height="1.89"/>
-<polygon class="scale" points="60.0,166.9 330.0,166.9 300.0,181.9 60.0,181.9"/>
-<rect class="wrap" x="90.00" y="181.89" width="210.00" height="4.20"/>
-<line class="ext" x1="60.0" y1="78.1" x2="60.0" y2="112.1"/>
-<line class="ext" x1="330.0" y1="78.1" x2="330.0" y2="112.1"/>
-<line class="dim" x1="60.0" y1="78.1" x2="330.0" y2="78.1" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="195.0" y="73.1" text-anchor="middle">scales 4½″</text>
-<line class="ext" x1="60.0" y1="50.1" x2="60.0" y2="78.1"/>
-<line class="ext" x1="375.0" y1="50.1" x2="375.0" y2="78.1"/>
-<line class="dim" x1="60.0" y1="50.1" x2="375.0" y2="50.1" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="217.5" y="45.1" text-anchor="middle">handle 5¼″</text>
-<line class="ext" x1="375.0" y1="50.1" x2="375.0" y2="135.0"/>
-<line class="ext" x1="510.0" y1="50.1" x2="510.0" y2="135.0"/>
-<line class="dim" x1="375.0" y1="50.1" x2="510.0" y2="50.1" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="442.5" y="45.1" text-anchor="middle">tongue in the head 2¼″</text>
-<line class="ext" x1="90.0" y1="215.9" x2="90.0" y2="165.0"/>
-<line class="ext" x1="300.0" y1="215.9" x2="300.0" y2="165.0"/>
-<line class="dim" x1="90.0" y1="215.9" x2="300.0" y2="215.9" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="195.0" y="230.9" text-anchor="middle">slot 3½″</text>
-<line class="ext" x1="90.0" y1="247.9" x2="90.0" y2="187.9"/>
-<line class="ext" x1="300.0" y1="247.9" x2="300.0" y2="187.9"/>
-<line class="dim" x1="90.0" y1="247.9" x2="300.0" y2="247.9" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="195.0" y="262.9" text-anchor="middle">leather wrap 3½″</text>
-<line class="ext" x1="38.0" y1="118.1" x2="60.0" y2="118.1"/>
-<line class="ext" x1="38.0" y1="181.9" x2="60.0" y2="181.9"/>
-<line class="dim" x1="38.0" y1="118.1" x2="38.0" y2="181.9" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(32.0,150.0) rotate(-90)" text-anchor="middle">1.06″</text>
-<line class="ext" x1="393.0" y1="134.1" x2="405.0" y2="106.1"/>
-<text class="n" x="408.0" y="110.1" text-anchor="start">skin runs unbroken from head to butt</text>
-<line class="ext" x1="546.0" y1="153.0" x2="474.0" y2="221.9"/>
-<text class="n" x="477.0" y="225.9" text-anchor="start">honeycomb</text>
-<line class="ext" x1="315.0" y1="174.4" x2="336.0" y2="201.9"/>
-<text class="n" x="339.0" y="205.9" text-anchor="start">scale ramps out over ½″</text>
-<polygon class="scale" points="193.8,384.3 306.2,384.3 362.5,440.6 362.5,519.4 306.2,575.7 193.8,575.7 137.5,519.4 137.5,440.6"/>
-<rect class="ven" x="137.50" y="429.33" width="225.00" height="101.34"/>
+<rect class="ven" x="60.00" y="132.64" width="510.00" height="2.36"/>
+<polygon class="scale" points="60.0,132.6 330.0,132.6 300.0,117.6 60.0,117.6"/>
+<rect class="wrap" x="90.00" y="113.44" width="210.00" height="4.20"/>
+<rect class="ven" x="60.00" y="165.00" width="510.00" height="2.36"/>
+<polygon class="scale" points="60.0,167.4 330.0,167.4 300.0,182.4 60.0,182.4"/>
+<rect class="wrap" x="90.00" y="182.36" width="210.00" height="4.20"/>
+<line class="ext" x1="60.0" y1="77.6" x2="60.0" y2="111.6"/>
+<line class="ext" x1="330.0" y1="77.6" x2="330.0" y2="111.6"/>
+<line class="dim" x1="60.0" y1="77.6" x2="330.0" y2="77.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="72.6" text-anchor="middle">scales 4½″</text>
+<line class="ext" x1="60.0" y1="49.6" x2="60.0" y2="77.6"/>
+<line class="ext" x1="375.0" y1="49.6" x2="375.0" y2="77.6"/>
+<line class="dim" x1="60.0" y1="49.6" x2="375.0" y2="49.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="217.5" y="44.6" text-anchor="middle">handle 5¼″</text>
+<line class="ext" x1="375.0" y1="49.6" x2="375.0" y2="135.0"/>
+<line class="ext" x1="510.0" y1="49.6" x2="510.0" y2="135.0"/>
+<line class="dim" x1="375.0" y1="49.6" x2="510.0" y2="49.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="442.5" y="44.6" text-anchor="middle">tongue in the head 2¼″</text>
+<line class="ext" x1="90.0" y1="216.4" x2="90.0" y2="165.0"/>
+<line class="ext" x1="300.0" y1="216.4" x2="300.0" y2="165.0"/>
+<line class="dim" x1="90.0" y1="216.4" x2="300.0" y2="216.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="231.4" text-anchor="middle">slot 3½″</text>
+<line class="ext" x1="90.0" y1="248.4" x2="90.0" y2="188.4"/>
+<line class="ext" x1="300.0" y1="248.4" x2="300.0" y2="188.4"/>
+<line class="dim" x1="90.0" y1="248.4" x2="300.0" y2="248.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="263.4" text-anchor="middle">leather wrap 3½″</text>
+<line class="ext" x1="38.0" y1="117.6" x2="60.0" y2="117.6"/>
+<line class="ext" x1="38.0" y1="182.4" x2="60.0" y2="182.4"/>
+<line class="dim" x1="38.0" y1="117.6" x2="38.0" y2="182.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(32.0,150.0) rotate(-90)" text-anchor="middle">1.08″</text>
+<line class="ext" x1="393.0" y1="133.8" x2="405.0" y2="105.6"/>
+<text class="n" x="408.0" y="109.6" text-anchor="start">skin runs unbroken from head to butt</text>
+<line class="ext" x1="546.0" y1="153.0" x2="474.0" y2="222.4"/>
+<text class="n" x="477.0" y="226.4" text-anchor="start">honeycomb</text>
+<line class="ext" x1="315.0" y1="174.9" x2="336.0" y2="202.4"/>
+<text class="n" x="339.0" y="206.4" text-anchor="start">scale ramps out over ½″</text>
+<polygon class="scale" points="193.8,382.9 306.2,382.9 362.5,439.2 362.5,520.8 306.2,577.1 193.8,577.1 137.5,520.8 137.5,439.2"/>
+<rect class="ven" x="137.50" y="427.91" width="225.00" height="104.17"/>
 <rect class="tongue" x="137.50" y="435.00" width="225.00" height="90.00"/>
 <rect class="void" x="182.50" y="435.00" width="135.00" height="90.00"/>
-<polygon class="ol" points="193.8,384.3 306.2,384.3 362.5,440.6 362.5,519.4 306.2,575.7 193.8,575.7 137.5,519.4 137.5,440.6"/>
-<line class="ext" x1="137.5" y1="362.3" x2="137.5" y2="440.6"/>
-<line class="ext" x1="362.5" y1="362.3" x2="362.5" y2="440.6"/>
-<line class="dim" x1="137.5" y1="362.3" x2="362.5" y2="362.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="250.0" y="357.3" text-anchor="middle">1¼″</text>
-<line class="ext" x1="113.5" y1="384.3" x2="193.8" y2="384.3"/>
-<line class="ext" x1="113.5" y1="575.7" x2="193.8" y2="575.7"/>
-<line class="dim" x1="113.5" y1="384.3" x2="113.5" y2="575.7" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(107.5,480.0) rotate(-90)" text-anchor="middle">1.06″</text>
-<line class="ext" x1="306.2" y1="599.7" x2="306.2" y2="519.4"/>
-<line class="ext" x1="362.5" y1="599.7" x2="362.5" y2="519.4"/>
-<line class="dim" x1="306.2" y1="599.7" x2="362.5" y2="599.7" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="334.4" y="614.7" text-anchor="middle">chamfer 5/16″</text>
+<polygon class="ol" points="193.8,382.9 306.2,382.9 362.5,439.2 362.5,520.8 306.2,577.1 193.8,577.1 137.5,520.8 137.5,439.2"/>
+<line class="ext" x1="137.5" y1="360.9" x2="137.5" y2="439.2"/>
+<line class="ext" x1="362.5" y1="360.9" x2="362.5" y2="439.2"/>
+<line class="dim" x1="137.5" y1="360.9" x2="362.5" y2="360.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="355.9" text-anchor="middle">1¼″</text>
+<line class="ext" x1="113.5" y1="382.9" x2="193.8" y2="382.9"/>
+<line class="ext" x1="113.5" y1="577.1" x2="193.8" y2="577.1"/>
+<line class="dim" x1="113.5" y1="382.9" x2="113.5" y2="577.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(107.5,480.0) rotate(-90)" text-anchor="middle">1.08″</text>
+<line class="ext" x1="306.2" y1="601.1" x2="306.2" y2="520.8"/>
+<line class="ext" x1="362.5" y1="601.1" x2="362.5" y2="520.8"/>
+<line class="dim" x1="306.2" y1="601.1" x2="362.5" y2="601.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="334.4" y="616.1" text-anchor="middle">chamfer 5/16″</text>
 <text class="h" x="402.5" y="425.0" text-anchor="start">Cross-section through the wrapped part, 3:1</text>
 <text class="n" x="402.5" y="445.0" text-anchor="start">scale ¼″ / skin / tongue ½″ / skin / scale ¼″</text>
 <text class="n" x="402.5" y="465.0" text-anchor="start">tongue is hollow here: the ¾″ slot leaves two ¼″ rails</text>
-<text class="n" x="402.5" y="485.0" text-anchor="start">bare wood measures 3.89″ round</text>
-<text class="n" x="402.5" y="505.0" text-anchor="start">with a 1.5 mm leather wrap: about 4.26″ (aim 4.25″)</text>
+<text class="n" x="402.5" y="485.0" text-anchor="start">bare wood measures 3.93″ round</text>
+<text class="n" x="402.5" y="505.0" text-anchor="start">with a 1.5 mm leather wrap: about 4.30″ (aim 4.25″)</text>
 </svg>
