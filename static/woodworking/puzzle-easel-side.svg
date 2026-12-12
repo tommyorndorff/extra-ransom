@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="Side elevation of the puzzle easel at 15, 22.5 and 30 degrees, with the prop and foot-rod notches">
+<title>Side elevation of the puzzle easel at 15, 22.5 and 30 degrees, with the prop and foot-rod notches</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+</style>
+<rect class="bg" width="1000" height="620"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Side elevation, three stops — 1 in = 22 px</text>
+<line class="floor" x1="24.0" y1="467.0" x2="794.0" y2="467.0"/>
+<rect class="wood" x="90.00" y="423.00" width="594.00" height="44.00"/>
+<rect class="leg" x="90.00" y="423.00" width="16.50" height="44.00"/>
+<circle cx="324.2" cy="423.0" r="5.5" class="face"/>
+<circle cx="346.1" cy="423.0" r="5.5" class="face"/>
+<circle cx="391.5" cy="423.0" r="5.5" class="face"/>
+<polygon class="ghost" points="90.0,423.0 600.0,286.3 595.7,270.4 85.7,407.1"/>
+<polygon class="ghost" points="589.4,289.2 324.2,423.0 316.8,408.3 581.9,274.5"/>
+<text class="angt" x="608.0" y="290.3" text-anchor="start">15°  (far edge 8 3/16″ up)</text>
+<polygon class="ghost" points="90.0,423.0 577.8,220.9 571.5,205.7 83.7,407.8"/>
+<polygon class="ghost" points="567.6,225.2 346.1,423.0 335.1,410.7 556.7,212.8"/>
+<text class="angt" x="585.8" y="224.9" text-anchor="start">22.5°  (far edge 11 3/16″ up)</text>
+<polygon class="wood" points="90.0,423.0 547.3,159.0 539.0,144.7 81.8,408.7"/>
+<polygon class="leg" points="537.7,164.5 391.5,423.0 377.1,414.9 523.4,156.4"/>
+<circle cx="537.7" cy="164.5" r="3.5" class="brass"/>
+<circle cx="391.5" cy="423.0" r="5.5" class="pull"/>
+<text class="angt" x="555.3" y="163.0" text-anchor="start">30°  (far edge 14″ up)</text>
+<circle cx="90.0" cy="423.0" r="4" class="brass"/>
+<line class="ext" x1="90.0" y1="423.0" x2="62.0" y2="343.0"/>
+<text class="n" x="65.0" y="347.0" text-anchor="start">board hinge (2 × 2″ butt)</text>
+<line class="ext" x1="90.0" y1="497.0" x2="90.0" y2="467.0"/>
+<line class="ext" x1="684.0" y1="497.0" x2="684.0" y2="467.0"/>
+<line class="dim" x1="90.0" y1="497.0" x2="684.0" y2="497.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="387.0" y="492.0" text-anchor="middle">base 27″ front to back</text>
+<line class="ext" x1="324.2" y1="529.0" x2="324.2" y2="423.0"/>
+<line class="ext" x1="391.5" y1="529.0" x2="391.5" y2="423.0"/>
+<line class="dim" x1="324.2" y1="529.0" x2="391.5" y2="529.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="357.9" y="524.0" text-anchor="middle">notches: 10⅝″, 11⅝″, 13 11/16″ from the front</text>
+<line class="ext" x1="714.0" y1="423.0" x2="684.0" y2="423.0"/>
+<line class="ext" x1="714.0" y1="467.0" x2="684.0" y2="467.0"/>
+<line class="dim" x1="714.0" y1="423.0" x2="714.0" y2="467.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(708.0,445.0) rotate(-90)" text-anchor="middle">2″</text>
+<text class="n" x="387.0" y="449.0" text-anchor="middle">base side rail ¾″ × 2″ × 27″</text>
+<text class="n" x="420.0" y="565.0" text-anchor="start">prop: hinge pin 23½″ up the board, pin to rod centre 13½″; rod ½″ dia rests in a half-round notch (depth = radius).</text>
+<text class="n" x="420.0" y="583.0" text-anchor="start">Dashed = the other two stops. Felt face up; the board lies flat on the base rails when the prop is folded.</text>
+</svg>
