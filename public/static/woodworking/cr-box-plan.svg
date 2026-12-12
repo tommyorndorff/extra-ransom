@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 830" width="780" height="830" role="img" aria-label="Plan of the Corsi-Rosenthal box: four filters in a pinwheel, a printed cup and a plywood post at every corner">
+<title>Plan of the Corsi-Rosenthal box: four filters in a pinwheel, a printed cup and a plywood post at every corner</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .filt{fill:#cfe3ef;stroke:#3a5a70;stroke-width:1.2;fill-opacity:.85}
+  .cap{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.2;fill-opacity:.8}
+  .capd{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.3}
+  .post{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.2}
+  .ply{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.3}
+  .ringo{fill:none;stroke:#4a3320;stroke-width:1.2;stroke-dasharray:8 4}
+  .fan{fill:#e6e6e6;stroke:#555;stroke-width:1.2}
+  .fano{fill:none;stroke:#555;stroke-width:1.2;stroke-dasharray:3 3}
+  .wrap{fill:#9ec6e8;stroke:#2d5f8a;stroke-width:1;fill-opacity:.35}
+  .slot{fill:#fff;stroke:#7a3d10;stroke-width:1}
+  .scr{fill:#b0452b;stroke:none}
+  .dom{fill:#b0452b;stroke:none;fill-opacity:.8}
+</style>
+<rect class="bg" width="780" height="830"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Plan, ring and fan removed: filters, cups, posts — 1 in = 28 px</text>
+<rect class="cap" x="95.62" y="650.38" width="74.38" height="33.25"/>
+<rect class="cap" x="95.62" y="609.25" width="33.25" height="74.38"/>
+<rect class="cap" x="125.38" y="625.63" width="28.24" height="28.24"/>
+<rect class="cap" x="641.62" y="609.25" width="33.25" height="74.38"/>
+<rect class="cap" x="600.50" y="650.38" width="74.38" height="33.25"/>
+<rect class="cap" x="616.88" y="625.63" width="28.24" height="28.24"/>
+<rect class="cap" x="600.50" y="104.38" width="74.38" height="33.25"/>
+<rect class="cap" x="641.62" y="104.38" width="33.25" height="74.38"/>
+<rect class="cap" x="616.88" y="134.12" width="28.24" height="28.24"/>
+<rect class="cap" x="95.62" y="104.38" width="33.25" height="74.38"/>
+<rect class="cap" x="95.62" y="104.38" width="74.38" height="33.25"/>
+<rect class="cap" x="125.38" y="134.12" width="28.24" height="28.24"/>
+<rect class="filt" x="100.00" y="654.75" width="546.00" height="24.50"/>
+<rect class="filt" x="646.00" y="133.25" width="24.50" height="546.00"/>
+<rect class="filt" x="124.50" y="108.75" width="546.00" height="24.50"/>
+<rect class="filt" x="100.00" y="108.75" width="24.50" height="546.00"/>
+<rect class="post" x="129.44" y="629.69" width="20.12" height="20.12"/>
+<rect class="post" x="620.94" y="629.69" width="20.12" height="20.12"/>
+<rect class="post" x="620.94" y="138.18" width="20.12" height="20.12"/>
+<rect class="post" x="129.44" y="138.18" width="20.12" height="20.12"/>
+<text class="n" x="373.0" y="671.0" text-anchor="middle">filter 1</text>
+<text class="n" x="658.2" y="410.2" text-anchor="middle">filter 2</text>
+<text class="n" x="397.5" y="125.0" text-anchor="middle">filter 3</text>
+<text class="n" x="112.2" y="410.2" text-anchor="middle">4</text>
+<text class="n" x="385.2" y="398.0" text-anchor="middle">air path (inside 18⅝″ square)</text>
+<rect class="ringo" x="95.6" y="104.4" width="579.2" height="579.2"/>
+<rect class="fano" x="98.2" y="107.0" width="574.0" height="574.0"/>
+<line class="ext" x1="95.6" y1="719.2" x2="95.6" y2="685.2"/>
+<line class="ext" x1="674.9" y1="719.2" x2="674.9" y2="685.2"/>
+<line class="dim" x1="95.6" y1="719.2" x2="674.9" y2="719.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="385.2" y="714.2" text-anchor="middle">20 11/16″ over the cups (ring and panel match)</text>
+<line class="ext" x1="100.0" y1="749.2" x2="100.0" y2="685.2"/>
+<line class="ext" x1="670.5" y1="749.2" x2="670.5" y2="685.2"/>
+<line class="dim" x1="100.0" y1="749.2" x2="670.5" y2="749.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="385.2" y="744.2" text-anchor="middle">20⅜″ over the filters</text>
+<line class="ext" x1="65.6" y1="679.2" x2="95.6" y2="679.2"/>
+<line class="ext" x1="65.6" y1="703.8" x2="95.6" y2="703.8"/>
+<line class="dim" x1="65.6" y1="679.2" x2="65.6" y2="703.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(59.6,691.5) rotate(-90)" text-anchor="middle">⅞″</text>
+<line class="ext" x1="100.0" y1="70.8" x2="100.0" y2="102.8"/>
+<line class="ext" x1="170.0" y1="70.8" x2="170.0" y2="102.8"/>
+<line class="dim" x1="100.0" y1="70.8" x2="170.0" y2="70.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="135.0" y="65.8" text-anchor="middle">cup arm 2½″</text>
+<text class="n" x="20.0" y="790.0" text-anchor="start">Orange: printed cups (also at the top, upside down). Tan: plywood posts. Dashed: ring edge and the fan's 20½″ outline.</text>
+<text class="n" x="20.0" y="812.0" text-anchor="start">Pinwheel: each filter's end butts the face of the next; the four corners are identical, so one cup design serves all eight.</text>
+</svg>

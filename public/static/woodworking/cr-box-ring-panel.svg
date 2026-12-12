@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" width="860" height="580" role="img" aria-label="Fan ring of four plywood strips in a pinwheel, and the square bottom panel, with screw positions">
+<title>Fan ring of four plywood strips in a pinwheel, and the square bottom panel, with screw positions</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .filt{fill:#cfe3ef;stroke:#3a5a70;stroke-width:1.2;fill-opacity:.85}
+  .cap{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.2;fill-opacity:.8}
+  .capd{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.3}
+  .post{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.2}
+  .ply{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.3}
+  .ringo{fill:none;stroke:#4a3320;stroke-width:1.2;stroke-dasharray:8 4}
+  .fan{fill:#e6e6e6;stroke:#555;stroke-width:1.2}
+  .fano{fill:none;stroke:#555;stroke-width:1.2;stroke-dasharray:3 3}
+  .wrap{fill:#9ec6e8;stroke:#2d5f8a;stroke-width:1;fill-opacity:.35}
+  .slot{fill:#fff;stroke:#7a3d10;stroke-width:1}
+  .scr{fill:#b0452b;stroke:none}
+  .dom{fill:#b0452b;stroke:none;fill-opacity:.8}
+</style>
+<rect class="bg" width="860" height="580"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Fan ring (left) and bottom panel (right) — 1 in = 18 px</text>
+<rect class="ply" x="40.00" y="406.38" width="336.38" height="36.00"/>
+<rect class="ply" x="376.38" y="106.00" width="36.00" height="336.38"/>
+<rect class="ply" x="76.00" y="70.00" width="336.38" height="36.00"/>
+<rect class="ply" x="40.00" y="70.00" width="36.00" height="336.38"/>
+<text class="n" x="208.2" y="428.4" text-anchor="middle">S: 18 11/16″ × 2″</text>
+<text class="n" x="394.4" y="278.2" text-anchor="middle">E</text>
+<text class="n" x="244.2" y="92.0" text-anchor="middle">N</text>
+<text class="n" x="58.0" y="260.2" text-anchor="middle">W</text>
+<rect class="dom" x="368.28" y="422.39" width="16.20" height="3.96"/>
+<rect class="dom" x="392.39" y="97.90" width="3.96" height="16.20"/>
+<rect class="dom" x="67.90" y="86.02" width="16.20" height="3.96"/>
+<rect class="dom" x="56.02" y="398.27" width="3.96" height="16.20"/>
+<circle class="scr" cx="68.2" cy="414.2" r="4"/>
+<circle class="scr" cx="384.2" cy="414.2" r="4"/>
+<circle class="scr" cx="384.2" cy="98.2" r="4"/>
+<circle class="scr" cx="68.2" cy="98.2" r="4"/>
+<rect class="ply" x="439.38" y="70.00" width="372.38" height="372.38"/>
+<circle class="scr" cx="467.6" cy="414.2" r="4"/>
+<circle class="scr" cx="783.5" cy="414.2" r="4"/>
+<circle class="scr" cx="783.5" cy="98.2" r="4"/>
+<circle class="scr" cx="467.6" cy="98.2" r="4"/>
+<text class="n" x="625.6" y="260.2" text-anchor="middle">panel 20 11/16″ square</text>
+<rect class="fano" x="41.7" y="71.7" width="369.0" height="369.0"/>
+<line class="ext" x1="40.0" y1="476.4" x2="40.0" y2="442.4"/>
+<line class="ext" x1="412.4" y1="476.4" x2="412.4" y2="442.4"/>
+<line class="dim" x1="40.0" y1="476.4" x2="412.4" y2="476.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="226.2" y="471.4" text-anchor="middle">20 11/16″</text>
+<line class="ext" x1="76.0" y1="44.0" x2="76.0" y2="106.0"/>
+<line class="ext" x1="376.4" y1="44.0" x2="376.4" y2="106.0"/>
+<line class="dim" x1="76.0" y1="44.0" x2="376.4" y2="44.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="226.2" y="39.0" text-anchor="middle">opening 16 11/16″</text>
+<text class="n" x="20.0" y="520.0" text-anchor="start">Red dots: #8 screw centres, one per post (drill and countersink from the ring's top and the panel's underside).</text>
+<text class="n" x="20.0" y="542.0" text-anchor="start">Red bars on the ring: one 5×30 Domino per joint. Dashed square on the ring: the fan's 20½″ outline.</text>
+</svg>

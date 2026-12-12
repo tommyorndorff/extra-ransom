@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 640" width="780" height="640" role="img" aria-label="One printed corner cup: an L-shaped filter slot and a square post socket">
+<title>One printed corner cup: an L-shaped filter slot and a square post socket</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .filt{fill:#cfe3ef;stroke:#3a5a70;stroke-width:1.2;fill-opacity:.85}
+  .cap{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.2;fill-opacity:.8}
+  .capd{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.3}
+  .post{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.2}
+  .ply{fill:#e8d3a8;stroke:#4a3320;stroke-width:1.3}
+  .ringo{fill:none;stroke:#4a3320;stroke-width:1.2;stroke-dasharray:8 4}
+  .fan{fill:#e6e6e6;stroke:#555;stroke-width:1.2}
+  .fano{fill:none;stroke:#555;stroke-width:1.2;stroke-dasharray:3 3}
+  .wrap{fill:#9ec6e8;stroke:#2d5f8a;stroke-width:1;fill-opacity:.35}
+  .slot{fill:#fff;stroke:#7a3d10;stroke-width:1}
+  .scr{fill:#b0452b;stroke:none}
+  .dom{fill:#b0452b;stroke:none;fill-opacity:.8}
+</style>
+<rect class="bg" width="780" height="640"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Printed cup, one of eight — 1 in = 70 px; plan above, side section below</text>
+<rect class="capd" x="90.00" y="192.81" width="185.94" height="83.12"/>
+<rect class="capd" x="90.00" y="90.00" width="83.12" height="185.94"/>
+<rect class="capd" x="164.38" y="130.95" width="70.61" height="70.61"/>
+<rect class="slot" x="98.75" y="201.56" width="177.19" height="65.62"/>
+<rect class="slot" x="98.75" y="90.00" width="65.62" height="177.19"/>
+<rect class="post" x="173.12" y="139.70" width="53.11" height="53.11"/>
+<text class="n" x="199.7" y="170.3" text-anchor="middle">post</text>
+<text class="n" x="205.9" y="238.4" text-anchor="middle">filter slot</text>
+<line class="ext" x1="90.0" y1="305.9" x2="90.0" y2="275.9"/>
+<line class="ext" x1="275.9" y1="305.9" x2="275.9" y2="275.9"/>
+<line class="dim" x1="90.0" y1="305.9" x2="275.9" y2="305.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="183.0" y="300.9" text-anchor="middle">2⅝″</text>
+<line class="ext" x1="60.0" y1="90.0" x2="90.0" y2="90.0"/>
+<line class="ext" x1="60.0" y1="275.9" x2="90.0" y2="275.9"/>
+<line class="dim" x1="60.0" y1="90.0" x2="60.0" y2="275.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(54.0,183.0) rotate(-90)" text-anchor="middle">2⅝″</text>
+<line class="ext" x1="98.8" y1="76.0" x2="98.8" y2="265.0"/>
+<line class="ext" x1="164.4" y1="76.0" x2="164.4" y2="265.0"/>
+<line class="dim" x1="98.8" y1="76.0" x2="164.4" y2="76.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="131.6" y="71.0" text-anchor="middle">slot 15/16″</text>
+<line class="ext" x1="173.1" y1="339.9" x2="173.1" y2="192.8"/>
+<line class="ext" x1="226.2" y1="339.9" x2="226.2" y2="192.8"/>
+<line class="dim" x1="173.1" y1="339.9" x2="226.2" y2="339.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="199.7" y="334.9" text-anchor="middle">socket ¾″</text>
+<rect class="capd" x="90.00" y="391.25" width="185.94" height="78.75"/>
+<rect class="slot" x="98.75" y="391.25" width="177.19" height="70.00"/>
+<line class="ext" x1="305.9" y1="391.2" x2="275.9" y2="391.2"/>
+<line class="ext" x1="305.9" y1="470.0" x2="275.9" y2="470.0"/>
+<line class="dim" x1="305.9" y1="391.2" x2="305.9" y2="470.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(299.9,430.6) rotate(-90)" text-anchor="middle">1⅛″</text>
+<text class="n" x="183.0" y="430.2" text-anchor="middle">slot depth 1″</text>
+<text class="n" x="20.0" y="560.0" text-anchor="start">Floor ⅛″, walls ⅛″. Print floor-down, slot up. The slot is open at the end of each arm.</text>
+<text class="n" x="20.0" y="582.0" text-anchor="start">Turn it over for the top: the plan is symmetric about the diagonal, so the same cup fits all eight places.</text>
+</svg>
