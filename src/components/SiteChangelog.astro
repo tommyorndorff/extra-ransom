@@ -1,0 +1,62 @@
+---
+// Whole-site changelog, generated at build time from git history (newest first, grouped by month).
+// Needs full history (CI checks out with fetch-depth: 0). Commit subjects are written "Section: what changed (#PR)".
+import { execFileSync } from 'node:child_process';
+
+const REPO = 'https://github.com/tommyorndorff/extra-ransom';
+type Entry = { sha: string; date: string; section?: string; text: string; prs: string[] };
+
+let entries: Entry[] = [];
+try {
+  const out = execFileSync('git', ['log', '--no-merges', '--format=%h%x09%as%x09%s'], {
+    encoding: 'utf8', maxBuffer: 16 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'],
+  });
+  entries = out.trim().split('\n').filter(Boolean).map((line) => {
+    const [sha, date, ...rest] = line.split('\t');
+    let subject = rest.join('\t');
+    const prs: string[] = [];
+    for (let m; (m = subject.match(/\s*\(#(\d+)\)\s*$/)); ) {
+      if (!prs.includes(m[1])) prs.push(m[1]);
+      subject = subject.slice(0, m.index);
+    }
+    const m = subject.match(/^([A-Z][^:]{1,40}):\s+(.*)$/);
+    return { sha, date, section: m?.[1], text: m ? m[2] : subject, prs };
+  });
+} catch {
+  // no git available: leave the list empty
+}
+
+const months = new Map<string, Entry[]>();
+for (const e of entries) {
+  const key = e.date.slice(0, 7);
+  if (!months.has(key)) months.set(key, []);
+  months.get(key)!.push(e);
+}
+const label = (key: string) =>
+  new Date(key + '-15T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+{entries.length === 0 && <p>The changelog is built from git history and is unavailable in this build.</p>}
+{[...months].map(([key, list]) => (
+  <section class="cl-month">
+    <h2 id={key}>{label(key)}</h2>
+    <ul>
+      {list.map((e) => (
+        <li>
+          <time datetime={e.date}>{e.date.slice(5)}</time>
+          {e.section && <strong>{e.section}:</strong>} {e.text}
+          {' '}
+          {e.prs.length
+            ? e.prs.map((n) => <a href={`${REPO}/pull/${n}`}>#{n}</a>)
+            : <a href={`${REPO}/commit/${e.sha}`}><code>{e.sha}</code></a>}
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+
+<style>
+  .cl-month ul { list-style: none; padding: 0; margin: 0; }
+  .cl-month li { padding: 0.2rem 0; }
+  .cl-month time { color: var(--sl-color-gray-3); font-variant-numeric: tabular-nums; margin-inline-end: 0.5rem; }
+</style>

@@ -177,15 +177,6 @@ The sheet-2 offcuts cover mistakes. They would also cover a vertical-grain three
 
 The research agent saw three more sources (a Bowdoin chair guide, OHCOW chair ergonomics, a kitchprep banquette guide) only as search snippets, so their figures (back 90–110°, seat tilt 0–10°, knee clearance 10–15″) are unconfirmed and are not relied on above.
 
-## Changelog
-
-Changes to the plan itself, newest first. Add a line whenever a number, part or step changes.
-
-| Date | Change |
-|---|---|
-| 2026-12-12 | Added the perspective drawing and this changelog. |
-| 2026-12-12 | First version: 66″ × 22″ × 35″ plan with side profile, section, cut list, two-sheet layout and cut order, from a research pass on banquette ergonomics. Not yet built. |
-
 ## Build log
 
 Notes from the build: dates, what changed, what to do differently next time.
