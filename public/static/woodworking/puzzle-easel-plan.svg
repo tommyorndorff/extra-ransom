@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 700" width="980" height="700" role="img" aria-label="Plan of the puzzle easel board: 34 by 26 inch frame, 30 by 22 inch felt opening, 29 by 21 inch puzzle outlined">
+<title>Plan of the puzzle easel board: 34 by 26 inch frame, 30 by 22 inch felt opening, 29 by 21 inch puzzle outlined</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+</style>
+<rect class="bg" width="980" height="700"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Plan, board shown flat (0°) — 1 in = 19 px</text>
+<rect class="wood" x="140.00" y="90.00" width="608.00" height="456.00"/>
+<rect class="felt" x="159.00" y="109.00" width="570.00" height="418.00"/>
+<rect class="puz" x="168.50" y="118.50" width="551.00" height="399.00"/>
+<text class="n" x="444.0" y="322.0" text-anchor="middle">puzzle 29″ × 21″ (dashed)</text>
+<line class="ang" x1="140.0" y1="90.0" x2="159.0" y2="109.0"/>
+<line class="ang" x1="748.0" y1="90.0" x2="729.0" y2="109.0"/>
+<line class="ang" x1="140.0" y1="546.0" x2="159.0" y2="527.0"/>
+<line class="ang" x1="748.0" y1="546.0" x2="729.0" y2="527.0"/>
+<rect class="hid" x="151.9" y="101.9" width="584.2" height="432.2"/>
+<line class="ext" x1="140.0" y1="64.0" x2="140.0" y2="90.0"/>
+<line class="ext" x1="748.0" y1="64.0" x2="748.0" y2="90.0"/>
+<line class="dim" x1="140.0" y1="64.0" x2="748.0" y2="64.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="444.0" y="59.0" text-anchor="middle">32″ board</text>
+<line class="ext" x1="159.0" y1="578.0" x2="159.0" y2="527.0"/>
+<line class="ext" x1="729.0" y1="578.0" x2="729.0" y2="527.0"/>
+<line class="dim" x1="159.0" y1="578.0" x2="729.0" y2="578.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="444.0" y="573.0" text-anchor="middle">30″ felt opening</text>
+<line class="ext" x1="786.0" y1="90.0" x2="748.0" y2="90.0"/>
+<line class="ext" x1="786.0" y1="546.0" x2="748.0" y2="546.0"/>
+<line class="dim" x1="786.0" y1="90.0" x2="786.0" y2="546.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(780.0,318.0) rotate(-90)" text-anchor="middle">24″ board (up the slope)</text>
+<line class="ext" x1="102.0" y1="109.0" x2="159.0" y2="109.0"/>
+<line class="ext" x1="102.0" y1="527.0" x2="159.0" y2="527.0"/>
+<line class="dim" x1="102.0" y1="109.0" x2="102.0" y2="527.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(96.0,318.0) rotate(-90)" text-anchor="middle">22″ felt</text>
+<line class="ext" x1="140.0" y1="608.0" x2="140.0" y2="546.0"/>
+<line class="ext" x1="159.0" y1="608.0" x2="159.0" y2="546.0"/>
+<line class="dim" x1="140.0" y1="608.0" x2="159.0" y2="608.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="149.5" y="603.0" text-anchor="middle">rail 1″</text>
+<text class="n" x="444.0" y="34.0" text-anchor="middle">HIGH EDGE (prop hinged to the underside of this rail)</text>
+<text class="n" x="444.0" y="638.0" text-anchor="middle">LOW EDGE (hinged to the base front rail, puzzle pieces stop against this lip)</text>
+<text class="n" x="444.0" y="660.0" text-anchor="middle">panel 30 11/16″ × 22 11/16″ × ½″ in a ⅜″ × ½″ rabbet (dashed); red lines = mitres</text>
+</svg>

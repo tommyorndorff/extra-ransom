@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" width="980" height="400" role="img" aria-label="Section through a frame rail: 2 by 3/4 inch cherry, 5/8 by 1/2 inch rabbet, 1/2 inch plywood panel, felt, 3/16 inch lip">
+<title>Section through a frame rail: 2 by 3/4 inch cherry, 5/8 by 1/2 inch rabbet, 1/2 inch plywood panel, felt, 3/16 inch lip</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+</style>
+<rect class="bg" width="980" height="400"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Rail section at the felt edge — 1 in = 90 px (full height is the top)</text>
+<polygon class="wood" points="150.0,130.0 240.0,130.0 240.0,152.5 206.2,152.5 206.2,197.5 150.0,197.5"/>
+<rect class="ply" x="209.06" y="152.50" width="318.94" height="45.00"/>
+<rect class="felt" x="240.00" y="146.88" width="288.00" height="5.62"/>
+<line class="ext" x1="100.0" y1="130.0" x2="150.0" y2="130.0"/>
+<line class="ext" x1="100.0" y1="197.5" x2="150.0" y2="197.5"/>
+<line class="dim" x1="100.0" y1="130.0" x2="100.0" y2="197.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(94.0,163.8) rotate(-90)" text-anchor="middle">¾″</text>
+<line class="ext" x1="150.0" y1="106.0" x2="150.0" y2="130.0"/>
+<line class="ext" x1="240.0" y1="106.0" x2="240.0" y2="130.0"/>
+<line class="dim" x1="150.0" y1="106.0" x2="240.0" y2="106.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="195.0" y="101.0" text-anchor="middle">1″ rail</text>
+<line class="ext" x1="206.2" y1="233.5" x2="206.2" y2="197.5"/>
+<line class="ext" x1="240.0" y1="233.5" x2="240.0" y2="197.5"/>
+<line class="dim" x1="206.2" y1="233.5" x2="240.0" y2="233.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="223.1" y="228.5" text-anchor="middle">⅜″ rabbet</text>
+<line class="ext" x1="176.2" y1="152.5" x2="206.2" y2="152.5"/>
+<line class="ext" x1="176.2" y1="197.5" x2="206.2" y2="197.5"/>
+<line class="dim" x1="176.2" y1="152.5" x2="176.2" y2="197.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="171.2" y="179.0" text-anchor="end">½″ deep</text>
+<line class="ext" x1="223.1" y1="141.2" x2="195.0" y2="62.5"/>
+<text class="n" x="195.0" y="66.5" text-anchor="middle">¼″ cherry over the panel edge</text>
+<line class="ext" x1="552.0" y1="130.0" x2="528.0" y2="130.0"/>
+<line class="ext" x1="552.0" y1="146.9" x2="528.0" y2="146.9"/>
+<line class="dim" x1="552.0" y1="130.0" x2="552.0" y2="146.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="557.0" y="142.4" text-anchor="start">3/16″ lip above the felt</text>
+<text class="n" x="384.0" y="179.0" text-anchor="middle">½″ Baltic birch panel, glued in</text>
+<line class="ext" x1="348.0" y1="149.7" x2="348.0" y2="89.5"/>
+<text class="n" x="348.0" y="93.5" text-anchor="middle">felt 1/16″, glued on after finishing</text>
+<text class="n" x="168.0" y="275.5" text-anchor="start">Cut the rabbet in each rail before the mitres; the panel drops in from below and is glued, then held with brads in the rail's underside.</text>
+</svg>
