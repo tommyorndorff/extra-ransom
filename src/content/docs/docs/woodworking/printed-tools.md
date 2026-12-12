@@ -199,6 +199,10 @@ The [Palo Santo, Tea Light and Incense Stand](/docs/woodworking/projects/palo-sa
 
 The [Curly Maple Pickleball Paddle](/docs/woodworking/projects/pickleball-paddle/) plan prints its honeycomb core in ASA as two pieces that splice along the cell walls, plus a test coupon for the practice lamination, a routing template for the wooden tongue, a handle gauge and an optional butt cap. Their STLs and previews are listed on that page, and the source is [`generate_paddle_stls.py`](/static/woodworking-3d/generate_paddle_stls.py).
 
+## All-printed pickleball paddle
+
+The [All-Printed Pickleball Paddle](/docs/woodworking/projects/printed-pickleball-paddle/) is printed entire: two identical ASA head shells that weld wall to wall, two handle halves, a butt cap, a TPU grip sleeve and an optional TPU edge guard, plus test coupons and fit tests for the guard and the sleeve. Their STLs and previews are listed on that page, and the source is [`generate_printed_paddle_stls.py`](/static/woodworking-3d/generate_printed_paddle_stls.py).
+
 ## Rag-in-a-can oiler
 
 <img src="/static/woodworking-3d/previews/oiler_body.png" width="200" align="right">

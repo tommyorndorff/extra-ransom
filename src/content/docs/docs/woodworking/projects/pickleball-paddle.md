@@ -4,11 +4,13 @@ sidebar:
   order: 43
 ---
 
-A **proposed** gift paddle, not a tournament one: a **3D-printed ASA honeycomb core**, a **curly maple veneer** face on each side over a layer of glass cloth, a **wooden handle** built round a hardwood tongue that runs into the head, a **leather wrap**, and a **wiping urethane varnish** over everything. It is sized inside the USA Pickleball envelope but is not, and cannot be, on the approved list. The plan is for **four paddles** and a handful of practice coupons.
+A **proposed** gift paddle, not a tournament one: a **3D-printed ASA honeycomb core**, a **curly maple veneer** face on each side over a layer of glass cloth, a **wooden handle** built round a hardwood tongue that runs into the head, a **leather wrap**, and a **wiping urethane varnish** over everything. It is sized inside the USA Pickleball envelope but is not, and cannot be, on the approved list. The plan is for **two paddles** and a handful of practice coupons.
 
 Nothing here has been built. Every number is tagged **(rule)**, **(stated)** for a published figure, **(chosen)**, **(derived)** by the scripts, or **(est.)**. I found no published build of a printed honeycomb core with veneer faces that gives measurements, so the bonding method below is carried over from how cored panels are made in general, and the [practice coupons](#practice-coupons) are a required step, not an optional one.
 
 **What to expect.** The estimate is about **9.6 oz (271 g)**, at or just past the heavy end of commercial paddles (roughly 6.5 to 9.5 oz) and lighter than a solid plywood paddle. A wooden handle puts much of that weight in the hand, so the balance point is about 8.5″ from the butt. A wood face is smooth: it will not grip the ball the way a textured composite face does, and a printed core may sound different from a polypropylene one.
+
+For a version made of nothing but printed ASA and TPU, see the [All-Printed Pickleball Paddle](/docs/woodworking/projects/printed-pickleball-paddle/).
 
 ## Face view
 
@@ -77,16 +79,16 @@ To take weight out: use a lighter handle wood, widen the slot to ⅞″, thin th
 
 ## Printed parts
 
-| Part | File | Qty for four paddles | Preview |
+| Part | File | Qty for two paddles | Preview |
 |---|---|---|---|
-| Core, lower piece: honeycomb with the tongue pocket, 72 × 197 × 12.7 mm | [`paddle_core_lower.stl`](/static/woodworking-3d/paddle_core_lower.stl) | **4** | <img src="/static/woodworking-3d/previews/paddle_core_lower.png" width="120"> |
-| Core, upper piece, 204 × 197 × 12.7 mm | [`paddle_core_upper.stl`](/static/woodworking-3d/paddle_core_upper.stl) | **4** | <img src="/static/woodworking-3d/previews/paddle_core_upper.png" width="120"> |
+| Core, lower piece: honeycomb with the tongue pocket, 72 × 197 × 12.7 mm | [`paddle_core_lower.stl`](/static/woodworking-3d/paddle_core_lower.stl) | **2** | <img src="/static/woodworking-3d/previews/paddle_core_lower.png" width="120"> |
+| Core, upper piece, 204 × 197 × 12.7 mm | [`paddle_core_upper.stl`](/static/woodworking-3d/paddle_core_upper.stl) | **2** | <img src="/static/woodworking-3d/previews/paddle_core_upper.png" width="120"> |
 | Test coupon: 100 mm square of the same honeycomb | [`paddle_test_coupon.stl`](/static/woodworking-3d/paddle_test_coupon.stl) | **4 to 6** | <img src="/static/woodworking-3d/previews/paddle_test_coupon.png" width="120"> |
 | Tongue template, 6 mm thick, slot included | [`paddle_tongue_template.stl`](/static/woodworking-3d/paddle_tongue_template.stl) | **1** | <img src="/static/woodworking-3d/previews/paddle_tongue_template.png" width="120"> |
 | Handle gauge: a plate with the bare octagon cut out | [`paddle_handle_gauge.stl`](/static/woodworking-3d/paddle_handle_gauge.stl) | **1** | <img src="/static/woodworking-3d/previews/paddle_handle_gauge.png" width="120"> |
-| Butt cap, optional | [`paddle_butt_cap.stl`](/static/woodworking-3d/paddle_butt_cap.stl) | **0 to 4** | <img src="/static/woodworking-3d/previews/paddle_butt_cap.png" width="120"> |
+| Butt cap, optional | [`paddle_butt_cap.stl`](/static/woodworking-3d/paddle_butt_cap.stl) | **0 to 2** | <img src="/static/woodworking-3d/previews/paddle_butt_cap.png" width="120"> |
 
-Four cores, six coupons and the jigs come to about **490 g** of ASA before brims **(derived)**, so one 1 kg spool covers them.
+Two cores, six coupons and the jigs come to about **330 g** of ASA before brims **(derived)**, so one 1 kg spool covers them.
 
 **Why ASA.** A paddle left in a car gets hot. Bambu's data sheet gives ASA a heat-deflection temperature of **100 °C** at 0.45 MPa **(stated)** ([data sheet](https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf), [archive](https://web.archive.org/web/2024/https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf)). PLA softens far below that, PETG is marginal, and polypropylene, which commercial cores use, bonds poorly with epoxy and has no Bambu profile.
 
@@ -100,38 +102,38 @@ The source is [`generate_paddle_stls.py`](/static/woodworking-3d/generate_paddle
 
 ## Materials and shopping list
 
-For **four paddles and the coupons**. Prices were checked on **2026-12-11**. A † marks a price taken from a search result because the product page would not load: confirm it before ordering. Shipping and tax are not included.
+For **two paddles and the coupons**. Prices were checked on **2026-12-11**. A † marks a price taken from a search result because the product page would not load: confirm it before ordering. Shipping and tax are not included.
 
 | Item | Qty | Source | Price |
 |---|---|---|---|
 | West System 105-A resin with 206-A slow hardener, 1.2 qt kit | 1 | [Fiberglass Supply](https://fiberglasssupply.com/epoxy/west-system/west-system-105-epoxy-resin/west-system-kits-105-epoxy-with-206-slow-hardener/) | $94.12 |
 | West System 300 mini pump set | 1 | [Rockler](https://www.rockler.com/west-system-mini-pump-set) | $31.99 |
 | West System 406 colloidal silica, 1.7 oz | 1 | [Fiberglass Supply](https://fiberglasssupply.com/west-system-406-colloidal-silica-1-7-oz/) | $23.73 |
-| Glass cloth, style 1522 plain weave, 50″ wide (sold as 3.7 oz) | 2 yd | [Fiberglass Supply](https://fiberglasssupply.com/style-1522-x-50-in-3-7oz-plain-weave-e-glass/) | $24.74 |
+| Glass cloth, style 1522 plain weave, 50″ wide (sold as 3.7 oz) | 1 yd | [Fiberglass Supply](https://fiberglasssupply.com/style-1522-x-50-in-3-7oz-plain-weave-e-glass/) | $12.37 |
 | Nylon peel ply, 60″ wide | 1 yd | [Fibre Glast](https://www.fibreglast.com/product/Nylon_Released_Peel_Ply_582) or Aircraft Spruce | $13.50 † |
 | Clear polyethylene sheeting, 4 mil (release film for the plates) | 1 roll | [Home Depot](https://www.homedepot.com/p/300300590) | $15.99 † |
-| Curly maple veneer, raw, 1/32″, leaves at least 9″ wide | 14 sq ft | [Klingspor's](https://www.woodworkingshop.com/asheville/), Fletcher | to quote |
+| Curly maple veneer, raw, 1/32″, leaves at least 9″ wide | 8 sq ft | [Klingspor's](https://www.woodworkingshop.com/asheville/), Fletcher | to quote |
 | Bambu ASA, 1 kg | 1 | Bambu Lab store or a reseller | $29.99 † |
-| Tourna leather replacement grip, 1″ × 45″ | 2 | [Tennis Warehouse](https://www.tennis-warehouse.com/Tourna_Leather_Replacement_Grip_/descpageUNIQUE-UTLRG.html) | $29.90 |
+| Tourna leather replacement grip, 1″ × 45″ | 1 | [Tennis Warehouse](https://www.tennis-warehouse.com/Tourna_Leather_Replacement_Grip_/descpageUNIQUE-UTLRG.html) | $14.95 |
 | General Finishes Arm-R-Seal urethane topcoat, satin, pint | 1 | [Rockler](https://www.rockler.com/general-finishes-arm-r-seal-urethane-topcoat-satin) | $25.99 † |
-| JOOLA clear edge-guard tape, 30 mm × 850 mm | 4 | [Pickleball Central](https://pickleballcentral.com/joola-pickleball-clear-edge-guard-tape/) | $39.80 |
+| JOOLA clear edge-guard tape, 30 mm × 850 mm | 2 | [Pickleball Central](https://pickleballcentral.com/joola-pickleball-clear-edge-guard-tape/) | $19.90 |
 | 3M 6001 organic-vapour cartridges and 2091 P100 filters, a pair of each | 1 | hardware store | $27.98 † |
-| **To buy, veneer not included** | | | **$357.73** |
+| **To buy, veneer not included** | | | **$310.51** |
 | *Optional:* TransTint dye, Honey Amber, 2 oz | 1 | [Klingspor's](https://www.woodworkingshop.com/product/HS6001) | $22.95 |
 | *Optional:* Gamma lead tape, ¼″ × 72″ | 1 | [Tennis Warehouse](https://www.tennis-warehouse.com/Gamma_Lead_Weight_Tape_1_4_inch/descpageGAMMA-LEADQUAR.html) | $6.99 |
-| **With the options** | | | **$387.67** |
+| **With the options** | | | **$340.45** |
 
 Notes on the list:
 
-- **Veneer.** Ask Klingspor's for raw curly maple at 1/32″ in leaves at least 9″ wide, and add their quote to the total. Eight skins at 9″ × 18″ need 9 sq ft; the rest is edge band, coupons and one spoiled skin. If they can only supply 1/42″ or 1/45″ it still works: change `SKIN_T` in both scripts and re-run them. [Certainly Wood](https://certainlywood.com/product/c-maple-25242-1a/) lists curly maple at $3.25 per sq ft by mail but does not state its thickness. Do not use paper-backed veneer: it puts a paper layer between wood and glass.
-- **Epoxy.** Each paddle uses about 90 g mixed, waste included **(est.)**, so the 1.2 qt kit covers four with plenty over. Use the 206 slow hardener: it gives 20 to 25 minutes in the cup and 90 to 110 minutes as a thin film at 72 °F, and should not be used below 60 °F **(stated)** ([West System](https://www.westsystem.com/206-slow-hardener/), [archive](https://web.archive.org/web/2024/https://www.westsystem.com/206-slow-hardener/)). In December that means a heated shop.
-- **Leather grips.** One 45″ grip should wrap two 3½″ handles, about 16″ each **(est.)**. Buy a third if you want a spare.
-- **Varnish.** A wiping urethane varnish, not spar varnish. Spar varnish is made soft and flexible for wood that moves outdoors, and its UV filters protect epoxy that sits in the sun; here the epoxy is behind the veneer and the face takes ball impacts, so a harder film in thin wiped coats suits it better **(chosen)**. It also ambers the maple, which may bring out the curl enough to skip the dye. For a pale face use a waterborne polyurethane instead. A pint is far more than four paddles need.
+- **Veneer.** Ask Klingspor's for raw curly maple at 1/32″ in leaves at least 9″ wide, and add their quote to the total. Four skins at 9″ × 18″ need 4½ sq ft; the rest is edge band, coupons and one spoiled skin. If they can only supply 1/42″ or 1/45″ it still works: change `SKIN_T` in both scripts and re-run them. [Certainly Wood](https://certainlywood.com/product/c-maple-25242-1a/) lists curly maple at $3.25 per sq ft by mail but does not state its thickness. Do not use paper-backed veneer: it puts a paper layer between wood and glass.
+- **Epoxy.** Each paddle uses about 90 g mixed, waste included **(est.)**, so the 1.2 qt kit, the smallest, covers two with plenty over. Use the 206 slow hardener: it gives 20 to 25 minutes in the cup and 90 to 110 minutes as a thin film at 72 °F, and should not be used below 60 °F **(stated)** ([West System](https://www.westsystem.com/206-slow-hardener/), [archive](https://web.archive.org/web/2024/https://www.westsystem.com/206-slow-hardener/)). In December that means a heated shop.
+- **Leather grips.** One 45″ grip should wrap both 3½″ handles, about 16″ each **(est.)**. Buy a second if you want a spare.
+- **Varnish.** A wiping urethane varnish, not spar varnish. Spar varnish is made soft and flexible for wood that moves outdoors, and its UV filters protect epoxy that sits in the sun; here the epoxy is behind the veneer and the face takes ball impacts, so a harder film in thin wiped coats suits it better **(chosen)**. It also ambers the maple, which may bring out the curl enough to skip the dye. For a pale face use a waterborne polyurethane instead. A pint is far more than two paddles need.
 - **Dye.** Optional. Decide on the coupon whether the varnish alone gives the colour you want.
 - **Edge tape.** Widths on the labels are confusing: the tape sold "for 16 mm paddles" is 30 mm wide, and it suits this 14.7 mm paddle with a wider wrap onto the faces.
 - **Local.** [Klingspor's Woodworking Shop](https://www.woodworkingshop.com/asheville/), 270 Rutledge Rd Unit A, Fletcher, NC, 828-687-3940, lists the dye. I did not find West System epoxy on its site, and I have not confirmed that it stocks Arm-R-Seal or the veneer; call before driving.
 
-**Probably in the shop already:** hardwood offcuts for four tongues (½″ × 3″ × 8″) and eight scales (¼″ × 1¼″ × 4½″); two flat melamine or MDF plates about 10″ × 19″; weights or clamps; mixing cups and sticks; a plastic squeegee and a 4″ foam roller; nitrile gloves; blue tape and packing tape; sandpaper from 80 to 320; denatured alcohol.
+**Probably in the shop already:** hardwood offcuts for two tongues (½″ × 3″ × 8″) and four scales (¼″ × 1¼″ × 4½″); two flat melamine or MDF plates about 10″ × 19″; weights or clamps; mixing cups and sticks; a plastic squeegee and a 4″ foam roller; nitrile gloves; blue tape and packing tape; sandpaper from 80 to 320; denatured alcohol.
 
 ## Pressing: cauls, and the food vacuum sealer
 
@@ -181,7 +183,7 @@ Do these before cutting good veneer. Each uses one printed coupon and an offcut 
 - **Face wear.** Even a hard varnish over veneer will mark where the ball hits, because the maple under it compresses. The glass behind the veneer is there to stop splits along the grain, not dents.
 - **Flatness of a 204 mm ASA print** on this printer, and how long each piece takes: not measured.
 - **Veneer supply and bleed-through.** 1/32″ curly maple from Klingspor's is not confirmed. Curly figure is partly end grain, so some resin may still come through.
-- **Grip size.** 4.30″ assumes a 1.5 mm wrap; leather grips vary. Wrap an offcut shaped with the gauge before shaping four handles.
+- **Grip size.** 4.30″ assumes a 1.5 mm wrap; leather grips vary. Wrap an offcut shaped with the gauge before shaping both handles.
 - **The splice.** It sits 2¾″ up the head, below the middle of the face. Whether it can be felt or heard in play is unknown.
 
 ## Build log
@@ -201,6 +203,7 @@ provenance:
     - public/static/woodworking-3d/generate_paddle_stls.py
     - tools/woodworking/print_tiles.py public/static/woodworking/pickleball-paddle-template.svg --ppi 40 --grid
   sources:
+    - revision 2026-12-11: plan cut from four paddles to two (quantities, glass, veneer, grips, edge tape, totals)
     - revision 2026-12-11: veneer 1/42 in to 1/32 in, spar varnish to wiping urethane varnish, edge tape made standard
     - brief: four non-certified gift paddles; Bambu P1S honeycomb core, curly maple veneer, varnish, hand-built wooden handle from offcuts with a leather wrap (2026-12-11)
     - size rule (2.E.3, 2.E.4): https://playpickleball.com/2025-usa-pickleball-rules-section-2-court-and-equipment
