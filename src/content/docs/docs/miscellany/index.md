@@ -24,6 +24,7 @@ Stuff that doesn't fit the fly rod bench, the shop, the roaster, or the water �
 
 - [E-ink Poem Frames: Gift Build](/docs/miscellany/eink-gift-frames/) — battery e-paper frames that show a daily poem or message under a one-line weather forecast; parts list, 3D-printed case, ESP32 firmware and a Cloudflare Worker
 - [LED Candlestick: Brass Stem, Printed Base, Touch Collar](/docs/miscellany/led-candlestick/) — rechargeable chamberstick-shaped table lamp: printed two-part base, 3/8″ brass tube stem, LED filament in a printed diffuser, and an ESP32 that dims on a touch of the collar; drawings, STLs, generator and firmware
+- [Homelab GitOps: Replace Argo CD with Flux](/docs/miscellany/argocd-to-flux-homelab/) — plan for moving an Ubuntu homelab Kubernetes server from Argo CD to Flux: install side by side, hand over app by app without cascade-deleting, secrets, removal and rollback
 - [Sonos Beam (Gen 2) Under-TV Hanger for an LG B6E](/docs/miscellany/sonos-beam-under-tv-mount/) — two printed straps that hang a Beam from the TV's bottom VESA screws, screwed into the Beam's back; STLs and generator
 - [Barn Lamp Shade: 3D-Printed, 12″ for a UNO Fitter](/docs/miscellany/barn-lamp-shade/) — parametric outdoor barn shade for a UNO-fitter socket, split into 9 pieces for a P1S; ASA recommended; STLs and generator script
 - [Water Filtration: Brevard and Black Mountain, NC](/docs/miscellany/water-filtration-brevard-black-mountain/) — what the two towns' water reports say and a whole-house plus kitchen-sink filter plan for two homes, with current prices
