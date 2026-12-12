@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="Full-size outline of the paddle with the tongue and the core splice">
+<title>Full-size outline of the paddle with the tongue and the core splice</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .maple{fill:url(#curl);stroke:#4a3320;stroke-width:1.4;stroke-linejoin:round}
+  .scale{fill:#8a5a3a;stroke:#3a2414;stroke-width:1.3;stroke-linejoin:round}
+  .wrap{fill:url(#wrap);stroke:#2b1a0f;stroke-width:1.2}
+  .tongue{fill:#c99a6a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .core{fill:#eef1f4;stroke:#55606b;stroke-width:1.6;stroke-linejoin:round}
+  .cell{fill:none;stroke:#8e99a5;stroke-width:.7}
+  .seam{fill:none;stroke:#c0392b;stroke-width:1.6}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1;stroke-dasharray:4 3}
+  .cl{stroke:#888;stroke-width:.8;stroke-dasharray:14 4 3 4;fill:none}
+  .glass{fill:#bcd9ea;stroke:#4f7f9a;stroke-width:1}
+  .glue{fill:#e9c46a;stroke:#9a7b1c;stroke-width:1}
+  .varn{fill:#f6e7a8;stroke:#a58a2a;stroke-width:1}
+  .ven{fill:#f0dcae;stroke:#4a3320;stroke-width:1}
+  .cut{fill:none;stroke:#111;stroke-width:1.2}
+  .ol{fill:none;stroke:#111;stroke-width:1.2}
+  .nb{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#333;stroke:#fff;stroke-width:4px;paint-order:stroke}
+</style>
+<defs>
+  <pattern id="curl" width="46" height="400" patternUnits="userSpaceOnUse">
+    <rect width="46" height="400" fill="#f0dcae"/>
+    <rect x="3" width="9" height="400" fill="#e2c78f" opacity=".75"/>
+    <rect x="17" width="5" height="400" fill="#f8ebc8" opacity=".9"/>
+    <rect x="27" width="11" height="400" fill="#e6cc97" opacity=".7"/>
+    <rect x="41" width="3" height="400" fill="#dcbf85" opacity=".6"/>
+  </pattern>
+  <pattern id="wrap" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(62)">
+    <rect width="16" height="16" fill="#3b2a20"/>
+    <rect width="2" height="16" fill="#22160f"/>
+  </pattern>
+</defs>
+<rect class="bg" width="720" height="410"/>
+<polygon class="cut" points="40.0,180.0 220.0,180.0 222.6,179.9 225.2,179.5 227.8,179.0 230.3,178.2 232.7,177.2 235.0,176.0 237.2,174.6 239.3,173.0 241.2,171.2 243.0,169.3 244.6,167.2 246.0,165.0 247.2,162.7 248.2,160.3 249.0,157.8 249.5,155.2 249.9,152.6 250.0,150.0 250.0,120.0 250.3,113.9 251.1,107.8 252.4,101.9 254.2,96.1 256.6,90.4 259.4,85.0 262.7,79.8 266.4,75.0 270.5,70.5 275.0,66.4 279.8,62.7 285.0,59.4 290.4,56.6 296.1,54.2 301.9,52.4 307.8,51.1 313.9,50.3 320.0,50.0 580.0,50.0 588.7,50.4 597.4,51.5 605.9,53.4 614.2,56.0 622.3,59.4 630.0,63.4 637.4,68.1 644.3,73.4 650.7,79.3 656.6,85.7 661.9,92.6 666.6,100.0 670.6,107.7 674.0,115.8 676.6,124.1 678.5,132.6 679.6,141.3 680.0,150.0 680.0,260.0 679.6,268.7 678.5,277.4 676.6,285.9 674.0,294.2 670.6,302.3 666.6,310.0 661.9,317.4 656.6,324.3 650.7,330.7 644.3,336.6 637.4,341.9 630.0,346.6 622.3,350.6 614.2,354.0 605.9,356.6 597.4,358.5 588.7,359.6 580.0,360.0 320.0,360.0 313.9,359.7 307.8,358.9 301.9,357.6 296.1,355.8 290.4,353.4 285.0,350.6 279.8,347.3 275.0,343.6 270.5,339.5 266.4,335.0 262.7,330.2 259.4,325.0 256.6,319.6 254.2,313.9 252.4,308.1 251.1,302.2 250.3,296.1 250.0,290.0 250.0,260.0 249.9,257.4 249.5,254.8 249.0,252.2 248.2,249.7 247.2,247.3 246.0,245.0 244.6,242.8 243.0,240.7 241.2,238.8 239.3,237.0 237.2,235.4 235.0,234.0 232.7,232.8 230.3,231.8 227.8,231.0 225.2,230.5 222.6,230.1 220.0,230.0 40.0,230.0"/>
+<polygon class="cut" points="40.0,180.0 220.0,180.0 222.6,179.9 225.2,179.5 227.8,179.0 230.3,178.2 232.7,177.2 235.0,176.0 237.2,174.6 239.3,173.0 241.2,171.2 243.0,169.3 244.6,167.2 246.0,165.0 247.2,162.7 248.2,160.3 249.0,157.8 249.5,155.2 249.9,152.6 250.0,150.0 320.0,185.0 320.0,185.0 323.5,185.3 326.8,186.2 330.0,187.7 332.9,189.7 335.3,192.1 337.3,195.0 338.8,198.2 339.7,201.5 340.0,205.0 340.0,205.0 339.7,208.5 338.8,211.8 337.3,215.0 335.3,217.9 332.9,220.3 330.0,222.3 326.8,223.8 323.5,224.7 320.0,225.0 320.0,225.0 250.0,260.0 249.9,257.4 249.5,254.8 249.0,252.2 248.2,249.7 247.2,247.3 246.0,245.0 244.6,242.8 243.0,240.7 241.2,238.8 239.3,237.0 237.2,235.4 235.0,234.0 232.7,232.8 230.3,231.8 227.8,231.0 225.2,230.5 222.6,230.1 220.0,230.0 40.0,230.0"/>
+<polygon class="cut" points="250.0,120.0 250.3,113.9 251.1,107.8 252.4,101.9 254.2,96.1 256.6,90.4 259.4,85.0 262.7,79.8 266.4,75.0 270.5,70.5 275.0,66.4 279.8,62.7 285.0,59.4 290.4,56.6 296.1,54.2 301.9,52.4 307.8,51.1 313.9,50.3 320.0,50.0 580.0,50.0 588.7,50.4 597.4,51.5 605.9,53.4 614.2,56.0 622.3,59.4 630.0,63.4 637.4,68.1 644.3,73.4 650.7,79.3 656.6,85.7 661.9,92.6 666.6,100.0 670.6,107.7 674.0,115.8 676.6,124.1 678.5,132.6 679.6,141.3 680.0,150.0 680.0,260.0 679.6,268.7 678.5,277.4 676.6,285.9 674.0,294.2 670.6,302.3 666.6,310.0 661.9,317.4 656.6,324.3 650.7,330.7 644.3,336.6 637.4,341.9 630.0,346.6 622.3,350.6 614.2,354.0 605.9,356.6 597.4,358.5 588.7,359.6 580.0,360.0 320.0,360.0 313.9,359.7 307.8,358.9 301.9,357.6 296.1,355.8 290.4,353.4 285.0,350.6 279.8,347.3 275.0,343.6 270.5,339.5 266.4,335.0 262.7,330.2 259.4,325.0 256.6,319.6 254.2,313.9 252.4,308.1 251.1,302.2 250.3,296.1 250.0,290.0"/>
+<rect class="void" x="60.00" y="190.00" width="140.00" height="30.00"/>
+<polyline class="seam" points="357.7,55.4 362.3,63.3 357.7,71.1 362.3,79.0 357.7,86.9 362.3,94.8 357.7,102.6 362.3,110.5 357.7,118.4 362.3,126.3 357.7,134.1 362.3,142.0 357.7,149.9 362.3,157.8 357.7,165.6 362.3,173.5 357.7,181.4 362.3,189.3 357.7,197.1 362.3,205.0 357.7,212.9 362.3,220.7 357.7,228.6 362.3,236.5 357.7,244.4 362.3,252.2 357.7,260.1 362.3,268.0 357.7,275.9 362.3,283.7 357.7,291.6 362.3,299.5 357.7,307.4 362.3,315.2 357.7,323.1 362.3,331.0 357.7,338.9 362.3,346.7 357.7,354.6"/>
+<line class="cl" x1="28.0" y1="205.0" x2="692.0" y2="205.0"/>
+<line class="cl" x1="250.0" y1="129.0" x2="250.0" y2="281.0"/>
+<line class="cl" x1="220.0" y1="129.0" x2="220.0" y2="281.0"/>
+<text class="h" x="512.0" y="157.0" text-anchor="middle">Pickleball paddle, full size</text>
+<text class="n" x="512.0" y="175.0" text-anchor="middle">16″ × 7¾″: outline, tongue, splice (red)</text>
+<text class="n" x="512.0" y="189.0" text-anchor="middle">print at 100 % and check the scale bar</text>
+<text class="n" x="128.0" y="172.0" text-anchor="middle">tongue</text>
+</svg>
