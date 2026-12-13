@@ -3,16 +3,17 @@
 Parametric STL generator for a wall rack for 3/4" bench-dog-hole tools (round-shank
 bench dogs, holdfasts, hold-down posts). All dimensions in mm.
 
-One part, dog_rack.stl: two staggered rows of upright sleeves on a back plate that screws to the wall
-with two screws, one at each far end. The back row's sleeves sit in the gaps of the front row and
-are tied to the plate by a rib through each gap.
+One part, dog_rack.stl: seven upright sleeves close-packed on a back plate that screws to the wall
+with two screws, one at each far end. A row of four stands against the plate and a row of three
+nests in its gaps (a hexagonal pack). The sleeve walls overlap their neighbours, so the sleeves
+hold one another up and need no ribs.
 Each sleeve is a loose bore for a 3/4" shank (it must never stick) with a small
 lip at the bottom, so a shank stands on the lip instead of dropping through.
 
 Print as exported (back plate and sleeves standing on the bed): the bores are vertical,
 the lip is the first layers, the only overhangs are the small screw holes. No supports.
 
-Default is 2 rows of 4 (8 slots), 210 x 70 mm, to fit a 220 mm bed. Print ONE. The two
+Default is 4 + 3 slots in about 137 x 56 mm. Print ONE. The two
 screws sit at the far ends, high on the plate: the tools hang out in front of the wall, so the
 plate wants to tip forward at the top, and a screw there is in tension while the bottom edge
 bears on the wall.
@@ -32,11 +33,9 @@ SEG = 96
 IN = 25.4
 
 # =============================== PARAMETERS ===================================
-N = 4                 # slots per row (two rows, staggered: 2 * N slots in all)
-PITCH = 44.0          # centre to centre along a row; the back row is offset by PITCH / 2
-ROW_GAP = 36.0        # distance between the rows' axes (front to back); the diagonal neighbour is then ~42 mm away,
-                      # which leaves room for a holdfast head (about 1.5") beside each shank
-RIB_T = 8.0           # rib tying each back-row sleeve to the plate, through the gap in the front row
+N_BACK, N_FRONT = 4, 3  # slots in the row against the plate, and in the row nested in front of it
+PITCH = 27.0          # centre to centre, in a row and diagonally: a hex pack, so the sleeve walls (28 mm OD) overlap by 1 mm.
+                      # Bore-to-bore wall is PITCH - BORE (7 mm). Tight: a holdfast head will not clear its neighbours
 SHANK = 0.75 * IN     # the tool: 19.05 mm
 BORE_CLEAR = 0.95     # bore minus shank. Printed holes come out ~0.1-0.2 mm tight; raise to 1.2 if a tool grabs
 LIP_ID = 15.0         # the opening in the lip: a 3/4" cylinder cannot pass
@@ -55,18 +54,17 @@ SCREW_Z = H - 15.0    # high, so the load puts the screws in tension and the bot
 BORE = SHANK + BORE_CLEAR
 SLEEVE_OD = BORE + 2 * SLEEVE_WALL
 CY = PLATE_T + SLEEVE_OD / 2 - SLEEVE_BITE        # front-row sleeve axis, distance from the wall
-CY2 = CY + ROW_GAP                                 # back-row sleeve axis
+CY2 = CY + PITCH * math.sqrt(3) / 2                # front-row axis: hex pack, every neighbour PITCH away
 # the end sleeves start far enough in that the countersink clears them by 2 mm
 X0 = SCREW_END + SCREW_HEAD_D / 2 + 2.0 + SLEEVE_OD / 2
-FRONT_X = [X0 + i * PITCH for i in range(N)]
-BACK_X = [X0 + PITCH / 2 + i * PITCH for i in range(N)]
+BACK_X = [X0 + i * PITCH for i in range(N_BACK)]
+FRONT_X = [X0 + PITCH / 2 + i * PITCH for i in range(N_FRONT)]
 L = BACK_X[-1] + X0                                # plate is symmetric about its screws
 DEPTH = CY2 + SLEEVE_OD / 2
 assert LIP_ID < SHANK - 2.0, "lip opening too big: the shank would sit on a hair's width"
 assert LIP_ID > 0.5 * IN, "lip opening smaller than 1/2 inch is pointless for a 3/4 shank"
-assert PITCH - SLEEVE_OD >= 12, "sleeves in a row too close for tool heads"
-assert math.hypot(PITCH / 2, ROW_GAP) - SLEEVE_OD >= 8, "diagonal sleeves too close for tool heads"
-assert PITCH - SLEEVE_OD - RIB_T >= 6, "rib leaves under 3 mm beside the front-row sleeves"
+assert PITCH <= SLEEVE_OD - 0.5, "sleeves would not overlap, so nothing joins the front row to the back"
+assert PITCH - BORE >= 6.0, "less than 6 mm of wall between neighbouring bores"
 assert CY - BORE / 2 >= 6.0, "less than 6 mm of plate behind the bore"
 
 
@@ -92,9 +90,7 @@ def horiz_cone(x, z):
 def part_dog_rack():
     body = box(0, L, 0, PLATE_T, 0, H)
     cuts = []
-    for cx in BACK_X:                                   # ribs first, so they merge into the sleeves
-        body = body + box(cx - RIB_T / 2, cx + RIB_T / 2, PLATE_T - 1, CY2, 0, H)
-    for xs, cy in ((FRONT_X, CY), (BACK_X, CY2)):
+    for xs, cy in ((BACK_X, CY), (FRONT_X, CY2)):
         for cx in xs:
             body = body + cyl(H, SLEEVE_OD).translate((cx, cy, 0))
             # bore from the lip up, then the lip opening through, then the mouth chamfer

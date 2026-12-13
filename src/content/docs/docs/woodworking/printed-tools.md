@@ -209,18 +209,18 @@ The [All-Printed Pickleball Paddle](/docs/woodworking/projects/printed-picklebal
 
 **For:** hanging 3/4″ round-shank bench-dog-hole tools (bench dogs, holdfasts, hold-down posts) on a wall, shank down, so they are always where you look for them.
 
-Two staggered rows of four upright sleeves on a back plate that screws to the wall with **two screws**, one at each end. Print **one** for eight slots; it is 210 × 68 × 75 mm, so it fits a 220 mm bed. The back row sits in the gaps of the front row, and a rib through each gap ties its sleeve to the plate. Print in **PETG** (or ASA), **4+ perimeters, 25% gyroid, no supports, no brim**, standing as exported: the bores are vertical, the lip is the first layers, and the only overhangs are the small screw holes.
+Seven upright sleeves close-packed on a back plate that screws to the wall with **two screws**, one at each end: a row of four against the plate and a row of three nested in its gaps. Print **one**; it is 137 × 55 × 75 mm. The sleeve walls overlap their neighbours, so the sleeves hold each other up and need no ribs. Print in **PETG** (or ASA), **4+ perimeters, 25% gyroid, no supports, no brim**, standing as exported: the bores are vertical, the lip is the first layers, and the only overhangs are the small screw holes.
 
 | Feature | Value |
 |---|---|
 | Bore | 20.0 mm (0.787″) for a 19.05 mm (3/4″) shank: 0.95 mm loose so nothing sticks. A printed hole runs 0.1–0.2 mm tight, so if a tool still grabs, raise `BORE_CLEAR` to 1.2 and regenerate |
 | Lip | 3 mm thick, opening 15 mm (0.59″): a shank rests on 2.5 mm of ledge and cannot fall through |
 | Mouth | 1.5 mm lead-in chamfer |
-| Sleeve | 28 mm OD, 75 mm tall (about four shank diameters, so tools stand upright), 44 mm centres along a row, rows 36 mm apart and offset by half a pitch, so the nearest neighbour is about 42 mm away: room for a bench-dog or holdfast head beside each shank |
-| Plate | 10 mm thick, 75 mm tall; front sleeve axes 18 mm off the wall, back axes 54 mm; 8 mm ribs join the back sleeves to the plate |
-| Mounting | Two countersunk 4.5 mm holes, 7 mm from each end and 15 mm below the top, for #8 flat-head screws, 2½″ long. They are high on purpose: the tools hang 40–70 mm out from the wall, so the plate tries to tip forward at the top, which loads the screws in tension while the bottom edge bears on the wall. The screws are 195 mm apart and studs are 400 mm apart, so only one end can land on a stud: put the other in a heavy anchor, or screw a ledger to the wall first. Anchors into drywall only for light tools |
+| Sleeve | 28 mm OD, 75 mm tall (about four shank diameters, so tools stand upright), 27 mm centres to every neighbour (a hexagonal pack, so the walls overlap by 1 mm and 7 mm of wall stays between bores). **Tight:** a bench dog's head will clear, but a holdfast's will not clear the slots beside it, so leave every other slot empty for those, or raise `PITCH` and add ribs back |
+| Plate | 10 mm thick, 75 mm tall; back-row axes 18 mm off the wall, front-row axes 41 mm |
+| Mounting | Two countersunk 4.5 mm holes, 7 mm from each end and 15 mm below the top, for #8 flat-head screws, 2½″ long. They are high on purpose: the tools hang 40–70 mm out from the wall, so the plate tries to tip forward at the top, which loads the screws in tension while the bottom edge bears on the wall. The screws are 122 mm apart and studs are 400 mm apart, so only one can land on a stud: put the other in a heavy anchor, or screw a ledger to the wall first. Anchors into drywall only for light tools |
 
-[`dog_rack.stl`](/static/woodworking-3d/dog_rack.stl) · print 1 · source [`generate_dog_rack_stls.py`](/static/woodworking-3d/generate_dog_rack_stls.py) (slots per row, pitch, row gap, bore clearance, lip, height and screw positions are named parameters; it checks the lip against the shank and that the mesh is watertight)
+[`dog_rack.stl`](/static/woodworking-3d/dog_rack.stl) · print 1 · source [`generate_dog_rack_stls.py`](/static/woodworking-3d/generate_dog_rack_stls.py) (slots per row, pitch, bore clearance, lip, height and screw positions are named parameters; it checks the lip against the shank and that the mesh is watertight)
 
 ## Rag-in-a-can oiler
 
