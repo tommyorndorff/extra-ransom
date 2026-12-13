@@ -3,15 +3,19 @@
 Parametric STL generator for a wall rack for 3/4" bench-dog-hole tools (round-shank
 bench dogs, holdfasts, hold-down posts). All dimensions in mm.
 
-One part, dog_rack.stl: a row of upright sleeves on a back plate that screws to the wall.
+One part, dog_rack.stl: two staggered rows of upright sleeves on a back plate that screws to the wall
+with two screws, one at each far end. The back row's sleeves sit in the gaps of the front row and
+are tied to the plate by a rib through each gap.
 Each sleeve is a loose bore for a 3/4" shank (it must never stick) with a small
 lip at the bottom, so a shank stands on the lip instead of dropping through.
 
 Print as exported (back plate and sleeves standing on the bed): the bores are vertical,
 the lip is the first layers, the only overhangs are the small screw holes. No supports.
 
-Default is 4 slots, 208 mm long, to fit a 220 mm bed. Print TWO for eight slots; the
-plate is stud-agnostic (a screw pair at every gap), so either unit can start anywhere.
+Default is 2 rows of 4 (8 slots), 210 x 70 mm, to fit a 220 mm bed. Print ONE. The two
+screws sit at the far ends, high on the plate: the tools hang out in front of the wall, so the
+plate wants to tip forward at the top, and a screw there is in tension while the bottom edge
+bears on the wall.
 
 Requirements:  pip install manifold3d trimesh numpy matplotlib
 Usage:         python3 generate_dog_rack_stls.py
@@ -28,8 +32,11 @@ SEG = 96
 IN = 25.4
 
 # =============================== PARAMETERS ===================================
-N = 4                 # slots per unit
-PITCH = 52.0          # centre to centre (about 2"): room for a bench-dog or holdfast head beside each shank
+N = 4                 # slots per row (two rows, staggered: 2 * N slots in all)
+PITCH = 44.0          # centre to centre along a row; the back row is offset by PITCH / 2
+ROW_GAP = 36.0        # distance between the rows' axes (front to back); the diagonal neighbour is then ~42 mm away,
+                      # which leaves room for a holdfast head (about 1.5") beside each shank
+RIB_T = 8.0           # rib tying each back-row sleeve to the plate, through the gap in the front row
 SHANK = 0.75 * IN     # the tool: 19.05 mm
 BORE_CLEAR = 0.95     # bore minus shank. Printed holes come out ~0.1-0.2 mm tight; raise to 1.2 if a tool grabs
 LIP_ID = 15.0         # the opening in the lip: a 3/4" cylinder cannot pass
@@ -41,16 +48,25 @@ SLEEVE_BITE = 6.0     # sleeve overlaps the plate by this much
 LEAD_IN = 1.5         # chamfer on the bore mouth
 SCREW_D = 4.5         # clearance for a #8 screw
 SCREW_HEAD_D = 9.5    # countersink diameter at the plate face (#8 flat head is ~8.1)
-SCREW_Z = (15.0, H - 15.0)   # two screws per gap, one near the bottom and one near the top
+SCREW_END = 7.0       # screw axis from each end of the plate
+SCREW_Z = H - 15.0    # high, so the load puts the screws in tension and the bottom edge bears on the wall
 # ==============================================================================
 
 BORE = SHANK + BORE_CLEAR
 SLEEVE_OD = BORE + 2 * SLEEVE_WALL
-L = N * PITCH
-CY = PLATE_T + SLEEVE_OD / 2 - SLEEVE_BITE        # sleeve axis, distance from the wall
+CY = PLATE_T + SLEEVE_OD / 2 - SLEEVE_BITE        # front-row sleeve axis, distance from the wall
+CY2 = CY + ROW_GAP                                 # back-row sleeve axis
+# the end sleeves start far enough in that the countersink clears them by 2 mm
+X0 = SCREW_END + SCREW_HEAD_D / 2 + 2.0 + SLEEVE_OD / 2
+FRONT_X = [X0 + i * PITCH for i in range(N)]
+BACK_X = [X0 + PITCH / 2 + i * PITCH for i in range(N)]
+L = BACK_X[-1] + X0                                # plate is symmetric about its screws
+DEPTH = CY2 + SLEEVE_OD / 2
 assert LIP_ID < SHANK - 2.0, "lip opening too big: the shank would sit on a hair's width"
 assert LIP_ID > 0.5 * IN, "lip opening smaller than 1/2 inch is pointless for a 3/4 shank"
-assert PITCH - SLEEVE_OD >= 20, "not enough room between sleeves for a screw and driver"
+assert PITCH - SLEEVE_OD >= 12, "sleeves in a row too close for tool heads"
+assert math.hypot(PITCH / 2, ROW_GAP) - SLEEVE_OD >= 8, "diagonal sleeves too close for tool heads"
+assert PITCH - SLEEVE_OD - RIB_T >= 6, "rib leaves under 3 mm beside the front-row sleeves"
 assert CY - BORE / 2 >= 6.0, "less than 6 mm of plate behind the bore"
 
 
@@ -76,23 +92,23 @@ def horiz_cone(x, z):
 def part_dog_rack():
     body = box(0, L, 0, PLATE_T, 0, H)
     cuts = []
-    for i in range(N):
-        cx = (i + 0.5) * PITCH
-        body = body + cyl(H, SLEEVE_OD).translate((cx, CY, 0))
-        # bore from the lip up, then the lip opening through, then the mouth chamfer
-        cuts.append(cyl(H, BORE).translate((cx, CY, LIP_T)))
-        cuts.append(cyl(LIP_T + 2, LIP_ID).translate((cx, CY, -1)))
-        cuts.append(cyl(LEAD_IN, BORE, BORE + 2 * LEAD_IN).translate((cx, CY, H - LEAD_IN)))
-    for k in range(1, N):
-        x = k * PITCH
-        for z in SCREW_Z:
-            cuts.append(horiz_cone(x, z))
+    for cx in BACK_X:                                   # ribs first, so they merge into the sleeves
+        body = body + box(cx - RIB_T / 2, cx + RIB_T / 2, PLATE_T - 1, CY2, 0, H)
+    for xs, cy in ((FRONT_X, CY), (BACK_X, CY2)):
+        for cx in xs:
+            body = body + cyl(H, SLEEVE_OD).translate((cx, cy, 0))
+            # bore from the lip up, then the lip opening through, then the mouth chamfer
+            cuts.append(cyl(H, BORE).translate((cx, cy, LIP_T)))
+            cuts.append(cyl(LIP_T + 2, LIP_ID).translate((cx, cy, -1)))
+            cuts.append(cyl(LEAD_IN, BORE, BORE + 2 * LEAD_IN).translate((cx, cy, H - LEAD_IN)))
+    for x in (SCREW_END, L - SCREW_END):
+        cuts.append(horiz_cone(x, SCREW_Z))
     for c in cuts:
         body = body - c
     return body
 
 
-PARTS = {"dog_rack": (part_dog_rack, 2)}
+PARTS = {"dog_rack": (part_dog_rack, 1)}
 
 
 def to_trimesh(man):
@@ -145,7 +161,7 @@ def render_preview(tm, name, size=700, elev=34, azim=118):
 
 def main():
     print(f"bore {BORE:.2f} mm ({BORE/IN:.3f}\"), lip opening {LIP_ID} mm, sleeve OD {SLEEVE_OD:.1f}, "
-          f"axis {CY:.1f} mm off the wall, length {L:.0f}")
+          f"axes {CY:.1f} / {CY2:.1f} mm off the wall, length {L:.0f}, depth {DEPTH:.0f}")
     ok = True
     for name, (fn, qty) in PARTS.items():
         man = fn()
