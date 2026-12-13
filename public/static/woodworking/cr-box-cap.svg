@@ -41,11 +41,11 @@
 <text class="h" x="20.0" y="26.0" text-anchor="start">Printed cup, one of eight — 1 in = 70 px; plan above, side section below</text>
 <rect class="capd" x="90.00" y="192.81" width="185.94" height="83.12"/>
 <rect class="capd" x="90.00" y="90.00" width="83.12" height="185.94"/>
-<rect class="capd" x="164.38" y="130.95" width="70.61" height="70.61"/>
+<rect class="capd" x="164.38" y="131.56" width="70.00" height="70.00"/>
 <rect class="slot" x="98.75" y="201.56" width="177.19" height="65.62"/>
 <rect class="slot" x="98.75" y="90.00" width="65.62" height="177.19"/>
-<rect class="post" x="173.12" y="139.70" width="53.11" height="53.11"/>
-<text class="n" x="199.7" y="170.3" text-anchor="middle">post</text>
+<rect class="post" x="173.12" y="140.31" width="52.50" height="52.50"/>
+<text class="n" x="199.4" y="170.6" text-anchor="middle">post</text>
 <text class="n" x="205.9" y="238.4" text-anchor="middle">filter slot</text>
 <line class="ext" x1="90.0" y1="305.9" x2="90.0" y2="275.9"/>
 <line class="ext" x1="275.9" y1="305.9" x2="275.9" y2="275.9"/>
@@ -60,9 +60,9 @@
 <line class="dim" x1="98.8" y1="76.0" x2="164.4" y2="76.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="131.6" y="71.0" text-anchor="middle">slot 15/16″</text>
 <line class="ext" x1="173.1" y1="339.9" x2="173.1" y2="192.8"/>
-<line class="ext" x1="226.2" y1="339.9" x2="226.2" y2="192.8"/>
-<line class="dim" x1="173.1" y1="339.9" x2="226.2" y2="339.9" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="199.7" y="334.9" text-anchor="middle">socket ¾″</text>
+<line class="ext" x1="225.6" y1="339.9" x2="225.6" y2="192.8"/>
+<line class="dim" x1="173.1" y1="339.9" x2="225.6" y2="339.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="199.4" y="334.9" text-anchor="middle">socket ¾″</text>
 <rect class="capd" x="90.00" y="391.25" width="185.94" height="78.75"/>
 <rect class="slot" x="98.75" y="391.25" width="177.19" height="70.00"/>
 <line class="ext" x1="305.9" y1="391.2" x2="275.9" y2="391.2"/>

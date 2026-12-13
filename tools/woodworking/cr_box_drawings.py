@@ -21,7 +21,7 @@ from modern_craftsman_drawings import Drawing, frac as _frac
 FILT_W, FILT_T = 19.5, 0.875          # filter, actual (stated)
 FAN = 20.5                            # box fan outside, square (stated)
 # ---- chosen -------------------------------------------------------------------------------
-PLY = 23 / 32                         # "3/4 in" plywood, actual: measure yours and change this (chosen)
+PLY = 0.71                            # "3/4 in" plywood, measured 0.71 +/- 0.01 in (stated); change it if you buy different stock
 CLR = 1 / 32                          # slot clearance each side of a filter (chosen)
 WALL = 1 / 8                          # cup wall (chosen)
 FLOOR = 1 / 8                         # cup floor (chosen)

@@ -32,20 +32,20 @@ Regenerate with `python3 tools/woodworking/cr_box_drawings.py`.
 | Air path inside the filters | 19½″ − ⅞″ = 18⅝″ square **(derived)** |
 | Cup slot | ⅞″ filter + 1/32″ each side = 15⁄16″ **(chosen)** |
 | Outside of cups, ring and panel | 20⅜″ + 2 × (1/32″ + ⅛″) = 20 11⁄16″ square **(derived)**; the fan sits 3⁄32″ inside that on every side |
-| Plywood | ¾″ nominal; the script uses 23⁄32″ actual **(chosen)**. Measure yours and change `PLY` |
-| Posts | 4 × 23⁄32″ square × 19¾″ (= filter + ⅛″ of cup floor at each end) **(derived)** |
-| Ring | 4 strips 23⁄32″ × 2″ × 18 11⁄16″ in a pinwheel; 16 11⁄16″ square opening **(derived)** |
-| Height | 21 3⁄16″ to the top of the ring, about 26¼″ with the fan **(est.)** |
+| Plywood | ¾″ nominal; measured 0.71″ ± 0.01″ **(stated)**, which is what `PLY` is set to. The post sockets are 0.75″ (post + 0.04″), so the ±0.01″ still fits; if you buy different stock, measure it and change `PLY` |
+| Posts | 4 × 0.71″ square × 19¾″ (= filter + ⅛″ of cup floor at each end) **(derived)** |
+| Ring | 4 strips 0.71″ × 2″ × 18 11⁄16″ in a pinwheel; 16 11⁄16″ square opening **(derived)** |
+| Height | 21.17″ to the top of the ring, about 26.2″ with the fan **(est.)** |
 
-Why the ring is 2″ wide and the opening 16 11⁄16″: the post's screw has to land in a strip, and the post's centre sits 1 19⁄32″ in from the outside edges. The opening is still larger than the fan's round guard opening, so it should not choke the fan (**est.**, measure your guard).
+Why the ring is 2″ wide and the opening 16 11⁄16″: the post's screw has to land in a strip, and the post's centre sits 1 9⁄16″ in from the outside edges. The opening is still larger than the fan's round guard opening, so it should not choke the fan (**est.**, measure your guard).
 
 ## Cut list
 
 | Part | Qty | Size | Notes |
 |---|---|---|---|
-| Bottom panel | 1 | 23⁄32″ ply, 20 11⁄16″ × 20 11⁄16″ | Track-saw it from a 2′ × 4′ piece. Counterbore the underside for the four screws. |
-| Ring strip | 4 | 23⁄32″ × 2″ × 18 11⁄16″ | Pinwheel: each strip's end butts the long edge of the next. One **Domino 5×30** per joint, glued. |
-| Post | 4 | 23⁄32″ × 23⁄32″ × 19¾″ | Rip a strip to exactly the ply's thickness so it is square; all four the same length, because the box stands on them. |
+| Bottom panel | 1 | 0.71″ ply, 20 11⁄16″ × 20 11⁄16″ | Track-saw it from a 2′ × 4′ piece. Counterbore the underside for the four screws. |
+| Ring strip | 4 | 0.71″ × 2″ × 18 11⁄16″ | Pinwheel: each strip's end butts the long edge of the next. One **Domino 5×30** per joint, glued. |
+| Post | 4 | 0.71″ × 0.71″ × 19¾″ | Rip a strip to exactly the ply's thickness so it is square; all four the same length, because the box stands on them. |
 | Corner cup | 8 | printed | [`cr_box_corner.stl`](/static/woodworking-3d/cr_box_corner.stl), print 8. |
 
 One 24″ × 48″ piece of ¾″ plywood covers the panel, the ring and the posts with room to spare.
@@ -74,7 +74,7 @@ One 24″ × 48″ piece of ¾″ plywood covers the panel, the ring and the pos
 1. Print the cups (one first, then the rest).
 2. Cut the panel, the four ring strips and the four posts.
 3. Mortise and glue the ring: a 5×30 Domino at each of the four pinwheel joints, flat on a bench. Let it dry square.
-4. Drill the post screws: a clearance hole and countersink through the ring and the panel at each red dot on the drawing, 1 19⁄32″ in from both outside edges of the corner (the post's centre); pilot the end grain of each post.
+4. Drill the post screws: a clearance hole and countersink through the ring and the panel at each red dot on the drawing, 1 9⁄16″ in from both outside edges of the corner (the post's centre); pilot the end grain of each post.
 5. Stand the four cups on the panel in a pinwheel and a post in each socket. Slide the filters into the slots (arrows pointing in, towards the fan), tape the vertical joints, and add foam tape along the top and bottom edges.
 6. Drop the four top cups (turned over) onto the filters' upper ends and over the posts, set the ring on the posts, and screw down through the ring into the posts. Turn the box and screw up through the panel.
 7. Wrap the prefilter round the outside and strap it. Put foam tape on the ring and set the fan on top, blowing **up**, with its controls facing outward.
@@ -89,6 +89,6 @@ One 24″ × 48″ piece of ¾″ plywood covers the panel, the ring and the pos
 
 - The fan's true outside size and depth. The ring leaves only 3⁄32″ each side; if the fan is wider than 20 11⁄16″ the ring and panel can grow while the cups stay the same (the posts' screws must still land in a strip).
 - The filters' real thickness at the ends and whether they stay square once taped.
-- Plywood's real thickness (23⁄32″ assumed).
+- Whether every sheet of the plywood is 0.71″: measured on one piece at ± 0.01″, and the sockets allow 0.04″ in all.
 - Whether a 2″ ring over the filters' 18⅝″ opening restricts the fan noticeably; if it does, make the ring strips 1¾″ wide.
 - Roll width of the MERV 8 prefilter.
