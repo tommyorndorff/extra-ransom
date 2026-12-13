@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Across and Back: A 2027 Airstream Summer</title>
+  <meta name="description" content="A 96-day drive from western North Carolina to Seattle and back, towing a 23-foot Airstream: Carlsbad, Mammoth Lakes, Joshua Tree, the Redwoods, Glacier, Yellowstone, and fifteen national parks, with fly fishing and mountain hikes along the way.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Literata:ital,opsz,wght@0,7..72,300..800;1,7..72,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261213c">
+</head>
+<body>
+<header class="titlebar">
+  <div class="col">
+    <h1>Across and Back</h1>
+    <p class="lede">Ninety-six days towing a 23-foot Airstream from western North Carolina to Seattle and home again, by the southern route so the passes are clear. Desert caverns, the Eastern Sierra, the redwoods and the northern Rockies, with a fly rod and hiking boots in the truck.</p>
+    <p class="meta">May 25 – Aug 28, 2027 · 42 ft with the tow vehicle · <span id="stat-parks">15</span> national parks · about <span id="stat-miles">8,200</span> towed miles · <a href="/docs/rods-and-fishing/trips/2027-cross-country-airstream-dossier/">Planning notes</a></p>
+  </div>
+</header>
+<nav class="toc" aria-label="Sections">
+  <div class="in">
+    <a href="#plan">The plan</a><a href="#map-section">Map</a><a href="#itinerary">Itinerary</a><a href="#snow">Snow watch</a><a href="#credits">Sources</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="plan"><div class="col">
+  <h2>The plan</h2>
+  <p>The driving is the price of admission, so the route spends it on places worth the trouble: Carlsbad Caverns and the Guadalupe Mountains, Mammoth Lakes and the Eastern Sierra, Joshua Tree, Big Sur, the Redwoods, then up the coast side of the Cascades to Seattle. The return takes the northern Rockies: Glacier, Yellowstone, the Tetons and Pinedale, then the interstates home.</p>
+  <p>Fly fishing and mountain hiking set the pace. Most nights are two or three in one place, with a week at Mammoth Lakes and six in the Redwoods, five each at Sisters, Glacier and Yellowstone, and six each in Seattle and Winthrop, so the fishing is more than a roadside stop.</p>
+
+  <dl class="facts">
+    <div><dt>Route</dt><dd>I-40 to Amarillo, then US-60/70 to Carlsbad, and I-10 all the way west through Tucson and Phoenix to Joshua Tree, then west and north to Paso Robles for Big Sur, and over Tehachapi to US-395.</dd></div>
+    <div><dt>Why this way</dt><dd>Amarillo to Tucson stays below about 5,400 ft, with no pass likely to close in late May. The first high ground, Mammoth Lakes at 7,900 ft, comes in mid-June, and the snow-prone stops are scheduled as late as the route allows. See <a href="#snow">Snow watch</a>.</dd></div>
+    <div><dt>The rig</dt><dd>A 23 ft Airstream and its tow vehicle come to 42 ft. That rules out many national park campgrounds, so the plan stays at private and state parks and unhitches for the park roads.</dd></div>
+    <div><dt>Fishing</dt><dd>The Eastern Sierra, Hat Creek and the McCloud, the Klamath, the Metolius and Deschutes, the Methow, Montana's rivers, the Snake and the Green. All self-guided.</dd></div>
+    <div><dt>Daylight</dt><dd>Fourteen-to-fifteen-hour days from late May, peaking at the solstice. Plenty of room for an early drive and an evening on the water.</dd></div>
+  </dl>
+
+  <div class="note warn">
+    <h4>Assumptions</h4>
+    <p>Dates are May 25 – Aug 28, 2027 (this is being planned in December 2026). Mileages are rough road estimates. The Seattle block is flexible. Everything marked <span class="v">VERIFY</span> came from general knowledge or a search snippet and has not been checked against the park or road agency; campground lengths and road restrictions change, so check each before booking.</p>
+  </div>
+</div></section>
+
+<section id="map-section"><div class="wide">
+  <h2>Map</h2>
+  <div class="views" role="group" aria-label="Map views">
+    <button type="button" data-view="all" aria-pressed="true">Whole trip</button>
+    <button type="button" data-view="west" aria-pressed="false">West</button>
+    <button type="button" data-view="east" aria-pressed="false">East</button>
+    <button type="button" data-view="sw" aria-pressed="false">Southwest</button>
+    <button type="button" data-view="pnw" aria-pressed="false">California to Washington</button>
+    <button type="button" data-view="rockies" aria-pressed="false">Northern Rockies</button>
+  </div>
+  <div id="map" role="region" aria-label="Route map"></div>
+  <p class="legend"><span class="lp">National park stop</span><span class="lf">Fishing stop</span><span>Drive night</span><span class="ls">Solid line: west</span><span class="ld">Dashed line: east</span></p>
+  <p class="mapnote">Lines pass through highway waypoints so they follow the real corridors, but they are straight between towns, not turn-by-turn routes. Click a number for details, or a stop's name in the itinerary to jump here. Scroll-zoom turns on after you click the map.</p>
+  <noscript><p>The map and the day-by-day itinerary need JavaScript.</p></noscript>
+</div></section>
+
+<section id="itinerary"><div class="col">
+  <h2>Itinerary</h2>
+  <p>One block per base. Dates are the nights in each place, and the mileage is the tow in from the previous stop. Trails are for the unhitched truck unless a stop says otherwise.</p>
+  <div id="legs"></div>
+</div></section>
+
+<section id="snow"><div class="col">
+  <h2>Snow watch</h2>
+  <p>The southern crossing is snow-free by design. The risk is the high country in the west, where June and early July are still winter above about 8,000 ft. Each of these stops has a plan B.</p>
+  <div class="tablewrap">
+  <table class="watch">
+    <thead><tr><th>Stop</th><th>Dates</th><th>What may be closed</th><th>Plan B</th></tr></thead>
+    <tbody>
+      <tr><td>Mammoth Lakes and Yosemite</td><td>Jun 14–21</td><td>Tioga Pass often opens late May to June, later in heavy-snow years; Devils Postpile road and the Lakes Basin high trails can hold snow <span class="v">VERIFY</span></td><td>Fish and hike the low country; make Yosemite a half-day from the west side later, or skip it</td></tr>
+      <tr><td>Lassen Volcanic</td><td>Jun 22–25</td><td>The summit stretch of the park road can stay closed into early summer <span class="v">VERIFY</span></td><td>The lower trails and the Hat Creek fishing do not need it</td></tr>
+      <tr><td>Mount Rainier</td><td>Jul 11–14</td><td>Paradise trails above about 5,000 ft; the Sunrise road opens later</td><td>Low-elevation loops, and microspikes for the Skyline Trail</td></tr>
+      <tr><td>Olympic and North Cascades</td><td>Jul 14–Aug 2</td><td>Hurricane Ridge snow patches in early July; Cascade Pass into July</td><td>Hoh, the coast, Maple Pass and the Methow</td></tr>
+      <tr><td>Glacier</td><td>Aug 3–8</td><td>Logan Pass is usually clear by late June; high passes can hold snow into August in a big year</td><td>Many Glacier and Two Medicine</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The other weather to watch is not snow: severe storms and wind across the panhandle and New Mexico in May, desert heat from Tucson through Joshua Tree, wildfire smoke in the Northwest and northern Rockies from mid-July, and warm, low water in Montana in August. The planning notes cover each of them.</p>
+</div></section>
+
+<footer id="credits">
+  <div class="col">
+    <h2>Credits and sources</h2>
+    <p>Map tiles and data: <a href="https://opentopomap.org">OpenTopoMap</a> and <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Stop positions are town and park-entrance coordinates; the route lines are drawn by hand through highway waypoints.</p>
+    <p>For the rig limits, booking lead times, licence rules and the sources to check before each reservation, see the <a href="/docs/rods-and-fishing/trips/2027-cross-country-airstream-dossier/">planning notes</a>. Home waters near the start and end of the trip are covered in the <a href="/docs/rods-and-fishing/trips/2026-brevard-dupont-highlands-dossier/">Brevard, DuPont and Highlands dossier</a>, and the Yellowstone leg ties in with the <a href="/docs/rods-and-fishing/trips/2026-fips-mouche-yellowstone-dossier/">Greater Yellowstone dossier</a>.</p>
+    <p><a href="/">Back to extra-ransom.net</a></p>
+  </div>
+</footer>
+
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="js/app.js?v=20261213c"></script>
+</body>
+</html>
