@@ -64,11 +64,11 @@ Two road notes. **US-199 and CA-299** (the ways into the Redwoods) are narrow mo
 
 ## Fishing
 
-Self-guided all the way, with a 9 ft 5wt for most of it. Plan one **nonresident licence** for each of California, Oregon, Washington, Montana, and Wyoming (plus a habitat stamp there), the **Yellowstone** park permit, and a Montana licence for the Middle Fork of the Flathead at Glacier; Glacier's other waters need none **(verify)**. Yellowstone bans felt soles outright. Carry waders that can be dried between watersheds and rubber soles; several states restrict felt and ask for cleaned gear **(verify)**.
+Self-guided, with a 9 ft 5wt for most of it, except for one guided day on the Upper Owens at Mammoth (below). Plan one **nonresident licence** for each of California, Oregon, Washington, Montana, and Wyoming (plus a habitat stamp there), the **Yellowstone** park permit, and a Montana licence for the Middle Fork of the Flathead at Glacier; Glacier's other waters need none **(verify)**. Yellowstone bans felt soles outright. Carry waders that can be dried between watersheds and rubber soles; several states restrict felt and ask for cleaned gear **(verify)**.
 
 | Stop | Water | Notes |
 |---|---|---|
-| Mammoth Lakes, CA | Hot Creek, Upper Owens River, Convict and Crowley lakes | Freestones run high in mid-June; the spring-fed water carries the week |
+| Mammoth Lakes, CA | Hot Creek, Upper Owens River, Convict and Crowley lakes | Freestones run high in mid-June; the spring-fed water carries the week. **One guided day is already won** (see below) |
 | Hat Creek, CA | Hat Creek, Fall River, Pit River | Technical, wild trout; the Fall and Hat creeks are the draw |
 | Klamath and Crescent City, CA | Lower Klamath, Smith River | Early for the fall run: half-pounders usually from about mid-August, so late June is scouting, with a guide or shop for current water **(verify)** |
 | McCloud, CA | McCloud River, Upper Sacramento | Wild rainbows; limited access |
@@ -96,8 +96,13 @@ The big days, roughly in order: Guadalupe Peak (8.4 mi, 3,000 ft, the high point
 - **Snow.** See the table on the map page. Carry microspikes for Rainier and the Cascades.
 - **Permits and timed entry.** Several parks use reservation systems that change yearly: Carlsbad Caverns (cave tickets), the Glacier shuttle, and Fern Canyon and Tall Trees in the Redwoods **(verify)**. Yosemite, Glacier and Rainier dropped their timed-entry systems in 2026, but check each in spring 2027.
 
+### The guided day on the Upper Owens
+
+Won at auction: **seven hours of guided fishing on the Upper Owens River with Michael Peters of [Longbranch Flyfishing](https://longbranchflyfishing.com/your-guide/) ([archive](https://web.archive.org/web/2024/https://longbranchflyfishing.com/your-guide/))**, lunch included, for one or two anglers. Instagram: @longbranchflyfishing. Gratuities are not included but are appreciated. **The voucher expires Aug 3, 2027**, so Mammoth (Jun 14–21) is the only stop on the route that can use it. Contact Michael as soon as the schedule is firm to fix a weekday, and keep a spare day in the week in case of weather or a blown-out river **(verify the booking terms with him)**.
+
 ## Bookings, in order of lead time
 
+0. **The Upper Owens guided day:** the voucher expires Aug 3, 2027; ask Michael Peters for a date in the Jun 14–21 window.
 1. **Yellowstone, Grand Teton and Glacier:** campgrounds and the private parks beside them fill up early. Book as soon as the dates are settled.
 2. **Fourth of July in the Redwoods** (Jun 28 – Jul 4): the private parks fill first.
 3. **Carlsbad Caverns cave tickets**, **Mammoth Cave tours** and any **timed-entry or permit** system: each opens on a fixed schedule on [recreation.gov](https://www.recreation.gov/) ([archive](https://web.archive.org/web/2024/https://www.recreation.gov/)) or the park's own page. Put the opening dates on the calendar.
