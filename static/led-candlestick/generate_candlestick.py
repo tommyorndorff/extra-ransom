@@ -14,7 +14,7 @@ Printed parts (exported in print orientation):
 Bought parts the cavities are sized for (measure yours):
   * 3/8 in OD x 0.014 in wall round brass tube (K&S), one 12 in length
   * DFRobot FireBeetle 2 ESP32-E, 60 x 25.4, USB-C on a short end
-  * LiPo pouch ~7 x 50 x 60 ("705060"), PH2.0 lead, protected
+  * LiPo pouch 10 x 34 x 50 ("103450", Soldered 333433), PH2.0 lead, protected
   * 3 V single-ended LED filament, 25 mm
 Hardware: 3x M3 heat-set insert (4.0 mm hole, <= 5 mm long), 3x M3x25 socket-head screws.
 
@@ -74,8 +74,8 @@ TAPE_T, PCB_T, BOARD_STACK = 1.0, 1.6, 4.5   # foam tape, PCB, tallest part abov
 USB_W, USB_H = 13.0, 7.5               # window for the plug's overmold
 RAIL_T = 2.0
 RAIL_X = (-28.0, 18.0)
-Z_SHELF = 11.5                         # rail tops = underside of the battery
-BATT = (60.0, 50.0, 7.0)               # L (x), W (y), T
+Z_SHELF = 10.0                         # rail tops = underside of the battery
+BATT = (50.0, 34.0, 10.0)               # L (x), W (y), T
 BATT_X0 = -38.0
 RING_OD, RING_ID, RING_W = 20.0, 14.0, 7.0
 RING_R = 40.0                          # ring centre, from the lamp axis
