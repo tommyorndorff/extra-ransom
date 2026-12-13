@@ -50,7 +50,7 @@
       note: 'CA-58 east over Tehachapi, then US-395 north under the east face of the Sierra. A long day. Alabama Hills at sunset. The Whitney Portal road is for the truck alone.' },
     { id: 'mam', name: 'Mammoth Lakes, CA', leg: 'out', type: 'fish', from: '2027-06-14', to: '2027-06-21', mi: 110, ll: [37.6485, -118.9721],
       parks: ['Yosemite NP (day trips)'],
-      fish: 'Hot Creek, the Upper Owens River, Convict Lake and Crowley Lake. June runoff is high on the freestones, so the spring-fed water carries the week' + V + '.',
+      fish: 'A guided day on the Upper Owens River with Michael Peters of Longbranch Flyfishing: seven hours, lunch included, for one or two anglers. Won at auction; the voucher expires Aug 3, 2027, so it must be used on this stop. Contact him early to fix the date. Gratuity is not included. Otherwise Hot Creek, Convict Lake and Crowley Lake. June runoff is high on the freestones, so the spring-fed water carries the week' + V + '.',
       hike: 'The Lakes Basin loops, Devils Postpile and Rainbow Falls, and Mono Lake. Tuolumne Meadows and Cathedral Lakes if Tioga Road is open. Both can hold snow in mid-June.',
       note: 'The longest stay: seven nights at 7,900 ft, with nights in the 30s °F. Yosemite is a truck-only day over Tioga Pass. This is a snow-watch stop, see below.' },
     { id: 'sus', name: 'Susanville, CA', leg: 'out', type: 'move', from: '2027-06-21', to: '2027-06-22', mi: 255, ll: [40.4163, -120.653],
