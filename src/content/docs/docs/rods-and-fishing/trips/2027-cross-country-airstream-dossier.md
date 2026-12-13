@@ -1,0 +1,132 @@
+---
+title: '2027 Cross-Country Dossier: Airstream West and Back'
+date: 2026-12-13T00:00:00.000Z
+sidebar:
+  order: 20261213
+---
+
+Planning notes for **May 25 – Aug 28, 2027**: western North Carolina to Seattle and back, towing a 23 ft Airstream (42 ft with the tow vehicle), with fly fishing and mountain hiking as the point. The day-by-day route, with a map, is on the standalone page: **[Across and Back: the itinerary and map](/cross-country/)**. This page holds the reasoning behind it: the snow strategy, what the rig rules out, the parks, the fishing and the bookings.
+
+> **Evidence tags.** Mileages and dates are **(est.)**. Anything marked **(verify)** came from general knowledge or a search snippet and has not been checked against the park or road agency. Campground lengths, road restrictions and reservation systems change from year to year; check each before booking. Prices are deliberately left out.
+
+## The shape of the trip
+
+| Block | Dates | Nights | Notes |
+|---|---|---|---|
+| Drive to Carlsbad | May 25–30 | 5 | I-40 to Amarillo, then southwest; about 1,540 miles **(est.)** |
+| Desert Southwest | May 30 – Jun 10 | 11 | Carlsbad, Las Cruces/White Sands, Tucson, Blythe, Joshua Tree |
+| Big Sur and the Eastern Sierra | Jun 10–21 | 11 | Three nights at Paso Robles for Big Sur, a long day to Lone Pine, then a week at Mammoth Lakes |
+| Northern California and Oregon | Jun 21 – Jul 11 | 20 | Hat Creek, McCloud, six nights in the Redwoods with Klamath, the Upper Rogue, five nights at Sisters |
+| Washington | Jul 11–24 | 13 | Rainier, Olympic, then six flexible nights in Seattle |
+| North Cascades and the Rockies | Jul 24 – Aug 22 | 29 | Marblemount, six nights at Winthrop, Glacier, Missoula, Livingston, Yellowstone, Tetons, Pinedale |
+| Home | Aug 22–28 | 6 | Laramie, then I-70 across the plains, a pass-through night near St. Louis, Cave City, Knoxville |
+
+About 8,200 towed miles **(est.)**; no day is over 360. Fifteen national parks: Carlsbad Caverns, Guadalupe Mountains, White Sands, Saguaro, Joshua Tree, Yosemite (day trip), Lassen Volcanic, Redwood, Mount Rainier, Olympic, North Cascades, Glacier, Yellowstone, Grand Teton and Mammoth Cave (optional).
+
+> **Norway follows.** The Norway trip is Sept 5–15, 2027, so it starts one week after the Aug 28 return. That leaves about a week to unpack, service the rig and repack. A late finish in Seattle or a smoke delay eats into it, so keep Aug 28 firm.
+
+## Snow: why this crossing
+
+A late-May departure from North Carolina has two ways to meet snow: a northern crossing over the Rockies, and the high Sierra and Cascades at the far end.
+
+- **The crossing itself is the safe part.** I-40 to Amarillo is flat. I-40 continues west over the Continental Divide near Thoreau, New Mexico (about 7,300 ft), which is the first place a late storm could close a road. Turning southwest at Amarillo (US-60/84 to Clovis, US-70 to Roswell and Carlsbad) and then taking I-10 west keeps the whole crossing under about 5,400 ft **(est.)** all the way to Tucson (Guadalupe Pass on US-62/180 is the high point; Texas Canyon on I-10 is about 5,000 ft). No pass is likely to close in late May. The cost is weather of a different kind: severe storms, hail and strong crosswinds on the Texas and New Mexico plains in late May.
+- **The desert is hot, not cold.** From Las Cruces to Joshua Tree the route stays on I-10 below about 5,000 ft **(est.)**, so the only altitude it meets before Mammoth Lakes (7,900 ft, mid-June) is the stretch west of Lordsburg, which is a low crossing of the Continental Divide.
+- **The snow is at the destination.** Tioga Pass, Mammoth's Devils Postpile road, Lassen and Mount Rainier all hold snow into June or July. The route reaches them as late as it can, but it cannot reach all of them after the melt. The standalone page has a [snow-watch table](/cross-country/#snow) with a plan B for each. The rule of thumb: check the road agency pages a week out (Caltrans, ODOT, WSDOT and each park's conditions page), and let a closed road change the order of stops, not cancel them.
+
+## The rig
+
+A 42 ft combination is too long for much of the national park system, though some campgrounds publish a separate, longer-limit figure for trailers alone (the Airstream is 23 ft plus the hitch), so check each against the trailer limit before ruling it out. It is also too long to count on the usual park roads. The plan follows three rules.
+
+1. **Base outside, drive in.** Stay at a private, state, county or national-forest campground with 45 ft pull-throughs, unhitch and take the truck into the park. Every park below that needs this is marked in the itinerary.
+2. **Check the road, not just the campground.** A campground that takes 42 ft can still sit at the end of a road that does not.
+3. **Check the truck too.** Some park roads have limits that a long crew-cab pickup can exceed unhitched. The Going-to-the-Sun Road in Glacier bars vehicles over 21 ft long, 8 ft wide or 10 ft high between Avalanche and Rising Sun, so measure the truck before assuming it can drive the road.
+
+| Park | In-park camping for 42 ft | Plan |
+|---|---|---|
+| Carlsbad Caverns | None (no campground) | Carlsbad or Whites City; day trip |
+| Guadalupe Mountains | Pine Springs: paved RV lot of 13 sites for rigs under 55 ft, no hookups | Possible base at the Guadalupe Peak trailhead; Carlsbad Caverns itself has no campground |
+| White Sands | None | Las Cruces; one-hour day trip |
+| Saguaro | None | Tucson private park |
+| Joshua Tree | No hookups; most sites well under 42 ft **(verify)** | Twentynine Palms or Yucca Valley |
+| Yosemite | Valley campgrounds are shorter than 42 ft **(verify)** | Day trip over Tioga Pass from Mammoth |
+| Lassen Volcanic | Short sites **(verify)** | Hat Creek or Burney; truck only |
+| Redwood NP and State Parks | Under 42 ft at most sites **(verify)** | Private park in Crescent City or Klamath |
+| Mount Rainier | Cougar Rock: 35 ft motorhome, 27 ft trailer **(verify)** | Check the trailer limit against the Airstream; else Packwood or Ashford |
+| Olympic | Hoh and Fairholme short; Kalaloch about 35 ft **(verify)** | Port Angeles or Sequim |
+| North Cascades | Newhalem Creek to about 50 ft; Colonial Creek 25 ft **(verify)** | Newhalem Creek if a site fits, else Marblemount |
+| Glacier | Mostly short; Going-to-the-Sun Road limits | West Glacier or Columbia Falls; shuttle |
+| Yellowstone | Madison tops out at 40 ft counting the tow vehicle **(verify)** | West Yellowstone private park |
+| Grand Teton | Colter Bay RV Park has full hookups **(verify)** | Colter Bay |
+| Big Sur | Campgrounds cap at about 22–32 ft; Highway 1 is narrow **(verify)** | Truck-only day trips from a Paso Robles RV park |
+| Mammoth Cave (optional) | 38 ft motorhome, 26 ft trailer **(verify)** | A transit night in a Cave City private park; add a night for a cave tour |
+
+Two road notes. **US-199 and CA-299** (the ways into the Redwoods) are narrow mountain roads: check Caltrans' guidance for a 42 ft combination, and have US-101 as the fallback **(verify)**. **The Edmonds-Kingston ferry** takes a rig this long but charges by length, and the alternative is around through Olympia **(verify)**.
+
+## Fishing
+
+Self-guided all the way, with a 9 ft 5wt for most of it. Plan one **nonresident licence** for each of California, Oregon, Washington, Montana, and Wyoming (plus a habitat stamp there), the **Yellowstone** park permit, and a Montana licence for the Middle Fork of the Flathead at Glacier; Glacier's other waters need none **(verify)**. Yellowstone bans felt soles outright. Carry waders that can be dried between watersheds and rubber soles; several states restrict felt and ask for cleaned gear **(verify)**.
+
+| Stop | Water | Notes |
+|---|---|---|
+| Mammoth Lakes, CA | Hot Creek, Upper Owens River, Convict and Crowley lakes | Freestones run high in mid-June; the spring-fed water carries the week |
+| Hat Creek, CA | Hat Creek, Fall River, Pit River | Technical, wild trout; the Fall and Hat creeks are the draw |
+| Klamath and Crescent City, CA | Lower Klamath, Smith River | Early for the fall run: half-pounders usually from about mid-August, so late June is scouting, with a guide or shop for current water **(verify)** |
+| McCloud, CA | McCloud River, Upper Sacramento | Wild rainbows; limited access |
+| Grants Pass and Shady Cove, OR | Rogue River | Summer steelhead from about June, better later in the season **(verify)**; the upper river below Lost Creek Dam is the base for two nights |
+| Sisters, OR (Bend area) | Metolius, Deschutes, Fall River, Crooked River | Mid-July: caddis and PMDs; the salmonfly hatch is over |
+| Port Angeles, WA | Sol Duc, Bogachiel | Summer steelhead and sea-run cutthroat from midsummer **(verify)** |
+| Winthrop, WA (six nights) | Methow and Twisp rivers | Selective-gear rules in places **(verify)** |
+| West Glacier, MT | Flathead forks | Bull trout must be released |
+| Missoula, MT | Clark Fork, Blackfoot, Rock Creek, Bitterroot | Early starts; August water is low and warm |
+| Livingston, MT | Paradise Valley spring creeks, Yellowstone River | The spring creeks charge for access **(verify)** |
+| Yellowstone | Slough Creek, Lamar, Soda Butte, Gardner | In recent hot summers the Madison, Gibbon and Firehole were closed outright from mid-July to late August, with 2 p.m. closures parkwide **(verify)** |
+| Grand Teton, WY | Snake River, Buffalo Fork | A Wyoming licence, not Montana |
+| Pinedale, WY | Green River, New Fork, Fremont Lake | A quieter stop on the way east from the Tetons |
+
+> **August in Montana.** Low flows and warm water close rivers in the afternoon in dry years (Montana's "hoot-owl" restrictions). Fish from first light, and keep the Yellowstone's Slough Creek and the Lamar in reserve.
+
+A week of Eastern Sierra runoff and a drought-shaped Montana August are the two things that could cut the fishing short. The Colorado dossier for September 2026 shows how a drought year reshapes a trip: [2026 Colorado Dossier](/docs/rods-and-fishing/trips/2026-colorado-summit-carbondale-dossier/). Home waters at the start and end of the drive are in the [Brevard, DuPont and Highlands dossier](/docs/rods-and-fishing/trips/2026-brevard-dupont-highlands-dossier/), and the Yellowstone stay builds on the [FIPS-Mouche Greater Yellowstone dossier](/docs/rods-and-fishing/trips/2026-fips-mouche-yellowstone-dossier/).
+
+## Hiking
+
+The big days, roughly in order: Guadalupe Peak (8.4 mi, 3,000 ft, the high point of Texas), Ryan Mountain at Joshua Tree, the Mammoth Lakes Basin and Tuolumne Meadows, Lassen Peak (5 mi, 2,000 ft), the Skyline Trail at Rainier, Maple Pass at Rainy Pass, the Highline Trail and Grinnell Glacier at Glacier, Mount Washburn, Cascade Canyon in the Tetons, Green River Lakes in the Winds, and Maple Pass and Cutthroat Pass near Winthrop. All are day hikes from a truck.
+
+- **Heat.** Tucson and Joshua Tree are 95–105 °F in early June. Start by 7 a.m. and carry 3 liters.
+- **Altitude.** Mammoth sits at 7,900 ft, the highest base of the trip until Montana. Do the long hikes after a night or two there.
+- **Snow.** See the table on the map page. Carry microspikes for Rainier and the Cascades.
+- **Permits and timed entry.** Several parks use reservation systems that change yearly: Carlsbad Caverns (cave tickets), the Glacier shuttle, and Fern Canyon and Tall Trees in the Redwoods **(verify)**. Yosemite, Glacier and Rainier dropped their timed-entry systems in 2026, but check each in spring 2027.
+
+## Bookings, in order of lead time
+
+1. **Yellowstone, Grand Teton and Glacier:** campgrounds and the private parks beside them fill up early. Book as soon as the dates are settled.
+2. **Fourth of July in the Redwoods** (Jun 28 – Jul 4): the private parks fill first.
+3. **Carlsbad Caverns cave tickets**, **Mammoth Cave tours** and any **timed-entry or permit** system: each opens on a fixed schedule on [recreation.gov](https://www.recreation.gov/) ([archive](https://web.archive.org/web/2024/https://www.recreation.gov/)) or the park's own page. Put the opening dates on the calendar.
+4. **Mammoth Lakes, Sisters, Seattle and Winthrop:** the longest stays; book the park for the whole block. Sisters, Seattle and Winthrop are familiar places and the part of the trip meant to be slow.
+5. **The drive nights:** book a day or two ahead, with pull-throughs and a 45 ft minimum.
+
+## Risks
+
+- **Wind and hail** across the Texas panhandle and New Mexico in May. Check the forecast each morning, and park the rig facing the wind when a storm is due.
+- **Heat** from Tucson through Joshua Tree. Run the air conditioning on shore power; pre-cool before a hot night.
+- **Smoke.** Wildfire smoke is common in the Northwest and northern Rockies from mid-July. Seattle is the flexible block for this.
+- **Road closures to check.** Hurricane Ridge Road was closed by a washout in June 2026 and US-101 at the Hoh River Bridge was under emergency repair, with one-lane alternating traffic, in fall 2026 **(verify)**.
+- **Brakes and tyres.** A 42 ft combination on long grades (SR-20, US-199). Service the rig before leaving and again in Seattle.
+- **Altitude and cold.** Nights at Mammoth drop to the 30s °F and Glacier to the 40s; keep the water lines and holding tanks in mind.
+
+## Sources to check before booking
+
+| Source | Link |
+|---|---|
+| National Park Service (every park above) | [nps.gov](https://www.nps.gov/) ([archive](https://web.archive.org/web/2024/https://www.nps.gov/)) |
+| Reservations and permits | [recreation.gov](https://www.recreation.gov/) ([archive](https://web.archive.org/web/2024/https://www.recreation.gov/)) |
+| California road conditions | [Caltrans QuickMap](https://quickmap.dot.ca.gov/) ([archive](https://web.archive.org/web/2024/https://quickmap.dot.ca.gov/)) |
+| Washington mountain passes | [WSDOT](https://wsdot.com/travel/real-time/mountainpasses) ([archive](https://web.archive.org/web/2024/https://wsdot.com/travel/real-time/mountainpasses)) |
+| Montana fishing restrictions | [Montana FWP](https://fwp.mt.gov/) ([archive](https://web.archive.org/web/2024/https://fwp.mt.gov/)) |
+
+<!--
+provenance:
+  everything in this page is from general knowledge, not a checked source; nothing was fetched or verified
+  mileage: estimated by hand from road corridors, not routed
+  park rules: unverified, marked (verify) throughout
+  the map page (public/cross-country/) holds the stop list in js/app.js; keep the dates, nights and mileages here in sync with it
+-->
