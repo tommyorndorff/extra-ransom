@@ -5,7 +5,7 @@ sidebar:
   order: 20261213
 ---
 
-Planning notes for **May 25 – Aug 28, 2027**: western North Carolina to Seattle and back, towing a 23 ft Airstream (42 ft with the tow vehicle), with fly fishing and mountain hiking as the point. The day-by-day route, with a map, is on the standalone page: **[Across and Back: the itinerary and map](/cross-country/)**. This page holds the reasoning behind it: the snow strategy, what the rig rules out, the parks, the fishing and the bookings. A second version of the route, with more of the California coast and a straight drive home from Missoula, is [the coastal alternate](#the-coastal-alternate) ([its map and itinerary](/cross-country/coastal/)).
+Planning notes for **May 25 – Aug 28, 2027**: western North Carolina to Seattle and back, towing a 23 ft Airstream (42 ft with the tow vehicle), with fly fishing and mountain hiking as the point. The day-by-day route, with a map, is on the standalone page: **[There and Back Again: the itinerary and map](/cross-country/)**. This page holds the reasoning behind it: the snow strategy, what the rig rules out, the parks, the fishing and the bookings. A second version of the route, with more of the California coast and a straight drive home from Missoula, is [the coastal alternate](#the-coastal-alternate) ([its map and itinerary](/cross-country/coastal/)).
 
 > **Evidence tags.** Mileages and dates are **(est.)**. Anything marked **(verify)** came from general knowledge or a search snippet and has not been checked against the park or road agency. Campground lengths, road restrictions and reservation systems change from year to year; check each before booking. Prices are deliberately left out.
 
@@ -111,7 +111,7 @@ Won at auction: **seven hours of guided fishing on the Upper Owens River with Mi
 
 ## The coastal alternate
 
-The same start (May 25) and the same crossing to Joshua Tree, but the time goes to the California coast instead of the northern Rockies, and the trip ends on Aug 19 instead of Aug 28. The map and day-by-day are on **[Across and Back, by the Coast](/cross-country/coastal/)**. Everything above about the rig, licences and booking still applies; this section covers only what is different.
+The same start (May 25) and the same crossing to Joshua Tree, but the time goes to the California coast instead of the northern Rockies, and the trip ends on Aug 19 instead of Aug 28. The map and day-by-day are on **[There and Back Again, by the Coast](/cross-country/coastal/)**. Everything above about the rig, licences and booking still applies; this section covers only what is different.
 
 The four changes the route was built around:
 
