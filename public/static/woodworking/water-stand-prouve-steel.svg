@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 900" width="1120" height="900" role="img" aria-label="Prouvé-study stand, steel flat patterns">
+<title>Prouvé-study stand, steel flat patterns</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .post{fill:#d9b07a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ap{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .shelfp{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .steel{fill:#4d5257;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .steel2{fill:#6b7177;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .flat{fill:#dfe3e7;stroke:#1d2023;stroke-width:1.3;stroke-linejoin:round}
+  .bend{stroke:#b0452b;stroke-width:1;stroke-dasharray:8 3 2 3;fill:none}
+  .bolt{fill:#1d2023;stroke:#000;stroke-width:.6}
+  .hole{fill:#fff;stroke:#1d2023;stroke-width:1}
+  .ghost{fill:#eef1f4;fill-opacity:.55;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .cup{fill:none;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:3 3}
+  .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
+  .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .blank{fill:none;stroke:#9a8a7a;stroke-width:1;stroke-dasharray:3 3}
+</style>
+<rect class="bg" width="1120" height="900"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Prouvé-study stand — steel flat patterns, 11 ga (0.120″) mild steel, all bends 90°, inside radius 0.120″</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Flat sizes use a bend allowance of 0.268″ per bend (K = 0.42, est.); send the folded (outside) sizes too and let the shop develop its own flat. Holes 9/32″ (0.281″). Dash-dot red = bend centre lines.</text>
+<polygon class="flat" points="93.6,184.1 206.4,223.1 253.6,223.1 366.4,184.1 366.4,475.9 253.6,436.9 206.4,436.9 93.6,475.9"/>
+<line class="bend" x1="210.4" y1="223.1" x2="210.4" y2="436.9"/>
+<line class="bend" x1="249.6" y1="223.1" x2="249.6" y2="436.9"/>
+<circle class="hole" cx="153.7" cy="252.5" r="4.2"/>
+<circle class="hole" cx="306.3" cy="252.5" r="4.2"/>
+<circle class="hole" cx="112.5" cy="236.9" r="4.2"/>
+<circle class="hole" cx="347.5" cy="236.9" r="4.2"/>
+<circle class="hole" cx="153.7" cy="407.5" r="4.2"/>
+<circle class="hole" cx="306.3" cy="407.5" r="4.2"/>
+<circle class="hole" cx="112.5" cy="423.1" r="4.2"/>
+<circle class="hole" cx="347.5" cy="423.1" r="4.2"/>
+<text class="h" x="230.0" y="144.1" text-anchor="middle">CROWN ×2 (1 in = 30 px)</text>
+<line class="ext" x1="93.6" y1="501.9" x2="93.6" y2="475.9"/>
+<line class="ext" x1="366.4" y1="501.9" x2="366.4" y2="475.9"/>
+<line class="dim" x1="93.6" y1="501.9" x2="366.4" y2="501.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="230.0" y="516.9" text-anchor="middle">9.097″ flat</text>
+<line class="ext" x1="396.4" y1="184.1" x2="370.4" y2="184.1"/>
+<line class="ext" x1="396.4" y1="475.9" x2="370.4" y2="475.9"/>
+<line class="dim" x1="396.4" y1="184.1" x2="396.4" y2="475.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(410.4,330.0) rotate(-90)" text-anchor="middle">9.726″ at the flange edges</text>
+<text class="n" x="230.0" y="164.1" text-anchor="middle">web 7.125″ long; flanges taper to 9.726″; both bends the same way (a U)</text>
+<text class="n" x="230.0" y="537.9" text-anchor="middle">folded: U 1.521″ outside × 4.000″ deep; holes on each leg's centreline,</text>
+<text class="n" x="230.0" y="553.9" text-anchor="middle">1.995″ and 3.370″ below the web's top (folded), 2.583″ / 3.103″ off centre</text>
+<polygon class="flat" points="623.4,417.1 956.6,417.1 956.6,390.5 1011.7,390.5 1011.7,209.5 956.6,209.5 956.6,182.9 623.4,182.9 623.4,209.5 568.3,209.5 568.3,390.5 623.4,390.5"/>
+<line class="bend" x1="618.5" y1="209.5" x2="618.5" y2="390.5"/>
+<line class="bend" x1="961.5" y1="209.5" x2="961.5" y2="390.5"/>
+<line class="bend" x1="623.4" y1="204.6" x2="956.6" y2="204.6"/>
+<line class="bend" x1="623.4" y1="395.4" x2="956.6" y2="395.4"/>
+<circle class="hole" cx="580.4" cy="250.9" r="2.7"/>
+<circle class="hole" cx="999.6" cy="250.9" r="2.7"/>
+<circle class="hole" cx="580.4" cy="349.1" r="2.7"/>
+<circle class="hole" cx="999.6" cy="349.1" r="2.7"/>
+<text class="h" x="790.0" y="142.9" text-anchor="middle">CRADLE ×1 (1 in = 19 px)</text>
+<text class="n" x="790.0" y="162.9" text-anchor="middle">four flanges bent DOWN; square corner reliefs</text>
+<line class="ext" x1="568.3" y1="443.1" x2="568.3" y2="417.1"/>
+<line class="ext" x1="1011.7" y1="443.1" x2="1011.7" y2="417.1"/>
+<line class="dim" x1="568.3" y1="443.1" x2="1011.7" y2="443.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="790.0" y="458.1" text-anchor="middle">23.337″ flat</text>
+<line class="ext" x1="1033.7" y1="182.9" x2="1015.7" y2="182.9"/>
+<line class="ext" x1="1033.7" y1="417.1" x2="1015.7" y2="417.1"/>
+<line class="dim" x1="1033.7" y1="182.9" x2="1033.7" y2="417.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(1047.7,300.0) rotate(-90)" text-anchor="middle">12.325″ flat</text>
+<text class="n" x="790.0" y="479.1" text-anchor="middle">folded: 18.261″ × 10.250″ outside; end flanges 2.750″ deep, front/back 1.250″</text>
+<text class="n" x="790.0" y="495.1" text-anchor="middle">end-flange holes 2.115″ below the top (folded), 2.583″ off centre</text>
+<text class="n" x="790.0" y="511.1" text-anchor="middle">relief 0.120″ square at each corner</text>
+<polygon class="flat" points="120.0,640.0 268.6,640.0 268.6,670.8 217.2,761.1 158.0,761.1 120.0,670.8"/>
+<line class="bend" x1="120.0" y1="666.8" x2="268.6" y2="666.8"/>
+<circle class="hole" cx="162.1" cy="693.6" r="4.2"/>
+<circle class="hole" cx="179.1" cy="738.6" r="4.2"/>
+<circle class="hole" cx="150.0" cy="651.4" r="2.7"/>
+<circle class="hole" cx="238.6" cy="651.4" r="2.7"/>
+<text class="h" x="80.0" y="600.0" text-anchor="start">SHELF BRACKET ×2, a mirrored pair (1 in = 30 px)</text>
+<text class="n" x="80.0" y="618.0" text-anchor="start">order one as drawn and one mirrored, so both leaves turn in under the shelf</text>
+<line class="ext" x1="120.0" y1="785.1" x2="120.0" y2="761.1"/>
+<line class="ext" x1="268.6" y1="785.1" x2="268.6" y2="761.1"/>
+<line class="dim" x1="120.0" y1="785.1" x2="268.6" y2="785.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="194.3" y="800.1" text-anchor="middle">4.954″ flat</text>
+<line class="ext" x1="294.6" y1="640.0" x2="272.6" y2="640.0"/>
+<line class="ext" x1="294.6" y1="761.1" x2="272.6" y2="761.1"/>
+<line class="dim" x1="294.6" y1="640.0" x2="294.6" y2="761.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(308.6,700.6) rotate(-90)" text-anchor="middle">4.038″ flat</text>
+<text class="n" x="358.6" y="648.0" text-anchor="start">folded: leaf 1.000″ under the shelf, gusset 3.250″ down the leg</text>
+<text class="n" x="358.6" y="664.0" text-anchor="start">the long top edge is the bend; the back edge runs parallel to the leg's inside edge,</text>
+<text class="n" x="358.6" y="680.0" text-anchor="start">the front edge is the gusset line from the tip down to the leg's outer edge</text>
+<text class="n" x="358.6" y="696.0" text-anchor="start">2 × 9/32″ bolt holes on the leg centreline; 2 × 0.177″ (#8) screw holes in the leaf</text>
+<text class="n" x="358.6" y="720.0" text-anchor="start">bolt 1: 1.403″ from the back end, 1.000″ below the leaf's top (folded)</text>
+<text class="n" x="358.6" y="736.0" text-anchor="start">bolt 2: 1.970″ from the back end, 2.500″ below the leaf's top (folded)</text>
+<text class="n" x="358.6" y="752.0" text-anchor="start">screw 1: 1.000″ from the back end, centred on the leaf</text>
+<text class="n" x="358.6" y="768.0" text-anchor="start">screw 2: 3.954″ from the back end, centred on the leaf</text>
+<text class="n" x="20.0" y="880.0" text-anchor="start">Finish all three after cutting and bending: powder coat (or paint) before assembly; mild steel will rust where the filter drips.</text>
+</svg>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 752" width="1120" height="752" role="img" aria-label="Prouvé-study water-filter stand, front and side elevations">
+<title>Prouvé-study water-filter stand, front and side elevations</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .post{fill:#d9b07a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ap{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .shelfp{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .steel{fill:#4d5257;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .steel2{fill:#6b7177;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .flat{fill:#dfe3e7;stroke:#1d2023;stroke-width:1.3;stroke-linejoin:round}
+  .bend{stroke:#b0452b;stroke-width:1;stroke-dasharray:8 3 2 3;fill:none}
+  .bolt{fill:#1d2023;stroke:#000;stroke-width:.6}
+  .hole{fill:#fff;stroke:#1d2023;stroke-width:1}
+  .ghost{fill:#eef1f4;fill-opacity:.55;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .cup{fill:none;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:3 3}
+  .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
+  .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .blank{fill:none;stroke:#9a8a7a;stroke-width:1;stroke-dasharray:3 3}
+</style>
+<rect class="bg" width="1120" height="752"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Prouvé-study stand — elevations (1 in = 10 px)</text>
+<line class="floor" x1="140.0" y1="532.5" x2="980.0" y2="532.5"/>
+<text class="h" x="280.0" y="74.0" text-anchor="middle">FRONT, from the spigot side</text>
+<rect class="ap" x="203.75" y="467.50" width="152.50" height="25.00"/>
+<rect class="post" x="191.25" y="327.40" width="12.50" height="205.10"/>
+<rect class="steel" x="203.91" y="326.20" width="1.20" height="40.00"/>
+<rect class="steel" x="189.89" y="326.20" width="1.20" height="40.00"/>
+<rect class="steel" x="189.89" y="326.20" width="15.21" height="1.20"/>
+<rect class="steel2" x="203.75" y="415.00" width="1.20" height="32.50"/>
+<rect class="steel2" x="203.75" y="415.00" width="10.00" height="1.20"/>
+<rect class="steel" x="188.69" y="325.00" width="1.20" height="27.50"/>
+<rect class="post" x="356.25" y="327.40" width="12.50" height="205.10"/>
+<rect class="steel" x="354.89" y="326.20" width="1.20" height="40.00"/>
+<rect class="steel" x="368.91" y="326.20" width="1.20" height="40.00"/>
+<rect class="steel" x="354.89" y="326.20" width="15.21" height="1.20"/>
+<rect class="steel2" x="355.05" y="415.00" width="1.20" height="32.50"/>
+<rect class="steel2" x="346.25" y="415.00" width="10.00" height="1.20"/>
+<rect class="steel" x="370.11" y="325.00" width="1.20" height="27.50"/>
+<rect class="shelfp" x="205.26" y="407.50" width="149.47" height="7.50"/>
+<rect class="steel2" x="191.09" y="325.00" width="177.81" height="12.50"/>
+<rect class="steel" x="188.69" y="325.00" width="182.61" height="1.20"/>
+<rect class="ghost" x="232.50" y="95.00" width="95.00" height="230.00"/>
+<rect class="cup" x="263.50" y="332.50" width="33.00" height="75.00"/>
+<circle class="bolt" cx="280.0" cy="319.0" r="4.0"/>
+<text class="n" x="280.0" y="210.0" text-anchor="middle">BOROUX 3-gal</text>
+<text class="n" x="280.0" y="224.0" text-anchor="middle">base ⌀9½″ × 23″</text>
+<text class="n" x="280.0" y="370.0" text-anchor="middle">30 oz</text>
+<line class="ext" x1="407.3" y1="325.0" x2="375.3" y2="325.0"/>
+<line class="ext" x1="407.3" y1="532.5" x2="375.3" y2="532.5"/>
+<line class="dim" x1="407.3" y1="325.0" x2="407.3" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(421.3,428.8) rotate(-90)" text-anchor="middle">20¾″ filter base</text>
+<line class="ext" x1="445.3" y1="95.0" x2="331.5" y2="95.0"/>
+<line class="ext" x1="445.3" y1="532.5" x2="331.5" y2="532.5"/>
+<line class="dim" x1="445.3" y1="95.0" x2="445.3" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(459.3,313.8) rotate(-90)" text-anchor="middle">43¾″ overall with filter</text>
+<line class="ext" x1="158.7" y1="407.5" x2="199.8" y2="407.5"/>
+<line class="ext" x1="158.7" y1="532.5" x2="199.8" y2="532.5"/>
+<line class="dim" x1="158.7" y1="407.5" x2="158.7" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(152.7,470.0) rotate(-90)" text-anchor="middle">12½″ shelf top</text>
+<line class="ext" x1="122.7" y1="322.5" x2="259.5" y2="322.5"/>
+<line class="ext" x1="122.7" y1="407.5" x2="259.5" y2="407.5"/>
+<line class="dim" x1="122.7" y1="322.5" x2="122.7" y2="407.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(116.7,365.0) rotate(-90)" text-anchor="middle">8½″ clear</text>
+<line class="ext" x1="86.7" y1="467.5" x2="187.2" y2="467.5"/>
+<line class="ext" x1="86.7" y1="532.5" x2="187.2" y2="532.5"/>
+<line class="dim" x1="86.7" y1="467.5" x2="86.7" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(80.7,500.0) rotate(-90)" text-anchor="middle">6½″ H top</text>
+<line class="ext" x1="188.7" y1="562.5" x2="188.7" y2="352.5"/>
+<line class="ext" x1="371.3" y1="562.5" x2="371.3" y2="352.5"/>
+<line class="dim" x1="188.7" y1="562.5" x2="371.3" y2="562.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="280.0" y="577.5" text-anchor="middle">18¼″ cradle</text>
+<line class="ext" x1="191.2" y1="594.5" x2="191.2" y2="532.5"/>
+<line class="ext" x1="368.8" y1="594.5" x2="368.8" y2="532.5"/>
+<line class="dim" x1="191.2" y1="594.5" x2="368.8" y2="594.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="280.0" y="609.5" text-anchor="middle">17¾″ outside the feet</text>
+<line class="ext" x1="203.8" y1="626.5" x2="203.8" y2="532.5"/>
+<line class="ext" x1="356.2" y1="626.5" x2="356.2" y2="532.5"/>
+<line class="dim" x1="203.8" y1="626.5" x2="356.2" y2="626.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="280.0" y="641.5" text-anchor="middle">15¼″ between the frames</text>
+<text class="h" x="820.0" y="74.0" text-anchor="middle">SIDE, from the right (front to the right)</text>
+<rect class="shelfp" x="860.59" y="407.50" width="54.41" height="7.50"/>
+<polygon class="steel2" points="860.6,415.0 912.5,415.0 894.0,447.5 874.3,447.5"/>
+<polygon class="ap" points="759.8,467.5 880.2,467.5 890.7,492.5 749.3,492.5"/>
+<polygon class="post" points="818.8,327.4 783.8,327.4 715.0,532.5 732.5,532.5"/>
+<polygon class="post" points="821.2,327.4 856.2,327.4 925.0,532.5 907.5,532.5"/>
+<polygon class="steel" points="784.4,326.2 855.6,326.2 868.6,366.2 771.4,366.2"/>
+<rect class="steel2" x="768.75" y="325.00" width="102.50" height="12.50"/>
+<rect class="steel" x="772.35" y="325.00" width="95.30" height="27.50"/>
+<circle class="bolt" cx="794.2" cy="346.1" r="2.2"/>
+<circle class="bolt" cx="789.0" cy="359.9" r="2.2"/>
+<circle class="bolt" cx="845.8" cy="346.1" r="2.2"/>
+<circle class="bolt" cx="851.0" cy="359.9" r="2.2"/>
+<circle class="bolt" cx="875.6" cy="425.0" r="2.2"/>
+<circle class="bolt" cx="881.3" cy="440.0" r="2.2"/>
+<rect class="ghost" x="772.50" y="95.00" width="95.00" height="230.00"/>
+<line x1="867.5" y1="319.0" x2="893.5" y2="319.0" stroke="#1d2023" stroke-width="7"/>
+<rect class="cup" x="875.00" y="332.50" width="33.00" height="75.00"/>
+<text class="n" x="820.0" y="210.0" text-anchor="middle">BOROUX 3-gal</text>
+<line class="ext" x1="862.6" y1="360.2" x2="931.0" y2="366.2"/>
+<text class="n" x="934.0" y="370.2" text-anchor="start">steel crown, bolted</text>
+<line class="ext" x1="871.2" y1="330.0" x2="931.0" y2="316.0"/>
+<text class="n" x="934.0" y="320.0" text-anchor="start">folded-steel cradle</text>
+<line class="ext" x1="899.7" y1="437.5" x2="931.0" y2="459.5"/>
+<text class="n" x="934.0" y="463.5" text-anchor="start">gusset bracket</text>
+<line class="ext" x1="874.4" y1="477.5" x2="931.0" y2="511.5"/>
+<text class="n" x="934.0" y="515.5" text-anchor="start">tie rail (Domino)</text>
+<line class="ext" x1="715.0" y1="562.5" x2="715.0" y2="532.5"/>
+<line class="ext" x1="925.0" y1="562.5" x2="925.0" y2="532.5"/>
+<line class="dim" x1="715.0" y1="562.5" x2="925.0" y2="562.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="820.0" y="577.5" text-anchor="middle">21″ outside the feet</text>
+<line class="ext" x1="768.8" y1="594.5" x2="768.8" y2="337.5"/>
+<line class="ext" x1="871.2" y1="594.5" x2="871.2" y2="337.5"/>
+<line class="dim" x1="768.8" y1="594.5" x2="871.2" y2="594.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="820.0" y="609.5" text-anchor="middle">10¼″ cradle</text>
+<line class="ext" x1="783.8" y1="626.5" x2="783.8" y2="327.4"/>
+<line class="ext" x1="856.2" y1="626.5" x2="856.2" y2="327.4"/>
+<line class="dim" x1="783.8" y1="626.5" x2="856.2" y2="626.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="820.0" y="641.5" text-anchor="middle">7¼″ across the leg tops</text>
+<line class="ext" x1="691.0" y1="327.4" x2="779.8" y2="327.4"/>
+<line class="ext" x1="691.0" y1="532.5" x2="779.8" y2="532.5"/>
+<line class="dim" x1="691.0" y1="327.4" x2="691.0" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(685.0,429.9) rotate(-90)" text-anchor="middle">20½″ legs</text>
+<text class="n" x="20.0" y="702.0" text-anchor="start">Dashed grey = a BOROUX 3-Gallon (base ⌀9½″, 23″ tall) standing on the cradle. Dashed red = a 30 oz tumbler on the shelf, under the spigot. Dark grey = 11 ga steel.</text>
+<text class="n" x="20.0" y="718.0" text-anchor="start">Each side frame is two tapered oak legs, 3½″ wide at the top cut and 1¾″ at the foot, leaning 18.5° (outer edge) and 22.8° (inner edge) from vertical, top and foot cut level.</text>
+<text class="n" x="20.0" y="734.0" text-anchor="start">The steel crown clasps both leg tops with four bolts; the cradle's end flange laps the crown and shares its upper bolts. Bolt heads (black dots) are on the outside.</text>
+</svg>

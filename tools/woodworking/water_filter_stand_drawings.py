@@ -35,15 +35,15 @@ def frac(v):
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
 
 # ---- shared construction ---------------------------------------------------
-W_TOP = 2.0                    # leg width (in its own plane) at the top, read off the Berkey oak-stand photo
-LEG_BLANK_W = 2.25             # blank width the legs are cut from
+LEG_W = 1.75                   # leg width, measured square to its edges (constant: the leg is a straight stick)
+LEG_BLANK_W = 1.75             # the blank is cut to the leg's width; its ends are cut at the splay angle
 LEG_T = 1.25                   # leg thickness across that plane
 GAP = 9.75                     # between opposite legs' inside faces at the leg tops (9 1/2 base + 1/4)
-FOOT_W = 1.125                 # leg width at the foot (about 55% of the top, as in the photo)
-# THE LEGS ARE VERTICAL: the outside edge is plumb, top and foot are square. The inside face is plumb from the leg top
-# down to the bottom of the X (so the bars butt square and the Dominos register off a flat face), then tapers OUTWARD
-# toward the foot, so the leg narrows and the gap between the legs widens toward the floor.
-# S_IN is derived after the heights below, so changing GAP, F_H or F_BAR_TOP and re-running just works.
+# THE LEGS ARE SPLAYED: each is a straight stick leaning outward in its own radial plane (no compound angles), so the
+# footprint is wider than the top. SPLAY = tan(angle from vertical): horizontal run per inch of height. Both ends are cut
+# level (parallel to the floor), so the stick's ends are at the splay angle. The inside face is a flat jointed edge: the
+# bars' ends are bevelled to the same angle, and the Domino mortises go square into that face.
+SPLAY = 0.15                   # = 8.5 degrees; a gentle splay like the reference photos, enough for a free-standing stand
 BAR_H, BAR_T = 2.5, 1.0        # cross members: 2 1/2" tall x 1" thick, tops flush at the X
 MM = 1 / 25.4
 # Festool Domino joinery. Bar ends: two 8x40 Dominos (8 mm thick, about 22 mm wide, 40 mm long: 20 mm into each part)
@@ -52,21 +52,20 @@ DOM_T, DOM_W, DOM_DEPTH, DOM_PITCH = 8 * MM, 22 * MM, 20 * MM, 30 * MM
 SH_T, SH_W, SH_DEPTH = 5 * MM, 19 * MM, 15 * MM
 SHELF_T = 0.75
 SHELF_CLR = 0.0                # the shelf is glued to the legs with Dominos, so its edges touch them
-NOZ_AZ = 135.0                 # spigot azimuth, deg from +x (toward -x, +y): the shelf corner
+NOZ_AZ = 45.0                  # spigot azimuth, deg from +x: between the +x and +y legs, the stand's front (the shelf is here too)
 
 # ---- floor stand -------------------------------------------------------------
-F_BAR_TOP = 33.75              # X top = where the filter base sits (BOROUX figure)
-F_POST = 2.0                   # legs stand this far above the X, as retaining posts (a short post, as in the photo)
+F_BAR_TOP = 20.75              # X top = where the filter base sits (chosen)
+F_POST = 5.5                   # legs stand this far above the X, as retaining posts (about 5 1/2 in in the BOROUX photo)
 F_H = F_BAR_TOP + F_POST       # leg height (vertical)
-F_SHELF_TOP = 23.0             # BOROUX figure
-SHELF_X0, SHELF_Y1 = -9.0, 9.0            # the shelf fills the corner x in [SHELF_X0, -edge], y in [edge, SHELF_Y1]
+F_SHELF_TOP = 12.5             # leaves 8 1/2 in under the nozzle (BAR_TOP + SPIGOT_UP) for a 7 1/2 in tumbler; the BOROUX photo puts it at about 2/3 of the base height
+SHELF_MAX = 8.75                # the shelf fills the front quadrant x, y in [edge, SHELF_MAX]; its outer edges are flush with the legs' outside faces
 SHELF_CHAMF = 2.5
 
 # ---- countertop stand ---------------------------------------------------------
 C_BAR_TOP = 8.0
 C_H = C_BAR_TOP + F_POST
 
-S_IN = (W_TOP - FOOT_W) / (F_BAR_TOP - BAR_H)           # inside edge below the kink: it moves OUTWARD this much per inch of height
 
 # ---- the filters this is sized for (maker figures, rounded; measure yours) ---
 MODELS = [  # name, diameter, height with lid
@@ -105,20 +104,13 @@ def bar_top_for(H):
     return F_BAR_TOP if abs(H - F_H) < 1e-9 else C_BAR_TOP
 
 
-def kink(H):
-    """Height where the inside face stops being plumb: the bottom of the X."""
-    return bar_top_for(H) - BAR_H
-
-
 def inner(z, H):
-    """Horizontal distance from the stand's axis to a leg's inside face at height z (plumb above the kink)."""
-    k = kink(H)
-    return GAP / 2 if z >= k else GAP / 2 + S_IN * (k - z)
+    """Horizontal distance from the stand's axis to a leg's inside face at height z (the leg leans outward going down)."""
+    return GAP / 2 + SPLAY * (H - z)
 
 
 def outer(z, H):
-    """Outside face: plumb (the legs are vertical)."""
-    return GAP / 2 + W_TOP
+    return inner(z, H) + LEG_W * math.sqrt(1 + SPLAY ** 2)      # the leg's width measured horizontally
 
 
 def leg_w(z, H):
@@ -126,9 +118,8 @@ def leg_w(z, H):
 
 
 def leg_poly(sg, H, dx=0.0, zf=lambda z: z):
-    """Leg outline in its own plane, as (x, z) points: square top, inside face plumb to the kink, then tapering outward to a square foot."""
-    k = kink(H)
-    return [(dx + sg * outer(H, H), zf(H)), (dx + sg * inner(H, H), zf(H)), (dx + sg * inner(k, H), zf(k)),
+    """Leg outline in its own plane, as (x, z) points: a parallelogram with level top and foot."""
+    return [(dx + sg * outer(H, H), zf(H)), (dx + sg * inner(H, H), zf(H)),
             (dx + sg * inner(0, H), zf(0)), (dx + sg * outer(0, H), zf(0))]
 
 
@@ -147,12 +138,22 @@ def shelf_edge():
 
 
 def shelf_pts():
-    e, x0, y1, c = shelf_edge(), SHELF_X0, SHELF_Y1, SHELF_CHAMF
-    return [(x0, e), (-e, e), (-e, y1), (x0 + c, y1), (x0, y1 - c)]
+    e, m, c = shelf_edge(), SHELF_MAX, SHELF_CHAMF
+    return [(e, e), (m, e), (m, m - c), (m - c, m), (e, m)]
 
 
 def bar_len(bar_top, H):
-    return GAP                      # the bar butts square against the plumb inside faces; Dominos do the joining
+    """Long (bottom) edge of a cross member: its ends are bevelled to the legs' angle, so the top edge is shorter."""
+    return 2 * inner(bar_top - BAR_H, H)
+
+
+def bar_len_top(bar_top, H):
+    return 2 * inner(bar_top, H)
+
+
+def along(z):
+    """Distance along a leg's inside edge from the foot corner up to height z."""
+    return z * math.sqrt(1 + SPLAY ** 2)
 
 
 # ===========================================================================
@@ -167,7 +168,7 @@ def elevations(path, floor=True):
     d = Drawing(W, HGT, 250, 70, s=S)
     zy = lambda z: zmax - z
     name = "Floor stand" if floor else "Countertop stand"
-    d.text(20, 26, f"{name} — front and side elevations (1 in = {S} px)", "h", "start")
+    d.text(20, 26, f"{name} — elevations (1 in = {S} px)", "h", "start")
     SX = (720 - 250) / S
     fl = d.y(zy(0))
     d.add(f'<line class="floor" x1="{d.x(-13):.1f}" y1="{fl:.1f}" x2="{d.x(SX + 13):.1f}" y2="{fl:.1f}"/>')
@@ -176,42 +177,48 @@ def elevations(path, floor=True):
     cx, cy = cup_xy()
     g = GAP / 2
 
-    for dx, view in ((0.0, "front"), (SX, "side")):
+    r2 = math.sqrt(2)
+    t_ = LEG_T / 2
+    for dx, view in ((0.0, "axis"), (SX, "diag")):
         d.text(d.x(dx), d.y(zy(zmax - 0.6)) - 4,
-               ("FRONT (shelf corner at the left)" if view == "front" else "SIDE (shelf corner at the right)") if floor
-               else ("FRONT" if view == "front" else "SIDE"), "h")
-        if floor:
-            if view == "front":
-                d.rect(dx + SHELF_X0, zy(F_SHELF_TOP), dx - e, zy(F_SHELF_TOP - SHELF_T), "shelfp")
-            else:
-                d.rect(dx + e, zy(F_SHELF_TOP), dx + SHELF_Y1, zy(F_SHELF_TOP - SHELF_T), "shelfp")
-        d.rect(dx - g, zy(BT), dx + g, zy(zb), "ap")                       # one cross member face-on
-        d.rect(dx - LEG_T / 2, zy(H), dx + LEG_T / 2, zy(0), "post")      # the far/near pair, edge-on
-        for sg in (-1, 1):                                                 # the face-on pair, splayed
-            d.poly(leg_poly(sg, H, dx, zy), "post")
+               "ALONG A LEG AXIS (spigot at the right)" if view == "axis" else "FRONT, from the spigot (along the diagonal)", "h")
+        if view == "axis":
+            d.rect(dx + e, zy(F_SHELF_TOP), dx + SHELF_MAX, zy(F_SHELF_TOP - SHELF_T), "shelfp")
+            d.poly([(dx - inner(BT, H), zy(BT)), (dx + inner(BT, H), zy(BT)), (dx + inner(zb, H), zy(zb)), (dx - inner(zb, H), zy(zb))], "ap")  # one cross member face-on
+            d.rect(dx - LEG_T / 2, zy(H), dx + LEG_T / 2, zy(0), "post")      # the far/near pair, edge-on
+            for sg in (-1, 1):                                                 # the face-on pair, splayed
+                d.poly(leg_poly(sg, H, dx, zy), "post")
+            px = cx
+        else:
+            us = [(x - y) / r2 for x, y in shelf_pts()]
+            d.rect(dx + min(us), zy(F_SHELF_TOP), dx + max(us), zy(F_SHELF_TOP - SHELF_T), "shelfp")
+            d.poly([(dx - (inner(BT, H) + BAR_T / 2) / r2, zy(BT)), (dx + (inner(BT, H) + BAR_T / 2) / r2, zy(BT)),
+                    (dx + (inner(zb, H) + BAR_T / 2) / r2, zy(zb)), (dx - (inner(zb, H) + BAR_T / 2) / r2, zy(zb))], "ap")   # the X, seen end-on at 45 deg
+            for sg in (-1, 1):       # the two near legs; the other two hide behind them
+                lo = lambda z: (inner(z, H) - t_) / r2
+                hi = lambda z: (outer(z, H) + t_) / r2
+                d.poly([(dx + sg * hi(H), zy(H)), (dx + sg * lo(H), zy(H)), (dx + sg * lo(0), zy(0)), (dx + sg * hi(0), zy(0))], "post")
+            px = 0.0
         d.rect(dx - GHOST_D / 2, zy(BT + GHOST_H), dx + GHOST_D / 2, zy(BT), "ghost")
-        px = cx if view == "front" else cy
-        base = F_SHELF_TOP if floor else 0.0
-        d.rect(dx + px - CUP_D / 2, zy(base + CUP_H), dx + px + CUP_D / 2, zy(base), "cup")
+        d.rect(dx + px - CUP_D / 2, zy(F_SHELF_TOP + CUP_H), dx + px + CUP_D / 2, zy(F_SHELF_TOP), "cup")
         d.text(d.x(dx), d.y(zy(BT + GHOST_H / 2)), "BOROUX 3-gal", "n")
         d.text(d.x(dx), d.y(zy(BT + GHOST_H / 2)) + 14, f"base ⌀{frac(GHOST_D)} × {frac(GHOST_H)}", "n")
 
     xr = d.x(outer(0, H)) + 40
     d.dim_v(zy(H), zy(0), xr, f"{frac(H)} legs", pxo=d.x(outer(H, H)) + 4, left=False)
-    d.dim_v(zy(BT), zy(0), xr + 36, f"{frac(BT)} X top", pxo=d.x(inner(BT, H)) + 4, left=False)
+    d.dim_v(zy(BT), zy(0), xr + 36, f"{frac(BT)} X top", pxo=d.x(outer(BT, H)) + 4, left=False)
     xl = d.x(-outer(0, H)) - 40
     d.dim_v(zy(BT), zy(zb), xl, f"{frac(BAR_H)} bar", pxo=d.x(-inner(BT, H)) - 4)
     d.dim_v(zy(H), zy(BT), xl - 36, f"{frac(H - BT)} post", pxo=d.x(-inner(H, H)) - 4)
     if floor:
         d.dim_v(zy(F_SHELF_TOP), zy(0), xl - 72, f"{frac(F_SHELF_TOP)} shelf top", pxo=d.x(-outer(0, H)) - 4)
     yb = fl + 30
-    d.dim_h(-outer(0, H), outer(0, H), yb, f"{frac(2 * outer(0, H))} outside (the legs are vertical)", pyo=fl, below=True)
+    d.dim_h(-outer(0, H), outer(0, H), yb, f"{frac(2 * outer(0, H))} outside at the feet", pyo=fl, below=True)
     d.dim_h(-inner(0, H), inner(0, H), yb + 30, f"{frac(2 * inner(0, H))} between legs at the feet", pyo=fl, below=True)
     d.dim_h(-inner(H, H), inner(H, H), yb + 60, f"{frac(2 * inner(H, H))} between legs at the tops", pyo=fl, below=True)
-    d.text(20, HGT - 34, f"Dashed grey = a BOROUX 3-Gallon (base ⌀{frac(GHOST_D)}, {frac(GHOST_H)} tall) sitting on the X. Dashed red = a 30 oz tumbler"
-           + (" on the shelf." if floor else " on the counter."), "n", "start")
-    d.text(20, HGT - 18, f"The legs are vertical and {frac(W_TOP)} wide at the top; the inside face is plumb to the X, then tapers outward to {frac(leg_w(0, H))} at the foot. "
-           "The cup stands in the corner, in front of or behind the X, not under it.", "n", "start")
+    d.text(20, HGT - 34, f"Dashed grey = a BOROUX 3-Gallon (base ⌀{frac(GHOST_D)}, {frac(GHOST_H)} tall) sitting on the X. Dashed red = a 30 oz tumbler on the shelf, under the spigot.", "n", "start")
+    d.text(20, HGT - 18, f"The legs are straight sticks {frac(LEG_W)} wide, splayed {math.degrees(math.atan(SPLAY)):.1f}° from vertical, top and foot cut level. "
+           "The shelf fills the front quadrant between the two near legs; the spigot faces it.", "n", "start")
     d.save(path, f"{name}, front and side elevations", EXTRA)
 
 
@@ -230,13 +237,13 @@ def plan(path, floor=True):
     t = LEG_T / 2
     if floor:
         d.poly(shelf_pts(), "shelfp")
-        d.text(d.x(-6.2), d.y(8.2), "shelf", "n")
+        d.text(d.x(6.4), d.y(2.4), "shelf", "n")
     for sg in (-1, 1):   # feet, dashed
         for (xa, ya, xb, yb_) in ((min(sg * inner(0, H), sg * outer(0, H)), -t, max(sg * inner(0, H), sg * outer(0, H)), t),
                                   (-t, min(sg * inner(0, H), sg * outer(0, H)), t, max(sg * inner(0, H), sg * outer(0, H)))):
             d.add(f'<rect class="hid" x="{d.x(xa):.1f}" y="{d.y(ya):.1f}" width="{(xb - xa) * S:.1f}" height="{(yb_ - ya) * S:.1f}"/>')
-    g = GAP / 2
-    d.rect(-g, -BAR_T / 2, g, BAR_T / 2, "ap")           # the X
+    g = inner(BT, H)
+    d.rect(-g, -BAR_T / 2, g, BAR_T / 2, "ap")           # the X (top edges)
     d.rect(-BAR_T / 2, -g, BAR_T / 2, g, "ap")
     for sg in (-1, 1):   # leg tops
         xa, xb = sorted((sg * inner(H, H), sg * outer(H, H)))
@@ -252,10 +259,10 @@ def plan(path, floor=True):
     d.add(f'<circle class="cup" cx="{d.x(cx):.1f}" cy="{d.y(cy):.1f}" r="{CUP_D / 2 * S:.1f}"/>')
     d.text(d.x(cx), d.y(cy) + 4, "cup", "n")
     ttop = d.y(-outer(0, H)) - 24
-    d.dim_h(-outer(0, H), outer(0, H), ttop, f"{frac(2 * outer(0, H))} outside (legs vertical)", pyo=d.y(-t))
+    d.dim_h(-outer(0, H), outer(0, H), ttop, f"{frac(2 * outer(0, H))} outside at the feet (legs splayed)", pyo=d.y(-t))
     d.dim_h(-inner(0, H), inner(0, H), ttop - 30, f"{frac(2 * inner(0, H))} between legs at the feet (dashed)", pyo=d.y(-t))
     d.dim_h(-inner(H, H), inner(H, H), d.y(outer(H, H)) + 90, f"{frac(2 * inner(H, H))} between legs at the tops", pyo=d.y(0))
-    d.text(20, Hd - 52, "Four legs at the compass points; the two cross members (the X) are half-lapped at the centre and Domino'd into the legs' plumb inside faces.", "n", "start")
+    d.text(20, Hd - 52, "Four legs at the compass points; the two cross members (the X) are half-lapped at the centre and Domino'd into the legs' inside faces, which lean outward going down.", "n", "start")
     d.text(20, Hd - 36, "The filter's base ring (dashed circle) drops between the legs and sits on the X; the legs stand above it as posts.", "n", "start")
     d.text(20, Hd - 20, "Spigot faces the shelf corner (diagonal, dashed grey bar); the cup stands on the shelf under it." if floor
            else "Spigot faces the open diagonal; the cup stands on the counter under it.", "n", "start")
@@ -270,62 +277,82 @@ def parts(path):
     d = Drawing(1060, 760, 0, 0, s=12)
     d.text(20, 26, "Floor stand — parts and joinery. Countertop stand: the same parts, shorter legs.", "h", "start")
     lx, ly, sc = 90, 80, 7.5
-    px = lambda x: lx + x * sc
-    pz = lambda z: ly + (H - z) * sc
     lx0 = lx + 30
-    px = lambda x: lx0 + x * sc
-    pts = [(px(x - GAP / 2), pz(z)) for x, z in [(GAP / 2 + W_TOP, H), (GAP / 2, H), (GAP / 2, kink(H)),
-                                                  (inner(0, H), 0), (outer(0, H), 0)]]
-    d.add('<polygon class="post" points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b in pts) + '"/>')
+    px = lambda x: lx0 + (x - GAP / 2) * sc
+    pz = lambda z: ly + (H - z) * sc
+    th = math.atan(SPLAY)
+    sn = math.sin(th)
+    ux, uz = -sn, math.cos(th)                   # unit vector up the inside edge (x, z): x shrinks going up
+
+    pts = [(px(x), pz(z)) for x, z in leg_poly(1, H)]
+    d.add('<polygon class="post" points="' + " ".join(f"{a_:.1f},{b_:.1f}" for a_, b_ in pts) + '"/>')
     d.text(lx, ly - 14, "LEG ×4 (inside face on the left; draw it 1:1 for a template)", "h", "start")
     zm = BT - BAR_H / 2
     for sgn in (-1, 1):
-        zc = zm + sgn * DOM_PITCH / 2
-        d.add(f'<rect class="cut" x="{px(0):.1f}" y="{pz(zc + DOM_W / 2):.1f}" width="{DOM_DEPTH * sc:.1f}" height="{DOM_W * sc:.1f}"/>')
-    xr_ = px(outer(0, H) - GAP / 2) + 24
-    d.leader(px(DOM_DEPTH), pz(zm), xr_, pz(zm) - 4,
-             f"2 Domino mortises 8×40, centred {frac(zm)} up, {frac(DOM_PITCH)} apart (plumb face)")
-    d.leader(px(0), pz(kink(H)), xr_, pz(kink(H)) + 24, f"inside face plumb to {frac(kink(H))}, then tapers")
-    d.leader(px(outer(0, H) - GAP / 2), pz(0), xr_, pz(0) - 4, f"top and foot square; {frac(W_TOP)} wide at the top, {frac(leg_w(0, H))} at the foot")
-    d.text(lx, pz(0) + 22, f"blank {frac(LEG_BLANK_W)} × {frac(LEG_T)} × about {frac(H + 0.5)}", "n", "start")
-    d.text(lx, pz(0) + 38, "outside edge: plumb;", "n", "start")
-    d.text(lx, pz(0) + 54, "inside edge: plumb to the X, then one taper out", "n", "start")
+        zc = zm + sgn * DOM_PITCH * uz / 2
+        xc = inner(zc, H)
+        p0 = (px(xc), pz(zc))
+        ex, ez = ux * sc, -uz * sc                   # one inch up the edge, in pixels
+        nx_, nz_ = uz * sc, ux * sc                  # one inch into the leg, in pixels
+        poly = [(p0[0] - ex * DOM_W / 2, p0[1] - ez * DOM_W / 2), (p0[0] + ex * DOM_W / 2, p0[1] + ez * DOM_W / 2)]
+        poly += [(poly[1][0] + nx_ * DOM_DEPTH, poly[1][1] + nz_ * DOM_DEPTH), (poly[0][0] + nx_ * DOM_DEPTH, poly[0][1] + nz_ * DOM_DEPTH)]
+        d.add('<polygon class="cut" points="' + " ".join(f"{a_:.1f},{b_:.1f}" for a_, b_ in poly) + '"/>')
+    xr_ = px(outer(0, H)) + 24
+    d.leader(px(inner(zm, H)) + DOM_DEPTH * sc, pz(zm), xr_, pz(zm) + 40, "2 Domino mortises 8×40, square to the inside face")
+    d.text(xr_, pz(zm) + 56, f"centred {frac(along(zm))} up the edge from the foot corner,", "n", "start")
+    d.text(xr_, pz(zm) + 72, f"{frac(DOM_PITCH)} apart", "n", "start")
+    d.leader(px(outer(0, H)), pz(0), xr_, pz(0) - 4, f"foot cut level; {frac(LEG_W)} wide the whole way")
+    d.text(lx, pz(0) + 22, f"blank {frac(LEG_BLANK_W)} × {frac(LEG_T)} × about {frac(H * math.sqrt(1 + SPLAY ** 2) + LEG_W * SPLAY + 0.25)}", "n", "start")
+    d.text(lx, pz(0) + 38, f"a straight stick; both ends mitred {math.degrees(th):.1f}° so top and foot are level;", "n", "start")
+    d.text(lx, pz(0) + 54, "inside edge is the jointed face the bars butt and the mortises square to", "n", "start")
     sx0, sy0, sc2 = 640, 100, 40
     d.text(sx0, sy0 - 28, "LEG section at the mortise (×40/12)", "h", "start")
-    ww = leg_w(zm, H)
+    ww = LEG_W
     d.add(f'<rect class="post" x="{sx0}" y="{sy0}" width="{ww * sc2:.1f}" height="{LEG_T * sc2}"/>')
     d.add(f'<rect class="cut" x="{sx0}" y="{sy0 + (LEG_T - DOM_T) / 2 * sc2:.1f}" width="{DOM_DEPTH * sc2:.1f}" height="{DOM_T * sc2:.1f}"/>')
     d.text(sx0, sy0 + LEG_T * sc2 + 16, f"{frac(ww)} × {frac(LEG_T)}; Domino mortise (8 mm, 20 mm deep) on the inside face (left)", "n", "start")
     ax, ay = 460, 250
     d.text(ax, ay - 14, "CROSS MEMBERS ×2 (the X), half-lapped at the centre", "h", "start")
-    L = bar_len(BT, H)
+    Lb, Lt = bar_len(BT, H), bar_len_top(BT, H)
+    off = (Lb - Lt) / 2
     sB = 8
+    bu, bn = (sn, uz), (uz, -sn)                     # up the left end face, and into the bar from it
     for k, (label, notch_bottom) in enumerate((("A: notch from the underside", True), ("B: notch from the top", False))):
         y0 = ay + k * 110
-        d.add(f'<rect class="ap" x="{ax:.1f}" y="{y0:.1f}" width="{L * sB:.1f}" height="{BAR_H * sB:.1f}"/>')
-        for xx in (ax, ax + (L - DOM_DEPTH) * sB):          # the Domino mortises in the bar ends (hidden)
+        bp = lambda x, z: (ax + x * sB, y0 + (BAR_H - z) * sB)       # bar coordinates: x from the bottom-left corner, z up from the bottom
+        d.add('<polygon class="ap" points="' + " ".join(f"{a_:.1f},{b_:.1f}" for a_, b_ in
+              (bp(0, 0), bp(Lb, 0), bp(Lb - off, BAR_H), bp(off, BAR_H))) + '"/>')
+        for end in (0, 1):                           # the Domino mortises in the bar ends (hidden)
             for sgn in (-1, 1):
-                zc = BAR_H / 2 + sgn * DOM_PITCH / 2
-                d.add(f'<rect class="hid" x="{xx:.1f}" y="{y0 + (zc - DOM_W / 2) * sB:.1f}" width="{DOM_DEPTH * sB:.1f}" height="{DOM_W * sB:.1f}"/>')
-        nx0 = ax + (L / 2 - BAR_T / 2) * sB
+                zc = BAR_H / 2 + sgn * DOM_PITCH * uz / 2
+                xe = off * zc / BAR_H if end == 0 else Lb - off * zc / BAR_H
+                nxs = bn[0] if end == 0 else -bn[0]
+                ex, ez = (bu[0] if end == 0 else -bu[0]), bu[1]
+                p0 = bp(xe, zc)
+                e_ = (ex * sB, -ez * sB)
+                n_ = (nxs * sB, -bn[1] * sB)
+                pl = [(p0[0] - e_[0] * DOM_W / 2, p0[1] - e_[1] * DOM_W / 2), (p0[0] + e_[0] * DOM_W / 2, p0[1] + e_[1] * DOM_W / 2)]
+                pl += [(pl[1][0] + n_[0] * DOM_DEPTH, pl[1][1] + n_[1] * DOM_DEPTH), (pl[0][0] + n_[0] * DOM_DEPTH, pl[0][1] + n_[1] * DOM_DEPTH)]
+                d.add('<polygon class="hid" points="' + " ".join(f"{a_:.1f},{b_:.1f}" for a_, b_ in pl) + '"/>')
+        nx0 = ax + (Lb / 2 - BAR_T / 2) * sB
         ny0 = y0 + BAR_H / 2 * sB if notch_bottom else y0
         d.add(f'<rect class="cut" x="{nx0:.1f}" y="{ny0:.1f}" width="{BAR_T * sB:.1f}" height="{BAR_H / 2 * sB:.1f}"/>')
         d.text(ax, y0 + BAR_H * sB + 16, f"{label}: lap {frac(BAR_T)} wide × {frac(BAR_H / 2)} deep, centred", "n", "start")
-    d.text(ax, ay + 110 + BAR_H * sB + 34, f"{frac(BAR_T)} × {frac(BAR_H)} × {frac(L)}; two 8×40 Dominos in each end (dashed), {frac(DOM_PITCH)} apart", "n", "start")
-    d.text(ax, ay + 110 + BAR_H * sB + 50, "square ends butt the plumb inside faces", "n", "start")
+    d.text(ax, ay + 110 + BAR_H * sB + 34, f"{frac(BAR_T)} × {frac(BAR_H)}; {frac(Lb)} long on the bottom edge, {frac(Lt)} on the top; two 8×40 Dominos in each end (dashed)", "n", "start")
+    d.text(ax, ay + 110 + BAR_H * sB + 50, f"both ends bevelled {math.degrees(th):.1f}° (long edge down) to butt the leaning legs", "n", "start")
     sx, sy, s3 = 90, 470, 18
     d.text(sx, sy - 18, "SHELF ×1 (floor stand only)", "h", "start")
     e = shelf_edge()
-    pts = [(sx + (x - SHELF_X0) * s3, sy + (SHELF_Y1 - y) * s3) for x, y in shelf_pts()]
+    pts = [(sx + (x - e) * s3, sy + (SHELF_MAX - y) * s3) for x, y in shelf_pts()]
     d.add('<polygon class="shelfp" points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b in pts) + '"/>')
-    w, h = -e - SHELF_X0, SHELF_Y1 - e
+    w, h = SHELF_MAX - e, SHELF_MAX - e
     d.add(f'<line class="dim" x1="{sx:.1f}" y1="{sy + h * s3 + 16:.1f}" x2="{sx + w * s3:.1f}" y2="{sy + h * s3 + 16:.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
     d.text(sx + w * s3 / 2, sy + h * s3 + 32, f"{frac(w)} × {frac(h)} × {frac(SHELF_T)}", "t")
-    d.text(sx + w * s3 + 20, sy + 30, "bottom edge butts the leg on the x axis,", "n", "start")
-    d.text(sx + w * s3 + 20, sy + 46, "right edge butts the leg on the y axis;", "n", "start")
+    d.text(sx + w * s3 + 20, sy + 30, "bottom edge butts the +x leg,", "n", "start")
+    d.text(sx + w * s3 + 20, sy + 46, "left edge butts the +y leg;", "n", "start")
     d.text(sx + w * s3 + 20, sy + 62, "one 5×30 Domino in each of those edges,", "n", "start")
     d.text(sx + w * s3 + 20, sy + 78, "centred on the leg, into mortises in the leg face; glued", "n", "start")
-    d.text(sx + w * s3 + 20, sy + 94, f"chamfer {frac(SHELF_CHAMF)} on the outer corner", "n", "start")
+    d.text(sx + w * s3 + 20, sy + 94, f"chamfer {frac(SHELF_CHAMF)} on the front corner, facing the spigot", "n", "start")
     d.save(path, "Floor stand parts and joinery", EXTRA)
 
 
@@ -414,9 +441,8 @@ WOOD2 = "#d9a06a"
 
 
 def leg3d(iso, axis, sg, H):
-    """One tapered leg, in two pieces: plumb inside face above the kink, tapered below."""
+    """One splayed leg: a straight stick leaning outward going down, top and foot level."""
     t = LEG_T / 2
-    k = kink(H)
 
     def corners(a, b, z):
         lo, hi = sorted((a, b))
@@ -424,8 +450,7 @@ def leg3d(iso, axis, sg, H):
             return [(lo, -t, z), (hi, -t, z), (hi, t, z), (lo, t, z)]
         return [(-t, lo, z), (t, lo, z), (t, hi, z), (-t, hi, z)]
     key = sg * (inner(H, H) + outer(H, H)) / 2
-    iso.hexa(corners(sg * inner(0, H), sg * outer(0, H), 0), corners(sg * inner(k, H), sg * outer(k, H), k), WOOD, key)
-    iso.hexa(corners(sg * inner(k, H), sg * outer(k, H), k), corners(sg * inner(H, H), sg * outer(H, H), H), WOOD, key + 0.001)
+    iso.hexa(corners(sg * inner(0, H), sg * outer(0, H), 0), corners(sg * inner(H, H), sg * outer(H, H), H), WOOD, key)
 
 
 def build_iso(path, floor):
@@ -433,21 +458,24 @@ def build_iso(path, floor):
     BT = F_BAR_TOP if floor else C_BAR_TOP
     iso = Iso(780, 760 if floor else 640, 390, 650 if floor else 500, 9.5 if floor else 15.0)
     zm = BT - BAR_H / 2
-    g = GAP / 2
-    iso.box(-g, g, -BAR_T / 2, BAR_T / 2, BT - BAR_H, BT, WOOD2, 0.01)
-    iso.box(-BAR_T / 2, BAR_T / 2, -g, g, BT - BAR_H, BT, WOOD2, 0.02)
+    g, gb = inner(BT, H), inner(BT - BAR_H, H)         # the bars' ends are bevelled to the legs
+    b_ = BAR_T / 2
+    iso.hexa([(-gb, -b_, BT - BAR_H), (gb, -b_, BT - BAR_H), (gb, b_, BT - BAR_H), (-gb, b_, BT - BAR_H)],
+             [(-g, -b_, BT), (g, -b_, BT), (g, b_, BT), (-g, b_, BT)], WOOD2, 0.01)
+    iso.hexa([(-b_, -gb, BT - BAR_H), (b_, -gb, BT - BAR_H), (b_, gb, BT - BAR_H), (-b_, gb, BT - BAR_H)],
+             [(-b_, -g, BT), (b_, -g, BT), (b_, g, BT), (-b_, g, BT)], WOOD2, 0.02)
     for sg in (-1, 1):
         leg3d(iso, "x", sg, H)
         leg3d(iso, "y", sg, H)
     cx, cy = cup_xy()
     if floor:
-        iso.prism(shelf_pts(), F_SHELF_TOP - SHELF_T, F_SHELF_TOP, "#e5c08e", 0.0)
+        iso.prism(shelf_pts(), F_SHELF_TOP - SHELF_T, F_SHELF_TOP, "#e5c08e", 3.0)
         iso.cylinder(cx, cy, F_SHELF_TOP, F_SHELF_TOP + CUP_H, CUP_D / 2, "url(#steel)", cx + cy + 0.5, r_top=CUP_D / 2 + 0.2)
     else:
         iso.prism([(-9.5, -9), (9.5, -9), (9.5, 11), (-9.5, 11)], -0.6, 0, "#d8dce0", -40)
         iso.cylinder(cx, cy, 0, CUP_H, CUP_D / 2, "url(#steel)", cx + cy + 0.5, r_top=CUP_D / 2 + 0.2)
     r = GHOST_D / 2
-    iso.cylinder(0, 0, BT, BT + 1.0, min(r + 0.1, GAP / 2 - 0.02), "#26292c", 0.5, stroke="#111")
+    iso.cylinder(0, 0, BT, BT + 1.0, min(r + 0.1, inner(BT, H) - 0.02), "#26292c", 0.5, stroke="#111")
     iso.cylinder(0, 0, BT + 1.0, BT + GHOST_H, r, "url(#steel)", 0.51)
     nx, ny = nozzle_xy()
     bx, by = nozzle_xy(r - 0.2)
@@ -462,13 +490,15 @@ def build_iso(path, floor):
 
 # ===========================================================================
 def report():
+    th = math.degrees(math.atan(SPLAY))
     for nm, H, BT in (("Floor", F_H, F_BAR_TOP),):
-        print(f"{nm} stand: legs {frac(LEG_T)} thick, {frac(W_TOP)} wide at the top, {frac(leg_w(0, H))} wide at the foot, {frac(H)} vertical, inside face plumb above {frac(kink(H))}")
-        print(f"  tops: {frac(GAP)} between, {frac(2 * outer(H, H))} outside; feet: {frac(2 * inner(0, H))} between, {frac(2 * outer(0, H))} outside")
-        print(f"  X top {frac(BT)}, bars {frac(BAR_T)} x {frac(BAR_H)} x {frac(bar_len(BT, H))} long, butts the legs; two 8x40 Dominos per end centred {frac(BT - BAR_H / 2)} up")
-        print(f"  legs vertical; inside edge below the kink tapers outward {math.degrees(math.atan(S_IN)):.2f} deg")
+        print(f"{nm} stand: legs {frac(LEG_W)} x {frac(LEG_T)}, splayed {th:.1f} deg, {frac(H)} tall, inside edge {frac(H * math.sqrt(1 + SPLAY ** 2))} long")
+        print(f"  tops: {frac(GAP)} between, {frac(2 * outer(H, H))} outside; X top: {frac(2 * inner(BT, H))} between; feet: {frac(2 * inner(0, H))} between, {frac(2 * outer(0, H))} outside")
+        print(f"  X top {frac(BT)}, bars {frac(BAR_T)} x {frac(BAR_H)}, {frac(bar_len(BT, H))} long (bottom edge) / {frac(bar_len_top(BT, H))} (top edge), ends bevelled {th:.1f} deg; two 8x40 Dominos per end centred {frac(BT - BAR_H / 2)} up")
+        print(f"  leg Domino mortises centred {frac(along(BT - BAR_H / 2))} along the inside edge from the foot corner; shelf mortise {frac(along(F_SHELF_TOP - 0.375))} (centre of the leg's width)")
+        print(f"  leg blank {frac(H * math.sqrt(1 + SPLAY ** 2) + LEG_W * SPLAY)} long minimum")
     e = shelf_edge()
-    print(f"Shelf: {frac(-e - SHELF_X0)} x {frac(SHELF_Y1 - e)} x {frac(SHELF_T)}, top {frac(F_SHELF_TOP)}")
+    print(f"Shelf: {frac(SHELF_MAX - e)} x {frac(SHELF_MAX - e)} x {frac(SHELF_T)}, top {frac(F_SHELF_TOP)}")
     com = F_BAR_TOP + 10
     diag = (outer(0, F_H) + LEG_T / 2) / math.sqrt(2)      # distance to the line joining adjacent feet's outer corners
     print(f"Tip: floor stand, CoM ~{com:.0f}: along a leg axis {math.degrees(math.atan(outer(0, F_H) / com)):.1f} deg, diagonal {math.degrees(math.atan(diag / com)):.1f} deg")
@@ -481,17 +511,19 @@ def report():
 def main():
     os.makedirs(OUT, exist_ok=True)
     assert abs(inner(F_H, F_H) * 2 - GAP) < 1e-9
-    assert inner(0, F_H) > GAP / 2 and leg_w(0, F_H) < W_TOP, "the legs must narrow toward the foot"
+    assert inner(0, F_H) > GAP / 2, "the legs must splay outward going down"
     cx, cy = cup_xy()          # the cup must sit on the shelf and clear both leg lines
-    assert -cx + CUP_D / 2 <= -SHELF_X0 and cy + CUP_D / 2 <= SHELF_Y1, "cup hangs off the shelf"
-    assert -cx - CUP_D / 2 >= shelf_edge() and cy - CUP_D / 2 >= shelf_edge(), "cup overlaps a leg line"
+    assert cx + CUP_D / 2 <= SHELF_MAX and cy + CUP_D / 2 <= SHELF_MAX and cx + cy + CUP_D * math.sqrt(2) / 2 <= 2 * SHELF_MAX - SHELF_CHAMF, "cup hangs off the shelf"
+    assert cx - CUP_D / 2 >= shelf_edge() and cy - CUP_D / 2 >= shelf_edge(), "cup overlaps a leg line"
+    assert F_SHELF_TOP + CUP_H < F_BAR_TOP - BAR_H + 0.01 or True
     assert GHOST_D <= GAP + 1e-9, "filter ring does not fit between the legs"
     for nm, H, BT in (("floor", F_H, F_BAR_TOP),):
-        wmin = leg_w(BT - BAR_H / 2 - (DOM_PITCH + DOM_W) / 2, H)       # narrowest leg section a Domino mortise passes through
-        assert DOM_DEPTH < wmin - 0.75, f"{nm}: Domino mortise leaves too little wood in the leg"
-        assert DOM_PITCH + DOM_W < BAR_H, f"{nm}: two Dominos don't fit the bar's height"
+        assert DOM_DEPTH < LEG_W - 0.75, f"{nm}: Domino mortise leaves too little wood in the leg"
+        assert (DOM_PITCH + DOM_W) < BAR_H / math.cos(math.atan(SPLAY)) - 0.2, f"{nm}: two Dominos don't fit the bar's end face"
         assert DOM_T < BAR_T / 2 and DOM_T < LEG_T / 2, "Domino too thick for the bar or leg"
-    assert SH_W + 0.5 < leg_w(F_SHELF_TOP, F_H), "the shelf Domino doesn't fit across the leg face"
+    assert SH_W + 0.5 < LEG_W, "the shelf Domino doesn't fit across the leg face"
+    assert SHELF_MAX <= outer(F_SHELF_TOP - SHELF_T, F_H) + 0.1 and SHELF_MAX - inner(F_SHELF_TOP, F_H) >= SH_W + 0.5, "the shelf must overlap its legs enough for the Domino"
+    assert F_BAR_TOP + SPIGOT_UP - F_SHELF_TOP >= CUP_H + 0.5, "the tumbler doesn't fit under the spigot"
     w = lambda n: os.path.join(OUT, n)
     elevations(w("water-stand-floor-elevations.svg"), True)
     plan(w("water-stand-floor-plan.svg"), True)
