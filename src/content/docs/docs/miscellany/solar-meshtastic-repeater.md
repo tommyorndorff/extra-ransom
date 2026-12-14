@@ -7,7 +7,7 @@ sidebar:
 
 A small solar LoRa node to sit on a post outside the house and relay Meshtastic (or MeshCore) traffic. The brain is a RAK WisBlock **RAK4631** core on a **RAK19007** base board, which already has a Li-ion charger and a solar input, so the electronics are one board, one battery and one small panel. The weatherproof printed case is MakerWorld's [Solar LoRaWan Node V3.2 (Meshtastic / MeshCore)](https://makerworld.com/en/models/2270318-solar-lorawan-node-v3-2-meshtastic-meshcore).
 
-> **Status (2026-12-13):** planning, nothing ordered or printed. Everything in the build comes from the model author's *Rak 19007 (including 1W) Assembly Instructions* PDF. **I could not read the MakerWorld page itself** (it refused automated access), so its print settings, part list, licence and comments are not reflected here. Check them on the page before printing. See [Open questions](#open-questions).
+> **Status (2026-12-13):** planning, nothing ordered or printed. The build comes from the model author's *Rak 19007 (including 1W) Assembly Instructions* PDF and the MakerWorld description text (pasted in, since the page refuses automated access). **The description has no slicer settings**: layer height, infill and supports live in the print profiles, which I haven't seen. Check them on the page before printing. See [Open questions](#open-questions).
 
 ## Plan
 
@@ -60,7 +60,17 @@ From the author's notes **(stated)**:
 - **TPU-Seal:** print in TPU (or another flexible material), or cut a gasket from sheet.
 - **Universal antenna version:** there is a small gear part that press-fits around the SMA end's hex so you can turn the N-SMA adaptor's nut with a screwdriver head. It may need fine tuning to grip.
 
-The rest (layer height, infill, orientation, supports, which body files) is on the MakerWorld page, which I haven't read.
+**What the MakerWorld description says (stated):**
+
+- **Profiles, not loose files.** Each print profile holds every optional part for one board, so pick the **RAK 19007** profile (there is a separate one for the 19007 with the 1W booster). Layer height, infill, supports and orientation are set in the profile, and the description gives none of them; open the profile in the slicer and read it.
+- **Tuned for ASA.** The USB-port body's plug is tuned for ASA, so scale it if you print another material. The plug tightens with a standard 17 mm wrench, and a TPU gasket keeps it weather-resistant.
+- **M12 pressure vent.** The same opening takes an M12 vent, which plugs the USB port and stops pressure building inside the case.
+- **No brass standoffs.** Since V3.0 the internal geometry replaces them.
+- **V3.0's new back.** A case back that accepts different mounts, for a variety of uses.
+- **Update history:** V3.2 (14 Mar 2026) added the USB-access body and the M12 vent option. 7 May added larger bodies for other boards. 23 May added the RAK 19007 and 19007 + 1W profiles. 27 May added the optional two-panel arrangement to every profile. 7 Jun added an optional solar arm for the common 110 × 60 mm panel.
+- **Panel size.** The 7 Jun arm is for 110 × 60 mm panels; the PDF's panel is 107 × 61 mm and the arm it describes is the older one. Check which arm fits the panel you buy.
+- **Track record.** The author has run one for over a year, and an earlier version outdoors in rain and sun, and says it still looks new. Printed in ASA.
+- **Credits.** Basis of the design: Darkextratoasty. Arm teeth: LupusWorax. N-antenna inspiration: Leuktra.
 
 ## Assembly
 
@@ -99,7 +109,8 @@ MeshCore is the alternative firmware the case is also meant for. Pick one before
 
 ## Open questions
 
-- **MakerWorld page not read.** Print settings, file list, licence, and any comments about fit are missing.
+- **Slicer settings and licence.** The description gives neither; both are on the MakerWorld page (profile settings, licence box). Comments about fit have not been read.
+- **Solar arm.** Two arms are in play: the PDF's and the 7 Jun one for 110 × 60 mm panels. Not checked which comes with the RAK 19007 profile.
 - **Which body.** SMA, N-type or universal, with or without USB. A repeater on a post probably wants the N-type or universal, with a separate antenna on a cable or directly on the case. Not decided.
 - **1W booster.** It is a different path: second panel, a bigger battery and a bigger load. Check what the legal output limit is for the antenna you pick before enabling it.
 - **Panel rating.** The PDF gives only the size, 107 × 61 mm. Look up the voltage (must stay under 5.5 V open circuit) and current on the panel's listing.
@@ -110,7 +121,7 @@ MeshCore is the alternative firmware the case is also meant for. Pick one before
 ## Sources
 
 - Author's *Rak 19007 (including 1W) Assembly Instructions* PDF, read from the downloads folder on 2026-12-13. It carries every figure, order and warning marked **(stated)** above.
-- Model page: [Solar LoRaWan Node V3.2 on MakerWorld](https://makerworld.com/en/models/2270318-solar-lorawan-node-v3-2-meshtastic-meshcore). Not read (HTTP 403 to an automated fetch).
+- Model page: [Solar LoRaWan Node V3.2 on MakerWorld](https://makerworld.com/en/models/2270318-solar-lorawan-node-v3-2-meshtastic-meshcore). Its description text was pasted in on 2026-12-13 (an automated fetch gets HTTP 403). The page's print profiles, licence and comments have not been read.
 
 ## Build log
 
@@ -124,5 +135,5 @@ provenance:
   tags: [stated, est., chosen, unverified]
   generators: []
   notes: |
-    (stated) = from the model author's assembly PDF. (est.) = my rough figure. (chosen) = my plan for this build. (unverified) = general knowledge, not checked against current Meshtastic or RAK docs. The MakerWorld page returned 403 and was not read.
+    (stated) = from the model author's assembly PDF. (est.) = my rough figure. (chosen) = my plan for this build. (unverified) = general knowledge, not checked against current Meshtastic or RAK docs. The MakerWorld description was pasted in; its profiles, licence and comments were not read.
 -->
