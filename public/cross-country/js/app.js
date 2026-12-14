@@ -1,4 +1,4 @@
-/* Across and Back: map and itinerary renderer, shared by both routes.
+/* There and Back Again: map and itinerary renderer, shared by both routes.
    Each page loads one stop list first (js/stops.js for the original route, js/stops-coastal.js for the coastal
    alternate), which sets window.TRIP; this file draws the itinerary cards, the stats and the map from it.
    Mileages are rough road estimates, not routed. Route lines pass through highway waypoints so they follow the

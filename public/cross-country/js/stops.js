@@ -1,4 +1,4 @@
-/* Across and Back: the original route (Seattle and back by Glacier, Yellowstone and the Tetons).
+/* There and Back Again: the original route (Seattle and back by Glacier, Yellowstone and the Tetons).
    This list is the single source for the map pins, route lines and itinerary cards; app.js renders it.
    The dossier's tables repeat its dates, nights and mileages, so change both together. */
 (function () {

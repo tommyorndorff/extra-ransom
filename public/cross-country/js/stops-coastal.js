@@ -1,4 +1,4 @@
-/* Across and Back, the coastal alternate: the same desert run, then the California coast with Yosemite from the
+/* There and Back Again, the coastal alternate: the same desert run, then the California coast with Yosemite from the
    west side, Oregon, Seattle, Missoula, and a straight six-day drive home by I-90 and I-29.
    This list is the single source for the alternate's map pins, route lines and itinerary cards; app.js renders it.
    The dossier's coastal-alternate tables repeat its dates, nights and mileages, so change both together. */
