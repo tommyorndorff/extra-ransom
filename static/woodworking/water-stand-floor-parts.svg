@@ -34,47 +34,47 @@
 </style>
 <rect class="bg" width="1060" height="760"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">Floor stand — parts and joinery. Countertop stand: the same parts, shorter legs.</text>
-<polygon class="post" points="135.0,80.0 120.0,80.0 120.0,113.8 126.6,348.1 135.0,348.1"/>
+<polygon class="post" points="133.3,80.0 120.0,80.0 149.5,276.9 162.8,276.9"/>
 <text class="h" x="90.0" y="66.0" text-anchor="start">LEG ×4 (inside face on the left; draw it 1:1 for a template)</text>
-<rect class="cut" x="120.0" y="105.6" width="5.9" height="6.5"/>
-<rect class="cut" x="120.0" y="96.7" width="5.9" height="6.5"/>
-<line class="ext" x1="125.9" y1="104.4" x2="159.0" y2="100.4"/>
-<text class="n" x="162.0" y="104.4" text-anchor="start">2 Domino mortises 8×40, centred 32½″ up, 1 3/16″ apart (plumb face)</text>
-<line class="ext" x1="120.0" y1="113.8" x2="159.0" y2="137.8"/>
-<text class="n" x="162.0" y="141.8" text-anchor="start">inside face plumb to 31¼″, then tapers</text>
-<line class="ext" x1="135.0" y1="348.1" x2="159.0" y2="344.1"/>
-<text class="n" x="162.0" y="348.1" text-anchor="start">top and foot square; 2″ wide at the top, 1⅛″ at the foot</text>
-<text class="n" x="90.0" y="370.1" text-anchor="start">blank 2¼″ × 1¼″ × about 36¼″</text>
-<text class="n" x="90.0" y="386.1" text-anchor="start">outside edge: plumb;</text>
-<text class="n" x="90.0" y="402.1" text-anchor="start">inside edge: plumb to the X, then one taper out</text>
+<polygon class="cut" points="128.7,138.2 127.8,131.8 133.6,130.9 134.6,137.3"/>
+<polygon class="cut" points="127.4,129.5 126.5,123.0 132.3,122.2 133.3,128.6"/>
+<line class="ext" x1="133.5" y1="130.6" x2="186.8" y2="170.6"/>
+<text class="n" x="189.8" y="174.6" text-anchor="start">2 Domino mortises 8×40, square to the inside face</text>
+<text class="n" x="186.8" y="186.6" text-anchor="start">centred 19 11/16″ up the edge from the foot corner,</text>
+<text class="n" x="186.8" y="202.6" text-anchor="start">1 3/16″ apart</text>
+<line class="ext" x1="162.8" y1="276.9" x2="186.8" y2="272.9"/>
+<text class="n" x="189.8" y="276.9" text-anchor="start">foot cut level; 1¾″ wide the whole way</text>
+<text class="n" x="90.0" y="298.9" text-anchor="start">blank 1¾″ × 1¼″ × about 27 1/16″</text>
+<text class="n" x="90.0" y="314.9" text-anchor="start">a straight stick; both ends mitred 8.5° so top and foot are level;</text>
+<text class="n" x="90.0" y="330.9" text-anchor="start">inside edge is the jointed face the bars butt and the mortises square to</text>
 <text class="h" x="640.0" y="72.0" text-anchor="start">LEG section at the mortise (×40/12)</text>
-<rect class="post" x="640" y="100" width="80.0" height="50.0"/>
+<rect class="post" x="640" y="100" width="70.0" height="50.0"/>
 <rect class="cut" x="640" y="118.7" width="31.5" height="12.6"/>
-<text class="n" x="640.0" y="166.0" text-anchor="start">2″ × 1¼″; Domino mortise (8 mm, 20 mm deep) on the inside face (left)</text>
+<text class="n" x="640.0" y="166.0" text-anchor="start">1¾″ × 1¼″; Domino mortise (8 mm, 20 mm deep) on the inside face (left)</text>
 <text class="h" x="460.0" y="236.0" text-anchor="start">CROSS MEMBERS ×2 (the X), half-lapped at the centre</text>
-<rect class="ap" x="460.0" y="250.0" width="78.0" height="20.0"/>
-<rect class="hid" x="460.0" y="251.8" width="6.3" height="6.9"/>
-<rect class="hid" x="460.0" y="261.3" width="6.3" height="6.9"/>
-<rect class="hid" x="531.7" y="251.8" width="6.3" height="6.9"/>
-<rect class="hid" x="531.7" y="261.3" width="6.3" height="6.9"/>
-<rect class="cut" x="495.0" y="260.0" width="8.0" height="10.0"/>
+<polygon class="ap" points="460.0,270.0 557.2,270.0 554.2,250.0 463.0,250.0"/>
+<polygon class="hid" points="460.3,268.1 461.3,261.2 467.5,262.2 466.5,269.0"/>
+<polygon class="hid" points="461.7,258.8 462.7,251.9 468.9,252.8 467.9,259.7"/>
+<polygon class="hid" points="556.9,268.1 555.9,261.2 549.7,262.2 550.7,269.0"/>
+<polygon class="hid" points="555.5,258.8 554.5,251.9 548.3,252.8 549.3,259.7"/>
+<rect class="cut" x="504.6" y="260.0" width="8.0" height="10.0"/>
 <text class="n" x="460.0" y="286.0" text-anchor="start">A: notch from the underside: lap 1″ wide × 1¼″ deep, centred</text>
-<rect class="ap" x="460.0" y="360.0" width="78.0" height="20.0"/>
-<rect class="hid" x="460.0" y="361.8" width="6.3" height="6.9"/>
-<rect class="hid" x="460.0" y="371.3" width="6.3" height="6.9"/>
-<rect class="hid" x="531.7" y="361.8" width="6.3" height="6.9"/>
-<rect class="hid" x="531.7" y="371.3" width="6.3" height="6.9"/>
-<rect class="cut" x="495.0" y="360.0" width="8.0" height="10.0"/>
+<polygon class="ap" points="460.0,380.0 557.2,380.0 554.2,360.0 463.0,360.0"/>
+<polygon class="hid" points="460.3,378.1 461.3,371.2 467.5,372.2 466.5,379.0"/>
+<polygon class="hid" points="461.7,368.8 462.7,361.9 468.9,362.8 467.9,369.7"/>
+<polygon class="hid" points="556.9,378.1 555.9,371.2 549.7,372.2 550.7,379.0"/>
+<polygon class="hid" points="555.5,368.8 554.5,361.9 548.3,362.8 549.3,369.7"/>
+<rect class="cut" x="504.6" y="360.0" width="8.0" height="10.0"/>
 <text class="n" x="460.0" y="396.0" text-anchor="start">B: notch from the top: lap 1″ wide × 1¼″ deep, centred</text>
-<text class="n" x="460.0" y="414.0" text-anchor="start">1″ × 2½″ × 9¾″; two 8×40 Dominos in each end (dashed), 1 3/16″ apart</text>
-<text class="n" x="460.0" y="430.0" text-anchor="start">square ends butt the plumb inside faces</text>
+<text class="n" x="460.0" y="414.0" text-anchor="start">1″ × 2½″; 12⅛″ long on the bottom edge, 11⅜″ on the top; two 8×40 Dominos in each end (dashed)</text>
+<text class="n" x="460.0" y="430.0" text-anchor="start">both ends bevelled 8.5° (long edge down) to butt the leaning legs</text>
 <text class="h" x="90.0" y="452.0" text-anchor="start">SHELF ×1 (floor stand only)</text>
-<polygon class="shelfp" points="90.0,620.8 240.8,620.8 240.8,470.0 135.0,470.0 90.0,515.0"/>
-<line class="dim" x1="90.0" y1="636.8" x2="240.8" y2="636.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="165.4" y="652.8" text-anchor="middle">8⅜″ × 8⅜″ × ¾″</text>
-<text class="n" x="260.8" y="500.0" text-anchor="start">bottom edge butts the leg on the x axis,</text>
-<text class="n" x="260.8" y="516.0" text-anchor="start">right edge butts the leg on the y axis;</text>
-<text class="n" x="260.8" y="532.0" text-anchor="start">one 5×30 Domino in each of those edges,</text>
-<text class="n" x="260.8" y="548.0" text-anchor="start">centred on the leg, into mortises in the leg face; glued</text>
-<text class="n" x="260.8" y="564.0" text-anchor="start">chamfer 2½″ on the outer corner</text>
+<polygon class="shelfp" points="90.0,616.2 236.2,616.2 236.2,515.0 191.2,470.0 90.0,470.0"/>
+<line class="dim" x1="90.0" y1="632.2" x2="236.2" y2="632.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="163.1" y="648.2" text-anchor="middle">8⅛″ × 8⅛″ × ¾″</text>
+<text class="n" x="256.2" y="500.0" text-anchor="start">bottom edge butts the +x leg,</text>
+<text class="n" x="256.2" y="516.0" text-anchor="start">left edge butts the +y leg;</text>
+<text class="n" x="256.2" y="532.0" text-anchor="start">one 5×30 Domino in each of those edges,</text>
+<text class="n" x="256.2" y="548.0" text-anchor="start">centred on the leg, into mortises in the leg face; glued</text>
+<text class="n" x="256.2" y="564.0" text-anchor="start">chamfer 2½″ on the front corner, facing the spigot</text>
 </svg>

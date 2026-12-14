@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 800" width="940" height="800" role="img" aria-label="Prouvé-study water-filter stand, plan view">
+<title>Prouvé-study water-filter stand, plan view</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .post{fill:#d9b07a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ap{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .shelfp{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .steel{fill:#4d5257;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .steel2{fill:#6b7177;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .flat{fill:#dfe3e7;stroke:#1d2023;stroke-width:1.3;stroke-linejoin:round}
+  .bend{stroke:#b0452b;stroke-width:1;stroke-dasharray:8 3 2 3;fill:none}
+  .bolt{fill:#1d2023;stroke:#000;stroke-width:.6}
+  .hole{fill:#fff;stroke:#1d2023;stroke-width:1}
+  .ghost{fill:#eef1f4;fill-opacity:.55;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .cup{fill:none;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:3 3}
+  .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
+  .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .blank{fill:none;stroke:#9a8a7a;stroke-width:1;stroke-dasharray:3 3}
+</style>
+<rect class="bg" width="940" height="800"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Prouvé-study stand — plan, looking down (1 in = 22 px); front (spigot side) at the bottom</text>
+<rect class="post" x="224.75" y="154.00" width="27.50" height="228.25"/>
+<line class="hid" x1="224.8" y1="305.2" x2="252.2" y2="305.2"/>
+<rect class="ap" x="224.75" y="154.00" width="27.50" height="38.50"/>
+<rect class="post" x="224.75" y="387.75" width="27.50" height="228.25"/>
+<line class="hid" x1="224.8" y1="464.8" x2="252.2" y2="464.8"/>
+<rect class="ap" x="224.75" y="577.50" width="27.50" height="38.50"/>
+<rect class="post" x="587.75" y="154.00" width="27.50" height="228.25"/>
+<line class="hid" x1="587.8" y1="305.2" x2="615.2" y2="305.2"/>
+<rect class="ap" x="587.75" y="154.00" width="27.50" height="38.50"/>
+<rect class="post" x="587.75" y="387.75" width="27.50" height="228.25"/>
+<line class="hid" x1="587.8" y1="464.8" x2="615.2" y2="464.8"/>
+<rect class="ap" x="587.75" y="577.50" width="27.50" height="38.50"/>
+<rect class="shelfp" x="255.58" y="474.29" width="328.84" height="119.71"/>
+<rect class="steel2" x="252.25" y="474.29" width="2.64" height="114.21"/>
+<rect class="steel2" x="585.11" y="474.29" width="2.64" height="114.21"/>
+<rect class="flat" x="219.13" y="272.25" width="401.75" height="225.50"/>
+<rect class="hid" x="252.2" y="374.0" width="335.5" height="22.0"/>
+<line class="bend" x1="224.4" y1="272.2" x2="224.4" y2="497.8"/>
+<line class="bend" x1="615.6" y1="272.2" x2="615.6" y2="497.8"/>
+<line class="bend" x1="219.1" y1="277.5" x2="620.9" y2="277.5"/>
+<line class="bend" x1="219.1" y1="492.5" x2="620.9" y2="492.5"/>
+<rect class="hid" x="221.8" y="306.6" width="33.5" height="156.8"/>
+<circle class="bolt" cx="215.8" cy="328.2" r="4"/>
+<circle class="bolt" cx="215.8" cy="441.8" r="4"/>
+<rect class="hid" x="584.8" y="306.6" width="33.5" height="156.8"/>
+<circle class="bolt" cx="624.2" cy="328.2" r="4"/>
+<circle class="bolt" cx="624.2" cy="441.8" r="4"/>
+<circle class="ghost" cx="420.0" cy="385.0" r="104.5"/>
+<circle fill="#b58a5a" stroke="#4a3320" cx="498.6" cy="463.6" r="5"/>
+<circle fill="#b58a5a" stroke="#4a3320" cx="341.4" cy="463.6" r="5"/>
+<circle fill="#b58a5a" stroke="#4a3320" cx="341.4" cy="306.4" r="5"/>
+<circle fill="#b58a5a" stroke="#4a3320" cx="498.6" cy="306.4" r="5"/>
+<text class="t" x="420.0" y="332.2" text-anchor="middle">filter on the cradle</text>
+<text class="n" x="420.0" y="347.2" text-anchor="middle">base ⌀9½″</text>
+<line x1="420.0" y1="489.5" x2="420.0" y2="546.7" stroke="#1d2023" stroke-width="7"/>
+<circle class="cup" cx="420.0" cy="542.3" r="36.3"/>
+<text class="n" x="462.3" y="546.3" text-anchor="start">cup</text>
+<text class="n" x="264.4" y="583.0" text-anchor="start">shelf</text>
+<line class="ext" x1="219.1" y1="128.0" x2="219.1" y2="272.2"/>
+<line class="ext" x1="620.9" y1="128.0" x2="620.9" y2="272.2"/>
+<line class="dim" x1="219.1" y1="128.0" x2="620.9" y2="128.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="420.0" y="123.0" text-anchor="middle">18¼″ cradle (outside the end flanges)</text>
+<line class="ext" x1="224.8" y1="646.0" x2="224.8" y2="616.0"/>
+<line class="ext" x1="615.2" y1="646.0" x2="615.2" y2="616.0"/>
+<line class="dim" x1="224.8" y1="646.0" x2="615.2" y2="646.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="420.0" y="661.0" text-anchor="middle">17¾″ outside the feet</text>
+<line class="ext" x1="255.6" y1="678.0" x2="255.6" y2="594.0"/>
+<line class="ext" x1="584.4" y1="678.0" x2="584.4" y2="594.0"/>
+<line class="dim" x1="255.6" y1="678.0" x2="584.4" y2="678.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="420.0" y="693.0" text-anchor="middle">14 15/16″ shelf</text>
+<line class="ext" x1="670.9" y1="272.2" x2="624.9" y2="272.2"/>
+<line class="ext" x1="670.9" y1="497.8" x2="624.9" y2="497.8"/>
+<line class="dim" x1="670.9" y1="272.2" x2="670.9" y2="497.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(684.9,385.0) rotate(-90)" text-anchor="middle">10¼″ cradle</text>
+<line class="ext" x1="714.9" y1="154.0" x2="619.2" y2="154.0"/>
+<line class="ext" x1="714.9" y1="616.0" x2="619.2" y2="616.0"/>
+<line class="dim" x1="714.9" y1="154.0" x2="714.9" y2="616.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(728.9,385.0) rotate(-90)" text-anchor="middle">21″ outside the feet</text>
+<line class="ext" x1="179.1" y1="474.3" x2="251.6" y2="474.3"/>
+<line class="ext" x1="179.1" y1="594.0" x2="251.6" y2="594.0"/>
+<line class="dim" x1="179.1" y1="474.3" x2="179.1" y2="594.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(173.1,534.1) rotate(-90)" text-anchor="middle">5 7/16″</text>
+<text class="n" x="20.0" y="748.0" text-anchor="start">Two side frames (legs shown with the outer faces leaning out to the feet) carry the cradle on their steel crowns (dashed, under it). Dash-dot red = the cradle's bend lines.</text>
+<text class="n" x="20.0" y="764.0" text-anchor="start">The H stretcher (dashed) joins the two tie rails near the floor. The shelf hangs between the front legs on two steel brackets; the spigot points at it.</text>
+<text class="n" x="20.0" y="780.0" text-anchor="start">Brown dots: four cork stops glued to the cradle just outside the base ring. Black dots: the bolts through the cradle's end flanges.</text>
+</svg>
