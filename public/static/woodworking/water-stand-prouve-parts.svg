@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 820" width="1120" height="820" role="img" aria-label="Prouvé-study stand, wood parts and joinery">
+<title>Prouvé-study stand, wood parts and joinery</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .post{fill:#d9b07a;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ap{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .shelfp{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .steel{fill:#4d5257;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .steel2{fill:#6b7177;stroke:#1d2023;stroke-width:1.2;stroke-linejoin:round}
+  .flat{fill:#dfe3e7;stroke:#1d2023;stroke-width:1.3;stroke-linejoin:round}
+  .bend{stroke:#b0452b;stroke-width:1;stroke-dasharray:8 3 2 3;fill:none}
+  .bolt{fill:#1d2023;stroke:#000;stroke-width:.6}
+  .hole{fill:#fff;stroke:#1d2023;stroke-width:1}
+  .ghost{fill:#eef1f4;fill-opacity:.55;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .cup{fill:none;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:3 3}
+  .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
+  .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+  .blank{fill:none;stroke:#9a8a7a;stroke-width:1;stroke-dasharray:3 3}
+</style>
+<rect class="bg" width="1120" height="820"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Prouvé-study stand — wood parts and joinery (oak)</text>
+<text class="h" x="30.0" y="62.0" text-anchor="start">LEG ×4, front leg shown (inside edge on the left; 1 in = 13 px)</text>
+<polygon class="blank" points="207.0,360.2 112.0,76.7 70.4,90.7 165.4,374.1"/>
+<polygon class="post" points="71.6,92.0 117.1,92.0 206.5,358.6 183.8,358.6"/>
+<polygon class="cut" points="160.2,302.6 155.8,292.3 165.3,288.3 169.6,298.7"/>
+<polygon class="cut" points="154.3,288.5 149.9,278.1 159.3,274.1 163.7,284.5"/>
+<circle class="hole" cx="103.6" cy="116.4" r="2.3"/>
+<circle class="hole" cx="110.3" cy="134.2" r="2.3"/>
+<circle class="hole" cx="142.3" cy="218.9" r="2.3"/>
+<circle class="hole" cx="149.7" cy="238.4" r="2.3"/>
+<line class="ext" x1="107.6" y1="116.4" x2="232.5" y2="98.0"/>
+<text class="n" x="235.5" y="102.0" text-anchor="start">crown bolts: 2 × 9/32″ holes,</text>
+<text class="n" x="235.5" y="116.0" text-anchor="start">1⅞″ and 3¼″ below the top, on the leg centreline</text>
+<line class="ext" x1="146.3" y1="218.9" x2="232.5" y2="222.9"/>
+<text class="n" x="235.5" y="226.9" text-anchor="start">bracket bolts (front legs only): 2 × 9/32″,</text>
+<text class="n" x="235.5" y="240.9" text-anchor="start">10¾″ and 9¼″ above the floor, on the centreline</text>
+<line class="ext" x1="163.0" y1="290.4" x2="232.5" y2="280.4"/>
+<text class="n" x="235.5" y="284.4" text-anchor="start">2 Domino mortises 8×40, 20 mm deep,</text>
+<text class="n" x="235.5" y="298.4" text-anchor="start">square to the inside edge, centred 5 11/16″ up it from the foot</text>
+<line class="ext" x1="204.5" y1="358.6" x2="232.5" y2="364.6"/>
+<text class="n" x="235.5" y="368.6" text-anchor="start">foot cut level, 1¾″ wide</text>
+<line class="ext" x1="117.1" y1="92.0" x2="232.5" y2="74.0"/>
+<text class="n" x="235.5" y="78.0" text-anchor="start">top cut level, 3½″ wide</text>
+<text class="n" x="30.0" y="388.6" text-anchor="start">blank (dashed) 3⅜″ × 1¼″ × 23″: joint one edge, that is the leg's outer edge;</text>
+<text class="n" x="30.0" y="404.6" text-anchor="start">band-saw the inside edge (4.3° off it) and plane it straight; cut top and foot level</text>
+<text class="n" x="30.0" y="420.6" text-anchor="start">(18.5° off square to the outer edge). Back legs: the same, without the bracket holes.</text>
+<text class="h" x="30.0" y="486.0" text-anchor="start">CROWN, section across a frame (1 in = 30 px; bolts projected onto it)</text>
+<rect class="post" x="124.1" y="527.2" width="37.5" height="138.0"/>
+<path class="hid" d="M119.6,665.2 l15.5,-6 l15.5,12 l15.5,-6"/>
+<rect class="steel" x="120.0" y="523.6" width="3.6" height="120.0"/>
+<rect class="steel" x="162.0" y="523.6" width="3.6" height="120.0"/>
+<rect class="steel" x="120.0" y="523.6" width="45.6" height="3.6"/>
+<rect class="steel2" x="72.0" y="520.0" width="97.2" height="3.6"/>
+<rect class="steel2" x="165.6" y="520.0" width="3.6" height="82.5"/>
+<rect class="bolt" x="106.1" y="579.7" width="65.1" height="7.5"/>
+<rect class="bolt" x="171.2" y="577.0" width="4.8" height="12.9"/>
+<rect class="bolt" x="109.0" y="577.0" width="9.0" height="12.9"/>
+<rect class="bolt" x="106.1" y="620.9" width="61.5" height="7.5"/>
+<rect class="bolt" x="167.6" y="618.2" width="4.8" height="12.9"/>
+<rect class="bolt" x="109.0" y="618.2" width="9.0" height="12.9"/>
+<text class="n" x="209.2" y="530.0" text-anchor="start">crown: U 1.521″ outside, 4.000″ deep, on a 1¼″ leg (1/32″ slack)</text>
+<text class="n" x="209.2" y="546.0" text-anchor="start">cradle (lighter grey) on the web; end flange laps the crown</text>
+<text class="n" x="209.2" y="562.0" text-anchor="start">upper bolt, 1⅞″ below the leg top: cradle + crown + leg + crown,</text>
+<text class="n" x="209.2" y="578.0" text-anchor="start">   1/4-20 × 2¼″ hex bolt, washers, nylon-insert nut inside</text>
+<text class="n" x="209.2" y="594.0" text-anchor="start">lower bolt, 3¼″ below: crown + leg + crown, 1/4-20 × 2¼″</text>
+<text class="n" x="209.2" y="610.0" text-anchor="start">heads outside, nuts inside; two of each per leg</text>
+<text class="h" x="560.0" y="76.0" text-anchor="start">TIE RAIL ×2 (1 in = 24 px)</text>
+<polygon class="ap" points="560.0,170.0 729.6,170.0 717.0,110.0 572.6,110.0"/>
+<text class="n" x="560.0" y="188.0" text-anchor="start">1¼″ × 2½″; 14⅛″ on the bottom edge, 12 1/16″ on the top; ends bevelled 22.8°</text>
+<text class="n" x="560.0" y="204.0" text-anchor="start">(drawn at half scale along its length). Two 8×40 Dominos in each end, 20 mm deep;</text>
+<text class="n" x="560.0" y="220.0" text-anchor="start">one 8×40 pair centred on the inside face for the stretcher, 15 mm deep (dashed)</text>
+<rect class="hid" x="642.9" y="143.8" width="3.8" height="20.8"/>
+<rect class="hid" x="642.9" y="115.4" width="3.8" height="20.8"/>
+<text class="h" x="560.0" y="272.0" text-anchor="start">STRETCHER ×1 (half scale along its length)</text>
+<polygon class="ap" points="560.0,350.0 743.0,350.0 743.0,290.0 560.0,290.0"/>
+<polygon class="hid" points="560.0,323.8 560.0,344.6 571.8,344.6 571.8,323.8"/>
+<polygon class="hid" points="560.0,295.4 560.0,316.2 571.8,316.2 571.8,295.4"/>
+<polygon class="hid" points="743.0,323.8 743.0,344.6 731.2,344.6 731.2,323.8"/>
+<polygon class="hid" points="743.0,295.4 743.0,316.2 731.2,316.2 731.2,295.4"/>
+<text class="n" x="560.0" y="368.0" text-anchor="start">1″ × 2½″ × 15¼″, square ends; two 8×40 Dominos in each end, 25 mm deep;</text>
+<text class="n" x="560.0" y="384.0" text-anchor="start">tops flush with the tie rails, centred front to back (y = 0)</text>
+<text class="h" x="610.0" y="442.0" text-anchor="start">SHELF ×1 (1 in = 18 px)</text>
+<rect class="shelfp" x="610.0" y="460.0" width="269.1" height="97.9"/>
+<circle class="hid" cx="618.4" cy="479.8" r="3"/>
+<circle class="hid" cx="618.4" cy="533.0" r="3"/>
+<circle class="hid" cx="870.6" cy="479.8" r="3"/>
+<circle class="hid" cx="870.6" cy="533.0" r="3"/>
+<circle class="cup" cx="744.5" cy="515.6" r="29.7"/>
+<text class="n" x="610.0" y="575.9" text-anchor="start">¾″ × 5 7/16″ × 14 15/16″; ends square, ease the lower end arrises ⅛″ to clear the bend radius;</text>
+<text class="n" x="610.0" y="591.9" text-anchor="start">rests on the brackets' leaves; two #8 × ⅝″ pan-head screws up through each leaf (dashed).</text>
+<text class="n" x="610.0" y="607.9" text-anchor="start">Dashed red = the tumbler under the spigot.</text>
+<text class="n" x="20.0" y="800.0" text-anchor="start">The only glued joints are the Domino'd tie rails and stretcher (the H). Everything above them is bolted steel, so the top comes off with twelve bolts.</text>
+</svg>
