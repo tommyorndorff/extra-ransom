@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 842" width="1000" height="842" role="img" aria-label="Floor stand, front and side elevations">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 712" width="1000" height="712" role="img" aria-label="Floor stand, front and side elevations">
 <title>Floor stand, front and side elevations</title>
 <style>
   .bg{fill:#fff}
@@ -32,61 +32,60 @@
   .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
   .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
 </style>
-<rect class="bg" width="1000" height="842"/>
-<text class="h" x="20.0" y="26.0" text-anchor="start">Floor stand — front and side elevations (1 in = 10 px)</text>
-<line class="floor" x1="120.0" y1="657.5" x2="850.0" y2="657.5"/>
-<text class="h" x="250.0" y="72.0" text-anchor="middle">FRONT (shelf corner at the left)</text>
-<rect class="shelfp" x="160.00" y="427.50" width="83.75" height="7.50"/>
-<rect class="ap" x="201.25" y="320.00" width="97.50" height="25.00"/>
-<rect class="post" x="243.75" y="300.00" width="12.50" height="357.50"/>
-<polygon class="post" points="181.2,300.0 201.2,300.0 201.2,345.0 192.5,657.5 181.2,657.5"/>
-<polygon class="post" points="318.8,300.0 298.8,300.0 298.8,345.0 307.5,657.5 318.8,657.5"/>
+<rect class="bg" width="1000" height="712"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Floor stand — elevations (1 in = 10 px)</text>
+<line class="floor" x1="120.0" y1="527.5" x2="850.0" y2="527.5"/>
+<text class="h" x="250.0" y="72.0" text-anchor="middle">ALONG A LEG AXIS (spigot at the right)</text>
+<rect class="shelfp" x="256.25" y="402.50" width="81.25" height="7.50"/>
+<polygon class="ap" points="193.0,320.0 307.0,320.0 310.8,345.0 189.2,345.0"/>
+<rect class="post" x="243.75" y="265.00" width="12.50" height="262.50"/>
+<polygon class="post" points="183.6,265.0 201.2,265.0 161.9,527.5 144.2,527.5"/>
+<polygon class="post" points="316.4,265.0 298.8,265.0 338.1,527.5 355.8,527.5"/>
 <rect class="ghost" x="202.50" y="90.00" width="95.00" height="230.00"/>
-<rect class="cup" x="184.36" y="352.50" width="33.00" height="75.00"/>
+<rect class="cup" x="282.64" y="327.50" width="33.00" height="75.00"/>
 <text class="n" x="250.0" y="205.0" text-anchor="middle">BOROUX 3-gal</text>
 <text class="n" x="250.0" y="219.0" text-anchor="middle">base ⌀9½″ × 23″</text>
-<text class="h" x="720.0" y="72.0" text-anchor="middle">SIDE (shelf corner at the right)</text>
-<rect class="shelfp" x="726.25" y="427.50" width="83.75" height="7.50"/>
-<rect class="ap" x="671.25" y="320.00" width="97.50" height="25.00"/>
-<rect class="post" x="713.75" y="300.00" width="12.50" height="357.50"/>
-<polygon class="post" points="651.2,300.0 671.2,300.0 671.2,345.0 662.5,657.5 651.2,657.5"/>
-<polygon class="post" points="788.8,300.0 768.8,300.0 768.8,345.0 777.5,657.5 788.8,657.5"/>
+<text class="h" x="720.0" y="72.0" text-anchor="middle">FRONT, from the spigot (along the diagonal)</text>
+<rect class="shelfp" x="662.55" y="402.50" width="114.90" height="7.50"/>
+<polygon class="ap" points="676.2,320.0 763.8,320.0 766.5,345.0 673.5,345.0"/>
+<polygon class="post" points="668.6,265.0 689.9,265.0 662.1,527.5 640.8,527.5"/>
+<polygon class="post" points="771.4,265.0 750.1,265.0 777.9,527.5 799.2,527.5"/>
 <rect class="ghost" x="672.50" y="90.00" width="95.00" height="230.00"/>
-<rect class="cup" x="752.64" y="352.50" width="33.00" height="75.00"/>
+<rect class="cup" x="703.50" y="327.50" width="33.00" height="75.00"/>
 <text class="n" x="720.0" y="205.0" text-anchor="middle">BOROUX 3-gal</text>
 <text class="n" x="720.0" y="219.0" text-anchor="middle">base ⌀9½″ × 23″</text>
-<line class="ext" x1="358.8" y1="300.0" x2="322.8" y2="300.0"/>
-<line class="ext" x1="358.8" y1="657.5" x2="322.8" y2="657.5"/>
-<line class="dim" x1="358.8" y1="300.0" x2="358.8" y2="657.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(372.8,478.8) rotate(-90)" text-anchor="middle">35¾″ legs</text>
-<line class="ext" x1="394.8" y1="320.0" x2="302.8" y2="320.0"/>
-<line class="ext" x1="394.8" y1="657.5" x2="302.8" y2="657.5"/>
-<line class="dim" x1="394.8" y1="320.0" x2="394.8" y2="657.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(408.8,488.8) rotate(-90)" text-anchor="middle">33¾″ X top</text>
-<line class="ext" x1="141.2" y1="320.0" x2="197.2" y2="320.0"/>
-<line class="ext" x1="141.2" y1="345.0" x2="197.2" y2="345.0"/>
-<line class="dim" x1="141.2" y1="320.0" x2="141.2" y2="345.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(135.2,332.5) rotate(-90)" text-anchor="middle">2½″ bar</text>
-<line class="ext" x1="105.2" y1="300.0" x2="197.2" y2="300.0"/>
-<line class="ext" x1="105.2" y1="320.0" x2="197.2" y2="320.0"/>
-<line class="dim" x1="105.2" y1="300.0" x2="105.2" y2="320.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(99.2,310.0) rotate(-90)" text-anchor="middle">2″ post</text>
-<line class="ext" x1="69.2" y1="427.5" x2="177.2" y2="427.5"/>
-<line class="ext" x1="69.2" y1="657.5" x2="177.2" y2="657.5"/>
-<line class="dim" x1="69.2" y1="427.5" x2="69.2" y2="657.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(63.2,542.5) rotate(-90)" text-anchor="middle">23″ shelf top</text>
-<line class="ext" x1="181.2" y1="687.5" x2="181.2" y2="657.5"/>
-<line class="ext" x1="318.8" y1="687.5" x2="318.8" y2="657.5"/>
-<line class="dim" x1="181.2" y1="687.5" x2="318.8" y2="687.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="250.0" y="702.5" text-anchor="middle">13¾″ outside (the legs are vertical)</text>
-<line class="ext" x1="192.5" y1="717.5" x2="192.5" y2="657.5"/>
-<line class="ext" x1="307.5" y1="717.5" x2="307.5" y2="657.5"/>
-<line class="dim" x1="192.5" y1="717.5" x2="307.5" y2="717.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="250.0" y="732.5" text-anchor="middle">11½″ between legs at the feet</text>
-<line class="ext" x1="201.2" y1="747.5" x2="201.2" y2="657.5"/>
-<line class="ext" x1="298.8" y1="747.5" x2="298.8" y2="657.5"/>
-<line class="dim" x1="201.2" y1="747.5" x2="298.8" y2="747.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="250.0" y="762.5" text-anchor="middle">9¾″ between legs at the tops</text>
-<text class="n" x="20.0" y="808.0" text-anchor="start">Dashed grey = a BOROUX 3-Gallon (base ⌀9½″, 23″ tall) sitting on the X. Dashed red = a 30 oz tumbler on the shelf.</text>
-<text class="n" x="20.0" y="824.0" text-anchor="start">The legs are vertical and 2″ wide at the top; the inside face is plumb to the X, then tapers outward to 1⅛″ at the foot. The cup stands in the corner, in front of or behind the X, not under it.</text>
+<line class="ext" x1="395.8" y1="265.0" x2="320.4" y2="265.0"/>
+<line class="ext" x1="395.8" y1="527.5" x2="320.4" y2="527.5"/>
+<line class="dim" x1="395.8" y1="265.0" x2="395.8" y2="527.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(409.8,396.2) rotate(-90)" text-anchor="middle">26¼″ legs</text>
+<line class="ext" x1="431.8" y1="320.0" x2="328.7" y2="320.0"/>
+<line class="ext" x1="431.8" y1="527.5" x2="328.7" y2="527.5"/>
+<line class="dim" x1="431.8" y1="320.0" x2="431.8" y2="527.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(445.8,423.8) rotate(-90)" text-anchor="middle">20¾″ X top</text>
+<line class="ext" x1="104.2" y1="320.0" x2="189.0" y2="320.0"/>
+<line class="ext" x1="104.2" y1="345.0" x2="189.0" y2="345.0"/>
+<line class="dim" x1="104.2" y1="320.0" x2="104.2" y2="345.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(98.2,332.5) rotate(-90)" text-anchor="middle">2½″ bar</text>
+<line class="ext" x1="68.2" y1="265.0" x2="197.2" y2="265.0"/>
+<line class="ext" x1="68.2" y1="320.0" x2="197.2" y2="320.0"/>
+<line class="dim" x1="68.2" y1="265.0" x2="68.2" y2="320.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(62.2,292.5) rotate(-90)" text-anchor="middle">5½″ post</text>
+<line class="ext" x1="32.2" y1="402.5" x2="140.2" y2="402.5"/>
+<line class="ext" x1="32.2" y1="527.5" x2="140.2" y2="527.5"/>
+<line class="dim" x1="32.2" y1="402.5" x2="32.2" y2="527.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(26.2,465.0) rotate(-90)" text-anchor="middle">12½″ shelf top</text>
+<line class="ext" x1="144.2" y1="557.5" x2="144.2" y2="527.5"/>
+<line class="ext" x1="355.8" y1="557.5" x2="355.8" y2="527.5"/>
+<line class="dim" x1="144.2" y1="557.5" x2="355.8" y2="557.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="572.5" text-anchor="middle">21 3/16″ outside at the feet</text>
+<line class="ext" x1="161.9" y1="587.5" x2="161.9" y2="527.5"/>
+<line class="ext" x1="338.1" y1="587.5" x2="338.1" y2="527.5"/>
+<line class="dim" x1="161.9" y1="587.5" x2="338.1" y2="587.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="602.5" text-anchor="middle">17⅝″ between legs at the feet</text>
+<line class="ext" x1="201.2" y1="617.5" x2="201.2" y2="527.5"/>
+<line class="ext" x1="298.8" y1="617.5" x2="298.8" y2="527.5"/>
+<line class="dim" x1="201.2" y1="617.5" x2="298.8" y2="617.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="250.0" y="632.5" text-anchor="middle">9¾″ between legs at the tops</text>
+<text class="n" x="20.0" y="678.0" text-anchor="start">Dashed grey = a BOROUX 3-Gallon (base ⌀9½″, 23″ tall) sitting on the X. Dashed red = a 30 oz tumbler on the shelf, under the spigot.</text>
+<text class="n" x="20.0" y="694.0" text-anchor="start">The legs are straight sticks 1¾″ wide, splayed 8.5° from vertical, top and foot cut level. The shelf fills the front quadrant between the two near legs; the spigot faces it.</text>
 </svg>
