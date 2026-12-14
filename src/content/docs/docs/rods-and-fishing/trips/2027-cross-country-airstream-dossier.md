@@ -5,7 +5,7 @@ sidebar:
   order: 20261213
 ---
 
-Planning notes for **May 25 – Aug 28, 2027**: western North Carolina to Seattle and back, towing a 23 ft Airstream (42 ft with the tow vehicle), with fly fishing and mountain hiking as the point. The day-by-day route, with a map, is on the standalone page: **[Across and Back: the itinerary and map](/cross-country/)**. This page holds the reasoning behind it: the snow strategy, what the rig rules out, the parks, the fishing and the bookings.
+Planning notes for **May 25 – Aug 28, 2027**: western North Carolina to Seattle and back, towing a 23 ft Airstream (42 ft with the tow vehicle), with fly fishing and mountain hiking as the point. The day-by-day route, with a map, is on the standalone page: **[Across and Back: the itinerary and map](/cross-country/)**. This page holds the reasoning behind it: the snow strategy, what the rig rules out, the parks, the fishing and the bookings. A second version of the route, with more of the California coast and a straight drive home from Missoula, is [the coastal alternate](#the-coastal-alternate) ([its map and itinerary](/cross-country/coastal/)).
 
 > **Evidence tags.** Mileages and dates are **(est.)**. Anything marked **(verify)** came from general knowledge or a search snippet and has not been checked against the park or road agency. Campground lengths, road restrictions and reservation systems change from year to year; check each before booking. Prices are deliberately left out.
 
@@ -109,6 +109,93 @@ Won at auction: **seven hours of guided fishing on the Upper Owens River with Mi
 4. **Mammoth Lakes, Sisters, Seattle and Winthrop:** the longest stays; book the park for the whole block. Sisters, Seattle and Winthrop are familiar places and the part of the trip meant to be slow.
 5. **The drive nights:** book a day or two ahead, with pull-throughs and a 45 ft minimum.
 
+## The coastal alternate
+
+The same start (May 25) and the same crossing to Joshua Tree, but the time goes to the California coast instead of the northern Rockies, and the trip ends on Aug 19 instead of Aug 28. The map and day-by-day are on **[Across and Back, by the Coast](/cross-country/coastal/)**. Everything above about the rig, licences and booking still applies; this section covers only what is different.
+
+The four changes the route was built around:
+
+1. **More of the California coast.** Morro Bay, Monterey, Point Reyes, Mendocino, Trinidad and Crescent City replace Paso Robles and the inland Northern California stops (Hat Creek and Lassen, McCloud, Grants Pass). Bandon and the North Umpqua replace the Upper Rogue in Oregon.
+2. **Yosemite from the west side.** Four nights at Groveland, reached over Tioga Pass from Mammoth with the trailer, instead of a truck day from Mammoth.
+3. **A short way home.** Seattle to Missoula in two days, with no North Cascades, Winthrop or Glacier.
+4. **Straight home from Missoula.** Missoula is the last fishing stop. Then six drive days by I-90, I-29, I-70 and I-24, with one day in place. Yellowstone, the Tetons, Livingston and Pinedale are dropped.
+
+| Block | Dates | Nights | Notes |
+|---|---|---|---|
+| Drive to Carlsbad and the Desert Southwest | May 25 – Jun 10 | 16 | Unchanged |
+| Morro Bay and the Eastern Sierra | Jun 10–22 | 12 | Morro Bay (3), two nights at Lone Pine after two 360-mile days, a week at Mammoth with the guided day |
+| Yosemite, west side | Jun 22–26 | 4 | Groveland, over Tioga Pass (about 120 mi) or the long way round by Carson Pass (about 310) |
+| The California coast | Jun 26 – Jul 14 | 18 | Monterey (4), Point Reyes (3), Mendocino over the Fourth (4), Trinidad (4), Crescent City (3) |
+| Oregon | Jul 14–26 | 12 | Bandon (3), the North Umpqua (4), Sisters (5) |
+| Washington | Jul 26 – Aug 8 | 13 | Rainier, Olympic, six flexible nights in Seattle |
+| Missoula | Aug 8–13 | 5 | Coeur d'Alene (1), Missoula (4) |
+| Home | Aug 13–19 | 6 | Six drive days with one day in place at Wall, in the Badlands |
+
+86 nights and about 7,900 towed miles **(est.)**, against 95 nights and 8,200 for the original. Before Missoula no tow is over 360 miles (Joshua Tree to Morro Bay, Morro Bay to Lone Pine). The drive home runs 340 to 405 miles a day. Ten national parks instead of fifteen: Lassen, North Cascades, Glacier, Yellowstone, Grand Teton and Mammoth Cave drop out, and Badlands comes in on the way home. Point Reyes National Seashore and Muir Woods are new, and so are 24 nights on the coast.
+
+> **Nine spare nights.** Coming home on Aug 19 leaves a little over two weeks before Norway (Sept 5). If you would rather keep the Aug 28 return, the nine nights could go back into the coast, Sisters or Missoula.
+
+### Missoula to home
+
+A straight run of about 2,280 miles **(est.)**: six drive days, with one day in place after the second, on interstates the whole way.
+
+| Night | Date | Miles | Road |
+|---|---|---|---|
+| Hardin, MT | Aug 13 | 390 | I-90 through Butte, Bozeman and Livingston (the lunch stop) and Billings |
+| Wall, SD (two nights) | Aug 14–15 | 380 | I-90 through Sheridan, Gillette and Rapid City; Aug 15 is the day off, with the Badlands Loop Road by truck if you want it |
+| Sioux City, IA | Aug 16 | 375 | I-90 across South Dakota, I-29 south from Sioux Falls |
+| Columbia, MO | Aug 17 | 405 | I-29 through Omaha and Kansas City, then I-70 east |
+| Clarksville, TN | Aug 18 | 390 | I-70 to St. Louis, I-64, I-57 and I-24 past Paducah |
+| Home | Aug 19 | 340 | I-24 to Nashville, I-40 east |
+
+These are the longest days of the trip, about six to seven hours of towing each, so plan on early starts and a stop every two hours. **Livingston** is on I-90 at about mile 215 of the first day. It works as a lunch stop, but a night there makes the first day short and adds a seventh drive day, so it is cut. If you want one more evening on the water, stop at Livingston and drive seven days. The day in place is at Wall, after day two, because the Badlands are a better place to rest in August than an interstate town. It could move to Sioux City or Columbia to sit nearer the middle of the drive.
+
+### Roads and campgrounds on the new stops
+
+| Stop | Camping for 42 ft | Plan |
+|---|---|---|
+| Morro Bay | Morro Bay State Park and private parks by the harbor **(verify lengths)** | Truck day north on Highway 1 for the south end of Big Sur |
+| Groveland (Yosemite) | Valley campgrounds are shorter than 42 ft **(verify)** | Private RV park near the Big Oak Flat entrance; truck in. Hetch Hetchy road: 25 ft limit **(verify)** |
+| Monterey | Marina, Laguna Seca and Carmel Valley RV parks **(verify)** | Truck day south for the north end of Big Sur |
+| Olema (Point Reyes) | Olema and Tomales Bay RV parks **(verify)** | Muir Woods by truck, parking reservation **(verify)** |
+| Mendocino and Fort Bragg | Private parks at Fort Bragg and Caspar **(verify)** | Book early: the Fourth of July is in this stay |
+| Trinidad | Private parks at Trinidad and Orick **(verify)** | Davison Road (Fern Canyon) bars trailers; permits for Fern Canyon and Tall Trees **(verify)** |
+| Crescent City | Private parks | Howland Hill Road (Stout Grove) is truck only |
+| Bandon | Bullards Beach State Park, hookup sites **(verify lengths)** | |
+| Idleyld Park (North Umpqua) | Private and BLM campgrounds on OR-138 **(verify lengths)** | |
+| Wall, SD (Badlands) | Private RV parks in Wall **(verify)** | Badlands Loop Road by truck on the day off |
+
+Road notes for the alternate:
+
+- **Tioga Pass with the trailer.** The NPS sets no length limit on Tioga Road, but it climbs about 3,000 ft out of Lee Vining with grades up to 8%; Big Oak Flat Road, the way out to Groveland, is limited to 45 ft **(verify)**. The road opens between late May and July depending on the winter, so the order of the California stops depends on it. If it is still closed on Jun 22, go round by Carson Pass (CA-88) and CA-49 through the Gold Country. Sonora Pass (CA-108) is not for trailers.
+- **Out of Groveland,** take the New Priest Grade down to the valley, not the old one.
+- **The Bay Area.** Tow from Monterey to Point Reyes through San Jose and over the Richmond-San Rafael Bridge, midweek and outside rush hour, rather than across San Francisco and the Golden Gate.
+- **The north coast.** Reach Mendocino by CA-128 through the Anderson Valley and leave by CA-20 to Willits. Highway 1 north of the Bay and between Fort Bragg and Leggett is too tight and winding for a 42 ft rig **(verify)**.
+- **US-101 at the Last Chance Grade**, south of Crescent City, is slide-prone and can run one lane with waits **(verify)**.
+
+### Fishing on the alternate
+
+Licences: California (it covers the ocean as well), Oregon, Washington for Olympic and Seattle, and Montana. No Wyoming, Yellowstone or Glacier fishing **(verify each)**. A 7 or 8 wt with a sinking line and a stripping basket covers the surf; the 5 wt covers the rest, and a 7 wt switch or single-hand rod for the North Umpqua.
+
+| Stop | Water | Notes |
+|---|---|---|
+| Morro Bay, Monterey, Point Reyes, Bandon | Beaches and jetties | Barred and redtail surfperch on small clousers and sand-crab patterns, on the incoming tide |
+| Mammoth Lakes, CA | Upper Owens (guided day), Hot Creek, Convict and Crowley lakes | As on the original route; Jun 15–22 |
+| Yosemite | Merced in the Valley, Tuolumne at Hardin Flat and in Tuolumne Meadows | Park and state rules both apply **(verify)** |
+| Mendocino | Big River estuary, shore rockfish | Coastal rivers closed in summer **(verify)** |
+| Trinidad and Crescent City | Klamath estuary, Smith River | Early July is scouting, as on the original route |
+| Idleyld Park, OR | North Umpqua fly-only water | Wild summer steelhead from July, floating line, hard wading. The 2027 rules and any closures need checking first **(verify)** |
+| Sisters, OR | Metolius, Deschutes, Fall River, Crooked River | Late July rather than early July |
+| Missoula, MT | Clark Fork, Blackfoot, Rock Creek, Bitterroot | Four nights, the last fishing of the trip; hoot-owl closures in a dry August |
+
+### Bookings that change
+
+- **The Fourth of July is at Mendocino** (Jul 3–7), not the Redwoods: book Fort Bragg or Caspar first.
+- **Yosemite** (Jun 22–26): Groveland-area parks fill early in summer, and check for a 2027 reservation or timed-entry system.
+- **Point Reyes and Monterey** are weekend-heavy: book the whole stay.
+- **The drive nights home** (Aug 13–19): book a day or two ahead, with pull-throughs, as on the original route.
+- Dropped from the list: Glacier, Yellowstone, Grand Teton and the Mammoth Cave tour.
+
 ## Risks
 
 - **Wind and hail** across the Texas panhandle and New Mexico in May. Check the forecast each morning, and park the rig facing the wind when a storm is due.
@@ -116,6 +203,7 @@ Won at auction: **seven hours of guided fishing on the Upper Owens River with Mi
 - **Smoke.** Wildfire smoke is common in the Northwest and northern Rockies from mid-July. Seattle is the flexible block for this.
 - **Road closures to check.** Hurricane Ridge Road was closed by a washout in June 2026 and US-101 at the Hoh River Bridge was under emergency repair, with one-lane alternating traffic, in fall 2026 **(verify)**.
 - **Brakes and tyres.** A 42 ft combination on long grades (SR-20, US-199). Service the rig before leaving and again in Seattle.
+- **On the coastal alternate:** fog and cold on the coast (55–65 °F in June and July) a day after the heat in Yosemite Valley; Highway 1 closures in Big Sur; the Tioga Pass opening date; Bay Area traffic with the trailer; and six long tows home in a row, with plains heat, wind and thunderstorms in mid-August.
 - **Altitude and cold.** Nights at Mammoth drop to the 30s °F and Glacier to the 40s; keep the water lines and holding tanks in mind.
 
 ## Sources to check before booking
@@ -133,5 +221,6 @@ provenance:
   everything in this page is from general knowledge, not a checked source; nothing was fetched or verified
   mileage: estimated by hand from road corridors, not routed
   park rules: unverified, marked (verify) throughout
-  the map page (public/cross-country/) holds the stop list in js/app.js; keep the dates, nights and mileages here in sync with it
+  the map pages hold the stop lists: public/cross-country/js/stops.js (original route) and js/stops-coastal.js (coastal alternate, /cross-country/coastal/); js/app.js renders both. Keep the dates, nights and mileages here in sync with them
+  checked: Tioga Road has no posted length limit (grades to 8%) and Big Oak Flat Road is 45 ft, from an NPS Yosemite vehicle-restrictions search snippet, 2026-12-13
 -->
