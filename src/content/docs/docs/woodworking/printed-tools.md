@@ -244,3 +244,21 @@ Print the **body open end up** and the **lid top-down** (closed end on the bed).
 <img src="/static/woodworking-3d/previews/oiler_lid.png" width="200" align="right">
 
 [`oiler_body.stl`](/static/woodworking-3d/oiler_body.stl) · print 1 + [`oiler_lid.stl`](/static/woodworking-3d/oiler_lid.stl) · print 1 · source [`generate_oiler_stls.py`](/static/woodworking-3d/generate_oiler_stls.py) (wall, diameter, height, rag standoff and lid tolerance are all named parameters at the top)
+
+## Sanding-disc organizer shelf
+
+<img src="/static/woodworking-3d/previews/sanding_shelf.png" width="220" align="right">
+
+**For:** keeping a round sanding-disc organizer off the bench, on the wall by the sander.
+
+A round shelf with a **130 mm, 5 mm deep pocket** in its top that the organizer's 126 mm base drops into, on a back plate that screws to the wall with **two screws**. The plate rises above the shelf, not below it, so the part prints the way it hangs: shelf flat on the bed, pocket open upward, plate and gussets standing on it. Print **one**; it is 140 × 148 × 70 mm. Print in **PETG** (or ASA), **4+ perimeters, 20–25% gyroid, no supports, no brim**, standing as exported. The only overhangs are the two small screw holes.
+
+| Feature | Value |
+|---|---|
+| Pocket | 130 mm across × 5 mm deep, with a 0.8 mm lead-in chamfer on the top edge (the full 130 mm holds below it). That is 4 mm over the organizer's 126 mm base; printed holes run about 0.2 mm tight, so it still drops in with about 1.9 mm a side. For a snugger fit, lower `POCKET_D` and regenerate |
+| Shelf | 140 mm across × 9 mm thick: a 5 mm rim around the pocket and a 4 mm floor under it. The pocket's back edge is 5 mm off the plate, so the organizer stands clear of the wall |
+| Tongue and gussets | The shelf joins the 100 mm plate through a tongue that blends the disc into the plate's foot, plus two 5 mm gussets (18 mm along the shelf, 30 mm up the plate) beside the pocket, 3 mm clear of it, so nothing is in the organizer's way |
+| Plate | 8 mm thick, 100 mm wide, 70 mm tall from the underside of the shelf |
+| Mounting | Two countersunk 4.5 mm holes, 70 mm apart and 12 mm below the top, for #8 flat-head screws. They are high on purpose: the load in front of the wall makes the plate want to tip forward at the top, so the screws work in tension while the back of the shelf bears on the wall. Only one screw can land on a stud, so put the other in an anchor; a sanding-disc organizer is light enough for drywall anchors. Drive the screws before you set the organizer in |
+
+[`sanding_shelf.stl`](/static/woodworking-3d/sanding_shelf.stl) · print 1 · source [`generate_sanding_shelf_stls.py`](/static/woodworking-3d/generate_sanding_shelf_stls.py) (pocket size and depth, rim, floor, plate, gussets and screw positions are named parameters; it checks that the gussets and countersinks clear the pocket and that the mesh is watertight)
