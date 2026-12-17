@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 880" width="1180" height="880" role="img" aria-label="Mid-century floor stand parts and joinery">
+<title>Mid-century floor stand parts and joinery</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .post{fill:#dcb988;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ap{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .shelfp{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ghost{fill:#eef1f4;fill-opacity:.55;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .cup{fill:none;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:3 3}
+  .ctr{stroke:#999;stroke-width:.8;stroke-dasharray:10 3 2 3}
+  .cut{fill:#fff;stroke:#4a3320;stroke-width:1.3}
+</style>
+<rect class="bg" width="1180" height="880"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Mid-century floor stand — parts and joinery</text>
+<text class="h" x="20.0" y="62.0" text-anchor="start">LEG ×4, face-on (the outside edge is straight; the inside edge tapers)</text>
+<polygon class="post" points="79.5,90.0 60.0,90.0 64.4,132.2 106.0,450.8 117.4,450.8"/>
+<polygon class="cut" points="64.1,128.8 63.0,118.6 70.6,117.8 71.7,128.0"/>
+<polygon class="cut" points="62.8,116.6 61.7,106.4 69.4,105.6 70.4,115.8"/>
+<polygon class="cut" points="77.4,231.6 76.1,221.4 86.2,220.1 87.6,230.2"/>
+<line class="ext" x1="70.9" y1="117.6" x2="173.4" y2="107.6"/>
+<text class="t" x="177.4" y="111.6" text-anchor="start">2 mortises 6×40, 15 mm deep, on each inside face</text>
+<text class="n" x="177.4" y="125.6" text-anchor="start">one from each inside face, centred ⅝″ from the outside face,</text>
+<text class="n" x="177.4" y="139.6" text-anchor="start">15/16″ apart, centred 26 1/16″ along the inside edge from the foot corner (25⅝″ up)</text>
+<line class="ext" x1="84.8" y1="226.5" x2="173.4" y2="228.5"/>
+<text class="t" x="177.4" y="232.5" text-anchor="start">1 mortise 6×40 for the stretcher, 20 mm deep</text>
+<text class="n" x="177.4" y="246.5" text-anchor="start">(15.7 mm left after the taper), on the face that looks along the stretcher,</text>
+<text class="n" x="177.4" y="260.5" text-anchor="start">centred 17 9/16″ along the inside edge (17¼″ up)</text>
+<line class="ext" x1="68.4" y1="132.2" x2="173.4" y2="172.2"/>
+<text class="t" x="177.4" y="176.2" text-anchor="start">the taper starts here, 24 15/16″ up the edge</text>
+<text class="n" x="177.4" y="190.2" text-anchor="start">1½″ → ⅞″ on both inside faces; the two outside faces stay flat</text>
+<line class="ext" x1="117.4" y1="450.8" x2="173.4" y2="426.8"/>
+<text class="t" x="177.4" y="430.8" text-anchor="start">foot and top cut level: a compound mitre, 6° + 6°</text>
+<text class="n" x="20.0" y="478.8" text-anchor="start">Blank 1½″ × 1½″ × 29″: 28 1/16″ on its centre line between the cuts, 28⅜″ to the long points.</text>
+<text class="n" x="20.0" y="493.8" text-anchor="start">Cut both mortise sets before tapering, on the square stick, from the two faces that will be inside;</text>
+<text class="n" x="20.0" y="508.8" text-anchor="start">the stretcher mortise is cut 20 mm deep so 15.7 mm is left after the taper.</text>
+<text class="n" x="20.0" y="523.8" text-anchor="start">Drawn from the front: the other inside face carries the same mortises, so the legs are made as two lefts and two rights.</text>
+<text class="h" x="800.0" y="62.0" text-anchor="start">LEG SECTION at the rail mortises</text>
+<rect class="post" x="800" y="90" width="82.5" height="82.5"/>
+<rect class="cut" x="800.0" y="131.6" width="32.5" height="13.0"/>
+<rect class="cut" x="841.6" y="90.0" width="13.0" height="32.5"/>
+<text class="n" x="800.0" y="188.5" text-anchor="start">1½″ square; inside faces</text>
+<text class="n" x="800.0" y="202.5" text-anchor="start">left and top (mortised),</text>
+<text class="n" x="800.0" y="216.5" text-anchor="start">outside faces right and bottom.</text>
+<text class="n" x="800.0" y="230.5" text-anchor="start">The mortises clear each other by 3/16″.</text>
+<rect class="hid" x="1015" y="90" width="82.5" height="82.5"/>
+<rect class="post" x="1049.4" y="124.4" width="48.1" height="48.1"/>
+<text class="t" x="1015.0" y="78.0" text-anchor="start">at the floor</text>
+<text class="n" x="1015.0" y="188.5" text-anchor="start">⅞″ square</text>
+<text class="h" x="800.0" y="278.0" text-anchor="start">TOP RAIL ×4 (⅞″ thick), long edge down</text>
+<polygon class="ap" points="800.0,349.5 967.2,349.5 962.0,300.0 805.2,300.0"/>
+<polygon class="hid" points="800.6,343.7 802.4,326.5 824.0,328.7 822.1,346.0"/>
+<polygon class="hid" points="802.8,323.0 804.6,305.8 826.1,308.1 824.3,325.3"/>
+<polygon class="hid" points="966.5,343.7 964.7,326.5 943.2,328.7 945.0,346.0"/>
+<polygon class="hid" points="964.4,323.0 962.6,305.8 941.0,308.1 942.8,325.3"/>
+<line class="ext" x1="800.0" y1="375.5" x2="800.0" y2="349.5"/>
+<line class="ext" x1="967.2" y1="375.5" x2="967.2" y2="349.5"/>
+<line class="dim" x1="800.0" y1="375.5" x2="967.2" y2="375.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="883.6" y="390.5" text-anchor="middle">7⅝″ long edge, 7⅛″ short edge</text>
+<text class="n" x="800.0" y="407.5" text-anchor="start">Both ends bevelled 6°; two 6×40 mortises in each end,</text>
+<text class="n" x="800.0" y="421.5" text-anchor="start">25 mm deep, cut square to the bevel (dashed).</text>
+<text class="h" x="800.0" y="498.0" text-anchor="start">STRETCHER ×2 (¾″ thick), long edge down</text>
+<polygon class="ap" points="800.0,547.5 1012.4,547.5 1008.8,520.0 803.6,520.0"/>
+<polygon class="hid" points="800.7,542.3 802.9,525.2 824.4,528.0 822.1,545.1"/>
+<polygon class="hid" points="1011.7,542.3 1009.5,525.2 988.0,528.0 990.3,545.1"/>
+<line class="ext" x1="800.0" y1="573.5" x2="800.0" y2="547.5"/>
+<line class="ext" x1="1012.4" y1="573.5" x2="1012.4" y2="547.5"/>
+<line class="dim" x1="800.0" y1="573.5" x2="1012.4" y2="573.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="906.2" y="588.5" text-anchor="middle">9⅝″ long edge, 9 5/16″ short edge</text>
+<text class="n" x="800.0" y="605.5" text-anchor="start">Ends bevelled 7.4° (6° lean + the taper);</text>
+<text class="n" x="800.0" y="619.5" text-anchor="start">one 6×40 mortise in each end, 25 mm deep, square to the bevel.</text>
+<text class="n" x="800.0" y="633.5" text-anchor="start">Drill two slots (¼″ × ¾″, across the plank) up through</text>
+<text class="n" x="800.0" y="647.5" text-anchor="start">the top face of each stretcher for the plank screws.</text>
+<text class="h" x="20.0" y="568.0" text-anchor="start">PLANK ×1 (⅝″ thick), grain running front to back</text>
+<polygon class="shelfp" points="154.0,590.0 154.0,767.2 153.9,770.5 153.5,773.7 152.8,777.0 151.9,780.1 150.8,783.2 149.4,786.2 147.8,789.1 146.0,791.9 143.9,794.4 141.7,796.9 139.3,799.1 136.7,801.1 133.9,803.0 131.1,804.6 128.1,806.0 125.0,807.1 121.8,808.0 118.6,808.7 115.3,809.0 112.0,809.2 108.7,809.0 105.4,808.7 102.2,808.0 99.0,807.1 95.9,806.0 92.9,804.6 90.1,803.0 87.3,801.1 84.7,799.1 82.3,796.9 80.1,794.4 78.0,791.9 76.2,789.1 74.6,786.2 73.2,783.2 72.1,780.1 71.2,777.0 70.5,773.7 70.1,770.5 70.0,767.2 70.0,590.0"/>
+<rect class="hid" x="70.0" y="590.0" width="84.0" height="10.5"/>
+<ellipse cx="89.6" cy="595.2" rx="4" ry="2" fill="#fff" stroke="#4a3320"/>
+<ellipse cx="134.4" cy="595.2" rx="4" ry="2" fill="#fff" stroke="#4a3320"/>
+<rect class="hid" x="70.0" y="739.2" width="84.0" height="10.5"/>
+<ellipse cx="89.6" cy="744.5" rx="4" ry="2" fill="#fff" stroke="#4a3320"/>
+<ellipse cx="134.4" cy="744.5" rx="4" ry="2" fill="#fff" stroke="#4a3320"/>
+<circle class="cup" cx="112.0" cy="767.2" r="23.1"/>
+<line class="ext" x1="70.0" y1="831.2" x2="70.0" y2="805.2"/>
+<line class="ext" x1="154.0" y1="831.2" x2="154.0" y2="805.2"/>
+<line class="dim" x1="70.0" y1="831.2" x2="154.0" y2="831.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="112.0" y="846.2" text-anchor="middle">6″</text>
+<text class="n" x="190.0" y="604.0" text-anchor="start">15⅝″ long, flush with the back stretcher's outside face</text>
+<text class="n" x="190.0" y="620.0" text-anchor="start">half-round front end, 3″ radius, concentric with the cup (6 15/16″ in front of the axis)</text>
+<text class="n" x="190.0" y="636.0" text-anchor="start">dashed: the two stretchers under it; slots: two #8 × 1¼″ screws up through each stretcher</text>
+<text class="n" x="190.0" y="652.0" text-anchor="start">no glue: the plank moves across the grain and the stretchers do not</text>
+<text class="n" x="190.0" y="668.0" text-anchor="start">ease the top edge ⅛″; leave the underside flat; finish all faces</text>
+</svg>
