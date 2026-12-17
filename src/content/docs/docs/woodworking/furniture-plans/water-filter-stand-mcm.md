@@ -1,0 +1,205 @@
+---
+title: 'Gravity Water-Filter Floor Stand, Mid-Century Study'
+sidebar:
+  order: 72
+---
+
+A **proposed** build, and a third take on the [gravity water-filter floor stand](/docs/woodworking/furniture-plans/water-filter-stand/): the same job (a **BOROUX 3-Gallon**, 23″ tall on a 9½″ base, a tumbler under the spigot) drawn in the manner of Danish and American mid-century furniture: slender legs that taper toward the floor, a small frame at the top that the filter sits *on* rather than *in*, and one long plank for the shelf. It is meant to look balanced and light, not sturdy. Everything is milled walnut (or cherry, or white oak), table-saw and band-saw cuts, and **Festool Domino** joints. The legs have a compound splay, which the [X stand](/docs/woodworking/furniture-plans/water-filter-stand/) avoids; that is the price of the look.
+
+**How it works.** Four **1½″ square legs** stand at the corners, splayed **6° both ways** and **tapered on their two inside faces** from the underside of the rails down to **⅞″ at the floor**. Four short **rails** join the legs at the top, each set **3/16″ back** from the leg faces for a shadow line. The **filter's base ring sits on the four rail tops**; the leg tops rise **1″ above them as four horns** and hold the filter with about ⅛″ to spare. Two low **stretchers** (front and back) carry one **6″ plank** that runs front to back and ends in a **half-round tongue** under the spigot, concentric with the tumbler. The plank and the stretchers form an H that braces the legs.
+
+**What makes it read balanced.** These are design choices, not rules:
+
+- **The frame is about as wide as the filter.** The rail frame is **10⅛″** over the legs against the filter's **9½″**, so the steel cylinder reads as a continuation of the wooden frame instead of a pot sitting on a table.
+- **The legs are thick where they are loaded and slim where they aren't:** 1½″ at the rails, ⅞″ at the floor. The taper starts under the rails, so the top stays crisp.
+- **The seat is at 26¾″, the lid at 49¾″**, so the filter is a bit more than half the stand's overall height (the seat is at about 54% of it). The shelf is at 18½″, about two thirds of the seat height.
+- **The footprint is 15¾″ across the feet**, about 1½ times the width at the seat, so it stands with a visible lean but not a spidery one.
+- **One plank, not a box.** The tongue carries the eye forward to the spigot and the cup, and the stretchers underneath keep the front open.
+
+## Renderings
+
+Concept views drawn from the plan dimensions (a BOROUX 3-Gallon is shown), beside a **5′10″ person** at the same scale. They are illustrations, not photographs. Click a figure to open it full size.
+
+[![Front view of the mid-century floor stand with a full BOROUX 3-Gallon beside a 5 foot 10 inch person at the same scale; the lid is at 49¾ inches, about the person's lower ribs](/static/woodworking/water-stand-mcm-render.svg)](/static/woodworking/water-stand-mcm-render.svg)
+
+[![Three-quarter view of the stand beside the same person: four tapered splayed walnut legs, four short rails under the filter, a plank on two stretchers ending in a half-round tongue with a tumbler under the spigot](/static/woodworking/water-stand-mcm-render-34.svg)](/static/woodworking/water-stand-mcm-render-34.svg)
+
+## Height
+
+| Figure | Value |
+|---|---|
+| Legs | **27¾″** vertical (26¾″ seat + 1″ horn); **28 3/16″** along the inside corner edge |
+| Seat (top of the rails = filter base) | **26¾″** (**chosen**: 6″ lower than the first study's 32¾″) |
+| Lid of a 3-Gallon on the stand | **49¾″** (23″ filter on the 26¾″ seat) |
+| Shelf top | **18½″** (**chosen**: 8¼″ under the seat) |
+| Under the spigot | shelf 18½″ to nozzle underside 27″ = **8½″** clear for a 7½″ tumbler |
+| Horns above the seat | **1″** (**chosen**, level with the top of the filter's dark base ring; the ring's height is **est.**) |
+| Rails | ⅞″ × **2¼″** (**chosen**), tops flush at the seat |
+| Leg section | **1½″ × 1½″** (**chosen**), tapering to **⅞″ × ⅞″** at the floor on the two inside faces; the taper starts **24½″** up (1.46°) |
+| Splay | **6°** in x and in y (**chosen**), **8.5°** along a diagonal; top and foot cut level |
+| Frame over the legs at the seat | **10⅛″** square (**chosen**); **9 15/16″** over the horns |
+| Footprint | **15¾″** square over the feet; **14″** between the feet's inside faces |
+| Between the rails (inside) | **8″** (the rim of a 9½″ base rides about **5⅛″** on each rail) |
+| Between the front legs at the shelf | **9 3/16″** (the plank is 6″, so there are reveals of about 1⅝″ each side) |
+| Weight | designed for a ~35 lb full filter (**est.**) |
+
+- **Why 6″ lower than the first study.** The first mid-century sketch put the seat at 32¾″ and the lid at 55¾″, about chest height. At 26¾″ the lid is **49¾″**, a comfortable reach for filling from a pitcher, and the stand is steadier (see *Stability*). It fits under a standard 54″ wall cabinet with about 4″ to spare, which is **not** enough to lift the lid; keep it out from under a cabinet, or fill the filter elsewhere.
+- **The nozzle is at 27″**, ¼″ above the seat (BOROUX puts it ¼″ above its base on its own stand); its reach (about 2⅝″) is **est.** The plank's tongue is centred **6 15/16″ in front of the axis**, under the nozzle.
+- **To change the height,** edit `SEAT` in `tools/woodworking/water_filter_stand_mcm_drawings.py` (the shelf, the taper start and the legs follow); the drawings follow, but the numbers on this page are written by hand.
+
+## Fit: which filters this takes
+
+The filter sits on the rails, so its **base ring must be wider than the 8″ between the rails** (or it falls through) and **narrower than about 9¾″** (the horns' inside corners are 9.78″ apart on the diagonal).
+
+| Filter | Base dia. | Fits? |
+|---|---|---|
+| **BOROUX 3-Gallon**, 1.8-Gallon | 9½″ | **Yes**: about ⅛″ to spare at the horns, 5⅛″ of rim on each rail |
+| Royal Berkey (3.25 gal) | 9½″ | Yes, same as the BOROUX |
+| British Berkefeld stainless 12 L | 9¾″ (246 mm) | Barely: no slack at the horns; widen `A` a little |
+| Big Berkey (2.25 gal) | 8½″ | Marginal: the rim bears only about ¼″ on each rail; add a ¼″ seat disc |
+| Travel Berkey (1.5 gal) | 7½″ | **No**: it falls between the rails without a seat disc |
+| Imperial Berkey, Crown Berkey, British Berkefeld 8.5 L | 10″ and up | **No**: widen the frame |
+
+Filter sizes are the makers' published figures, rounded; measure yours (see the [X stand](/docs/woodworking/furniture-plans/water-filter-stand/)'s table for the sources). The BOROUX's body width is not published, only its 9½″ base limit: measure the lowest 2″.
+
+## Drawings (true scale)
+
+**Elevations: front and side**
+
+[![Two elevations of the mid-century stand: from the front and from the side, with the legs, rail, stretcher, plank, a dashed BOROUX 3-Gallon and tumbler, and heights and widths dimensioned](/static/woodworking/water-stand-mcm-elevations.svg)](/static/woodworking/water-stand-mcm-elevations.svg)
+
+**Plans: at the seat and at the shelf**
+
+[![Two plans: at the seat, the four horns, the four rails and the filter's base ring; at the shelf, the legs, the two stretchers, the plank with its half-round tongue and the tumbler](/static/woodworking/water-stand-mcm-plan.svg)](/static/woodworking/water-stand-mcm-plan.svg)
+
+**Parts and joinery**
+
+[![The leg face-on with its Domino mortises and taper, the leg section with its two mortises, the top rail and the stretcher with their bevelled ends and mortises, and the plank with its slots](/static/woodworking/water-stand-mcm-parts.svg)](/static/woodworking/water-stand-mcm-parts.svg)
+
+## The numbers
+
+| Item | Value |
+|---|---|
+| Leg blank | 1½″ × 1½″ × **29″**: **28 1/16″** on the centre line between the two cuts, **28⅜″** to the long points of the compound cuts (**derived**) |
+| Legs, ends | compound mitre, **6° + 6°** (8.5° off the stick's axis), top and foot level; the four edges between the cuts are all the same length |
+| Rail | ⅞″ × 2¼″ × **7⅝″** on the long (bottom) edge, **7⅛″** on the top; both ends bevelled **6°** |
+| Rail set-back | **3/16″** behind the leg's outside face; the rail's inner face is **1 1/16″** behind it |
+| Stretcher | ¾″ × 1¼″ × **9⅝″** long edge, **9 5/16″** short edge; ends bevelled **7.4°** (6° lean + the 1.46° taper); top at **17⅞″**; the leg is **1 5/16″** wide there |
+| Plank | ⅝″ × 6″ × **15⅝″**, flush with the back stretcher's outside face; front end a **3″ radius** about the cup's centre |
+| Tongue | **2 1/16″** past the feet, **4¼″** past the front stretcher |
+| Rail Dominos (6×40) | **two** per rail end, **15/16″** (24 mm) apart, centred **25⅝″ up**; in the leg, at **25 9/16″** and **26½″** along the inside corner edge from the foot plane |
+| Stretcher Dominos (6×40) | **one** per end, in the leg at **17 9/16″** along the edge (**17¼″** up) |
+| Leg mortises | 15 mm deep (20 mm for the stretcher mortise, which leaves 15.7 mm after the taper); rail mortises 25 mm deep |
+
+How the pieces close:
+
+| Derived | Working | Result |
+|---|---|---|
+| Outside face of a leg at height z | 5 1/16″ + (26¾″ − z) × tan 6° | **5 1/16″** at the seat, **7 7/8″** at the floor |
+| Footprint | 2 × 7⅞″ | **15¾″** |
+| Rail length, long edge (z = 24½″) | 2 × (outside face − 1½″) | **7⅝″**; the short edge at the seat is **7⅛″** |
+| Stretcher bevel | atan (change in the half-gap ÷ the stretcher's height) | **7.4°** |
+| Horn clearance | √2 × (outside face at the horn top − 1½″) − 4¾″ radius | **about ⅛″** |
+| Rim on each rail | 2 × √(4¾″² − 4″²) | **5⅛″** (the rail's inner face is 4″ from the axis) |
+| Leg section at the floor | 1½″ − 2 × taper | **⅞″** (taper 5/8″ over 24½″) |
+
+## Cut list
+
+Stock: **walnut** as drawn (cherry or white oak work without changes). Finished sizes; mill a little long and trim after the joinery is cut.
+
+| Part | Qty | T × W × L | Notes |
+|---|---|---|---|
+| Legs | 4 | 1½″ × 1½″ × **29″** blank | Compound-mitre the foot end, cut the mortises, taper the two inside faces, then cut the top end level (see *Build sequence*). **Two 6×40 mortises** at the rails on each inside face and **one 6×40** at the stretcher on the face that looks along the stretcher. Make two lefts and two rights |
+| Top rails | 4 | ⅞″ × 2¼″ × **7⅝″** (long edge) | Both ends **bevelled 6°**, long edge down (7⅛″ on top); **two 6×40 mortises in each end**, cut square to the bevel |
+| Stretchers | 2 | ¾″ × 1¼″ × **9⅝″** (long edge) | Ends **bevelled 7.4°**; **one 6×40 mortise** in each end; two ¼″ × ¾″ slots across the plank up through the top face |
+| Plank | 1 | ⅝″ × **6″** × **15⅝″** | Grain running front to back; front end a 3″ radius about the cup's centre; ease the top edge ⅛″ |
+| Dominos | 20 | 6 × 40 | 16 for the rails (two per end) and 4 for the stretchers; beech is fine indoors; buy a few spares |
+| Screws | 4 | #8 × 1¼″ | Two per stretcher, up through the slots into the plank |
+
+**Board feet:** about 2.8 net; buy **about 6 bd ft** (8/4 for the legs, straight and quartersawn or rift; 5/4 for the rails, since 4/4 mills to only about ¹³⁄₁₆″; 4/4 for the stretchers and the plank).
+
+## Build sequence
+
+1. **Mill** the leg blanks to 1½″ square × 29″ (straight grain, quartersawn or rift; let them rest a day after milling), the rails to ⅞″ × 2¼″ × about 8″, the stretchers to ¾″ × 1¼″ × about 10″ and the plank to ⅝″ × 6″ × about 16″.
+2. **Mark the legs.** Pick the two faces of each leg that will be the *inside* faces (they meet at a corner) and label them. Make two lefts and two rights, so the stretcher mortise falls on the right face.
+3. **Cut the foot end.** Set the saw to a **6° bevel and a 6° mitre** (a sled or a taper jig; test on scrap, and stand a cut piece on a flat bench to check the foot comes out level against a plumb line). The cut slopes toward the outside corner.
+4. **Mortise the legs on the square stick.** Measure along the inside corner edge from the foot plane: the rail mortises are centred **25 9/16″ and 26½″**, the stretcher mortise **17 9/16″**. Cut the **two 6×40 rail mortises** (15 mm deep) in each inside face, centred **⅝″ from the outside face**, and the **one stretcher mortise** (20 mm deep) on the face that looks along the stretcher. The two rail mortises at a leg's corner clear each other by 3/16″; check on scrap. Use a story stick so all four match.
+5. **Taper the inside faces** from **24 15/16″ up the corner edge** (the underside of the rails) down to **⅞″ square at the foot**, on both inside faces: a taper jig on the table saw (see *Taper jig*; the angle is about 1.4°, not 6°), then plane or sand smooth. The outside faces stay flat. Check that the stretcher mortise still has about 15.7 mm of depth.
+6. **Cut the top end** level, parallel to the foot cut, with the legs **28 3/16″** long on the inside corner edge from foot plane to top plane. Compare all four, and ease the arrises 1/16″.
+7. **Cut the rails.** Bevel one end at **6°**, flip the board end for end (same face down) and bevel the other so the long edge measures **7⅝″**. Cut the **two 6×40 mortises** in each end, with the machine flat on the bevelled end (25 mm deep). Do the stretchers the same way at **7.4°**, one mortise per end.
+8. **Glue the side frames.** Glue each pair of legs with a rail and a stretcher (Titebond III, clamped across the legs; use the narrow mortise setting so the Dominos index exactly) on a flat bench. Check that the frame is flat and the legs are mirror images; repeat for the second side.
+9. **Join the side frames** with the other two rails and the other stretcher, and check the stand is square and stands without rocking; measure the diagonals between the horns (they must be equal) and the gap at the seat (**8″** between the rail faces).
+10. **Fit the plank.** Drill the slots in the stretchers' top faces, rest the plank on them with the back flush with the back stretcher's outside face, and screw up through the slots with the four #8 screws (no glue). Check that the tumbler sits under the nozzle's line.
+11. **Sand and finish** before the filter goes on (see *Finish*), and set the filter down on the rail tops; it should drop between the horns with about ⅛″ to spare.
+
+## Taper jig
+
+The taper is **not** cut at 6°. The 6° is the leg's lean, and it appears only in the compound mitre on the foot and top ends. The leg is a square stick, so the taper is measured along the stick: **⅝″ off each inside face over about 24⅞″, which is about 1.4°**. That is the angle the jig sets. The numbers are **derived** from the leg table above.
+
+The jig is a **carrier board with an angled rail**. It rides the rip fence, and the face being cut hangs over the blade side.
+
+**Build the jig**
+
+1. **Carrier:** ¾″ plywood or MDF, about 7″ × 36″, both long edges jointed straight. Call the blade-side edge **B** and the fence-side edge **A**.
+2. **Mark the rail line.** Measure in from B at two points:
+   - **3″ from the trailing end**, where the foot sits: **⅞″** from B.
+   - **27⅞″ from the trailing end**, which is 24⅞″ further on and is where the taper starts (**P1**): **1½″** from B.
+
+   Draw the line through them; it is angled about 1.4° to the edge.
+3. **Rail:** a straight ¾″ × 1½″ hardwood strip, its blade-side face on that line. Glue it and screw it from underneath so no screw sits in the blade's path.
+4. **Foot stop:** a small block at the trailing end, set so the stick's foot lands at the 3″ mark. Add it after the first leg, so you can check it against the layout.
+5. **Hold-downs:** two downward toggle clamps on the rail side, with their pads in the right half of the stick's top face, well clear of the cut line. Don't use sideways clamps; they would sit in the blade's path.
+
+**Cut the taper** (after the foot mitre and the mortises, before the top end is cut; see the build sequence)
+
+1. **Scribe the taper on each inside face.** Mark P1 as a square line across the face, **24 15/16″ along the inside corner edge from the foot plane**. Mark the foot end of the face ⅝″ in from the original face, and connect the two.
+2. **Set up the first cut.** Lay the stick on the carrier with one outside face down and the opposite outside face against the rail. The scribed face is the one that hangs toward the blade. Line P1 up with edge B; the foot then overhangs B by ⅝″.
+3. **Set the saw.** Set the fence so the blade plane sits on B (the carrier's width plus a hair) and raise the blade about **2⅜″**, since the stick sits on the ¾″ carrier. The first pass trims a sliver off B, which becomes the zero reference. Use the riving knife and a push stick.
+4. **Feed the head (thick) end first.** The cut starts at zero at P1 and grows toward the foot, and the waste falls away on the blade side.
+5. **Cut the second inside face.** Turn the stick 90° so an untouched outside face lies on the carrier and the other outside face is against the rail, and clamp it the same way. Never lay the tapered face down; it rocks.
+6. **Check the result.** The leg should measure **⅞″ square at the foot** and **1½″ at P1**. Clean up the saw marks with a plane or a scraper. The stretcher mortise leaves about 15.7 mm after the taper.
+
+**Test first.** Run a full-length pine scrap through the whole setup before cutting walnut, and make two lefts and two rights as the build sequence says.
+
+## Finish
+
+Water **will** drip on this stand. Use something water-resistant: wipe-on or spray polyurethane, spar varnish or a hardwax oil, with at least three coats on the rail tops, the horns, the plank and its tongue. Seal the **underside of the plank** and the cut edges of the leg ends too. A stainless filter sweats in a humid room: a thin cork or felt strip on each rail under the base ring keeps the finish from marking.
+
+## Stability and safety
+
+- **Load:** a full 3-Gallon is about 35 lb (**est.**). The four rails are ⅞″ × 2¼″ and span about 7″ between the legs: at that load they are plenty stiff, and the base ring bears on them over about 5″ each.
+- **Tipping:** with a full filter and the stand's own 9 lb (**est.**), the centre of gravity is about **34″** up, and the stand tips at about **12°** from vertical toward any side (**est.**). That takes roughly **12 lb** pulled sideways at the spigot (**est.**). The plank's tongue sticks out about 2″ past the feet at 18½″ and is a toe-stubber in a dark hallway. This is not a certification: a child hanging on the spigot or a bump from a vacuum can still do it, so **a wall anchor is cheap insurance** (a small L-bracket or a brass strap from a back leg to a stud). For more margin, widen the splay (the page's drawings assume `SPLAY_DEG` 6) or lower the seat.
+- **The horns are retainers, not a restraint.** A child can lift a filter off by the spigot; if that matters in your house, anchor the stand and add a strap.
+- **The tongue is a cantilever:** the plank is ⅝″ thick and sticks out 4¼″ from the front stretcher. A tumbler is fine; don't stand on it or set a full pitcher on the tongue.
+- **Lifting:** don't lift the stand by a rail with the filter on it.
+
+## Open questions
+
+- **Does the BOROUX base bear at its full 9½″ rim?** Only the 9½″ base limit is published. If the foot is narrower or recessed, it could miss the rails. The fix is a ¼″ seat disc, or two cross slats let into the rails. Measure the lowest 2″ of the filter and its base before cutting.
+- **The base ring's height (1″)** is an estimate, and the horn height was chosen to match it. Measure it.
+- **The compound splay.** Each leg end is a 6° + 6° compound cut, the rail ends are bevelled 6° and the stretcher ends 7.4°. The [X stand](/docs/woodworking/furniture-plans/water-filter-stand/) has none of this. Splaying the legs in **one plane only** would remove the compound cuts but cut the stability across the stand to roughly 8° of tip.
+- **The taper cut is the fussiest operation:** two tapered faces on a leaning leg. Cut it with a jig on a test blank first. A straight (untapered) ⅞″-at-the-floor leg is not an option, since it would be too thin for the mortises; a 1″ leg all the way down is.
+- **The plank's tongue** sticks about 2″ past the feet at 18½″ high. A 2½″ radius or a shorter plank would pull it in, at the cost of margin around the tumbler.
+- **A lighter leg** (1⅜″ at the rails, ¾″ at the floor) would look slimmer still, and the Domino depths still clear; I kept 1½″ for margin. Change `LEG_TOP` and `LEG_FOOT` and re-run.
+- **Rail Domino fit:** two 6×40 Dominos 24 mm apart fill 44 mm of a 57 mm rail end, and the 6° bevel tips each one by about 2.6 mm over its depth. That leaves about 3.5 mm to the rail's edge: dry-fit on scrap.
+- **Spigot height and reach** are as in the X stand's *Open questions*: the nozzle underside is ¼″ above the seat, its reach about 2⅝″ (**est.**). Check that the cup circle lands on the plank under it.
+- **Hardware:** the wall anchor and the cork pads aren't in the cut list, and neither is the glue (Titebond III).
+
+## Build log
+
+Notes from the build: dates, what changed, what to do differently next time.
+
+| Date | Completed | Feedback |
+|---|---|---|
+| | | |
+
+<!--
+machine-readable provenance (not rendered; kept for later regeneration/audit)
+provenance:
+  tags: [maker, derived, chosen, est.]
+  generators:
+    - tools/woodworking/water_filter_stand_mcm_drawings.py
+    - tools/woodworking/water_filter_stand_mcm_render.py
+  notes: |
+    **(maker)** = a filter maker's published figures, rounded (see the X stand). **(derived)** = worked out from those and the chosen figures so everything closes. **(chosen)** = a design decision of mine (the 6″-lower seat, the 6° splay, the taper, the section sizes). **(est.)** = a guess I couldn't verify (the base ring's height, the nozzle's reach, weights). The design began as a Fable-model study rendered in the scratchpad; this page lowers it 6″ and adds the plan. The drawings and both renders come from the two scripts above (run water_filter_stand_mcm_drawings.py; it calls the render); the tables on this page are written by hand from its printout.
+-->
