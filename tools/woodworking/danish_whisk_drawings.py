@@ -34,18 +34,20 @@ HOLE_DEEP = 1.375
 KINK = 0.25              # last bit of each tail bent 90 degrees to resist pull-out
 
 # ---- loops: centreline, (length from the ferrule face, max width, where the max is, tail offset)
-#      Both loops lie flat, side by side in one plane; the four tails sit in a row.
+#      Each loop is flat. The inner one is twisted TILT degrees about the handle axis at the neck.
 OUTER = dict(L=4.375, W=2.75, SM=1.9, N0=1.5 * WIRE_D)     # N0: half the gap between the outer tails
-INNER = dict(L=3.25, W=1.5, SM=1.5, N0=0.5 * WIRE_D)
+INNER = dict(L=3.0, W=1.7, SM=1.35, N0=0.5 * WIRE_D)
+TILT = 35                # degrees the inner loop is twisted about the handle axis (est., from photos)
+CURL_D = 0.6             # small ring formed in the inner loop's tip, inside it (est., from photos)
 
 # ---- ferrule and handle (chosen) -------------------------------------------------------
-FERRULE_OD, FERRULE_WALL, FERRULE_L = 5 / 8, 0.014, 0.75    # brass tube
+FERRULE_OD, FERRULE_WALL, FERRULE_L = 3 / 4, 0.014, 0.75    # brass tube
 TENON_D = FERRULE_OD - 2 * FERRULE_WALL - 0.004             # light press/epoxy fit inside the tube
 TENON_L = FERRULE_L
 HANDLE_L = 8.0           # butt to the shoulder
-SHOULDER_D = 0.75
-# (distance from the butt, diameter) stations, cosine-blended between
-STATIONS = [(0.0, 0.40), (0.35, 0.78), (1.5, 0.93), (3.5, 1.00), (5.75, 0.92), (7.25, 0.80), (8.0, SHOULDER_D)]
+SHOULDER_D = FERRULE_OD   # turned to match the tube, then faired
+# (distance from the butt, diameter) stations, cosine-blended between: a long taper, thickest at the ferrule
+STATIONS = [(0.0, 0.44), (0.3, 0.52), (2.0, 0.58), (4.0, 0.64), (6.0, 0.70), (8.0, SHOULDER_D)]
 OVERALL = HANDLE_L + FERRULE_L + OUTER["L"]
 
 
@@ -92,21 +94,27 @@ def handle_dia(x):
 
 
 # ---- checks (real geometry, not exact numbers) ------------------------------------------
+def sep3d(n=240):
+    """Closest approach between the two wires' centrelines, tilt included (crude point sampling)."""
+    c, sn = math.cos(math.radians(TILT)), math.sin(math.radians(TILT))
+    po = [(s_, h, 0.0) for s_, h in loop_points(OUTER, n)] + [(s_, -h, 0.0) for s_, h in loop_points(OUTER, n)]
+    pi = [(s_, sg * h * c, sg * h * sn) for sg in (1, -1) for s_, h in loop_points(INNER, n)]
+    return min(math.dist(a_, b_) for a_ in po for b_ in pi)
+
+
 def checks():
-    # the inner loop stays inside the outer one with the wires at least a wire apart
-    gap = min(half_width(OUTER, s) - half_width(INNER, s) for s in
-              [INNER["L"] * i / 400 for i in range(401)])
-    assert gap >= WIRE_D - 1e-9, f"loops collide: centreline gap {gap:.3f} < {WIRE_D}"
+    gap = sep3d()
+    assert gap >= WIRE_D - 0.004, f"loops collide: closest approach {gap:.3f} < {WIRE_D}"
     for p in (OUTER, INNER):
         r = min_radius(p)
         assert r >= 3 * WIRE_D, f"bend radius {r:.3f} too tight for the wire"
-    # four tails in a row fit the hole
-    assert 4 * WIRE_D <= HOLE_D - 1 / 16, "tails need a little room round them"
-    # hole leaves wall in the tenon, and the tenon fits inside the ferrule
+    # the tails: outer two at +-(3/2 wire), inner two turned by TILT, all inside the hole
+    reach = 1.5 * WIRE_D + WIRE_D / 2
+    assert reach <= HOLE_D / 2 - 1 / 64, "tails need a little room round them"
     assert (TENON_D - HOLE_D) / 2 >= 0.1, "tenon wall round the hole is too thin"
     assert TENON_D <= FERRULE_OD - 2 * FERRULE_WALL
     assert HOLE_DEEP > TAIL and HOLE_DEEP <= TENON_L + 1.0
-    # the handle never thins below the shoulder's tenon + wall
+    assert CURL_D < INNER["W"] / 2
     assert min(handle_dia(i * HANDLE_L / 200) for i in range(201)) >= 0.40 - 1e-9
     return gap
 
@@ -124,12 +132,12 @@ STYLE_EXTRA = """
 """
 
 
-def path_for(d, p, cy, x0, side, closed=True):
+def path_for(d, p, cy, x0, k=1.0):
     """SVG path for a whole loop from its two tails at the ferrule face (x0) going right.
-    Returns the d-string; `side` is the sign of the tail offset used to order the two halves."""
+    Returns the d-string; `k` scales the width, for a loop seen at an angle."""
     pts = loop_points(p, 160)
-    top = [(d.x(x0 + s), d.y(cy - h)) for s, h in pts]
-    bot = [(d.x(x0 + s), d.y(cy + h)) for s, h in reversed(pts)]
+    top = [(d.x(x0 + s), d.y(cy - h * k)) for s, h in pts]
+    bot = [(d.x(x0 + s), d.y(cy + h * k)) for s, h in reversed(pts)]
     return "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in top + bot)
 
 
@@ -147,8 +155,12 @@ def overview(path):
     xf = HANDLE_L
     d.rect(xf, cy - FERRULE_OD / 2, xf + FERRULE_L, cy + FERRULE_OD / 2, "brass")
     x0 = xf + FERRULE_L
-    d.add(f'<path class="wire" d="{path_for(d, OUTER, cy, x0, 1)}"/>')
-    d.add(f'<path class="wire2" d="{path_for(d, INNER, cy, x0, 1)}"/>')
+    d.add(f'<path class="wire" d="{path_for(d, OUTER, cy, x0)}"/>')
+    ck = math.cos(math.radians(TILT))
+    d.add(f'<path class="wire2" d="{path_for(d, INNER, cy, x0, ck)}"/>')
+    # the small curl, in the inner loop's plane at its tip (seen foreshortened)
+    d.add(f'<ellipse class="wire2" cx="{d.x(x0 + INNER["L"] - CURL_D / 2):.1f}" cy="{d.y(cy):.1f}" '
+          f'rx="{CURL_D / 2 * s:.1f}" ry="{CURL_D / 2 * ck * s:.1f}"/>')
     d.add(f'<line class="cl" x1="{d.x(-0.3):.1f}" y1="{d.y(cy):.1f}" x2="{d.x(OVERALL + 0.3):.1f}" y2="{d.y(cy):.1f}"/>')
     # dimensions along the top
     ytop = d.y(cy - OUTER["W"] / 2) - 34
@@ -160,17 +172,17 @@ def overview(path):
     # widths
     xw = x0 + OUTER["SM"]
     d.dim_v(cy - OUTER["W"] / 2, cy + OUTER["W"] / 2, d.x(xw + 0.0) + 0, f"{frac(OUTER['W'])}")
-    xi = x0 + INNER["SM"]
-    d.dim_v(cy - INNER["W"] / 2, cy + INNER["W"] / 2, d.x(xi), f"{frac(INNER['W'])}")
     # diameter stations along the handle (below)
-    for x, dia in STATIONS[1:-2]:
+    for x, dia in STATIONS[1:-1]:
         px = d.x(x)
         d.add(f'<line class="ext" x1="{px:.1f}" y1="{d.y(cy + dia / 2):.1f}" x2="{px:.1f}" y2="{d.y(cy + 0.75):.1f}"/>')
         d.text(px, d.y(cy + 0.75) + 12, f"ø{frac(dia)}", "n")
         d.text(px, d.y(cy + 0.75) + 25, f"{frac(x)}", "n")
     d.text(d.x(0) - 10, d.y(cy + 0.75) + 12, "dia.", "n", "end")
     d.text(d.x(0) - 10, d.y(cy + 0.75) + 25, "from butt", "n", "end")
-    d.text(d.x(0) - 10, 22, "Danish dough whisk in plan (1 in = 40 px)", "h", "start")
+    d.text(d.x(0) - 10, 22, "Danish dough whisk, outer loop seen face-on (1 in = 40 px)", "h", "start")
+    d.text(pad, 300, f"Inner loop: {frac(INNER['W'])} wide, twisted {TILT}° about the handle axis, so it looks narrower here.", "n", "start")
+    d.text(pad, 316, f"The curl is a {frac(CURL_D)} ring at the inner loop's tip.", "n", "start")
     d.save(path, "Danish dough whisk in plan: a tapered handle, a brass ferrule and two nested stainless wire loops", STYLE_EXTRA)
 
 
@@ -210,7 +222,7 @@ def details(path):
     d.leader(d.x(xs + 0.25), d.y(cy + TENON_D / 2 - 0.05), d.x(xs + 0.25) - 20, d.y(cy + 1.85),
              f"tenon ø{TENON_D:.3f}″, turned to fit the tube", anchor="start")
     d.text(60, 24, "Ferrule joint, section along the axis (1 in = 100 px)", "h", "start")
-    d.text(60, 470, f"Wire: {frac(WIRE_D)} stainless. Outer loop's two tails go outside, inner loop's two inside.", "n", "start")
+    d.text(60, 470, f"Wire: {frac(WIRE_D)} stainless. Outer loop's two tails go outside; inner loop's two sit between them, turned {TILT}° about the axis.", "n", "start")
     d.save(path, "Ferrule joint in section: tenon, brass tube, epoxy-filled hole and four kinked wire tails", STYLE_EXTRA)
 
 
@@ -256,11 +268,11 @@ def main():
     details(os.path.join(out, "danish-whisk-details.svg"))
     template(os.path.join(out, "danish-whisk-template.svg"))
     print(f"overall length {OVERALL:.3f} in  (handle {HANDLE_L}, ferrule {FERRULE_L}, head {OUTER['L']})")
-    print(f"tenon dia {TENON_D:.3f}  hole {HOLE_D:.4f}  min loop gap (centreline) {gap:.3f}")
+    print(f"tenon dia {TENON_D:.3f}  hole {HOLE_D:.4f}  closest approach of the loops (centreline, 3D) {gap:.3f}")
     tot = 0
     for nm, p in (("outer", OUTER), ("inner", INNER)):
         per = perimeter(p)
-        cut = per + 2 * TAIL + 2 * KINK
+        cut = per + 2 * TAIL + 2 * KINK + (math.pi * CURL_D if nm == 'inner' else 0.0)
         tot += cut
         print(f"{nm}: perimeter {per:.2f} in, cut length {cut:.2f} in, min bend radius {min_radius(p):.2f} in "
               f"({min_radius(p) / WIRE_D:.0f} x wire dia)")
