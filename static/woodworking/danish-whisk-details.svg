@@ -34,10 +34,10 @@
 </style>
 <rect class="bg" width="1000" height="500"/>
 <polygon class="wood" points="60.0,200.0 240.0,202.5 240.0,277.5 60.0,280.0"/>
-<rect class="wood" x="240.00" y="210.35" width="75.00" height="59.30"/>
+<rect class="wood" x="240.00" y="204.10" width="75.00" height="71.80"/>
 <rect class="epoxy" x="177.50" y="224.38" width="137.50" height="31.25"/>
-<rect class="brass" x="240.00" y="208.75" width="75.00" height="4.00"/>
-<rect class="brass" x="240.00" y="267.25" width="75.00" height="4.00"/>
+<rect class="brass" x="240.00" y="202.50" width="75.00" height="4.00"/>
+<rect class="brass" x="240.00" y="273.50" width="75.00" height="4.00"/>
 <path class="wire" d="M385.0,230.6 L190.0,230.6 L190.0,205.6"/>
 <path class="wire" d="M385.0,236.9 L190.0,236.9 L190.0,211.9"/>
 <path class="wire" d="M385.0,243.1 L190.0,243.1 L190.0,268.1"/>
@@ -51,8 +51,8 @@
 <line class="ext" x1="315.0" y1="335.0" x2="315.0" y2="260.0"/>
 <line class="dim" x1="177.5" y1="335.0" x2="315.0" y2="335.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="246.2" y="350.0" text-anchor="middle">hole 1⅜″ deep</text>
-<line class="dim" x1="410.0" y1="208.8" x2="410.0" y2="271.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(424.0,240.0) rotate(-90)" text-anchor="middle">ø⅝″ OD tube</text>
+<line class="dim" x1="410.0" y1="202.5" x2="410.0" y2="277.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(424.0,240.0) rotate(-90)" text-anchor="middle">ø¾″ OD tube</text>
 <line class="ext" x1="345.0" y1="224.4" x2="315.0" y2="224.4"/>
 <line class="ext" x1="345.0" y1="255.6" x2="315.0" y2="255.6"/>
 <line class="dim" x1="345.0" y1="224.4" x2="345.0" y2="255.6" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -62,8 +62,8 @@
 <text class="n" x="73.0" y="114.0" text-anchor="start">shoulder ø¾″</text>
 <line class="ext" x1="190.0" y1="274.4" x2="170.0" y2="390.0"/>
 <text class="n" x="173.0" y="394.0" text-anchor="start">four tails, 1¼″ in, last ¼″ kinked</text>
-<line class="ext" x1="265.0" y1="264.7" x2="245.0" y2="425.0"/>
-<text class="n" x="248.0" y="429.0" text-anchor="start">tenon ø0.593″, turned to fit the tube</text>
+<line class="ext" x1="265.0" y1="270.9" x2="245.0" y2="425.0"/>
+<text class="n" x="248.0" y="429.0" text-anchor="start">tenon ø0.718″, turned to fit the tube</text>
 <text class="h" x="60.0" y="24.0" text-anchor="start">Ferrule joint, section along the axis (1 in = 100 px)</text>
-<text class="n" x="60.0" y="470.0" text-anchor="start">Wire: 1/16″ stainless. Outer loop's two tails go outside, inner loop's two inside.</text>
+<text class="n" x="60.0" y="470.0" text-anchor="start">Wire: 1/16″ stainless. Outer loop's two tails go outside; inner loop's two sit between them, turned 35° about the axis.</text>
 </svg>
