@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="Ferrule joint in section: tenon, brass tube, epoxy-filled hole and four kinked wire tails">
+<title>Ferrule joint in section: tenon, brass tube, epoxy-filled hole and four kinked wire tails</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wire{fill:none;stroke:#4d5560;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  .wire2{fill:none;stroke:#7b8591;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  .brass{fill:#e0bd5a;stroke:#6b5420;stroke-width:1.3}
+  .cut{fill:none;stroke:#c0392b;stroke-width:1.4}
+  .thin{fill:none;stroke:#555;stroke-width:.9}
+  .cl{stroke:#999;stroke-width:.8;stroke-dasharray:8 3 2 3}
+  .epoxy{fill:#f0e6a8;stroke:#a89a40;stroke-width:.8}
+</style>
+<rect class="bg" width="1000" height="500"/>
+<polygon class="wood" points="60.0,200.0 240.0,202.5 240.0,277.5 60.0,280.0"/>
+<rect class="wood" x="240.00" y="210.35" width="75.00" height="59.30"/>
+<rect class="epoxy" x="177.50" y="224.38" width="137.50" height="31.25"/>
+<rect class="brass" x="240.00" y="208.75" width="75.00" height="4.00"/>
+<rect class="brass" x="240.00" y="267.25" width="75.00" height="4.00"/>
+<path class="wire" d="M385.0,230.6 L190.0,230.6 L190.0,205.6"/>
+<path class="wire" d="M385.0,236.9 L190.0,236.9 L190.0,211.9"/>
+<path class="wire" d="M385.0,243.1 L190.0,243.1 L190.0,268.1"/>
+<path class="wire" d="M385.0,249.4 L190.0,249.4 L190.0,274.4"/>
+<line class="cl" x1="50.0" y1="240.0" x2="395.0" y2="240.0"/>
+<line class="ext" x1="240.0" y1="145.0" x2="240.0" y2="200.0"/>
+<line class="ext" x1="315.0" y1="145.0" x2="315.0" y2="200.0"/>
+<line class="dim" x1="240.0" y1="145.0" x2="315.0" y2="145.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="277.5" y="140.0" text-anchor="middle">ferrule ¾″</text>
+<line class="ext" x1="177.5" y1="335.0" x2="177.5" y2="260.0"/>
+<line class="ext" x1="315.0" y1="335.0" x2="315.0" y2="260.0"/>
+<line class="dim" x1="177.5" y1="335.0" x2="315.0" y2="335.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="246.2" y="350.0" text-anchor="middle">hole 1⅜″ deep</text>
+<line class="dim" x1="410.0" y1="208.8" x2="410.0" y2="271.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(424.0,240.0) rotate(-90)" text-anchor="middle">ø⅝″ OD tube</text>
+<line class="ext" x1="345.0" y1="224.4" x2="315.0" y2="224.4"/>
+<line class="ext" x1="345.0" y1="255.6" x2="315.0" y2="255.6"/>
+<line class="dim" x1="345.0" y1="224.4" x2="345.0" y2="255.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(339.0,240.0) rotate(-90)" text-anchor="middle"></text>
+<text class="t" x="353.0" y="270.0" text-anchor="start">ø5/16″</text>
+<line class="ext" x1="200.0" y1="205.0" x2="70.0" y2="110.0"/>
+<text class="n" x="73.0" y="114.0" text-anchor="start">shoulder ø¾″</text>
+<line class="ext" x1="190.0" y1="274.4" x2="170.0" y2="390.0"/>
+<text class="n" x="173.0" y="394.0" text-anchor="start">four tails, 1¼″ in, last ¼″ kinked</text>
+<line class="ext" x1="265.0" y1="264.7" x2="245.0" y2="425.0"/>
+<text class="n" x="248.0" y="429.0" text-anchor="start">tenon ø0.593″, turned to fit the tube</text>
+<text class="h" x="60.0" y="24.0" text-anchor="start">Ferrule joint, section along the axis (1 in = 100 px)</text>
+<text class="n" x="60.0" y="470.0" text-anchor="start">Wire: 1/16″ stainless. Outer loop's two tails go outside, inner loop's two inside.</text>
+</svg>
