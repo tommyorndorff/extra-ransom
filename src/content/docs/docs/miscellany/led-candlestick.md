@@ -30,7 +30,7 @@ All sizes are millimetres. **(stated)** is from the shop listing, **(est.)** is 
 | Diffuser | Ø9.5 × 40 **(est.)** | 1.2 mm wall, white or natural filament. |
 | Finger ring | Ø20 × 7, Ø14 hole **(est.)** | Part of the cap, sunk 3 mm into the cone so it needs no support. |
 
-**How it differs from the bought lamp.** The original is spun or cast metal and charges on a dock or by USB. This one has a painted printed base, a real brass stem, and a USB-C socket in the bowl wall. The original's light looks like a solid glowing rod; a 25 mm filament inside a 40 mm printed tube will be brighter in the middle than at the ends.
+**How it differs from the bought lamp.** The original is spun or cast metal and charges on a dock or by USB. This one has a painted printed base, a real brass stem, and a USB-C socket in the bowl wall, and a printed cradle that holds the battery still. The original's light looks like a solid glowing rod; a 25 mm filament inside a 40 mm printed tube will be brighter in the middle than at the ends.
 
 **Why only the collar is touch-sensitive.** The collar is wired to a touch pin and the stem is wired to ground. That way you can lift the lamp by its stem or ring without changing the light, as on the original.
 
@@ -42,7 +42,7 @@ All sizes are millimetres. **(stated)** is from the shop listing, **(est.)** is 
 
 ## Files
 
-- STLs, in print orientation: [`bowl.stl`](/static/led-candlestick/bowl.stl), [`cap.stl`](/static/led-candlestick/cap.stl), [`diffuser.stl`](/static/led-candlestick/diffuser.stl), [`coupler.stl`](/static/led-candlestick/coupler.stl).
+- STLs, in print orientation: [`bowl.stl`](/static/led-candlestick/bowl.stl), [`cap.stl`](/static/led-candlestick/cap.stl), [`diffuser.stl`](/static/led-candlestick/diffuser.stl), [`coupler.stl`](/static/led-candlestick/coupler.stl), and the optional [`stem.stl`](/static/led-candlestick/stem.stl) (see [Optional printed stem](#optional-printed-stem)).
 - [`generate_candlestick.py`](/static/led-candlestick/generate_candlestick.py) writes the STLs, the previews and the drawings on this page from one parameter block. Edit it and re-run `python3 generate_candlestick.py` (needs `pip install manifold3d trimesh numpy matplotlib`). Each run checks that the parts are watertight and that the board, battery, tube and collar don't collide with the prints or each other.
 - Firmware: `firmware/led-candlestick/` in the site's repository (PlatformIO).
 
@@ -75,6 +75,9 @@ Bambu P1S, soldering iron (also sets the inserts), multimeter, razor saw or fine
 | `bowl` | Floor on the bed | 0.2 mm layers, 4 walls. No supports; the USB window bridges 13 mm. |
 | `diffuser` | Closed end on the bed | White or natural, 0.12 mm layers, 5 mm brim, slow outer wall. It is 58 mm tall on a 9.5 mm footprint. Print two. |
 | `coupler` | Flange on the bed | Black. Print a few. |
+| `stem` (optional) | Standing on its end | 0.12 mm layers, 4 walls, 5 mm brim, slow. 179 mm tall on a 9.5 mm footprint, so keep the print area draught-free. Replaces the brass tube and the coupler. |
+
+[![Bowl cut in half along its length: the USB-C slot at the left end, the battery cradle's side wall and end stops, and a screw column](/static/led-candlestick/previews/bowl_section.png)](/static/led-candlestick/previews/bowl_section.png)
 
 [![Exploded render of the base: bowl with the board, battery lifted, cap above](/static/led-candlestick/previews/base_exploded.png)](/static/led-candlestick/previews/base_exploded.png)
 
@@ -143,9 +146,18 @@ Do this on a breadboard before anything is glued.
 1. Solder R2 and R3 to Q1's legs, and R1 in line with the anode wire, as a small free-standing bundle. Sleeve everything in heat-shrink.
 2. Solder the wires to the FireBeetle's pads: 3V3, GND (three wires share it: emitter, R3 and stem), GPIO25 and GPIO13. Leave about 60 mm of slack between the cap and the board so the base can be opened.
 3. Stick the FireBeetle to the bowl floor between the rails with foam tape, parts up, with its USB-C socket in the window and its far end against the end stop. Plug a cable in to check it reaches.
-4. Lay the battery on the rails with its lead toward the board. Tuck the transistor bundle beside the board. Add a foam pad on the battery so the cap holds it down.
+4. Drop the battery into the cradle (the printed walls either side and at both ends; it should go in by hand with about 0.3 mm to spare) with its lead toward the board. Stick a 2 mm foam pad on top of it, since the cap's underside is 2 mm above the battery and will squeeze the pad, so the cell can't rattle or lift. Tuck the transistor bundle beside the board.
 5. With your hands off the collar, plug in the battery. One blink.
 6. Close the base without pinching wires and fit the three screws from below. Stick on the bumpers.
+
+## Optional printed stem
+
+For a lamp with no brass, print `stem.stl` instead of cutting the tube. It has the brass tube's 9.525 mm outside diameter, so the neck socket, collar and diffuser are unchanged; inside is a 6.2 mm bore for the wires. Its 179 mm replaces both the 178 mm tube and the coupler (the diffuser's nose glues straight into the top of the bore, and the collar sits on the stem's top edge where the coupler's flange was).
+
+- In the build steps, skip the coupler (step 4.5), the ground wire ("Stem and cap", step 1) and the CA on the coupler's spigot. Glue the diffuser's nose into the stem's bore instead and feed the three wires down it. The stem is no longer grounded, so check the touch readings and adjust `TOUCH_RATIO`.
+- The 1.66 mm wall is plenty stiff in PETG, but a 179 mm tube will flex more than brass. Print it in PETG or ASA and don't use PLA. Print with a brim and check it's straight before gluing it into the socket.
+- Finish it like the base (filler primer, then metallic paint). It won't pass for brass up close.
+- The generator's fit check covers it (no collision with the cap, collar or diffuser).
 
 ## Finish
 
@@ -170,7 +182,8 @@ Do this on a breadboard before anything is glued.
 - **Filament through the bore:** the diffuser's bore is 4 mm. I don't have the filament's width; if it won't pass, raise `BORE_D` (up to about 4.6).
 - **Touch through a grounded stem:** the touch wire runs 180 mm inside a grounded tube next to the PWM'd LED wires. That adds capacitance and maybe noise. If the readings are poor, twist the two LED wires together, or disconnect the stem's ground wire (the stem will then be slightly touch-sensitive too).
 - **Battery plug:** I haven't checked where the FireBeetle's battery socket points. The rails stop 12 mm short of the USB end to leave room, but confirm the plug clears the wall.
-- **USB-C height:** the window assumes 1 mm tape under a 1.6 mm board. The window is 7.5 mm tall, so there is about 2 mm of slack either way.
+- **USB-C window:** tightened after the first print from 13 × 7.5 to an 11.5 × 6.0 mm slot with round ends, centred on the connector (1 mm tape under a 1.6 mm board). It leaves about 1.3 mm either way around the 9 × 3.3 mm socket, and a cable's moulded head is often 10 to 12 mm wide, so measure yours with calipers and set `USB_W` / `USB_H` before printing again.
+- **Battery cradle:** the walls leave 0.3 mm around the 10 × 34 × 50 mm cell (`CRADLE_CLR`). Real pouch cells swell and vary by a millimetre or two; if yours won't drop in, raise `CRADLE_CLR`.
 - **Battery sense pin:** GPIO34, as assumed for the e-ink frames. Set `PIN_BATTERY_ADC` to -1 if the reading is wrong.
 - **Run time:** about 30 hours at 100% and more at 30% is arithmetic (2000 mAh over roughly 35 mA for the LED plus 30 mA for the ESP32 at 80 MHz), not a measurement.
 - **Even glow:** if the ends of the diffuser look dark, try a thicker wall, a wrap of baking paper inside, or sanding the outside.
