@@ -52,6 +52,7 @@ COLLAR_L = 12.0            # brass touch collar, cut from the same tube
 GAP_L = 1.0                # coupler flange = the insulating line under the collar
 DIFF_L = 40.0              # exposed diffuser
 DIFF_WALL = 1.2
+STEM_BORE_D = 6.2          # printed stem: wire bore, takes the diffuser's 6 mm nose
 SPIGOT_CLR = 0.12          # on diameter, printed spigots into the brass tube
 COUPLER_SPIGOT_L = 10.0
 NOSE_D, NOSE_L = 6.0, 6.0  # diffuser nose that plugs into the coupler
@@ -71,12 +72,15 @@ BOARD_L, BOARD_W = 60.0, 25.4          # FireBeetle 2 ESP32-E (stated)
 BOARD_CLR = 0.4
 BOARD_USB_X = -40.5                    # x of the board's USB end
 TAPE_T, PCB_T, BOARD_STACK = 1.0, 1.6, 4.5   # foam tape, PCB, tallest part above the PCB (est.)
-USB_W, USB_H = 13.0, 7.5               # window for the plug's overmold
+USB_W, USB_H = 11.5, 6.0               # stadium window for the plug's overmold (was 13 x 7.5; measure your cable's head)
 RAIL_T = 2.0
 RAIL_X = (-28.0, 18.0)
 Z_SHELF = 10.0                         # rail tops = underside of the battery
 BATT = (50.0, 34.0, 10.0)               # L (x), W (y), T
 BATT_X0 = -38.0
+CRADLE_CLR = 0.3                       # battery to its retaining walls, per side / end
+CRADLE_T = 1.6                         # retaining wall thickness
+CRADLE_H = 6.0                         # walls stand this far above the shelf
 RING_OD, RING_ID, RING_W = 20.0, 14.0, 7.0
 RING_R = 40.0                          # ring centre, from the lamp axis
 RING_SINK = 3.0                        # how far the ring is sunk into the cone
@@ -135,6 +139,37 @@ def cyl(x, y, z0, z1, d):
 
 # ---------------------------------------------------------------------------------------------
 
+def usb_window():
+    """Stadium (slot) cut through the wall at the USB end, along x."""
+    r = USB_H / 2
+    x0, x1 = -R_RIM - 5, BOARD_USB_X
+    slot = box(x0, x1, -(USB_W / 2 - r), USB_W / 2 - r, USB_Z - r, USB_Z + r)
+    for y in (USB_W / 2 - r, -(USB_W / 2 - r)):
+        slot += Manifold.cylinder(x1 - x0, r, r, SEG).rotate((0, 90, 0)).translate((x0, y, USB_Z))
+    return slot
+
+
+def battery_cradle():
+    """Walls that stop the battery sliding or rattling: two side walls, a -x end wall either
+    side of the board, and a +x stop on the rails. The cap's foam pad takes up the height."""
+    yb = BATT[1] / 2 + CRADLE_CLR
+    xa = BATT_X0 - CRADLE_CLR
+    xb = BATT_X0 + BATT[0] + CRADLE_CLR
+    top = Z_SHELF + CRADLE_H
+    half = BOARD_W / 2 + BOARD_CLR
+    c = None
+    for s in (1, -1):
+        y0, y1 = sorted((s * yb, s * (yb + CRADLE_T)))
+        parts = [box(xa - CRADLE_T, xb + CRADLE_T, y0, y1, FLOOR_T - 0.1, top)]   # side wall, stands on the floor
+        y0, y1 = sorted((s * half, s * (yb + CRADLE_T)))
+        parts.append(box(xa - CRADLE_T, xa, y0, y1, FLOOR_T - 0.1, top))           # -x end, outside the board
+        y0, y1 = sorted((s * half, s * (half + RAIL_T)))
+        parts.append(box(xb, xb + CRADLE_T, y0, y1, Z_SHELF - 0.1, top))           # +x stop, on the rails
+        for q in parts:
+            c = q if c is None else c + q
+    return c
+
+
 def part_bowl():
     outer = bowl_profile()
     lip = [(R_RIM - WALL + LIP_T, Z_SEAM), (R_RIM - WALL + LIP_T, Z_SEAM + LIP_H), (0, Z_SEAM + LIP_H)]
@@ -154,7 +189,8 @@ def part_bowl():
     for x, y in COLS:
         body -= cyl(x, y, -1, Z_SEAM + 1, M3_CLEAR)
         body -= cyl(x, y, -1, M3_HEAD_H, M3_HEAD_D)
-    body -= box(-R_RIM - 5, BOARD_USB_X, -USB_W / 2, USB_W / 2, USB_Z - USB_H / 2, USB_Z + USB_H / 2)
+    body += battery_cradle()
+    body -= usb_window()
     return body
 
 
@@ -172,6 +208,14 @@ def part_cap():
     for x, y in COLS:
         body -= cyl(x, y, Z_SEAM - 1, Z_SEAM + INSERT_DEPTH, INSERT_D)
     return body
+
+
+def part_stem():
+    """Optional printed stem: replaces the brass tube and the coupler. z = 0 at the bottom (the
+    socket seat); the top butts against the brass collar, and the diffuser's nose glues into the bore."""
+    L = Z_COLLAR - Z_TUBE_SEAT
+    return Manifold.cylinder(L, TUBE_OD / 2, TUBE_OD / 2, SEG) - \
+        Manifold.cylinder(L + 2, STEM_BORE_D / 2, STEM_BORE_D / 2, SEG).translate((0, 0, -1))
 
 
 def part_diffuser():
@@ -207,6 +251,22 @@ def dummies():
     tube = cyl(0, 0, Z_TUBE_SEAT, Z_TUBE_TOP, TUBE_OD) - cyl(0, 0, Z_TUBE_SEAT - 1, Z_TUBE_TOP + 1, TUBE_ID)
     collar = cyl(0, 0, Z_COLLAR, Z_DIFF, TUBE_OD) - cyl(0, 0, Z_COLLAR - 1, Z_DIFF + 1, TUBE_ID)
     return {"board": board, "battery": batt, "tube": tube, "collar": collar}
+
+
+def stem_check():
+    problems = []
+    stem = part_stem().translate((0, 0, Z_TUBE_SEAT))
+    diff = part_diffuser().translate((0, 0, Z_DIFF))
+    collar = dummies()["collar"]
+    for n, m in (("cap", part_cap()), ("diffuser", diff), ("collar", collar)):
+        v = (stem ^ m).volume()
+        if v > 0.5:
+            problems.append(f"printed stem intersects {n} ({v:.1f} mm3)")
+    if (TUBE_OD - STEM_BORE_D) / 2 < 1.2:
+        problems.append("printed stem wall is under 1.2 mm")
+    if STEM_BORE_D < NOSE_D + 0.1:
+        problems.append("stem bore will not take the diffuser nose")
+    return problems
 
 
 def fit_check():
@@ -247,6 +307,7 @@ PARTS = {
     "cap": (part_cap, (0.72, 0.58, 0.30)),
     "diffuser": (lambda: flipped(part_diffuser()), (0.92, 0.90, 0.84)),
     "coupler": (lambda: flipped(part_coupler()), (0.25, 0.25, 0.27)),
+    "stem": (part_stem, (0.72, 0.58, 0.30)),
 }
 
 
@@ -486,11 +547,17 @@ def draw_plan():
         d.rect(RAIL_X[0], RAIL_X[1], y0, y1, "cut")
     ex = BOARD_USB_X + BOARD_L + BOARD_CLR
     d.rect(ex, ex + 2, -6, 6, "cut")
+    yb = BATT[1] / 2 + CRADLE_CLR
+    xa, xb = BATT_X0 - CRADLE_CLR, BATT_X0 + BATT[0] + CRADLE_CLR
+    for s in (1, -1):
+        d.rect(xa - CRADLE_T, xb + CRADLE_T, *sorted((s * yb, s * (yb + CRADLE_T))), "cut")
+        d.rect(xa - CRADLE_T, xa, *sorted((s * half, s * (yb + CRADLE_T))), "cut")
+        d.rect(xb, xb + CRADLE_T, *sorted((s * half, s * (half + RAIL_T))), "cut")
     d.poly([(BATT_X0, -BATT[1] / 2), (BATT_X0 + BATT[0], -BATT[1] / 2), (BATT_X0 + BATT[0], BATT[1] / 2), (BATT_X0, BATT[1] / 2)], "hid")
     for x, y in COLS:
         d.circle(x, y, COL_D, "cut")
         d.circle(x, y, M3_CLEAR, "void")
-    d.rect(-R_RIM - 1, BOARD_USB_X, -USB_W / 2, USB_W / 2, "void")
+    d.rect(-R_RIM - 1, BOARD_USB_X, -USB_W / 2, USB_W / 2, "void")  # outline of the stadium window
     d.rect(RING_R - RING_OD / 2, RING_R + RING_OD / 2, -RING_W / 2, RING_W / 2, "hid")
     d.circle(0, 0, WIRE_HOLE_D, "hid")
     d.dim_h(-R_RIM, R_RIM, 0, d.Y(-R_RIM) + 36, f"Ø{mm(BASE_D)}")
@@ -501,6 +568,7 @@ def draw_plan():
     d.note(RING_R, RING_W / 2, 600, 250, "finger ring (on the cap)")
     d.note(-R_RIM + 2, -USB_W / 2, 50, 440, "USB-C window")
     d.note(ex + 1, 5, 560, 300, "end stop")
+    d.note(xb + 1, yb + 1, 560, 120, f"battery cradle: walls {mm(CRADLE_T)} thick, {mm(CRADLE_H)} above the shelf")
     d.note(COLS[1][0], COLS[1][1], 470, 90, f"3 columns Ø{mm(COL_D)}, Ø{mm(M3_CLEAR)} through")
     d.note(0, 0, 500, 420, f"Ø{mm(WIRE_HOLE_D)} wire hole in the cap, over the battery")
     d.save("candlestick-base-plan.svg", "Bowl: plan from above, cap removed (mm)")
@@ -631,8 +699,12 @@ def main():
               (to_trimesh(d["battery"].translate((0, 0, 22))), (0.85, 0.65, 0.15)),
               (to_trimesh(part_cap().translate((0, 0, 60))), brass)]
     render_preview(opened, "base_exploded", elev=32, azim=-120, size=(6, 8))
+    # section render: the bowl alone, cut on y = 0 with the front half removed
+    half = box(-80, 80, 0, 80, -1, 60)
+    render_preview([(to_trimesh(part_bowl() ^ half), brass)], "bowl_section", elev=28, azim=-75, size=(7, 5))
     draw_all()
     problems = fit_check()
+    problems += stem_check()
     for p in problems:
         print("FIT:", p)
     ok &= not problems
