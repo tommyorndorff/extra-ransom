@@ -16,6 +16,8 @@ A **proposed** build, and a third take on the [gravity water-filter floor stand]
 - **The footprint is 15¾″ across the feet**, about 1½ times the width at the seat, so it stands with a visible lean but not a spidery one.
 - **One plank, not a box.** The tongue carries the eye forward to the spigot and the cup, and the stretchers underneath keep the front open.
 
+**Printable bench sheet:** [water-stand-mcm-bench.pdf](/static/woodworking/water-stand-mcm-bench.pdf) (cut list, numbers, drawings, build steps as a checklist, taper jig, finish, stability and open questions; 9 letter pages).
+
 ## Renderings
 
 Concept views drawn from the plan dimensions (a BOROUX 3-Gallon is shown), beside a **5′10″ person** at the same scale. They are illustrations, not photographs. Click a figure to open it full size.
@@ -200,6 +202,7 @@ provenance:
   generators:
     - tools/woodworking/water_filter_stand_mcm_drawings.py
     - tools/woodworking/water_filter_stand_mcm_render.py
+    - tools/woodworking/water_filter_stand_mcm_bench_pdf.py
   notes: |
     **(maker)** = a filter maker's published figures, rounded (see the X stand). **(derived)** = worked out from those and the chosen figures so everything closes. **(chosen)** = a design decision of mine (the 6″-lower seat, the 6° splay, the taper, the section sizes). **(est.)** = a guess I couldn't verify (the base ring's height, the nozzle's reach, weights). The design began as a Fable-model study rendered in the scratchpad; this page lowers it 6″ and adds the plan. The drawings and both renders come from the two scripts above (run water_filter_stand_mcm_drawings.py; it calls the render); the tables on this page are written by hand from its printout.
 -->
