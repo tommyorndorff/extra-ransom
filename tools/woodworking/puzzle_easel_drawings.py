@@ -2,7 +2,7 @@
 """SVG drawings for the tilting jigsaw-puzzle easel (cherry, felt-faced board).
 
 Usage: python3 tools/woodworking/puzzle_easel_drawings.py
-Writes public/static/woodworking/puzzle-easel-{side,plan,rail-section,corner,rack,base-section,open-section,open-perspective,pivot}.svg
+Writes public/static/woodworking/puzzle-easel-{side,plan,rail-section,corner,rack,base-section,open-section,open-perspective,pivot,stay}.svg
 Geometry is in inches; edit the constants and re-run. Reuses the Drawing helper
 from modern_craftsman_drawings.py. Prints the numbers the page quotes.
 """
@@ -41,12 +41,12 @@ LIP = RAIL_T - PANEL_T - FELT_T   # lip standing above the felt
 BASE_W = BOARD_W                  # flush with the board
 BASE_H = 2.0                      # base rail height (chosen)
 SIDE_T, FRONT_T = 0.75, 0.75      # base rails 3/4 (chosen); hinge leaves must be narrow (<= 5/8)
-BASE_D = 27.0                     # front to back
+BASE_D = 24.0                     # front to back
 CROSS_L = BASE_W - 2 * SIDE_T     # cross rails between the side rails
 
-# ---- the prop (hinged to the far rail, foot rod in notches on the base side rails) ----
-SP = BOARD_L - 0.5                # pivot pin, measured up the board from the board's hinge line (near the far edge)
-LP = 13.5                         # pivot pin to rod centre
+# ---- the prop (pivoted under the board near its far edge, foot rod in notches on the base side rails) ----
+SP = BOARD_L - 1.25               # pivot pin, measured up the board from the board's hinge line (near the far edge)
+LP = 11.75                        # pivot pin to rod centre (short enough that the folded rod clears the arm's own notch, see RELIEF)
 ROD = 0.375                       # foot rod diameter: 3/8 in brass rod (chosen)
 ANGLES = (15.0, 22.5, 30.0)       # tilt stops
 ARM_W, ARM_T = 1.5, 0.75          # arm: 1-1/2 across, 3/4 in the swing plane
@@ -56,8 +56,14 @@ PIN_R = 1 / 8                     # 1/4 in brass pivot pin
 CHEEK_T = 0.375                   # cherry cheek each side of the arm's tongue, glued to the underside
 TONGUE_T = 0.375                  # the arm's top end is thinned to this
 TONGUE_FIT = 1 / 32               # clearance each side of the tongue
-TONGUE_L = 1.0                    # tongue length from the pin to the arm's shoulders
-CHEEK_L = ARM_T                   # cheek length along the board: a full round about the pin
+TONGUE_L = 1.5                    # tongue length from the pin to the arm's shoulders
+CHEEK_R = ARM_T / 2               # the cheek's round end about the pin
+CHEEK_BACK = 1.1875                  # flat tail running from the pin toward the board's low edge, carries the screws
+CHEEK_LEN = CHEEK_BACK + CHEEK_R
+SCREW_AT = (0.55, 0.95)           # #6 screws, distance behind the pin
+SCREW_CLEAR = 0.15                # #6 clearance hole through the cheek (3.8 mm)
+SCREW_PILOT = 3 / 32              # pilot in the board's underside
+SCREW_LEN = 5 / 8                 # #6 x 5/8 pan head: 3/8 through the cheek, 1/4 into the board
 BLOCK_W = 2 * CHEEK_T + TONGUE_T + 2 * TONGUE_FIT       # cheek, tongue, cheek
 PIN_L = BLOCK_W + 1 / 16          # pin length: a hair proud each side
 
@@ -72,8 +78,18 @@ def foot_x(theta):
 FOOT = [foot_x(a) for a in ANGLES]
 NOTCH_D = ROD / 2                 # half-round notch, depth = radius, centre on the rail top
 ARM_L = PIN_D + LP + 0.75         # round end beyond the pin, pin to rod centre, rod hole to the arm's foot end
-ROD_L = BASE_W - 0.125            # rod ends sit over the side rails
+RAIL_BEAR = 7 / 16                # rod bearing past the side rail's inner face, into the relief pocket
+ROD_L = CROSS_L + 2 * RAIL_BEAR   # rod ends rest in stopped pockets in the base side rails when folded
+RELIEF_W = ROD + 1 / 16           # pocket length along the rail
+RELIEF_X = RAIL_BEAR + 1 / 16     # pocket depth into the rail from its inner face
+RELIEF_D = ARM_T / 2 + ROD / 2 + 1 / 16   # pocket depth below the rail's top edge
+Y_FOLD = SP - LP                  # where the rod lies, from the front, with the board folded flat
 ARM_SPAN = CROSS_L - 2 * GAP      # outside of arm to outside of arm
+
+# ---- lid stays: a chain each side stops the open board at STAY_ANGLE so it cannot swing past vertical ----
+STAY_A = 8.0                      # screw-eye distance from the hinge line, on the board and on the base (chosen)
+STAY_ANGLE = 100.0                # board stops 10 degrees past vertical (est.: the empty easel tips forward from about 130)
+STAY_L = 2 * STAY_A * math.sin(math.radians(STAY_ANGLE / 2))     # eye to eye when taut: 12-1/4
 
 # ---- the base bottom: a felted plywood floor in a rabbet, for trays of pieces ----------------
 BOT_T = 0.25                      # 1/4 in Baltic birch (est.: real stock is 6 mm = 0.236)
@@ -81,11 +97,11 @@ BOT_RAB_W, BOT_RAB_D = 0.375, BOT_T     # rabbet in the underside, inner edge, r
                                         # the panel sits flush with the rail bottoms
 BOT_PLAY = 1 / 16                 # panel play in the rabbet, total
 BOT_FELT = 1 / 16
-FLOOR_W, FLOOR_D = CROSS_L, BASE_D - 2 * FRONT_T      # open floor between the four rails: 30-1/2 x 25-1/2
+FLOOR_W, FLOOR_D = CROSS_L, BASE_D - 2 * FRONT_T      # open floor between the four rails: 30-1/2 x 22-1/2
 BOT_W, BOT_L = FLOOR_W + 2 * BOT_RAB_W - BOT_PLAY, FLOOR_D + 2 * BOT_RAB_W - BOT_PLAY
 FLOOR_TOP = BOT_T + BOT_FELT      # felt surface above the rail bottoms
 UNDER_PROP = BASE_H - FLOOR_TOP - ARM_T                   # clear height under a folded arm (cheeks hang no lower)
-TRAY_H, TRAY_W, TRAY_D = 0.75, 10.0, 12.0                 # (chosen) shallow sorting tray
+TRAY_H, TRAY_W, TRAY_D = 0.75, 10.0, 10.0                 # (chosen) shallow sorting tray
 TRAYS_ACROSS, TRAYS_DEEP = 3, 2
 
 # Mitre spline: one 1/8 in kerf through the full rail thickness, crossing the joint near the outside corner. 1/8 in kerf from the outside corner, along the diagonal. A 5 x 30 Domino (19 mm wide)
@@ -103,7 +119,18 @@ assert (SPLINE_A + SPLINE_HALF) / math.sqrt(2) < RAIL_W - RAB_W - 0.05, "spline 
 assert LP > SP * math.sin(math.radians(max(ANGLES))) - PIN_D * math.cos(math.radians(max(ANGLES))), "prop too short for the top stop"
 assert PIN_D == ARM_T / 2 and BLOCK_W <= ARM_W - 0.25, "pivot block does not sit inside the arm's width"
 assert TONGUE_T + 2 * TONGUE_FIT < ARM_W - 2 * 0.3, "arm shoulders too narrow"
-assert CHEEK_L / 2 <= RAIL_W - 0.25 + 0.5, "cheek runs off the rail"
+assert CHEEK_R <= RAIL_W - 0.25 + 0.5, "cheek runs off the rail"
+assert SCREW_AT[0] - SCREW_CLEAR / 2 - PIN_R >= 0.3, "screw hole too near the pin hole"
+assert SCREW_AT[1] + SCREW_CLEAR / 2 <= CHEEK_BACK - 0.15, "screw too near the cheek's end"
+assert SP - SCREW_AT[1] < BOARD_L - RAIL_W + RAB_W - PLAY / 2, "screws miss the plywood panel"
+assert TONGUE_L - CHEEK_BACK >= 0.25, "cheek tail runs into the arm's shoulders"
+assert SCREW_LEN - CHEEK_T <= PANEL_T - 0.2, "screw point reaches the felt side"
+assert (CHEEK_T - SCREW_CLEAR) / 2 >= 0.1, "too little cherry around the screw hole"
+assert SP + CHEEK_R + 1 / 16 <= BASE_D - FRONT_T, "folded board: the pivot cheek hits the base back rail"
+assert SCREW_LEN > CHEEK_T + 0.2, "screw barely bites the board"
+assert (FOOT[0] - ROD / 2) - (Y_FOLD + RELIEF_W / 2) >= 0.25, "wall between the relief pocket and the 15 degree notch is too thin"
+assert SIDE_T - RELIEF_X >= 0.2, "relief pocket leaves too thin an outer wall"
+assert Y_FOLD - RELIEF_W / 2 > FRONT_T + 0.5, "relief pocket too near the front rail"
 assert all(b - a > ROD + 0.4 for a, b in zip(FOOT, FOOT[1:])), f"notches too close: {FOOT}"
 assert FOOT[-1] < BASE_D - 6, "notches run off the rack"
 assert CEIL >= 0.25 and LIP >= 0.1875 - 1e-9
@@ -126,6 +153,7 @@ EXTRA = """
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
   .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
   .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
+  .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
 </style>
 """
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
@@ -160,13 +188,13 @@ def arm_outline(piv, foot):
 
 def cheek_uv():
     """Pivot cheek in board coordinates (u up the slope, v off the underside): flat on the underside,
-    a full round about the pin below."""
-    r = CHEEK_L / 2
-    pts = [(SP - r, 0.0), (SP + r, 0.0), (SP + r, -PIN_D)]
+    a full round about the pin below, and a flat tail toward the low edge that carries the screws."""
+    r = CHEEK_R
+    pts = [(SP - CHEEK_BACK, 0.0), (SP + r, 0.0), (SP + r, -PIN_D)]
     for j in range(1, 12):
         a = math.pi * j / 12
         pts.append((SP + r * math.cos(a), -PIN_D - r * math.sin(a)))
-    pts.append((SP - r, -PIN_D))
+    pts.append((SP - CHEEK_BACK, -PIN_D))
     return pts
 
 
@@ -190,6 +218,7 @@ def side(path):
     d.rect(0, Y(BASE_H), FRONT_T, Y(0), "leg")                       # front cross rail behind it, shown hidden-ish
     for fx in FOOT:
         d.add(f'<circle cx="{d.x(fx):.1f}" cy="{d.y(Y(BASE_H)):.1f}" r="{ROD / 2 * s:.1f}" class="face"/>')
+    d.rect(Y_FOLD - RELIEF_W / 2, Y(BASE_H), Y_FOLD + RELIEF_W / 2, Y(BASE_H - RELIEF_D), "relief")     # folded rod's pocket
     # board at each stop
     for k, th in enumerate(ANGLES):
         t = math.radians(th)
@@ -258,7 +287,7 @@ def plan(path):
     d.text(d.x(BOARD_W / 2), d.y(BOARD_L) + 92, "LOW EDGE (hinged to the base front rail, puzzle pieces stop against this lip)", "n")
     d.text(d.x(BOARD_W / 2), d.y(BOARD_L) + 114,
            f"panel {frac(PANEL_W)} × {frac(PANEL_L)} × {frac(PANEL_T)} in a {frac(RAB_W)} × {frac(RAB_D)} rabbet (dashed); red lines = mitres", "n")
-    d.save(path, "Plan of the puzzle easel board: 34 by 26 inch frame, 30 by 22 inch felt opening, 29 by 21 inch puzzle outlined", EXTRA)
+    d.save(path, "Plan of the puzzle easel board: 32 by 24 inch frame, 30 by 22 inch felt opening, 29 by 21 inch puzzle outlined", EXTRA)
 
 
 # ---- rail section ------------------------------------------------------------------------
@@ -284,7 +313,7 @@ def rail_section(path):
     d.text(d.x(RAIL_W + 1.6), d.y(CEIL + PANEL_T / 2) + 4, f"{frac(PANEL_T)} Baltic birch panel, glued in", "n")
     d.leader(d.x(RAIL_W + 1.2), d.y(CEIL - FELT_T / 2), d.x(RAIL_W + 1.2), d.y(-0.45), f"felt {frac(FELT_T)}, glued on after finishing", "middle")
     d.text(d.x(0.2), d.y(RAIL_T) + 78, "Cut the rabbet in each rail before the mitres; the panel drops in from below and is glued, then held with brads in the rail's underside.", "n", "start")
-    d.save(path, "Section through a frame rail: 2 by 3/4 inch cherry, 5/8 by 1/2 inch rabbet, 1/2 inch plywood panel, felt, 3/16 inch lip", EXTRA)
+    d.save(path, "Section through a frame rail: 1 by 3/4 inch cherry, 3/8 by 1/2 inch rabbet, 1/2 inch plywood panel, felt, 3/16 inch lip", EXTRA)
 
 
 # ---- mitred corner -----------------------------------------------------------------------
@@ -315,13 +344,15 @@ def corner(path):
 # ---- rack rail ---------------------------------------------------------------------------
 def rack(path):
     s = 32
-    d = Drawing(1060, 420, 90, 110, s=s)
+    d = Drawing(1060, 470, 90, 110, s=s)
     d.text(20, 26, f"Base side rail (cut 2), elevation, inside face — 1 in = {s} px", "h", "start")
     d.rect(0, 0, BASE_D, BASE_H, "wood")
     for k, fx in enumerate(FOOT):
         d.add(f'<path class="hid" d="M{d.x(fx - ROD / 2):.1f},{d.y(0):.1f} A{ROD / 2 * s:.1f},{ROD / 2 * s:.1f} 0 0 0 {d.x(fx + ROD / 2):.1f},{d.y(0):.1f}" '
               f'style="fill:#fff"/>')
         d.text(d.x(fx), d.y(0) - 12, f"{ANGLES[k]:g}°", "angt")
+    d.rect(Y_FOLD - RELIEF_W / 2, 0, Y_FOLD + RELIEF_W / 2, RELIEF_D, "relief")
+    d.leader(d.x(Y_FOLD), d.y(0), d.x(Y_FOLD) - 24, d.y(0) - 40, "folded-rod pocket", "end")
     d.dim_h(0, FOOT[0], d.y(BASE_H) + 36, f"{frac(FOOT[0])}", pyo=d.y(BASE_H))
     d.dim_h(FOOT[0], FOOT[1], d.y(BASE_H) + 62, f"{frac(FOOT[1] - FOOT[0])}", pyo=d.y(BASE_H))
     d.dim_h(FOOT[1], FOOT[2], d.y(BASE_H) + 88, f"{frac(FOOT[2] - FOOT[1])}", pyo=d.y(BASE_H))
@@ -330,6 +361,8 @@ def rack(path):
     d.text(d.x(0), d.y(BASE_H) + 170, f"Notches: {frac(ROD)} half-round, {frac(NOTCH_D)} deep, centres on the top edge, cut across the full rail thickness.", "n", "start")
     d.text(d.x(0), d.y(BASE_H) + 190, "Drill {0} holes on the drill press with the rail on its edge, then saw/chisel away the top half (or use a {0} core-box bit).".format(frac(ROD)), "n", "start")
     d.text(d.x(0), d.y(BASE_H) + 210, "Do the notches in both rails clamped together so the rod sits level.", "n", "start")
+    d.text(d.x(0), d.y(BASE_H) + 232, f"Folded-rod pocket: {frac(Y_FOLD)} from the front, {frac(RELIEF_W)} long, {frac(RELIEF_D)} deep, stopped {frac(RELIEF_X)} in from the inner face (outer wall {frac(SIDE_T - RELIEF_X)}).", "n", "start")
+    d.text(d.x(0), d.y(BASE_H) + 252, "Rod ends rest in it when the board is down, so they clear the rail; the rod stays 1/16″ short of the pocket's bottom face.", "n", "start")
     d.save(path, "Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
 
 
@@ -431,6 +464,8 @@ def section_open(path, theta=30.0):
             pts.append((fx + r * math.cos(a), Y(BASE_H - r * math.sin(a))))
     pts.append((0, Y(BASE_H)))
     d.poly(pts, "beyond")
+    d.rect(Y_FOLD - RELIEF_W / 2, Y(BASE_H), Y_FOLD + RELIEF_W / 2, Y(BASE_H - RELIEF_D), "relief")
+    d.text(d.x(Y_FOLD) - 14, d.y(Y(BASE_H - RELIEF_D)) + 16, "rod pocket", "n", "end")
     # cross rails (cut), with the bottom rabbet
     for m in (False, True):
         f = (lambda x: BASE_D - x) if m else (lambda x: x)
@@ -474,7 +509,7 @@ def section_open(path, theta=30.0):
     d.text(d.x(FOOT[k] - 1.0) - 3, d.y(Y(BASE_H)) - 20, f"{frac(NOTCH_D)}-deep half-round notch", "n", "end")
     lx, ly = W(8.0, PANEL_T / 2)
     d.text(d.x(lx) - 20, d.y(ly) - 30, f"board: {frac(PANEL_T)} birch panel, felt, 1 in rails", "n", "end")
-    d.text(d.x(22), d.y(Y(FLOOR_TOP + TRAY_H)) - 6, f"trays, {frac(TRAY_H)} tall", "n")
+    d.text(d.x(BASE_D - 4), d.y(Y(FLOOR_TOP + TRAY_H)) - 6, f"trays, {frac(TRAY_H)} tall", "n")
     # dimensions
     d.dim_h(0, BASE_D, d.y(Y(0)) + 34, f"base {frac(BASE_D)} front to back", pyo=d.y(Y(0)))
     d.dim_h(FOOT[0], FOOT[2], d.y(Y(0)) + 66, frac(FOOT[2] - FOOT[0]), pyo=d.y(Y(BASE_H)))
@@ -666,6 +701,9 @@ def perspective(path):
     ground(B)
     fr = board(B, 90.0)
     rail(B, "front"); rail(B, "right")
+    xr = BASE_W - SIDE_T
+    B.quad(G, [(xr + 0.003, Y_FOLD - RELIEF_W / 2, BASE_H - RELIEF_D), (xr + 0.003, Y_FOLD + RELIEF_W / 2, BASE_H - RELIEF_D),
+               (xr + 0.003, Y_FOLD + RELIEF_W / 2, BASE_H), (xr + 0.003, Y_FOLD - RELIEF_W / 2, BASE_H)], (-1, 0, 0), "#3b2a1a", 0.8)
     B.quad(G, [(3, 0, BASE_H + 0.003), (5.5, 0, BASE_H + 0.003), (5.5, 0.6, BASE_H + 0.003), (3, 0.6, BASE_H + 0.003)], (0, 0, 1), BRASS_C, 0.6)
     B.quad(G, [(BASE_W - 5.5, 0, BASE_H + 0.003), (BASE_W - 3, 0, BASE_H + 0.003), (BASE_W - 3, 0.6, BASE_H + 0.003), (BASE_W - 5.5, 0.6, BASE_H + 0.003)], (0, 0, 1), BRASS_C, 0.6)
     ax = SIDE_T + GAP
@@ -677,8 +715,8 @@ def perspective(path):
         B.box(fr, t0, t1, SP - TONGUE_L, SP, -ARM_T, 0, CHERRY)
         B.rod(fr, t0, t1, SP, -PIN_D, ARM_T / 2, CHERRY, stroke=DK)
         for c0 in (t0 - TONGUE_FIT - CHEEK_T, t1 + TONGUE_FIT):
-            B.box(fr, c0, c0 + CHEEK_T, SP - CHEEK_L / 2, SP + CHEEK_L / 2, -PIN_D, 0, CHERRY)
-            B.rod(fr, c0, c0 + CHEEK_T, SP, -PIN_D, CHEEK_L / 2, CHERRY, stroke=DK)
+            B.box(fr, c0, c0 + CHEEK_T, SP - CHEEK_BACK, SP + CHEEK_R, -PIN_D, 0, CHERRY)
+            B.rod(fr, c0, c0 + CHEEK_T, SP, -PIN_D, CHEEK_R, CHERRY, stroke=DK)
         B.rod(fr, t0 - TONGUE_FIT - CHEEK_T - 0.03, t1 + TONGUE_FIT + CHEEK_T + 0.03, SP, -PIN_D, PIN_R, BRASS_C, n=10)
     B.rod(fr, (BASE_W - ROD_L) / 2, (BASE_W + ROD_L) / 2, SP - LP, -ARM_T / 2, ROD / 2, BRASS_C)
     bx0 = SIDE_T - BOT_RAB_W + BOT_PLAY / 2
@@ -721,7 +759,7 @@ def pivot_detail(path):
     A.rect(t0, 0, t1, ARM_T, "leg")
     A.rect(0, 0, ARM_W, ARM_T, "hid")
     A.rect(ca0 - 0.03, PIN_D - PIN_R, cb1 + 0.03, PIN_D + PIN_R, "brass")
-    A.leader(A.x(-0.2), A.y(-0.25), A.x(-0.2) - 10, A.y(-0.25) - 40, "underside of the high rail and panel", "start")
+    A.leader(A.x(-0.2), A.y(-0.25), A.x(-0.2) - 10, A.y(-0.25) - 40, "underside of the plywood panel", "start")
     A.leader(A.x(ca0 + CHEEK_T / 2), A.y(0.62), A.x(ca0) - 40, A.y(0.95), f"cheek {frac(CHEEK_T)}, cherry", "end")
     A.leader(A.x(xc), A.y(0.62), A.x(xc) + 20, A.y(1.15), f"tongue {frac(TONGUE_T)}, part of the arm", "start")
     A.leader(A.x(cb1 + 0.01), A.y(PIN_D), A.x(ARM_W) + 80, A.y(PIN_D) + 30, f"{frac(PIN_R * 2)} brass pin", "start")
@@ -744,25 +782,68 @@ def pivot_detail(path):
     B.poly([(a - SP, -b) for a, b in cheek_uv()], "face")
     B.add(f'<circle cx="{B.x(0):.1f}" cy="{B.y(PIN_D):.1f}" r="{PIN_R * sb:.1f}" class="brass"/>')
     B.line(-TONGUE_L, 0, -TONGUE_L, ARM_T, "hid")
-    B.text(B.x(-TONGUE_L) - 6, B.y(PIN_D) + 4, "shoulders", "n", "end")
-    B.text(B.x(-TONGUE_L) + 6, B.y(PIN_D) + 4, "tongue", "n", "start")
+    B.text(B.x(-TONGUE_L) - 6, B.y(0.62), "shoulders", "n", "end")
+    B.text(B.x(-TONGUE_L) + 6, B.y(0.62), "tongue", "n", "start")
     gx, gy = -1.5 * math.cos(math.radians(om)), PIN_D + 1.5 * math.sin(math.radians(om))
     B.leader(B.x(gx), B.y(gy), B.x(-2.6), B.y(2.2), f"dashed: the arm at the 30° stop, turned {om:.0f}° about the pin", "start")
-    B.leader(B.x(0.1), B.y(PIN_D + 0.55), B.x(0.55), B.y(PIN_D + 1.0), "cheek: flat on the underside,", "start")
-    B.text(B.x(0.55) + 3, B.y(PIN_D + 1.0) + 15, "a full round about the pin", "n", "start")
+    for sa in SCREW_AT:
+        sx = -sa
+        B.rect(sx - SCREW_CLEAR / 2, -0.25, sx + SCREW_CLEAR / 2, PIN_D, "brass")                  # shank, through the cheek, 1/4 into the board
+        B.rect(sx - 0.135, PIN_D, sx + 0.135, PIN_D + 0.09, "brass")                              # pan head, proud of the cheek
+    B.leader(B.x(-SCREW_AT[0]), B.y(PIN_D + 0.09), B.x(0.55), B.y(1.15), f"#6 × {frac(SCREW_LEN)} screws, 2 per cheek", "start")
+    B.leader(B.x(0.1), B.y(PIN_D + 0.55), B.x(0.55), B.y(1.5), "cheek: flat on the underside,", "start")
+    B.text(B.x(0.55) + 3, B.y(1.5) + 15, "a full round about the pin", "n", "start")
     B.leader(B.x(-1.6), B.y(0.35), B.x(-2.3), B.y(-0.9), "folded arm lies flat against the underside", "start")
     B.dim_v(0, ARM_T, B.x(-3.4) - 14, f"{frac(ARM_T)}", pxo=B.x(-3.4))
     d.p.extend(B.p)
 
     notes = [
-        f"Cheeks (cut 4): cherry, or printed (see the page), {frac(CHEEK_T)} thick × {frac(CHEEK_L)} long, flat on top, rounded below about the pin hole; epoxy them to the underside of the high rail and panel, {frac(TONGUE_T)} + 1/32″ either side of the tongue.",
+        f"Cheeks (cut 4): cherry, or printed (see the page), {frac(CHEEK_T)} thick × {frac(CHEEK_LEN)} long, flat on top, rounded about the pin hole, with a tail toward the low edge.",
+        f"Screws: two #6 × {frac(SCREW_LEN)} pan-head per cheek, {SCREW_AT[0]:g}″ and {SCREW_AT[1]:g}″ behind the pin; {SCREW_CLEAR:.2f}″ clearance hole through the cheek, 3/32″ pilot in the panel. Glue and screw, {frac(TONGUE_T)} + 1/32″ either side of the tongue.",
         f"Arm end: thinned to a {frac(TONGUE_T)} tongue for {frac(TONGUE_L)} from the pin, end cut to a full round (radius {frac(ARM_T / 2)}). Ream its pin hole 1/64″ oversize so the arm turns freely.",
-        f"Pin ({frac(PIN_R * 2)} brass, {frac(PIN_L)} long): epoxy it into the two cheeks, free in the tongue, ends flush with the cheeks' outer faces. Pin centre {frac(SP)} up the board and {frac(PIN_D)} below the underside.",
+        f"Pin ({frac(PIN_R * 2)} brass, {frac(PIN_L)} long): epoxy it into the two cheeks, free in the tongue, a hair proud of the cheeks' outer faces. Pin centre {frac(SP)} up the board and {frac(PIN_D)} below the underside.",
         "Drill the cheeks' pin holes together in a stack so they line up; set the first cheek, slip the arm in, then set the second.",
     ]
     for i, t in enumerate(notes):
         d.text(20, 560 + 22 * i, t, "n", "start")
     d.save(path, "Pivot knuckle for the puzzle easel prop arm: a quarter inch brass pin through two cherry cheeks and the arm's thinned tongue, in section across the width and in side view", EXTRA)
+
+
+def stay(path):
+    s = 17
+    d = Drawing(900, 600, 150, 40, s=s)
+    FLOORH = 27.0
+    Y = lambda h: FLOORH - h
+    d.text(20, 26, f"Lid stay: the board stops at {STAY_ANGLE:g}° — side view, 1 in = {s} px", "h", "start")
+    d.add(f'<line class="floor" x1="{d.x(-4):.1f}" y1="{d.y(Y(0)):.1f}" x2="{d.x(BASE_D + 4):.1f}" y2="{d.y(Y(0)):.1f}"/>')
+    d.rect(0, Y(BASE_H), BASE_D, Y(0), "wood")
+    th = math.radians(STAY_ANGLE)
+    u, n = (math.cos(th), math.sin(th)), (-math.sin(th), math.cos(th))
+    P = (0.0, BASE_H)
+    pts = [P, (P[0] + BOARD_L * u[0], P[1] + BOARD_L * u[1]),
+           (P[0] + BOARD_L * u[0] + RAIL_T * n[0], P[1] + BOARD_L * u[1] + RAIL_T * n[1]), (P[0] + RAIL_T * n[0], P[1] + RAIL_T * n[1])]
+    d.poly([(x, Y(h)) for x, h in pts], "leg")
+    d.poly([(x, Y(h)) for x, h in [(0, BASE_H), (BOARD_L, BASE_H), (BOARD_L, BASE_H + RAIL_T), (0, BASE_H + RAIL_T)]], "ghost")
+    eb = (P[0] + STAY_A * u[0], P[1] + STAY_A * u[1])           # eye on the board
+    ea = (STAY_A, BASE_H)                                       # eye on the base
+    d.add(f'<line x1="{d.x(ea[0]):.1f}" y1="{d.y(Y(ea[1])):.1f}" x2="{d.x(eb[0]):.1f}" y2="{d.y(Y(eb[1])):.1f}" stroke="#8a6d1f" stroke-width="3" stroke-dasharray="5 2"/>')
+    for e in (ea, eb):
+        d.add(f'<circle cx="{d.x(e[0]):.1f}" cy="{d.y(Y(e[1])):.1f}" r="4" class="brass"/>')
+    d.add(f'<circle cx="{d.x(0):.1f}" cy="{d.y(Y(BASE_H)):.1f}" r="5" class="brass"/>')
+    d.text(d.x(-0.5), d.y(Y(BASE_H)) + 20, "hinge", "n", "end")
+    d.text(d.x(P[0] + BOARD_L * u[0]) + 18, d.y(Y(BASE_H + BOARD_L * u[1])) + 4, f"board stopped at {STAY_ANGLE:g}°", "angt", "start")
+    d.text(d.x(BOARD_L / 2), d.y(Y(BASE_H + RAIL_T)) - 6, "closed (dashed)", "n")
+    d.leader(d.x((ea[0] + eb[0]) / 2), d.y(Y((ea[1] + eb[1]) / 2)), d.x(ea[0]) + 70, d.y(Y(11)),
+             f"brass chain, {frac(STAY_L)} eye to eye when taut", "start")
+    d.dim_h(0, STAY_A, d.y(Y(0)) + 36, f"{frac(STAY_A)} from the hinge line", pyo=d.y(Y(0)))
+    notes = [
+        f"One chain each side, on the outside faces: a #6 screw eye in the board's side rail and one in the base's side rail, each {frac(STAY_A)} from the hinge line, 2 × {frac(STAY_L)} brass chain.",
+        f"Chain length = 2 × {frac(STAY_A)} × sin({STAY_ANGLE / 2:g}°). Trim at the dry fit; hook it up before loading the trays and unhook it to close.",
+        "Past vertical the board's weight and the folded prop swing it forward; the empty easel can tip from about 130° (est.).",
+    ]
+    for i, t in enumerate(notes):
+        d.text(20, 550 + 20 * i, t, "n", "start")
+    d.save(path, "Side view of the puzzle easel with the board stopped at 100 degrees by a brass chain from the board's side rail to the base's side rail", EXTRA)
 
 
 def main():
@@ -776,6 +857,7 @@ def main():
     section_open(os.path.join(OUT, "puzzle-easel-open-section.svg"))
     perspective(os.path.join(OUT, "puzzle-easel-open-perspective.svg"))
     pivot_detail(os.path.join(OUT, "puzzle-easel-pivot.svg"))
+    stay(os.path.join(OUT, "puzzle-easel-stay.svg"))
     print(f"board {BOARD_W} x {BOARD_L}, opening {OPEN_W} x {OPEN_H}, panel {PANEL_W:.4f} x {PANEL_L:.4f}")
     print(f"ceiling {CEIL}, lip {LIP:.4f}, cross rail {CROSS_L}, arm span {ARM_SPAN}, rod {ROD_L}, arm length {ARM_L:.3f}")
     print(f"base bottom {BOT_W:.4f} x {BOT_L:.4f} x {BOT_T}, floor {FLOOR_W} x {FLOOR_D}, felt top {FLOOR_TOP}, clear under arms {UNDER_PROP}")
