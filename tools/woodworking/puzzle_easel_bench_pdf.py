@@ -20,7 +20,7 @@ PAGE = os.path.join(ROOT, "src/content/docs/docs/woodworking/projects/puzzle-eas
 PUBLIC = os.path.join(ROOT, "public")
 OUT = os.path.join(PUBLIC, "static/woodworking/puzzle-easel-bench.pdf")
 
-ORDER = ["Cut list", "Numbers", "Drawings", "Build sequence", "The felt", "Tray storage", "Stability", "Open questions"]
+ORDER = ["Cut list", "Numbers", "Drawings", "Build sequence", "The felt", "Tray storage", "Printed pivot cheeks (optional)", "Stability", "Open questions"]
 
 CSS = """
 @page { size: letter; margin: 0.55in 0.6in 0.6in;
@@ -93,6 +93,7 @@ def main():
             subprocess.run(["rsvg-convert", "-w", "2200", "-b", "white", "-o", dst, svg], check=True)
             return f'src="file://{dst}"'
         doc = re.sub(r'src="(/static/[^"?]+\.svg)(?:\?[^"]*)?"', png, doc)
+        doc = re.sub(r'src="(/static/[^"]+\.png)"', lambda m: f'src="file://{os.path.join(PUBLIC, m.group(1).lstrip("/"))}"', doc)
         doc = re.sub(r'<a href="/static/[^"]+\.svg(?:\?[^"]*)?">(.*?)</a>', r"\1", doc, flags=re.S)
         hp, cp = os.path.join(tmp, "bench.html"), os.path.join(tmp, "bench.css")
         open(hp, "w", encoding="utf-8").write(doc)
