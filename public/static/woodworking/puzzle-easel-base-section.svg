@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" width="1000" height="670" role="img" aria-label="Section across the puzzle easel base: quarter inch plywood bottom with felt in a rabbet, three shallow trays, and the folded prop arms above">
+<title>Section across the puzzle easel base: quarter inch plywood bottom with felt in a rabbet, three shallow trays, and the folded prop arms above</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+</style>
+<rect class="bg" width="1000" height="670"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Section across the base, board closed, cut through the folded prop arms</text>
+<text class="n" x="20.0" y="46.0" text-anchor="start">Overview 1 in = 28 px, detail 1 in = 105 px. Looking toward the front.</text>
+<line class="floor" x1="22.0" y1="164.0" x2="974.0" y2="164.0"/>
+<rect class="ply" x="68.38" y="94.00" width="859.25" height="14.00"/>
+<rect class="felt" x="78.00" y="92.25" width="840.00" height="1.75"/>
+<polygon class="wood" points="50.0,164.0 60.5,164.0 60.5,157.0 71.0,157.0 71.0,108.0 50.0,108.0"/>
+<polygon class="wood" points="50.0,108.0 67.5,108.0 67.5,94.0 78.0,94.0 78.0,87.0 50.0,87.0"/>
+<polygon class="wood" points="946.0,164.0 935.5,164.0 935.5,157.0 925.0,157.0 925.0,108.0 946.0,108.0"/>
+<polygon class="wood" points="946.0,108.0 928.5,108.0 928.5,94.0 918.0,94.0 918.0,87.0 946.0,87.0"/>
+<rect class="ply" x="61.38" y="157.00" width="873.25" height="7.00"/>
+<rect class="felt" x="71.00" y="155.25" width="854.00" height="1.75"/>
+<rect class="tray" x="74.50" y="134.25" width="280.00" height="21.00"/>
+<text class="n" x="214.5" y="148.8" text-anchor="middle">10″ × 12″ × ¾″ tray</text>
+<rect class="tray" x="358.00" y="134.25" width="280.00" height="21.00"/>
+<text class="n" x="498.0" y="148.8" text-anchor="middle">10″ × 12″ × ¾″ tray</text>
+<rect class="tray" x="641.50" y="134.25" width="280.00" height="21.00"/>
+<text class="n" x="781.5" y="148.8" text-anchor="middle">10″ × 12″ × ¾″ tray</text>
+<rect class="leg" x="72.75" y="108.00" width="42.00" height="21.00"/>
+<rect class="leg" x="881.25" y="108.00" width="42.00" height="21.00"/>
+<rect class="hid" x="114.75" y="111.50" width="766.50" height="14.00"/>
+<text class="n" x="498.0" y="122.5" text-anchor="middle">foot rod, folded, 10″ from the front (behind the cut)</text>
+<text class="n" x="498.0" y="77.0" text-anchor="middle">board, closed, felt face up</text>
+<line class="ext" x1="50.0" y1="198.0" x2="50.0" y2="164.0"/>
+<line class="ext" x1="946.0" y1="198.0" x2="946.0" y2="164.0"/>
+<line class="dim" x1="50.0" y1="198.0" x2="946.0" y2="198.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="498.0" y="193.0" text-anchor="middle">32″ base and board</text>
+<text class="h" x="20.0" y="232.0" text-anchor="start">Detail at the left rail</text>
+<line class="floor" x1="319.0" y1="559.8" x2="676.0" y2="559.8"/>
+<rect class="ply" x="408.91" y="297.25" width="246.09" height="52.50"/>
+<rect class="felt" x="445.00" y="290.69" width="210.00" height="6.56"/>
+<polygon class="wood" points="340.0,559.8 379.4,559.8 379.4,533.5 418.8,533.5 418.8,349.8 340.0,349.8"/>
+<polygon class="wood" points="340.0,349.8 405.6,349.8 405.6,297.2 445.0,297.2 445.0,271.0 340.0,271.0"/>
+<rect class="ply" x="382.66" y="533.50" width="272.34" height="26.25"/>
+<rect class="felt" x="418.75" y="526.94" width="236.25" height="6.56"/>
+<rect class="tray" x="431.88" y="448.19" width="223.12" height="78.75"/>
+<rect class="leg" x="425.31" y="349.75" width="157.50" height="78.75"/>
+<line class="hid" x1="655.0" y1="559.8" x2="655.0" y2="271.0"/>
+<text class="n" x="649.0" y="577.8" text-anchor="end">section continues across the width</text>
+<line class="ext" x1="361.0" y1="433.8" x2="320.0" y2="433.8"/>
+<text class="n" x="317.0" y="437.8" text-anchor="end">base side rail ¾″ × 2″</text>
+<line class="ext" x1="398.8" y1="546.6" x2="320.0" y2="546.6"/>
+<text class="n" x="317.0" y="550.6" text-anchor="end">⅜″ × ¼″ rabbet, routed after glue-up</text>
+<line class="ext" x1="361.0" y1="307.8" x2="320.0" y2="307.8"/>
+<text class="n" x="317.0" y="311.8" text-anchor="end">board rail 1″ × ¾″, rabbet beneath</text>
+<line class="ext" x1="602.5" y1="323.5" x2="730.0" y2="323.5"/>
+<text class="n" x="733.0" y="327.5" text-anchor="start">½″ board panel, felt 1/16″</text>
+<line class="ext" x1="508.0" y1="389.1" x2="730.0" y2="389.1"/>
+<text class="n" x="733.0" y="393.1" text-anchor="start">folded prop arm 1½″ × ¾″</text>
+<line class="ext" x1="623.5" y1="487.6" x2="730.0" y2="487.6"/>
+<text class="n" x="733.0" y="491.6" text-anchor="start">tray, ¾″ tall</text>
+<line class="ext" x1="602.5" y1="530.2" x2="730.0" y2="516.2"/>
+<text class="n" x="733.0" y="520.2" text-anchor="start">felt 1/16″, glued on after the panel</text>
+<line class="ext" x1="602.5" y1="546.6" x2="730.0" y2="556.6"/>
+<text class="n" x="733.0" y="560.6" text-anchor="start">¼″ Baltic birch bottom, flush with the rail bottoms</text>
+<line class="ext" x1="691.0" y1="349.8" x2="655.0" y2="349.8"/>
+<line class="ext" x1="691.0" y1="526.9" x2="655.0" y2="526.9"/>
+<line class="dim" x1="691.0" y1="349.8" x2="691.0" y2="526.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(685.0,438.3) rotate(-90)" text-anchor="middle">1 11/16″ above the felt</text>
+<text class="n" x="20.0" y="604.0" text-anchor="start">Floor between the rails 30½″ × 25½″. Bottom panel 31 3/16″ × 26 3/16″ × ¼″, 1/16″ play; the rabbet leaves ⅜″ of full-thickness rail outside it.</text>
+<text class="n" x="20.0" y="624.0" text-anchor="start">Clear height under a folded arm: 2″ − 5/16″ floor − 13/16″ arm and hinge = ⅞″; a ¾″ tray leaves ⅛″.</text>
+<text class="n" x="20.0" y="644.0" text-anchor="start">Trays: 3 across × 2 deep, 10″ × 12″ each, in the 30½″ × 25½″ floor. Load them with the board lifted well past the top stop.</text>
+</svg>
