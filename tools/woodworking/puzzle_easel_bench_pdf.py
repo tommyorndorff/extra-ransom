@@ -92,8 +92,8 @@ def main():
             dst = os.path.join(tmp, os.path.basename(svg).replace(".svg", ".png"))
             subprocess.run(["rsvg-convert", "-w", "2200", "-b", "white", "-o", dst, svg], check=True)
             return f'src="file://{dst}"'
-        doc = re.sub(r'src="(/static/[^"]+\.svg)"', png, doc)
-        doc = re.sub(r'<a href="/static/[^"]+\.svg">(.*?)</a>', r"\1", doc, flags=re.S)
+        doc = re.sub(r'src="(/static/[^"?]+\.svg)(?:\?[^"]*)?"', png, doc)
+        doc = re.sub(r'<a href="/static/[^"]+\.svg(?:\?[^"]*)?">(.*?)</a>', r"\1", doc, flags=re.S)
         hp, cp = os.path.join(tmp, "bench.html"), os.path.join(tmp, "bench.css")
         open(hp, "w", encoding="utf-8").write(doc)
         open(cp, "w", encoding="utf-8").write(CSS)

@@ -31,25 +31,28 @@
   .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
   .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+  .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
 </style>
 <rect class="bg" width="1000" height="620"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">Side elevation, three stops — 1 in = 22 px</text>
 <line class="floor" x1="24.0" y1="467.0" x2="794.0" y2="467.0"/>
 <rect class="wood" x="90.00" y="423.00" width="594.00" height="44.00"/>
 <rect class="leg" x="90.00" y="423.00" width="16.50" height="44.00"/>
-<circle cx="324.2" cy="423.0" r="5.5" class="face"/>
-<circle cx="346.1" cy="423.0" r="5.5" class="face"/>
-<circle cx="391.5" cy="423.0" r="5.5" class="face"/>
+<circle cx="322.5" cy="423.0" r="4.1" class="face"/>
+<circle cx="342.7" cy="423.0" r="4.1" class="face"/>
+<circle cx="383.7" cy="423.0" r="4.1" class="face"/>
 <polygon class="ghost" points="90.0,423.0 600.0,286.3 595.7,270.4 85.7,407.1"/>
-<polygon class="ghost" points="589.4,289.2 324.2,423.0 316.8,408.3 581.9,274.5"/>
+<polygon class="ghost" points="311.0,437.5 595.0,304.6 596.8,303.5 598.3,301.9 599.3,300.0 599.7,297.9 599.6,295.7 599.0,293.7 597.8,291.8 596.2,290.4 594.3,289.4 592.2,288.9 590.1,289.0 588.0,289.7 304.1,422.5"/>
 <text class="angt" x="608.0" y="290.3" text-anchor="start">15°  (far edge 8 3/16″ up)</text>
 <polygon class="ghost" points="90.0,423.0 577.8,220.9 571.5,205.7 83.7,407.8"/>
-<polygon class="ghost" points="567.6,225.2 346.1,423.0 335.1,410.7 556.7,212.8"/>
+<polygon class="ghost" points="335.3,439.9 576.1,239.1 577.5,237.5 578.5,235.6 579.0,233.5 578.9,231.4 578.3,229.3 577.1,227.5 575.6,226.0 573.6,225.0 571.5,224.6 569.4,224.6 567.3,225.3 565.5,226.4 324.8,427.2"/>
 <text class="angt" x="585.8" y="224.9" text-anchor="start">22.5°  (far edge 11 3/16″ up)</text>
 <polygon class="wood" points="90.0,423.0 547.3,159.0 539.0,144.7 81.8,408.7"/>
-<polygon class="leg" points="537.7,164.5 391.5,423.0 377.1,414.9 523.4,156.4"/>
-<circle cx="537.7" cy="164.5" r="3.5" class="brass"/>
-<circle cx="391.5" cy="423.0" r="5.5" class="pull"/>
+<polygon class="leg" points="381.8,441.4 548.8,176.0 549.7,174.1 550.1,172.0 549.9,169.8 549.2,167.8 547.9,166.0 546.3,164.7 544.3,163.8 542.2,163.4 540.0,163.6 538.0,164.3 536.3,165.6 534.9,167.3 367.9,432.6"/>
+<polygon class="face" points="530.6,168.6 544.9,160.4 549.0,167.5 549.8,169.5 550.1,171.6 549.8,173.8 549.0,175.8 547.7,177.5 546.0,178.8 544.0,179.6 541.9,179.9 539.7,179.6 537.7,178.8 536.0,177.5 534.7,175.8"/>
+<circle cx="541.9" cy="171.6" r="2.8" class="brass"/>
+<circle cx="383.7" cy="423.0" r="4.1" class="pull"/>
 <text class="angt" x="555.3" y="163.0" text-anchor="start">30°  (far edge 14″ up)</text>
 <circle cx="90.0" cy="423.0" r="4" class="brass"/>
 <line class="ext" x1="90.0" y1="423.0" x2="62.0" y2="343.0"/>
@@ -58,15 +61,15 @@
 <line class="ext" x1="684.0" y1="497.0" x2="684.0" y2="467.0"/>
 <line class="dim" x1="90.0" y1="497.0" x2="684.0" y2="497.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="387.0" y="492.0" text-anchor="middle">base 27″ front to back</text>
-<line class="ext" x1="324.2" y1="529.0" x2="324.2" y2="423.0"/>
-<line class="ext" x1="391.5" y1="529.0" x2="391.5" y2="423.0"/>
-<line class="dim" x1="324.2" y1="529.0" x2="391.5" y2="529.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="357.9" y="524.0" text-anchor="middle">notches: 10⅝″, 11⅝″, 13 11/16″ from the front</text>
+<line class="ext" x1="322.5" y1="529.0" x2="322.5" y2="423.0"/>
+<line class="ext" x1="383.7" y1="529.0" x2="383.7" y2="423.0"/>
+<line class="dim" x1="322.5" y1="529.0" x2="383.7" y2="529.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="353.1" y="524.0" text-anchor="middle">notches: 10 9/16″, 11½″, 13⅜″ from the front</text>
 <line class="ext" x1="714.0" y1="423.0" x2="684.0" y2="423.0"/>
 <line class="ext" x1="714.0" y1="467.0" x2="684.0" y2="467.0"/>
 <line class="dim" x1="714.0" y1="423.0" x2="714.0" y2="467.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" transform="translate(708.0,445.0) rotate(-90)" text-anchor="middle">2″</text>
 <text class="n" x="387.0" y="449.0" text-anchor="middle">base side rail ¾″ × 2″ × 27″</text>
-<text class="n" x="420.0" y="565.0" text-anchor="start">prop: hinge pin 23½″ up the board, pin to rod centre 13½″; rod ½″ dia rests in a half-round notch (depth = radius).</text>
-<text class="n" x="420.0" y="583.0" text-anchor="start">Dashed = the other two stops. Felt face up; the board lies flat on the base rails when the prop is folded.</text>
+<text class="n" x="90.0" y="565.0" text-anchor="start">prop: pivot pin 23½″ up the board and ⅜″ below its underside, pin to rod centre 13½″; rod ⅜″ dia rests in a half-round notch (depth = radius).</text>
+<text class="n" x="90.0" y="583.0" text-anchor="start">Dashed = the other two stops. Felt face up; the board lies flat on the base rails when the prop is folded.</text>
 </svg>
