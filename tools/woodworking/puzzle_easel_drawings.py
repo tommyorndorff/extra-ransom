@@ -755,7 +755,7 @@ def pivot_detail(path):
     d.p.extend(B.p)
 
     notes = [
-        f"Cheeks (cut 4): cherry, {frac(CHEEK_T)} thick × {frac(CHEEK_L)} long, flat on top, rounded below about the pin hole; epoxy them to the underside of the high rail and panel, {frac(TONGUE_T)} + 1/32″ either side of the tongue.",
+        f"Cheeks (cut 4): cherry, or printed (see the page), {frac(CHEEK_T)} thick × {frac(CHEEK_L)} long, flat on top, rounded below about the pin hole; epoxy them to the underside of the high rail and panel, {frac(TONGUE_T)} + 1/32″ either side of the tongue.",
         f"Arm end: thinned to a {frac(TONGUE_T)} tongue for {frac(TONGUE_L)} from the pin, end cut to a full round (radius {frac(ARM_T / 2)}). Ream its pin hole 1/64″ oversize so the arm turns freely.",
         f"Pin ({frac(PIN_R * 2)} brass, {frac(PIN_L)} long): epoxy it into the two cheeks, free in the tongue, ends flush with the cheeks' outer faces. Pin centre {frac(SP)} up the board and {frac(PIN_D)} below the underside.",
         "Drill the cheeks' pin holes together in a stack so they line up; set the first cheek, slip the arm in, then set the second.",
