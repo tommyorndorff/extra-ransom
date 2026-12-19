@@ -8,6 +8,8 @@ A **proposed** gift: a tilting, felt-faced easel for jigsaw puzzles up to **21â€
 
 Labels: **(stated)** from the brief or the retail box, **(chosen)** a design decision, **(derived)** worked out so the numbers close, **(est.)** a guess to confirm on a dry fit. The mechanism is my own design, read from the box photo and not from a teardown, so the first build is a prototype: check the prop geometry with cardboard before cutting cherry.
 
+**Printable bench sheet:** [puzzle-easel-bench.pdf](/static/woodworking/puzzle-easel-bench.pdf) (cut list, numbers, drawings, build steps as a checklist, felt, tray storage, printed cheeks, stability and open questions).
+
 ## Drawings
 
 [![Side elevation at three tilt stops](/static/woodworking/puzzle-easel-side.svg?v=20261222)](/static/woodworking/puzzle-easel-side.svg?v=20261222)
