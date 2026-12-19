@@ -75,7 +75,7 @@ Bambu P1S, soldering iron (also sets the inserts), multimeter, razor saw or fine
 | `bowl` | Floor on the bed | 0.2 mm layers, 4 walls. No supports; the USB window bridges 13 mm. |
 | `diffuser` | Closed end on the bed | White or natural, 0.12 mm layers, 5 mm brim, slow outer wall. It is 58 mm tall on a 9.5 mm footprint. Print two. |
 | `coupler` | Flange on the bed | Black. Print a few. |
-| `stem` (optional) | Standing on its end | 0.12 mm layers, 4 walls, 5 mm brim, slow. 179 mm tall on a 9.5 mm footprint, so keep the print area draught-free. Replaces the brass tube and the coupler. |
+| `stem` (optional) | Standing on its end | 0.12 mm layers, 6+ walls (the wall is 3 mm, make it solid), 5 mm brim, slow. 179 mm tall on a 9.5 mm footprint, so keep the print area draught-free. Replaces the brass tube and the coupler. |
 
 [![Bowl cut in half along its length: the USB-C slot at the left end, the battery cradle's side wall and end stops, and a screw column](/static/led-candlestick/previews/bowl_section.png)](/static/led-candlestick/previews/bowl_section.png)
 
@@ -152,10 +152,11 @@ Do this on a breadboard before anything is glued.
 
 ## Optional printed stem
 
-For a lamp with no brass, print `stem.stl` instead of cutting the tube. It has the brass tube's 9.525 mm outside diameter, so the neck socket, collar and diffuser are unchanged; inside is a 6.2 mm bore for the wires. Its 179 mm replaces both the 178 mm tube and the coupler (the diffuser's nose glues straight into the top of the bore, and the collar sits on the stem's top edge where the coupler's flange was).
+For a lamp with no brass, print `stem.stl` instead of cutting the tube. It has the brass tube's 9.525 mm outside diameter, so the neck socket, collar and diffuser are unchanged; inside is a 3.6 mm bore for the wires, leaving a wall about 3 mm thick. Its 179 mm replaces both the 178 mm tube and the coupler (the diffuser's nose glues into a 6.2 mm counterbore, 7 mm deep, at the top, and the collar sits on the stem's top edge where the coupler's flange was).
 
-- In the build steps, skip the coupler (step 4.5), the ground wire ("Stem and cap", step 1) and the CA on the coupler's spigot. Glue the diffuser's nose into the stem's bore instead and feed the three wires down it. The stem is no longer grounded, so check the touch readings and adjust `TOUCH_RATIO`.
-- The 1.66 mm wall is plenty stiff in PETG, but a 179 mm tube will flex more than brass. Print it in PETG or ASA and don't use PLA. Print with a brim and check it's straight before gluing it into the socket.
+- In the build steps, skip the coupler (step 4.5), the ground wire ("Stem and cap", step 1) and the CA on the coupler's spigot. Glue the diffuser's nose into the stem's top counterbore instead and feed the three wires down the bore. The stem is no longer grounded, so check the touch readings and adjust `TOUCH_RATIO`.
+- The first version had a 6.2 mm bore along its whole length, a 1.66 mm wall that slicers print as two separate thin perimeters, and it came out floppy. The bore is now 3.6 mm (the wires only need about 3), so the wall is thick enough for seven or eight perimeters that fuse into one solid section. The outside diameter can't grow without changing the socket and collar, so this is about as stiff as a printed 9.5 mm stem gets. It will still flex more than brass: print in PETG or ASA (not PLA), set the slicer to at least 6 walls (or 100% infill), and add a brim. Check it's straight before gluing it into the socket.
+- If it's still too bendy, use a stiffer filament (PETG-CF or ASA-CF) or glue a 3 mm carbon-fibre rod down the bore beside the wires.
 - Finish it like the base (filler primer, then metallic paint). It won't pass for brass up close.
 - The generator's fit check covers it (no collision with the cap, collar or diffuser).
 

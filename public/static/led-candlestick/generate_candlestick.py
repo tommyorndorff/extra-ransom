@@ -52,7 +52,9 @@ COLLAR_L = 12.0            # brass touch collar, cut from the same tube
 GAP_L = 1.0                # coupler flange = the insulating line under the collar
 DIFF_L = 40.0              # exposed diffuser
 DIFF_WALL = 1.2
-STEM_BORE_D = 6.2          # printed stem: wire bore, takes the diffuser's 6 mm nose
+STEM_BORE_D = 3.6          # printed stem: wire bore (3 x 30 AWG); narrow so the wall is ~3 mm, i.e. 7+ perimeters, not two thin shells
+STEM_SOCKET_D = 6.2        # printed stem: counterbore at the top that takes the diffuser's 6 mm nose
+STEM_SOCKET_L = 7.0          # depth of that counterbore (the nose is 6 mm long)
 SPIGOT_CLR = 0.12          # on diameter, printed spigots into the brass tube
 COUPLER_SPIGOT_L = 10.0
 NOSE_D, NOSE_L = 6.0, 6.0  # diffuser nose that plugs into the coupler
@@ -214,8 +216,10 @@ def part_stem():
     """Optional printed stem: replaces the brass tube and the coupler. z = 0 at the bottom (the
     socket seat); the top butts against the brass collar, and the diffuser's nose glues into the bore."""
     L = Z_COLLAR - Z_TUBE_SEAT
-    return Manifold.cylinder(L, TUBE_OD / 2, TUBE_OD / 2, SEG) - \
-        Manifold.cylinder(L + 2, STEM_BORE_D / 2, STEM_BORE_D / 2, SEG).translate((0, 0, -1))
+    body = Manifold.cylinder(L, TUBE_OD / 2, TUBE_OD / 2, SEG)
+    body -= Manifold.cylinder(L + 2, STEM_BORE_D / 2, STEM_BORE_D / 2, SEG).translate((0, 0, -1))
+    body -= Manifold.cylinder(STEM_SOCKET_L + 1, STEM_SOCKET_D / 2, STEM_SOCKET_D / 2, SEG).translate((0, 0, L - STEM_SOCKET_L))
+    return body
 
 
 def part_diffuser():
@@ -262,9 +266,11 @@ def stem_check():
         v = (stem ^ m).volume()
         if v > 0.5:
             problems.append(f"printed stem intersects {n} ({v:.1f} mm3)")
-    if (TUBE_OD - STEM_BORE_D) / 2 < 1.2:
-        problems.append("printed stem wall is under 1.2 mm")
-    if STEM_BORE_D < NOSE_D + 0.1:
+    if (TUBE_OD - STEM_SOCKET_D) / 2 < 1.2:
+        problems.append("printed stem wall at the socket is under 1.2 mm")
+    if STEM_BORE_D < 3.0:
+        problems.append("printed stem bore too small for three wires")
+    if STEM_SOCKET_D < NOSE_D + 0.1:
         problems.append("stem bore will not take the diffuser nose")
     return problems
 
