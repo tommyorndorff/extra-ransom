@@ -246,7 +246,7 @@
 <tr>
 <td><code dir="auto">stem</code> (optional)</td>
 <td>Standing on its end</td>
-<td>0.12 mm layers, 4 walls, 5 mm brim, slow. 179 mm tall on a 9.5 mm footprint, so keep the print area draught-free. Replaces the brass tube and the coupler.</td>
+<td>0.12 mm layers, 6+ walls (the wall is 3 mm, make it solid), 5 mm brim, slow. 179 mm tall on a 9.5 mm footprint, so keep the print area draught-free. Replaces the brass tube and the coupler.</td>
 </tr>
 </tbody>
 </table>
@@ -345,10 +345,11 @@
 <li>Close the base without pinching wires and fit the three screws from below. Stick on the bumpers.</li>
 </ol>
 <div class="sl-heading-wrapper level-h2"><h2 id="optional-printed-stem">Optional printed stem</h2><a class="sl-anchor-link" href="#optional-printed-stem"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Optional printed stem”</span></a></div>
-<p>For a lamp with no brass, print <code dir="auto">stem.stl</code> instead of cutting the tube. It has the brass tube’s 9.525 mm outside diameter, so the neck socket, collar and diffuser are unchanged; inside is a 6.2 mm bore for the wires. Its 179 mm replaces both the 178 mm tube and the coupler (the diffuser’s nose glues straight into the top of the bore, and the collar sits on the stem’s top edge where the coupler’s flange was).</p>
+<p>For a lamp with no brass, print <code dir="auto">stem.stl</code> instead of cutting the tube. It has the brass tube’s 9.525 mm outside diameter, so the neck socket, collar and diffuser are unchanged; inside is a 3.6 mm bore for the wires, leaving a wall about 3 mm thick. Its 179 mm replaces both the 178 mm tube and the coupler (the diffuser’s nose glues into a 6.2 mm counterbore, 7 mm deep, at the top, and the collar sits on the stem’s top edge where the coupler’s flange was).</p>
 <ul>
-<li>In the build steps, skip the coupler (step 4.5), the ground wire (“Stem and cap”, step 1) and the CA on the coupler’s spigot. Glue the diffuser’s nose into the stem’s bore instead and feed the three wires down it. The stem is no longer grounded, so check the touch readings and adjust <code dir="auto">TOUCH_RATIO</code>.</li>
-<li>The 1.66 mm wall is plenty stiff in PETG, but a 179 mm tube will flex more than brass. Print it in PETG or ASA and don’t use PLA. Print with a brim and check it’s straight before gluing it into the socket.</li>
+<li>In the build steps, skip the coupler (step 4.5), the ground wire (“Stem and cap”, step 1) and the CA on the coupler’s spigot. Glue the diffuser’s nose into the stem’s top counterbore instead and feed the three wires down the bore. The stem is no longer grounded, so check the touch readings and adjust <code dir="auto">TOUCH_RATIO</code>.</li>
+<li>The first version had a 6.2 mm bore along its whole length, a 1.66 mm wall that slicers print as two separate thin perimeters, and it came out floppy. The bore is now 3.6 mm (the wires only need about 3), so the wall is thick enough for seven or eight perimeters that fuse into one solid section. The outside diameter can’t grow without changing the socket and collar, so this is about as stiff as a printed 9.5 mm stem gets. It will still flex more than brass: print in PETG or ASA (not PLA), set the slicer to at least 6 walls (or 100% infill), and add a brim. Check it’s straight before gluing it into the socket.</li>
+<li>If it’s still too bendy, use a stiffer filament (PETG-CF or ASA-CF) or glue a 3 mm carbon-fibre rod down the bore beside the wires.</li>
 <li>Finish it like the base (filler primer, then metallic paint). It won’t pass for brass up close.</li>
 <li>The generator’s fit check covers it (no collision with the cap, collar or diffuser).</li>
 </ul>
