@@ -31,28 +31,30 @@
   .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
   .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+  .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
 </style>
 <rect class="bg" width="1060" height="420"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">Base side rail (cut 2), elevation, inside face — 1 in = 32 px</text>
 <rect class="wood" x="90.00" y="110.00" width="864.00" height="64.00"/>
-<path class="hid" d="M422.7,110.0 A8.0,8.0 0 0 0 438.7,110.0" style="fill:#fff"/>
-<text class="angt" x="430.7" y="98.0" text-anchor="middle">15°</text>
-<path class="hid" d="M454.6,110.0 A8.0,8.0 0 0 0 470.6,110.0" style="fill:#fff"/>
-<text class="angt" x="462.6" y="98.0" text-anchor="middle">22.5°</text>
-<path class="hid" d="M520.5,110.0 A8.0,8.0 0 0 0 536.5,110.0" style="fill:#fff"/>
-<text class="angt" x="528.5" y="98.0" text-anchor="middle">30°</text>
+<path class="hid" d="M422.2,110.0 A6.0,6.0 0 0 0 434.2,110.0" style="fill:#fff"/>
+<text class="angt" x="428.2" y="98.0" text-anchor="middle">15°</text>
+<path class="hid" d="M451.6,110.0 A6.0,6.0 0 0 0 463.6,110.0" style="fill:#fff"/>
+<text class="angt" x="457.6" y="98.0" text-anchor="middle">22.5°</text>
+<path class="hid" d="M511.1,110.0 A6.0,6.0 0 0 0 523.1,110.0" style="fill:#fff"/>
+<text class="angt" x="517.1" y="98.0" text-anchor="middle">30°</text>
 <line class="ext" x1="90.0" y1="210.0" x2="90.0" y2="174.0"/>
-<line class="ext" x1="430.7" y1="210.0" x2="430.7" y2="174.0"/>
-<line class="dim" x1="90.0" y1="210.0" x2="430.7" y2="210.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="260.4" y="205.0" text-anchor="middle">10⅝″</text>
-<line class="ext" x1="430.7" y1="236.0" x2="430.7" y2="174.0"/>
-<line class="ext" x1="462.6" y1="236.0" x2="462.6" y2="174.0"/>
-<line class="dim" x1="430.7" y1="236.0" x2="462.6" y2="236.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="446.6" y="231.0" text-anchor="middle">1″</text>
-<line class="ext" x1="462.6" y1="262.0" x2="462.6" y2="174.0"/>
-<line class="ext" x1="528.5" y1="262.0" x2="528.5" y2="174.0"/>
-<line class="dim" x1="462.6" y1="262.0" x2="528.5" y2="262.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="495.6" y="257.0" text-anchor="middle">2 1/16″</text>
+<line class="ext" x1="428.2" y1="210.0" x2="428.2" y2="174.0"/>
+<line class="dim" x1="90.0" y1="210.0" x2="428.2" y2="210.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="259.1" y="205.0" text-anchor="middle">10 9/16″</text>
+<line class="ext" x1="428.2" y1="236.0" x2="428.2" y2="174.0"/>
+<line class="ext" x1="457.6" y1="236.0" x2="457.6" y2="174.0"/>
+<line class="dim" x1="428.2" y1="236.0" x2="457.6" y2="236.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="442.9" y="231.0" text-anchor="middle">15/16″</text>
+<line class="ext" x1="457.6" y1="262.0" x2="457.6" y2="174.0"/>
+<line class="ext" x1="517.1" y1="262.0" x2="517.1" y2="174.0"/>
+<line class="dim" x1="457.6" y1="262.0" x2="517.1" y2="262.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="487.4" y="257.0" text-anchor="middle">1⅞″</text>
 <line class="ext" x1="90.0" y1="304.0" x2="90.0" y2="174.0"/>
 <line class="ext" x1="954.0" y1="304.0" x2="954.0" y2="174.0"/>
 <line class="dim" x1="90.0" y1="304.0" x2="954.0" y2="304.0" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -61,7 +63,7 @@
 <line class="ext" x1="988.0" y1="174.0" x2="954.0" y2="174.0"/>
 <line class="dim" x1="988.0" y1="110.0" x2="988.0" y2="174.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" transform="translate(982.0,142.0) rotate(-90)" text-anchor="middle">2″</text>
-<text class="n" x="90.0" y="344.0" text-anchor="start">Notches: ½″ half-round, ¼″ deep, centres on the top edge, cut across the full rail thickness.</text>
-<text class="n" x="90.0" y="364.0" text-anchor="start">Drill ½″ holes on the drill press with the rail on its edge, then saw/chisel away the top half (or use a ½″ core-box bit).</text>
+<text class="n" x="90.0" y="344.0" text-anchor="start">Notches: ⅜″ half-round, 3/16″ deep, centres on the top edge, cut across the full rail thickness.</text>
+<text class="n" x="90.0" y="364.0" text-anchor="start">Drill ⅜″ holes on the drill press with the rail on its edge, then saw/chisel away the top half (or use a ⅜″ core-box bit).</text>
 <text class="n" x="90.0" y="384.0" text-anchor="start">Do the notches in both rails clamped together so the rod sits level.</text>
 </svg>

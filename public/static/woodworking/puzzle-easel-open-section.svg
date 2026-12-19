@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 730" width="1000" height="730" role="img" aria-label="Side section of the puzzle easel open at 30 degrees, showing the prop arm, the three eighths inch brass rod in its notch, the felted bottom and trays">
+<title>Side section of the puzzle easel open at 30 degrees, showing the prop arm, the three eighths inch brass rod in its notch, the felted bottom and trays</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+  .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
+</style>
+<rect class="bg" width="1000" height="730"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Section through a prop arm, board open at 30° — 1 in = 24 px</text>
+<text class="n" x="20.0" y="46.0" text-anchor="start">Cut plane runs front to back through the middle of an arm; the side rail beyond it is shown pale.</text>
+<line class="floor" x1="18.0" y1="464.0" x2="858.0" y2="464.0"/>
+<polygon class="beyond" points="90.0,464.0 738.0,464.0 738.0,416.0 414.8,416.0 414.7,417.2 414.2,418.2 413.5,419.2 412.6,419.9 411.5,420.3 410.3,420.5 409.2,420.3 408.1,419.9 407.2,419.2 406.5,418.2 406.0,417.2 405.8,416.0 370.2,416.0 370.0,417.2 369.6,418.2 368.9,419.2 367.9,419.9 366.9,420.3 365.7,420.5 364.5,420.3 363.4,419.9 362.5,419.2 361.8,418.2 361.3,417.2 361.2,416.0 348.1,416.0 348.0,417.2 347.5,418.2 346.8,419.2 345.9,419.9 344.8,420.3 343.6,420.5 342.5,420.3 341.4,419.9 340.5,419.2 339.7,418.2 339.3,417.2 339.1,416.0 90.0,416.0"/>
+<polygon class="wood" points="90.0,464.0 99.0,464.0 99.0,458.0 108.0,458.0 108.0,416.0 90.0,416.0"/>
+<polygon class="wood" points="738.0,464.0 729.0,464.0 729.0,458.0 720.0,458.0 720.0,416.0 738.0,416.0"/>
+<rect class="ply" x="99.75" y="458.00" width="628.50" height="6.00"/>
+<rect class="felt" x="108.00" y="456.50" width="612.00" height="1.50"/>
+<rect class="tray" x="120.00" y="438.50" width="288.00" height="18.00"/>
+<rect class="tray" x="420.00" y="438.50" width="288.00" height="18.00"/>
+<polygon class="ply" points="103.6,408.1 575.2,135.9 569.2,125.5 97.6,397.7"/>
+<polygon class="felt" points="104.8,393.6 562.0,129.6 561.3,128.3 104.0,392.3"/>
+<polygon class="wood" points="90.0,416.0 103.0,408.5 97.0,398.1 104.8,393.6 101.8,388.4 81.0,400.4"/>
+<polygon class="wood" points="588.8,128.0 575.8,135.5 569.8,125.1 562.0,129.6 559.0,124.4 579.8,112.4"/>
+<polygon class="beyond" points="570.6,138.5 586.2,129.5 590.7,137.3 591.6,139.5 591.9,141.8 591.6,144.1 590.7,146.3 589.3,148.2 587.4,149.6 585.3,150.5 582.9,150.8 580.6,150.5 578.4,149.6 576.6,148.2 575.1,146.3"/>
+<polygon class="leg" points="408.4,436.0 590.6,146.6 591.5,144.5 591.9,142.1 591.7,139.8 590.9,137.6 589.5,135.7 587.7,134.2 585.6,133.2 583.3,132.8 580.9,133.0 578.7,133.8 576.8,135.2 575.3,137.0 393.1,426.4"/>
+<circle cx="582.9" cy="141.8" r="3.0" class="brass"/>
+<circle cx="410.3" cy="416.0" r="4.5" class="brass"/>
+<circle cx="90.0" cy="416.0" r="4" class="brass"/>
+<line class="ext" x1="90.0" y1="416.0" x2="82.8" y2="371.0"/>
+<text class="n" x="79.8" y="375.0" text-anchor="end">board hinge</text>
+<line class="ext" x1="582.9" y1="141.8" x2="642.9" y2="91.8"/>
+<text class="n" x="645.9" y="95.8" text-anchor="start">¼″ brass pivot pin, 23½″ up the board</text>
+<text class="n" x="645.9" y="107.8" text-anchor="start">cheeks (⅜″) beyond the cut, arm tongue cut</text>
+<line class="ext" x1="490.6" y1="278.9" x2="456.6" y2="318.9"/>
+<text class="n" x="453.6" y="322.9" text-anchor="end">prop arm 1½″ × ¾″,</text>
+<text class="n" x="453.6" y="334.9" text-anchor="end">top end a full round, thinned to a ⅜″ tongue</text>
+<line class="ext" x1="405.3" y1="413.0" x2="386.3" y2="380.0"/>
+<text class="n" x="383.3" y="384.0" text-anchor="end">⅜″ brass rod in a</text>
+<text class="n" x="383.3" y="396.0" text-anchor="end">3/16″-deep half-round notch</text>
+<text class="n" x="233.3" y="284.8" text-anchor="end">board: ½″ birch panel, felt, 1 in rails</text>
+<text class="n" x="618.0" y="432.5" text-anchor="middle">trays, ¾″ tall</text>
+<line class="ext" x1="90.0" y1="498.0" x2="90.0" y2="464.0"/>
+<line class="ext" x1="738.0" y1="498.0" x2="738.0" y2="464.0"/>
+<line class="dim" x1="90.0" y1="498.0" x2="738.0" y2="498.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="414.0" y="493.0" text-anchor="middle">base 27″ front to back</text>
+<line class="ext" x1="343.6" y1="530.0" x2="343.6" y2="416.0"/>
+<line class="ext" x1="410.3" y1="530.0" x2="410.3" y2="416.0"/>
+<line class="dim" x1="343.6" y1="530.0" x2="410.3" y2="530.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="377.0" y="525.0" text-anchor="middle">2¾″</text>
+<text class="t" x="331.6" y="534.0" text-anchor="end">notches at 10 9/16″, 11½″, 13⅜″ from the front</text>
+<line class="ext" x1="658.8" y1="128.0" x2="588.8" y2="128.0"/>
+<line class="ext" x1="658.8" y1="464.0" x2="588.8" y2="464.0"/>
+<line class="dim" x1="658.8" y1="128.0" x2="658.8" y2="464.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(652.8,296.0) rotate(-90)" text-anchor="middle">far edge 14″ up</text>
+<polyline class="ang" points="186.0,416.0 185.9,411.0 185.5,406.0 184.8,401.0 183.9,396.0 182.7,391.2 181.3,386.3 179.6,381.6 177.7,377.0 175.5,372.4 173.1,368.0"/>
+<line class="ang" x1="90.0" y1="416.0" x2="210.0" y2="416.0"/>
+<text class="angt" x="198.0" y="412.5" text-anchor="start">30°</text>
+<text class="n" x="20.0" y="630.0" text-anchor="start">The board's weight pushes the rod forward into the front wall of its notch; the arm leans toward the hinge (pin to rod 13½″; the arm turns 28° from folded).</text>
+<text class="n" x="20.0" y="650.0" text-anchor="start">Pivot: ¼″ brass pin through two ⅜″ cherry cheeks glued to the underside and the arm's ⅜″ tongue; see the pivot detail.</text>
+<text class="n" x="20.0" y="670.0" text-anchor="start">Under the closed board the base keeps 2″ of depth: ¼″ bottom, 1/16″ felt, ¾″ trays, then the folded prop.</text>
+<text class="n" x="20.0" y="690.0" text-anchor="start">Rod: ⅜″ brass epoxied through both arms, roughened first; rod ends rest in the same notch in each side rail.</text>
+</svg>
