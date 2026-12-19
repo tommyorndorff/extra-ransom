@@ -10,23 +10,25 @@ Labels: **(stated)** from the brief or the retail box, **(chosen)** a design dec
 
 ## Drawings
 
-[![Side elevation at three tilt stops](/static/woodworking/puzzle-easel-side.svg?v=20261219)](/static/woodworking/puzzle-easel-side.svg?v=20261219)
+[![Side elevation at three tilt stops](/static/woodworking/puzzle-easel-side.svg?v=20261222)](/static/woodworking/puzzle-easel-side.svg?v=20261222)
 
-[![Plan of the board, with the puzzle outlined](/static/woodworking/puzzle-easel-plan.svg)](/static/woodworking/puzzle-easel-plan.svg)
+[![Plan of the board, with the puzzle outlined](/static/woodworking/puzzle-easel-plan.svg?v=20261222)](/static/woodworking/puzzle-easel-plan.svg?v=20261222)
 
 [![Section through a frame rail: rabbet, panel, felt, lip](/static/woodworking/puzzle-easel-rail-section.svg)](/static/woodworking/puzzle-easel-rail-section.svg)
 
 [![Mitred corner with a spline](/static/woodworking/puzzle-easel-corner.svg)](/static/woodworking/puzzle-easel-corner.svg)
 
-[![Base side rail with the three rod notches](/static/woodworking/puzzle-easel-rack.svg?v=20261219)](/static/woodworking/puzzle-easel-rack.svg?v=20261219)
+[![Base side rail with the three rod notches](/static/woodworking/puzzle-easel-rack.svg?v=20261222)](/static/woodworking/puzzle-easel-rack.svg?v=20261222)
 
-[![Section across the base: rabbeted plywood bottom, felt, trays and folded prop arms](/static/woodworking/puzzle-easel-base-section.svg?v=20261219)](/static/woodworking/puzzle-easel-base-section.svg?v=20261219)
+[![Section across the base: rabbeted plywood bottom, felt, trays and folded prop arms](/static/woodworking/puzzle-easel-base-section.svg?v=20261222)](/static/woodworking/puzzle-easel-base-section.svg?v=20261222)
 
-[![Side section of the easel open at 30°: prop arm, brass rod in its notch, felted bottom and trays](/static/woodworking/puzzle-easel-open-section.svg)](/static/woodworking/puzzle-easel-open-section.svg)
+[![Side section of the easel open at 30°: prop arm, brass rod in its notch, felted bottom and trays](/static/woodworking/puzzle-easel-open-section.svg?v=20261222)](/static/woodworking/puzzle-easel-open-section.svg?v=20261222)
 
-[![Perspective: in use at 30°, and opened with the board up to show the trays](/static/woodworking/puzzle-easel-open-perspective.svg)](/static/woodworking/puzzle-easel-open-perspective.svg)
+[![Perspective: in use at 30°, and opened with the board up to show the trays](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261222)](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261222)
 
-[![Pivot knuckle: brass pin through two cheeks and the arm's tongue](/static/woodworking/puzzle-easel-pivot.svg?v=20261219)](/static/woodworking/puzzle-easel-pivot.svg?v=20261219)
+[![Pivot knuckle: brass pin through two cheeks and the arm's tongue](/static/woodworking/puzzle-easel-pivot.svg?v=20261222)](/static/woodworking/puzzle-easel-pivot.svg?v=20261222)
+
+[![Lid stay: a brass chain each side stops the board at 100°](/static/woodworking/puzzle-easel-stay.svg?v=20261222)](/static/woodworking/puzzle-easel-stay.svg?v=20261222)
 
 Regenerate with `python3 tools/woodworking/puzzle_easel_drawings.py` (edit the constants, not the SVGs).
 
@@ -41,16 +43,18 @@ Regenerate with `python3 tools/woodworking/puzzle_easel_drawings.py` (edit the c
 | Panel | ½″ Baltic birch, 30¹¹⁄₁₆″ × 22¹¹⁄₁₆″ (1/16″ play) **(derived)** |
 | Cherry over the panel edge | ¼″ **(derived)** |
 | Lip above the felt | ³⁄₁₆″ with ¹⁄₁₆″ felt **(est.)** |
-| Base | 32″ wide × 27″ deep × 2″ tall, all ¾″ rails **(chosen)** |
+| Base | 32″ wide × 24″ deep × 2″ tall, all ¾″ rails **(chosen)** |
 | Base rabbet (underside, inner edge) | ⅜″ wide × ¼″ deep, routed after glue-up, leaving ⅜″ of full-thickness rail outside it **(chosen)** |
-| Base bottom | ¼″ Baltic birch, 31³⁄₁₆″ × 26³⁄₁₆″ (1/16″ play), flush with the rail bottoms, ¹⁄₁₆″ felt on top **(derived)** |
-| Tray floor | 30½″ × 25½″ between the rails; 1¹¹⁄₁₆″ from the felt to the closed board **(derived)** |
+| Base bottom | ¼″ Baltic birch, 31³⁄₁₆″ × 23³⁄₁₆″ (1/16″ play), flush with the rail bottoms, ¹⁄₁₆″ felt on top **(derived)** |
+| Tray floor | 30½″ × 22½″ between the rails; 1¹¹⁄₁₆″ from the felt to the closed board **(derived)** |
 | Clear under a folded arm | ¹⁵⁄₁₆″ (2″ − ⁵⁄₁₆″ floor − ¾″ arm), so ¾″ trays leave ³⁄₁₆″ **(est.)** |
 | Tilt stops | 15°, 22½°, 30° **(chosen)** |
 | Far edge height (base included) | 8³⁄₁₆″, 11³⁄₁₆″, 14″ **(derived)** |
-| Prop | pivot pin 23½″ up the board and ⅜″ below its underside, pin-to-rod 13½″; the arm turns about 28° from folded at the top stop **(chosen)** |
-| Pivot | ¼″ brass pin through two ⅜″ cherry cheeks glued to the underside and the arm's ⅜″ tongue (1/32″ clear each side) **(chosen)** |
-| Rod notches from the front | 10⁹⁄₁₆″, 11½″, 13⅜″ **(derived)** |
+| Prop | pivot pin 22¾″ up the board and ⅜″ below its underside, pin-to-rod 11¾″; the arm turns about 40° from folded at the top stop **(chosen)** |
+| Pivot | ¼″ brass pin through two ⅜″ cherry cheeks, glued and screwed (two #6 each) to the underside, and the arm's ⅜″ tongue (1/32″ clear each side) **(chosen)** |
+| Lid stay | a chain each side stops the board at 100°, 12¼″ eye to eye with the eyes 8″ from the hinge line **(chosen)** |
+| Folded rod | lies 11″ from the front; its ends rest in stopped pockets in the base side rails, so they clear the rails **(derived)** |
+| Rod notches from the front | 11¹¹⁄₁₆″, 12⅞″, 15⅞″ **(derived)** |
 
 The prop leans toward the hinge, so the board's weight pushes the rod forward into the **front wall** of its notch. A half-round notch as deep as the rod's radius holds at any lean up to horizontal. The drawing script asserts that the notches clear the rod, the prop reaches the top stop, the mitre spline stays clear of the rabbet, the pivot block sits inside the arm's width, and the board does not overhang the base.
 
@@ -58,7 +62,7 @@ The prop leans toward the hinge, so the board's weight pushes the rod forward in
 
 The face is what stops the puzzle sliding, so test it before you commit.
 
-**Recommended: wool-blend felt, 1.5–3 mm (about ¹⁄₁₆″–⅛″), light-to-mid gray.** Buy by the yard from a fabric store (it usually comes 60–72″ wide, so 1½ yd covers the 22½″ × 30½″ face and the 25½″ × 30½″ base floor with room to trim). Wool fibre grips the paper back of puzzle pieces and does not build static. Gray or sage reads well behind most puzzle colours; the retail easel uses a pale gray.
+**Recommended: wool-blend felt, 1.5–3 mm (about ¹⁄₁₆″–⅛″), light-to-mid gray.** Buy by the yard from a fabric store (it usually comes 60–72″ wide, so 1½ yd covers the 22½″ × 30½″ face and the 22½″ × 30½″ base floor with room to trim). Wool fibre grips the paper back of puzzle pieces and does not build static. Gray or sage reads well behind most puzzle colours; the retail easel uses a pale gray.
 
 | Option | Grip | Notes |
 |---|---|---|
@@ -76,8 +80,8 @@ My ranking is general experience, not a measurement. **Test:** glue a scrap of e
 
 With the board closed, the folded prop uses only the top ¾″ of the base: two arms 1½″ × ¾″ by the side rails and the foot rod across between them. Below that the 2″ base is empty, so it gets a floor. A ¼″ plywood bottom sits in a rabbet around the inside bottom edge of the four rails and carries a ¹⁄₁₆″ felt, so trays stay put.
 
-- **Trays:** about ¾″ tall. Three across by two deep fit the floor as 10″ × 12″ trays (30″ × 24″ of the 30½″ × 25½″ floor), or any mix of shallow sorting trays. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ⅞″ fit with a hair to spare; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
-- **Loading:** lift the board well past the top stop (the folded prop stays against it) and set the trays in from above. With the board down, the closed base hides them.
+- **Trays:** about ¾″ tall. Three across by two deep fit the floor as 10″ × 10″ trays (30″ × 20″ of the 30½″ × 22½″ floor), or any mix of shallow sorting trays. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ¹³⁄₁₆″ fit with a hair to spare; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
+- **Loading:** lift the board well past the top stop (past vertical the folded prop stays against it, and a chain each side stops it at 100°) and set the trays in from above. Clear the puzzle first. With the board down, the closed base hides them.
 - **Weight:** the bottom is about 4 lb of plywood low in the base **(est.)**, which is the cure proposed under Stability.
 
 ## Printed pivot cheeks (optional)
@@ -88,14 +92,14 @@ The four pivot cheeks can be printed instead of cut from cherry, and a printed s
 
 | Part | Qty | File |
 |---|---|---|
-| Cheek, ¾″ × ¾″ × ⅜″ (19.05 × 19.05 × 9.5 mm), 6.6 mm hole for the ¼″ pin | 4 | [`puzzle_easel_cheek.stl`](/static/woodworking-3d/puzzle_easel_cheek.stl) |
+| Cheek, 1 9/16″ × ¾″ × ⅜″ (39.7 × 19.05 × 9.5 mm): 6.6 mm pin hole, flat tail with two teardrop 3.8 mm #6 clearance holes | 4 | [`puzzle_easel_cheek.stl`](/static/woodworking-3d/puzzle_easel_cheek.stl) |
 | Setting spacer, same outline, 7⁄16″ (11.1 mm) thick; a jig, not part of the easel | 1 | [`puzzle_easel_pivot_spacer.stl`](/static/woodworking-3d/puzzle_easel_pivot_spacer.stl) |
 
-Source [`generate_puzzle_easel_stls.py`](/static/woodworking-3d/generate_puzzle_easel_stls.py); it imports the pivot dimensions from the drawing script (so it needs the repo layout) and checks the meshes are watertight. Print each part flat with the pin hole vertical: no overhangs, no supports. **PETG** (or ASA), 0.2 mm layers, **100 % infill** and at least 5 walls, so the part is solid. Four cheeks weigh about 14 g (**est.**). The arm's pull runs along the layers, which is the strong direction.
+Source [`generate_puzzle_easel_stls.py`](/static/woodworking-3d/generate_puzzle_easel_stls.py); it imports the pivot dimensions from the drawing script (so it needs the repo layout) and checks the meshes are watertight. Print each part flat with the pin hole vertical: no overhangs, no supports. **PETG** (or ASA), 0.2 mm layers, **100 % infill** and at least 5 walls, so the part is solid. Four cheeks weigh about 22 g (**est.**). The load on a cheek runs along the underside, in the plane of the layers, which is the strong direction. The screw holes run sideways in the print, so they are teardrops and need no supports; leave them as printed and drive the screws into pilot holes in the board.
 
-**Bonding is the weak point (est.).** Sand each cheek's flat top with 120 grit, wipe it with alcohol and use epoxy, not PVA or CA. PETG takes epoxy less well than PLA or ABS, but PLA creeps under a steady load and softens in a hot car, so I would still print PETG or ASA with a roughened face. Nothing here is tested: pull-test a printed cheek on scrap plywood before gluing any to the board, and print one cheek first to check the pin fits its hole.
+**Bonding is the weak point (est.).** Sand each cheek's flat top with 120 grit, wipe it with alcohol and use epoxy, not PVA or CA. PETG takes epoxy less well than PLA or ABS, but PLA creeps under a steady load and softens in a hot car, so I would still print PETG or ASA with a roughened face. The screws back the epoxy up, so a printed cheek is held twice. Nothing here is tested: shear-test a printed cheek on scrap plywood before gluing any to the board, and print one cheek first to check the pin fits its hole.
 
-**Setting with the spacer.** Wax the ¼″ pin. Thread a cheek, the spacer and a cheek onto it, flat faces up, and spread epoxy on the two flat tops. Press the stack on the underside with the pin 23½″ up the board, clamp lightly and let it cure. Slide the pin and spacer out. The cheeks end up 7⁄16″ apart with their holes in line, ready for the arm's tongue.
+**Setting with the spacer.** Wax the ¼″ pin. Thread a cheek, the spacer and a cheek onto it, flat faces up, and spread epoxy on the two flat tops. Press the stack on the underside with the pin 22¾″ up the board, clamp lightly and let it cure. Slide the pin and spacer out. The cheeks end up 7⁄16″ apart with their holes in line, ready for the arm's tongue.
 
 ## Cut list
 
@@ -105,15 +109,17 @@ Cherry, 4/4 planed to ¾″ unless noted.
 |---|---|---|---|
 | Board long rail | 2 | ¾ × 1 × 32 | long point of the mitre; rabbet the inside lower edge before mitring |
 | Board short rail | 2 | ¾ × 1 × 24 | same |
-| Base side rail | 2 | ¾ × 2 × 27 | three rod notches on the top edge |
+| Base side rail | 2 | ¾ × 2 × 24 | three rod notches and one folded-rod pocket on the top edge |
 | Base back cross rail | 1 | ¾ × 2 × 30½ | one 5×30 Domino per end, centred in the 2″ height (a second would reach the bottom rabbet) |
 | Base front cross rail | 1 | ¾ × 2 × 30½ | same; its ¾″ top takes a narrow hinge leaf |
-| Prop arm | 2 | ¾ × 1½ × 14⅝ | cut 15″, trim at the dry fit; the top end is thinned to a ⅜″ tongue and rounded (build step 8) |
-| Pivot cheek | 4 | ⅜ × ¾ × ¾ | cherry, flat on top, rounded below about the pin hole, resawn from an offcut; or print them (see Printed pivot cheeks) |
+| Prop arm | 2 | ¾ × 1½ × 12⅞ | cut 13¼″, trim at the dry fit; the top end is thinned to a ⅜″ tongue and rounded (build step 8) |
+| Pivot cheek | 4 | ⅜ × ¾ × 1 9/16 | cherry, flat on top, rounded about the pin hole with a flat tail, two #6 clearance holes (0.15″) through the tail, resawn from an offcut; or print them (see Printed pivot cheeks) |
 | Pivot pin | 2 | ¼ dia × 1¼ | brass rod |
+| Cheek screw | 8 | #6 × ⅝ | pan head, brass or stainless; 3/32″ pilots in the panel |
+| Lid stay chain | 2 | 12¼ long | brass chain, each with two #6 screw eyes (4) on the outside faces of the side rails, 8″ from the hinge line |
 | Panel | 1 | ½ × 30¹¹⁄₁₆ × 22¹¹⁄₁₆ | Baltic birch; buy a 24″ × 48″ cut |
-| Base bottom | 1 | ¼ × 31³⁄₁₆ × 26³⁄₁₆ | Baltic birch; too wide for a 24″ cut, so buy a 36″ × 36″ piece |
-| Foot rod | 1 | ⅜ dia × 31⅞ | brass rod; hacksaw to length, file the ends smooth |
+| Base bottom | 1 | ¼ × 31³⁄₁₆ × 23³⁄₁₆ | Baltic birch; the same 24″ × 48″ cut as the panel will do |
+| Foot rod | 1 | ⅜ dia × 31⅜ | brass rod; hacksaw to length, file the ends smooth |
 
 Hardware: two 2″ **narrow-leaf** butt hinges for the board, brass or stainless; the prop uses no hinges, only the brass pins above. The leaf must be **5⁄8″ or less** to sit on the ¾″ base rail and on the ⅝″ of full-thickness rail beside the rabbet; use #4 screws and drill pilots. Also a spline key (scrap cherry or walnut); ½″ brads; four ⅜″ self-adhesive rubber bumpers. Felt, 1½ yd of 60″ stock (the board face and the base floor), and spray adhesive as above.
 
@@ -125,16 +131,24 @@ Lumber: all 4/4 now, about 3 board feet net (buy 6 for waste and mitres).
 2. **Mitre and spline.** Cut the four 45° mitres to length (32″ and 24″ at the long point). Dry-fit, glue the four corners on a flat table with a band clamp and check the diagonals are equal. When dry, saw a ⅛″ spline slot across each mitre ⁷⁄₁₆″ from the outside corner (a simple mitre-spline jig on the table saw) and glue in a cherry key. A 5×30 Domino does not fit a 1″ rail without breaking into the rabbet, so the spline replaces it. The glued-in panel stiffens the corners further.
 3. **Panel.** Cut the plywood to 30¹¹⁄₁₆″ × 22¹¹⁄₁₆″ and test it in the rabbet from below: it should drop in with 1/32″ each side. Finish the underside only.
 4. **Fit the panel.** Glue it in with Titebond III (rabbet shoulder and edge), then add a few brads through the rabbet wall into the panel edge. Do not fill the gap with glue; the 1/32″ play is for the panel.
-5. **Base.** Cut the notches in both side rails together (see the rack drawing). Join the cross rails between the side rails with one 5×30 Domino per end, centred in the 2″ height and flush at the top. A second Domino would not fit above the bottom rabbet, and the glued-in plywood bottom takes over the racking strength. The front rail stands at the front end, flush with the rail ends.
-6. **Base bottom.** With the base glued up, rout a ⅜″ × ¼″ rabbet around the inside of the bottom edge with a bearing rabbeting bit (the router rides the rail faces and stops inside the corners, so nothing shows at the rail ends). Square the corners with a chisel, or round the panel's corners to the bit. Cut the ¼″ plywood to 31³⁄₁₆″ × 26³⁄₁₆″ and test it from below: it should drop in flush with 1/32″ each side. Leave it out until the finish is on.
+5. **Base.** Cut the notches in both side rails together (see the rack drawing), and in each rail the folded-rod pocket 11″ from the front: ⅝″ deep, 7⁄16″ long, stopped ½″ in from the inner face so a ¼″ outer wall stays. Join the cross rails between the side rails with one 5×30 Domino per end, centred in the 2″ height and flush at the top. A second Domino would not fit above the bottom rabbet, and the glued-in plywood bottom takes over the racking strength. The front rail stands at the front end, flush with the rail ends.
+6. **Base bottom.** With the base glued up, rout a ⅜″ × ¼″ rabbet around the inside of the bottom edge with a bearing rabbeting bit (the router rides the rail faces and stops inside the corners, so nothing shows at the rail ends). Square the corners with a chisel, or round the panel's corners to the bit. Cut the ¼″ plywood to 31³⁄₁₆″ × 23³⁄₁₆″ and test it from below: it should drop in flush with 1/32″ each side. Leave it out until the finish is on.
 7. **Hinge the board.** Lay the board face down, set the base on it, and screw the two 2″ hinges between the front rail's top and the board's low rail underside (the ⅝″ of solid rail beside the rabbet), knuckle at the front edge. The board should lift to 30° and fold flat.
-8. **Prop.** Drill the ⅜″ rod holes ¾″ from the foot end of each arm. At the top end, cut a ⅜″ tongue 1″ long (rabbet both faces, two passes), round it to a ⅜″ radius about the pin hole, and drill the ¼″ pin hole ⅜″ from the end, reamed 1/64″ oversize. Rough the rod with 120 grit and epoxy it through the arms. Stack the four cheeks and drill their pin holes together, then round them about the hole. Set each arm on the underside of the high rail with its pin centre 23½″ up the board, a paper shim either side of the tongue, and epoxy a cheek to each side with its flat face on the underside. Epoxy a pin into the two cheeks and leave it free in the tongue. With printed cheeks, set each pair with the spacer instead of paper shims, as above, then slide the arm in. Check each stop: lift, drop the rod into the notch, board stable. Adjust the arm length if the stops fall off the notches.
+8. **Prop.** Drill the ⅜″ rod holes ¾″ from the foot end of each arm. At the top end, cut a ⅜″ tongue 1½″ long (rabbet both faces, two passes), round it to a ⅜″ radius about the pin hole, and drill the ¼″ pin hole ⅜″ from the end, reamed 1/64″ oversize. Rough the rod with 120 grit and epoxy it through the arms. Stack the four cheeks and drill their pin holes together, then round them about the hole. Drill each cheek's two #6 clearance holes (0.15″) through the tail, 0.55″ and 0.95″ behind the pin. Set each arm on the underside of the panel with its pin centre 22¾″ up the board and a paper shim either side of the tongue; spread epoxy on a cheek's flat face, set it, mark through its holes, lift it, drill 3/32″ pilots ¼″ deep into the panel, then glue and screw it down (#6 × ⅝″), tail toward the low edge. Do the second cheek the same way. Epoxy a pin into the two cheeks and leave it free in the tongue. With printed cheeks, set each pair with the spacer instead of paper shims, as above, then slide the arm in. Fit the lid stays: screw an eye into the outside face of each board side rail and each base side rail, 8″ from the hinge line, and hang a 12¼″ chain between them, trimming it so the board stops at 100°. Check each stop: lift, drop the rod into the notch, board stable. Adjust the arm length if the stops fall off the notches.
 9. **Finish.** Sand to 220 and apply hardwax oil or wiping varnish to the cherry and to the underside of both plywood panels, keeping it off their felt faces. Let it cure for a few days. Glue the base bottom into its rabbet (Titebond III on the shoulder and edge, weights on top, no brads), then glue on both felts.
 10. **Feet.** Stick a ⅜″ rubber bumper on the rail ledge at each corner of the base underside, so the plywood hangs clear of the table and the easel does not creep.
 
 ## Stability
 
-The base is as wide as the board and 27″ deep, with the prop foot about 13⅜″ from the front at the steepest stop. I have not run a tipping calculation (**est.**): the weight sits over the base at every stop, but leaning on the high edge could lift the front. The ¼″ plywood bottom already adds about 4 lb low in the base, and trays of pieces add more. If it still feels tippy, set it against a wall.
+The base is as wide as the board and as deep (24″), and the board hinges at the base's front edge, so the whole easel's centre of mass stays 11½–12″ from the front at every stop and the table load splits about evenly front and back (about 10 lb each, 21 lb with a puzzle) **(est.)**. Rough numbers, with the board at 10 lb, the prop 1.6 lb and the base 8 lb:
+
+| Case, puzzle on | 15° | 22½° | 30° |
+|---|---|---|---|
+| Push into the face at the high edge to lift the front | 249 lb | 114 lb | 68 lb |
+| Horizontal shove at the top corner to tip it backward | 28 lb | 22 lb | 18 lb |
+| Pull forward that lifts the board off the prop | 20 lb | 13 lb | 9 lb |
+
+Pushing on the face presses the back down, so it does not tip in use. A horizontal shove of about 13 lb slides it on rubber bumpers before it tips; bare plywood would slide at about 5 lb of face pressure at 30°. The unstable case is the board past vertical: with the arms folded against it, the board's weight swings forward from about 130° and the empty easel can tip. The lid stay chains stop it at 100°, 10° past vertical, where the margin against tipping forward is about 3× **(est.)**; without them the board can swing on.
 
 ## Open questions
 
@@ -143,9 +157,9 @@ The base is as wide as the board and 27″ deep, with the prop foot about 13⅜�
 - **(chosen)** The prop pivots on the board and rests in notches; a ratchet or ladder strut like the retail one could replace it if you want infinite tilt.
 - Whether a 1″ rail looks too light for you; ¾″ would leave no rail beside a rabbet, so the next step up is 1½″ (rabbet ⅜″). Confirm the largest puzzle you plan to use; the 30″ × 22″ opening leaves ½″ per side around a 29″ × 21″ puzzle.
 - Whether to add a small tray along the low edge for loose pieces; not drawn.
-- **(est.)** Tray size and height: the limit comes from the folded arms (¾″ thick); trays up to ⅞″ fit with 1/16″ spare. Measure the real arms and your trays at the dry fit.
-- **(est.)** The pivot cheeks carry the arm's pull in tension through an epoxy joint to the plywood panel and the rail's ⅝″ solid strip, about 10 lb per arm with a full puzzle. Pull-test a cheek (cherry or printed) on scrap plywood and cherry before gluing any to the board.
-- **(est.)** The foot rod's ends stick out ¾″ past the arms, so with the board closed they land inside the side rails, 10″ from the front. The drawings do not show a relief for them; check this with the cardboard prototype and plan a groove in the rail tops or a different rod arrangement.
+- **(est.)** Tray size and height: the limit comes from the folded arms (¾″ thick); trays up to ¹³⁄₁₆″ fit; the arm's square foot end dips to about 1.16″ above the table at the 30° stop, so a ⅞″ tray would touch it. Measure the real arms and your trays at the dry fit.
+- **(est.)** The arms push on their cheeks mostly in shear along the underside toward the high edge, plus compression into the panel; it is never a pull-off load. With about 11½ lb of board and puzzle the worst stop is 15°: about 13 lb per arm (6 lb of shear per cheek), and about 35 lb per arm (17 lb per cheek) if someone also pushes 10 lb on the high edge. At 30° it is 4 lb per arm. Epoxy and two #6 screws per cheek should be ample, but shear-test a cheek (cherry or printed) on scrap plywood before gluing any to the board.
+- **(est.)** The folded rod's ends rest in stopped pockets in the side rails 11″ from the front, which leaves only about 0.3″ of cherry between a pocket and the 15° notch. Check the pocket position and the arms' clearance with the cardboard prototype.
 
 <!--
 provenance:

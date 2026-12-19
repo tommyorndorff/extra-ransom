@@ -71,7 +71,7 @@ def main():
     secs = sections(open(PAGE, encoding="utf-8").read())
     intro = secs[""].split("\n\n")
     html = ["<h1>Tilting Jigsaw Puzzle Easel (Cherry)</h1>",
-            "<p class='lead'>Bench sheet. 32&Prime; &times; 24&Prime; board on a 32&Prime; &times; 27&Prime; base; "
+            "<p class='lead'>Bench sheet. 32&Prime; &times; 24&Prime; board on a 32&Prime; &times; 24&Prime; base; "
             "stops at 15&deg;, 22&frac12;&deg; and 30&deg;. Tags: <b>(stated)</b> from the brief, "
             "<b>(chosen)</b> a design decision, <b>(derived)</b> worked out, <b>(est.)</b> confirm at the dry fit. "
             "First build is a prototype: check the prop geometry in cardboard before cutting cherry.</p>"]

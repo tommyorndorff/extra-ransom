@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 420" width="1060" height="420" role="img" aria-label="Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 470" width="1060" height="470" role="img" aria-label="Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops">
 <title>Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops</title>
 <style>
   .bg{fill:#fff}
@@ -33,37 +33,43 @@
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
   .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
   .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
+  .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
 </style>
-<rect class="bg" width="1060" height="420"/>
+<rect class="bg" width="1060" height="470"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">Base side rail (cut 2), elevation, inside face — 1 in = 32 px</text>
-<rect class="wood" x="90.00" y="110.00" width="864.00" height="64.00"/>
-<path class="hid" d="M422.2,110.0 A6.0,6.0 0 0 0 434.2,110.0" style="fill:#fff"/>
-<text class="angt" x="428.2" y="98.0" text-anchor="middle">15°</text>
-<path class="hid" d="M451.6,110.0 A6.0,6.0 0 0 0 463.6,110.0" style="fill:#fff"/>
-<text class="angt" x="457.6" y="98.0" text-anchor="middle">22.5°</text>
-<path class="hid" d="M511.1,110.0 A6.0,6.0 0 0 0 523.1,110.0" style="fill:#fff"/>
-<text class="angt" x="517.1" y="98.0" text-anchor="middle">30°</text>
+<rect class="wood" x="90.00" y="110.00" width="768.00" height="64.00"/>
+<path class="hid" d="M458.5,110.0 A6.0,6.0 0 0 0 470.5,110.0" style="fill:#fff"/>
+<text class="angt" x="464.5" y="98.0" text-anchor="middle">15°</text>
+<path class="hid" d="M496.9,110.0 A6.0,6.0 0 0 0 508.9,110.0" style="fill:#fff"/>
+<text class="angt" x="502.9" y="98.0" text-anchor="middle">22.5°</text>
+<path class="hid" d="M592.6,110.0 A6.0,6.0 0 0 0 604.6,110.0" style="fill:#fff"/>
+<text class="angt" x="598.6" y="98.0" text-anchor="middle">30°</text>
+<rect class="relief" x="435.00" y="110.00" width="14.00" height="20.00"/>
+<line class="ext" x1="442.0" y1="110.0" x2="418.0" y2="70.0"/>
+<text class="n" x="415.0" y="74.0" text-anchor="end">folded-rod pocket</text>
 <line class="ext" x1="90.0" y1="210.0" x2="90.0" y2="174.0"/>
-<line class="ext" x1="428.2" y1="210.0" x2="428.2" y2="174.0"/>
-<line class="dim" x1="90.0" y1="210.0" x2="428.2" y2="210.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="259.1" y="205.0" text-anchor="middle">10 9/16″</text>
-<line class="ext" x1="428.2" y1="236.0" x2="428.2" y2="174.0"/>
-<line class="ext" x1="457.6" y1="236.0" x2="457.6" y2="174.0"/>
-<line class="dim" x1="428.2" y1="236.0" x2="457.6" y2="236.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="442.9" y="231.0" text-anchor="middle">15/16″</text>
-<line class="ext" x1="457.6" y1="262.0" x2="457.6" y2="174.0"/>
-<line class="ext" x1="517.1" y1="262.0" x2="517.1" y2="174.0"/>
-<line class="dim" x1="457.6" y1="262.0" x2="517.1" y2="262.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="487.4" y="257.0" text-anchor="middle">1⅞″</text>
+<line class="ext" x1="464.5" y1="210.0" x2="464.5" y2="174.0"/>
+<line class="dim" x1="90.0" y1="210.0" x2="464.5" y2="210.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="277.2" y="205.0" text-anchor="middle">11 11/16″</text>
+<line class="ext" x1="464.5" y1="236.0" x2="464.5" y2="174.0"/>
+<line class="ext" x1="502.9" y1="236.0" x2="502.9" y2="174.0"/>
+<line class="dim" x1="464.5" y1="236.0" x2="502.9" y2="236.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="483.7" y="231.0" text-anchor="middle">1 3/16″</text>
+<line class="ext" x1="502.9" y1="262.0" x2="502.9" y2="174.0"/>
+<line class="ext" x1="598.6" y1="262.0" x2="598.6" y2="174.0"/>
+<line class="dim" x1="502.9" y1="262.0" x2="598.6" y2="262.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="550.8" y="257.0" text-anchor="middle">3″</text>
 <line class="ext" x1="90.0" y1="304.0" x2="90.0" y2="174.0"/>
-<line class="ext" x1="954.0" y1="304.0" x2="954.0" y2="174.0"/>
-<line class="dim" x1="90.0" y1="304.0" x2="954.0" y2="304.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="522.0" y="299.0" text-anchor="middle">27″ overall</text>
-<line class="ext" x1="988.0" y1="110.0" x2="954.0" y2="110.0"/>
-<line class="ext" x1="988.0" y1="174.0" x2="954.0" y2="174.0"/>
-<line class="dim" x1="988.0" y1="110.0" x2="988.0" y2="174.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(982.0,142.0) rotate(-90)" text-anchor="middle">2″</text>
+<line class="ext" x1="858.0" y1="304.0" x2="858.0" y2="174.0"/>
+<line class="dim" x1="90.0" y1="304.0" x2="858.0" y2="304.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="474.0" y="299.0" text-anchor="middle">24″ overall</text>
+<line class="ext" x1="892.0" y1="110.0" x2="858.0" y2="110.0"/>
+<line class="ext" x1="892.0" y1="174.0" x2="858.0" y2="174.0"/>
+<line class="dim" x1="892.0" y1="110.0" x2="892.0" y2="174.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(886.0,142.0) rotate(-90)" text-anchor="middle">2″</text>
 <text class="n" x="90.0" y="344.0" text-anchor="start">Notches: ⅜″ half-round, 3/16″ deep, centres on the top edge, cut across the full rail thickness.</text>
 <text class="n" x="90.0" y="364.0" text-anchor="start">Drill ⅜″ holes on the drill press with the rail on its edge, then saw/chisel away the top half (or use a ⅜″ core-box bit).</text>
 <text class="n" x="90.0" y="384.0" text-anchor="start">Do the notches in both rails clamped together so the rod sits level.</text>
+<text class="n" x="90.0" y="406.0" text-anchor="start">Folded-rod pocket: 11″ from the front, 7/16″ long, ⅝″ deep, stopped ½″ in from the inner face (outer wall ¼″).</text>
+<text class="n" x="90.0" y="426.0" text-anchor="start">Rod ends rest in it when the board is down, so they clear the rail; the rod stays 1/16″ short of the pocket's bottom face.</text>
 </svg>
