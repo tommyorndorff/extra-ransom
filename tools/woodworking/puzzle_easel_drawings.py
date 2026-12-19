@@ -2,7 +2,7 @@
 """SVG drawings for the tilting jigsaw-puzzle easel (cherry, felt-faced board).
 
 Usage: python3 tools/woodworking/puzzle_easel_drawings.py
-Writes public/static/woodworking/puzzle-easel-{side,plan,rail-section,corner,rack}.svg
+Writes public/static/woodworking/puzzle-easel-{side,plan,rail-section,corner,rack,base-section}.svg
 Geometry is in inches; edit the constants and re-run. Reuses the Drawing helper
 from modern_craftsman_drawings.py. Prints the numbers the page quotes.
 """
@@ -64,6 +64,20 @@ ARM_L = LP - 0.125 + 0.75         # pin to rod centre, less hinge offset, plus t
 ROD_L = BASE_W - 0.125            # rod ends sit over the side rails
 ARM_SPAN = CROSS_L - 2 * GAP      # outside of arm to outside of arm
 
+# ---- the base bottom: a felted plywood floor in a rabbet, for trays of pieces ----------------
+BOT_T = 0.25                      # 1/4 in Baltic birch (est.: real stock is 6 mm = 0.236)
+BOT_RAB_W, BOT_RAB_D = 0.375, BOT_T     # rabbet in the underside, inner edge, routed after the base is glued up;
+                                        # the panel sits flush with the rail bottoms
+BOT_PLAY = 1 / 16                 # panel play in the rabbet, total
+BOT_FELT = 1 / 16
+FLOOR_W, FLOOR_D = CROSS_L, BASE_D - 2 * FRONT_T      # open floor between the four rails: 30-1/2 x 25-1/2
+BOT_W, BOT_L = FLOOR_W + 2 * BOT_RAB_W - BOT_PLAY, FLOOR_D + 2 * BOT_RAB_W - BOT_PLAY
+FLOOR_TOP = BOT_T + BOT_FELT      # felt surface above the rail bottoms
+HINGE_ALLOW = 1 / 16              # (est.) a folded arm hangs a little below its own thickness for the hinge
+UNDER_PROP = BASE_H - FLOOR_TOP - (ARM_T + HINGE_ALLOW)   # clear height under a folded arm
+TRAY_H, TRAY_W, TRAY_D = 0.75, 10.0, 12.0                 # (chosen) shallow sorting tray
+TRAYS_ACROSS, TRAYS_DEEP = 3, 2
+
 # Mitre spline: one 1/8 in kerf through the full rail thickness, crossing the joint near the outside corner. 1/8 in kerf from the outside corner, along the diagonal. A 5 x 30 Domino (19 mm wide)
 # does NOT fit a 1 in rail: it would break into the rabbet (checked below).
 SPLINE_T, SPLINE_A, SPLINE_HALF = 0.125, 0.45, 0.3   # kerf, distance along the mitre from the outside corner, half-length across it
@@ -82,6 +96,11 @@ assert FOOT[-1] < BASE_D - 6, "notches run off the rack"
 assert CEIL >= 0.25 and LIP >= 0.1875 - 1e-9
 assert BOARD_L * math.cos(math.radians(min(ANGLES))) < BASE_D, "board overhangs the base"
 assert RAIL_W - RAB_W >= 0.625, "no room for a hinge leaf on the board rails"
+assert SIDE_T - BOT_RAB_W >= 0.375, "the bottom rabbet leaves too little rail outside it"
+assert (BASE_H - DOM_W) / 2 >= BOT_RAB_D + 0.25, "a centred Domino would reach the bottom rabbet"
+assert 2 * DOM_W + 0.3 > BASE_H - BOT_RAB_D, "two Dominos would fit above the bottom rabbet; revisit the cut list"
+assert TRAY_H + 1 / 16 <= UNDER_PROP + 1e-9, "trays do not clear the folded prop arms"
+assert TRAYS_ACROSS * TRAY_W <= FLOOR_W and TRAYS_DEEP * TRAY_D <= FLOOR_D, "trays do not fit the floor"
 
 EXTRA = """
 <style>
@@ -92,6 +111,7 @@ EXTRA = """
   .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
   .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
 </style>
 """
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "public", "static", "woodworking")
@@ -260,6 +280,81 @@ def rack(path):
     d.save(path, "Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
 
 
+# ---- base section ------------------------------------------------------------------------
+def base_section(path):
+    so, sd = 28, 105
+    d = Drawing(1000, 670, 50, 80, s=so)
+    Zo = lambda h: 3.0 - h                       # height above the table -> drawing y (in)
+    mx = lambda x, m: BASE_W - x if m else x
+    d.text(20, 26, "Section across the base, board closed, cut through the folded prop arms", "h", "start")
+    d.text(20, 46, f"Overview 1 in = {so} px, detail 1 in = {sd} px. Looking toward the front.", "n", "start")
+    d.add(f'<line class="floor" x1="{d.x(-1):.1f}" y1="{d.y(Zo(0)):.1f}" x2="{d.x(BASE_W + 1):.1f}" y2="{d.y(Zo(0)):.1f}"/>')
+    rail = [(0, 0), (BOT_RAB_W, 0), (BOT_RAB_W, BOT_RAB_D), (SIDE_T, BOT_RAB_D), (SIDE_T, BASE_H), (0, BASE_H)]
+    brail = [(0, BASE_H), (RAIL_W - RAB_W, BASE_H), (RAIL_W - RAB_W, BASE_H + RAIL_T - CEIL),
+             (RAIL_W, BASE_H + RAIL_T - CEIL), (RAIL_W, BASE_H + RAIL_T), (0, BASE_H + RAIL_T)]
+    bx = RAIL_W - RAB_W + PLAY / 2
+    d.rect(bx, Zo(BASE_H + PANEL_T), BOARD_W - bx, Zo(BASE_H), "ply")
+    d.rect(RAIL_W, Zo(BASE_H + PANEL_T + FELT_T), BOARD_W - RAIL_W, Zo(BASE_H + PANEL_T), "felt")
+    for m in (False, True):
+        d.poly([(mx(x, m), Zo(h)) for x, h in rail], "wood")
+        d.poly([(mx(x, m), Zo(h)) for x, h in brail], "wood")
+    px0 = SIDE_T - BOT_RAB_W + BOT_PLAY / 2
+    d.rect(px0, Zo(BOT_T), BASE_W - px0, Zo(0), "ply")
+    d.rect(SIDE_T, Zo(FLOOR_TOP), BASE_W - SIDE_T, Zo(BOT_T), "felt")
+    gap = (FLOOR_W - TRAYS_ACROSS * TRAY_W) / (TRAYS_ACROSS + 1)
+    for k in range(TRAYS_ACROSS):
+        x0 = SIDE_T + gap + k * (TRAY_W + gap)
+        d.rect(x0, Zo(FLOOR_TOP + TRAY_H), x0 + TRAY_W, Zo(FLOOR_TOP), "tray")
+        d.text(d.x(x0 + TRAY_W / 2), d.y(Zo(FLOOR_TOP + TRAY_H / 2)) + 4, f"{frac(TRAY_W)} × {frac(TRAY_D)} × {frac(TRAY_H)} tray", "n")
+    for m in (False, True):
+        ax = SIDE_T + GAP
+        xs = (BASE_W - ax - ARM_W, BASE_W - ax) if m else (ax, ax + ARM_W)
+        d.rect(xs[0], Zo(BASE_H), xs[1], Zo(BASE_H - ARM_T), "leg")
+    rod_x0, rod_x1 = SIDE_T + GAP + ARM_W, BASE_W - SIDE_T - GAP - ARM_W
+    d.rect(rod_x0, Zo(BASE_H - ARM_T / 2 + ROD / 2), rod_x1, Zo(BASE_H - ARM_T / 2 - ROD / 2), "hid")
+    d.text(d.x(BASE_W / 2), d.y(Zo(BASE_H - ARM_T / 2)) + 4, f"foot rod, folded, {frac(SP - LP)} from the front (behind the cut)", "n")
+    d.text(d.x(BASE_W / 2), d.y(Zo(BASE_H + RAIL_T)) - 10, "board, closed, felt face up", "n")
+    d.dim_h(0, BASE_W, d.y(Zo(0)) + 34, f"{frac(BASE_W)} base and board", pyo=d.y(Zo(0)))
+
+    # detail of the left rail, 105 px to the inch
+    dd = Drawing(1000, 670, 340, 250, s=sd)
+    Zd = lambda h: 2.95 - h
+    XM = 3.0
+    dd.text(20, 232, "Detail at the left rail", "h", "start")
+    dd.add(f'<line class="floor" x1="{dd.x(-0.2):.1f}" y1="{dd.y(Zd(0)):.1f}" x2="{dd.x(XM + 0.2):.1f}" y2="{dd.y(Zd(0)):.1f}"/>')
+    dd.rect(RAIL_W - RAB_W + PLAY / 2, Zd(BASE_H + PANEL_T), XM, Zd(BASE_H), "ply")
+    dd.rect(RAIL_W, Zd(BASE_H + PANEL_T + FELT_T), XM, Zd(BASE_H + PANEL_T), "felt")
+    dd.poly([(x, Zd(h)) for x, h in rail], "wood")
+    dd.poly([(x, Zd(h)) for x, h in brail], "wood")
+    dd.rect(px0, Zd(BOT_T), XM, Zd(0), "ply")
+    dd.rect(SIDE_T, Zd(FLOOR_TOP), XM, Zd(BOT_T), "felt")
+    dd.rect(SIDE_T + gap, Zd(FLOOR_TOP + TRAY_H), XM, Zd(FLOOR_TOP), "tray")
+    dd.rect(SIDE_T + GAP, Zd(BASE_H), SIDE_T + GAP + ARM_W, Zd(BASE_H - ARM_T), "leg")
+    dd.line(XM, Zd(0), XM, Zd(BASE_H + RAIL_T), "hid")
+    dd.text(dd.x(XM) - 6, dd.y(Zd(0)) + 18, "section continues across the width", "n", "end")
+    px_, py_ = dd.x, (lambda h: dd.y(Zd(h)))
+    LX, RX = 320, 730
+    dd.leader(px_(0.2), py_(1.2), LX, py_(1.2), f"base side rail {frac(SIDE_T)} × {frac(BASE_H)}", "end")
+    dd.leader(px_(0.56), py_(0.125), LX, py_(0.125), f"{frac(BOT_RAB_W)} × {frac(BOT_RAB_D)} rabbet, routed after glue-up", "end")
+    dd.leader(px_(0.2), py_(2.4), LX, py_(2.4), f"board rail {frac(RAIL_W)} × {frac(RAIL_T)}, rabbet beneath", "end")
+    dd.leader(px_(2.5), py_(2.25), RX, py_(2.25), f"{frac(PANEL_T)} board panel, felt {frac(FELT_T)}", "start")
+    dd.leader(px_(1.6), py_(BASE_H - ARM_T / 2), RX, py_(BASE_H - ARM_T / 2), f"folded prop arm {frac(ARM_W)} × {frac(ARM_T)}", "start")
+    dd.leader(px_(2.7), py_(FLOOR_TOP + TRAY_H / 2), RX, py_(FLOOR_TOP + TRAY_H / 2), f"tray, {frac(TRAY_H)} tall", "start")
+    dd.leader(px_(2.5), py_(BOT_T + BOT_FELT / 2), RX, py_(BOT_T + BOT_FELT / 2) - 14, f"felt {frac(BOT_FELT)}, glued on after the panel", "start")
+    dd.leader(px_(2.5), py_(BOT_T / 2), RX, py_(BOT_T / 2) + 10, f"{frac(BOT_T)} Baltic birch bottom, flush with the rail bottoms", "start")
+    dd.dim_v(Zd(BASE_H), Zd(FLOOR_TOP), dd.x(XM) + 36, f"{frac(BASE_H - FLOOR_TOP)} above the felt", pxo=dd.x(XM))
+    d.p.extend(dd.p)
+
+    notes = [
+        f"Floor between the rails {frac(FLOOR_W)} × {frac(FLOOR_D)}. Bottom panel {frac(BOT_W)} × {frac(BOT_L)} × {frac(BOT_T)}, {frac(BOT_PLAY)} play; the rabbet leaves {frac(SIDE_T - BOT_RAB_W)} of full-thickness rail outside it.",
+        f"Clear height under a folded arm: {frac(BASE_H)} − {frac(FLOOR_TOP)} floor − {frac(ARM_T + HINGE_ALLOW)} arm and hinge = {frac(UNDER_PROP)}; a {frac(TRAY_H)} tray leaves {frac(UNDER_PROP - TRAY_H)}.",
+        f"Trays: {TRAYS_ACROSS} across × {TRAYS_DEEP} deep, {frac(TRAY_W)} × {frac(TRAY_D)} each, in the {frac(FLOOR_W)} × {frac(FLOOR_D)} floor. Load them with the board lifted well past the top stop.",
+    ]
+    for i, t in enumerate(notes):
+        d.text(20, 604 + 20 * i, t, "n", "start")
+    d.save(path, "Section across the puzzle easel base: quarter inch plywood bottom with felt in a rabbet, three shallow trays, and the folded prop arms above", EXTRA)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     side(os.path.join(OUT, "puzzle-easel-side.svg"))
@@ -267,8 +362,10 @@ def main():
     rail_section(os.path.join(OUT, "puzzle-easel-rail-section.svg"))
     corner(os.path.join(OUT, "puzzle-easel-corner.svg"))
     rack(os.path.join(OUT, "puzzle-easel-rack.svg"))
+    base_section(os.path.join(OUT, "puzzle-easel-base-section.svg"))
     print(f"board {BOARD_W} x {BOARD_L}, opening {OPEN_W} x {OPEN_H}, panel {PANEL_W:.4f} x {PANEL_L:.4f}")
     print(f"ceiling {CEIL}, lip {LIP:.4f}, cross rail {CROSS_L}, arm span {ARM_SPAN}, rod {ROD_L}, arm length {ARM_L:.3f}")
+    print(f"base bottom {BOT_W:.4f} x {BOT_L:.4f} x {BOT_T}, floor {FLOOR_W} x {FLOOR_D}, felt top {FLOOR_TOP}, clear under arms {UNDER_PROP}")
     for a, f in zip(ANGLES, FOOT):
         print(f"  {a:>5}°: foot {f:.3f} in from the front, far edge {BASE_H + BOARD_L * math.sin(math.radians(a)):.2f} in up")
 
