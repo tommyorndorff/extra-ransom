@@ -44,6 +44,8 @@ mm = lambda v: v * IN
 
 PIN_CLEAR = 0.25                    # mm of clearance on the pin hole (epoxy and wax need room)
 SEGMENTS = 96
+EDGE_R = 2.0                        # mm, roundover on the rack blocks' vertical and top edges
+NOTCH_CHAMFER = 1.0                 # mm, ease on the notch rims
 
 
 def profile(tail=True):
@@ -123,16 +125,31 @@ def render_preview(tm, name, size=700, elev=38, azim=225):
     plt.imsave(os.path.join(PREVIEW_DIR, f"{name}.png"), img)
 
 
+def rounded_block(L, T, H, r):
+    """A box with its four vertical edges and every top edge rounded to radius r; the bottom edges stay
+    sharp so the block prints flat and seats square in its rebate."""
+    pts = []
+    for x in (r, L - r):
+        for y in (r, T - r):
+            pts.append(Manifold.sphere(r, 32).translate((x, y, H - r)))
+            pts.append(Manifold.cylinder(0.01, r, r, 32).translate((x, y, 0)))
+    return Manifold.batch_hull(pts)
+
+
 def rack_block(mirror):
     """Printed top of a base side rail. x along the rail from the front, y across its thickness
     (0 = outer face, T = inner face), z up (0 = bottom, H = top of the rail). Right-hand block:
     the folded-rod pocket opens on the inner face (high y); the left one is its mirror image."""
     L, T, H = mm(P.RACK_L), mm(P.SIDE_T), mm(P.RACK_H)
-    body = Manifold.cube((L, T, H))
+    body = rounded_block(L, T, H, EDGE_R)
     r = mm(P.ROD) / 2 + P.RACK_CLR_MM / 2
     for fx in P.FOOT:                                           # half-round notches, centres on the top edge
         c = Manifold.cylinder(T + 2, r, r, SEGMENTS).rotate((90, 0, 0)).translate((mm(fx - P.RACK_Y0), T + 1, H))
         body = body - c
+        for y0, y1 in ((0.0, 1), (T, -1)):                      # 1 mm chamfer on each notch's two rims, easy on the hand and the dowel
+            cone = Manifold.cylinder(NOTCH_CHAMFER + 0.01, r + NOTCH_CHAMFER, r, 64).rotate((-90 * y1, 0, 0)) \
+                .translate((mm(fx - P.RACK_Y0), y0 - 0.01 * y1, H))
+            body = body - cone
     pw, pd, px = mm(P.RELIEF_W) + P.RACK_CLR_MM, mm(P.RELIEF_D), mm(P.RELIEF_X)
     pocket = Manifold.cube((pw, px + 1, pd + 1)).translate((mm(P.Y_FOLD - P.RACK_Y0) - pw / 2, T - px, H - pd))
     body = body - pocket
