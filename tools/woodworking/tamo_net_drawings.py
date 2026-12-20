@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Drawings for the steam-bent white oak tamo (Japanese-style hand landing net)
-(src/content/docs/docs/woodworking/projects/tamo-net.md).
+(src/content/docs/docs/rods-and-fishing/making/accessories/tamo-net.md).
 
 Usage: python3 tools/woodworking/tamo_net_drawings.py
 Writes public/static/woodworking/tamo-net-{overview,form,details,form-template,handle-template}.svg

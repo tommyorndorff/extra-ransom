@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Drawings for the laminated Tonkin bamboo hoop
-(src/content/docs/docs/woodworking/projects/bamboo-net-hoop.md).
+(src/content/docs/docs/rods-and-fishing/making/accessories/bamboo-net-hoop.md).
 
 Usage: python3 tools/woodworking/bamboo_hoop_drawings.py
 Writes public/static/woodworking/bamboo-hoop-{section,forms,node-map,tamo-caul-template,teardrop-caul-template}.svg

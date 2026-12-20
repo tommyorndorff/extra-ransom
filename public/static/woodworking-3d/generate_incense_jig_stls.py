@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the brass-rod bending jig of the Palo Santo, Tea Light and
-Incense Stand (src/content/docs/docs/woodworking/projects/palo-santo-incense-stand.md).
+Incense Stand (src/content/docs/docs/woodworking/household/palo-santo-incense-stand.md).
 All dimensions in mm; parts export in print orientation as incense_jig_*.stl with
 previews in previews/.
 

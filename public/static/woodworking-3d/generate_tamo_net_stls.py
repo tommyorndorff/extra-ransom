@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the printed jigs of the steam-bent white oak tamo
-(src/content/docs/docs/woodworking/projects/tamo-net.md). The net itself is wood; these are
+(src/content/docs/docs/rods-and-fishing/making/accessories/tamo-net.md). The net itself is wood; these are
 the shop aids. All dimensions in mm; parts export in print orientation as tamo_*.stl with
 previews in previews/.
 

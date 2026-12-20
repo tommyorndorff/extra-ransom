@@ -6,14 +6,16 @@ sidebar:
   label: Overview
 ---
 
-Notes on furniture and shop projects outside the bamboo rod bench — plans, builds, and the tools that support them.
+Notes on furniture, shop builds and household projects outside the bamboo rod bench — plans, builds, and the tools that support them.
 
 ## Pages
 
-- [Top Ten Market Products](/docs/woodworking/market-products/) — what to build and sell at craft fairs and Christmas markets, with price, cost and time estimates
+- [Furniture Plans](/docs/woodworking/furniture-plans/) — dimensioned plans for tables, consoles, chests, a banquette and wall pieces
+- [Shop: Benches, Jigs & Tools](/docs/woodworking/shop/) — the Roubo workbench and outfeed bench, a solar kiln, jigs, a dust arm, [3D-printed shop tools](/docs/woodworking/shop/printed-tools/) and [tool links](/docs/woodworking/shop/tool-links/)
+- [Household & Yard](/docs/woodworking/household/) — plant hangers, water-filter stands, a picture frame, a puzzle easel, birdhouses, a niche arch and a stair railing
+- [Kitchen](/docs/woodworking/kitchen/) — cutting boards, a serving tray, a dough whisk and a pizza wheel cutter
 - [Vernacular Furniture](/docs/woodworking/vernacular-furniture/) — a learning path into Welsh stick chairs and creepies: research, a first-build stick stool and what comes next
-- [Furniture Plans](/docs/woodworking/furniture-plans/) — dimensioned plans for tables, consoles, chests and wall pieces
-- [Shop Projects](/docs/woodworking/projects/) — builds that aren't furniture: a rod tube, birdhouses, a niche arch, a stair railing, a serving tray, cutting boards and a turned woggle
-- [Shop Jigs & Tools](/docs/woodworking/shop-jigs/) — scarf, tenoning and taper jigs and an overarm dust arm
-- [3D-Printed Shop Tools](/docs/woodworking/printed-tools/) — printable jigs and tools for woodworking
-- [Tool Links](/docs/woodworking/tool-links/) — tools and suppliers worth knowing about
+- [Top Ten Market Products](/docs/woodworking/market-products/) — what to build and sell at craft fairs and Christmas markets, with price, cost and time estimates
+- [Milk Paint](/docs/woodworking/milk-paint/) — milk paint notes
+
+Landing nets and the rod tube are under [rod accessories](/docs/rods-and-fishing/making/accessories/); the pickleball paddles and sauna pieces are under [home & outdoors](/docs/home-and-outdoors/).

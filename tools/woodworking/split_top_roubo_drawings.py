@@ -3,7 +3,7 @@
 (Benchcrafted-style: Glide leg vise on a Crisscross Retro, plus a tail vise).
 
 Usage: python3 tools/woodworking/split_top_roubo_drawings.py
-Writes public/static/woodworking/roubo-*.svg
+Writes public/static/woodworking/roubo-outfeed-*.svg
 Inches throughout. x runs along the bench: 0 = the SAW END (flat, no hardware), 87 = the tail-vise end.
 y runs back (0) to front (24). z is height above the floor. Edit the constants and re-run;
 the cut-list numbers printed at the end come from the same constants.
@@ -66,12 +66,16 @@ SLAB_L = L - CAP_T                # slabs run 84″
 SCREW_LEN = 18.0
 TRAVEL = 12.25                    # one reseller's figure for a 2⅞″ cap; verify
 DOG = 0.75
+SLOT_LEN = 16.25                  # dog-block slot, from Benchcrafted's Classic Tail Vise manual (full capacity)
 DOG_PITCH = 5.0                   # est. from the preview (≈4.9″)
 DOG_X0 = 12.0
-DOG_N = 14
-LAM, STRIP, BACK = 1.75, 1.5, 0.75          # front laminate, dog strip, backing strip (est.)
-MAIN = SLAB - LAM - STRIP - BACK            # 7 3/16
-DOG_FRONT0, DOG_FRONT1 = LAM + STRIP - DOG, LAM + STRIP   # notch, measured from the front: 2½″ .. 3¼″
+# the notches stop 1 in short of the slot, where the dog strip ends and the vise's dog block runs
+DOG_N = int((SLAB_L - SLOT_LEN - 1.0 - DOG - DOG_X0) // DOG_PITCH) + 1
+# Front slab, back to front. The manual's template: front laminate 1-1/2 and a 1-3/4 dog strip / slot (stated).
+# For square dogs the manual makes the strip from two pieces; the split below (1 notched + 3/4 backing) is chosen.
+LAM, STRIP, BACK = 1.5, 1.0, 0.75
+MAIN = SLAB - LAM - STRIP - BACK            # 7-15/16
+DOG_FRONT0, DOG_FRONT1 = LAM, LAM + STRIP   # the 3/4-wide notch runs through the 1 in piece, 1-1/2 .. 2-1/2 from the front
 SCREW_FROM_FRONT = 5.5
 BLOCK_L = 5.0                     # dog block
 # gap bridge
@@ -105,6 +109,8 @@ EXTRA = """
 LEGS_X = [LEG_OVH_L, LEG_OVH_L + LEG_W + BETWEEN]       # left faces of the two leg pairs
 assert abs(LEG_OVH_L + 2 * LEG_W + BETWEEN + LEG_OVH_R - L) < 1e-9
 assert abs(MAIN + BACK + STRIP + LAM - SLAB) < 1e-9
+assert abs(BACK + STRIP - 1.75) < 1e-9 and LAM == 1.5, "front slab must match the tail-vise template"
+assert DOG_X0 + (DOG_N - 1) * DOG_PITCH + DOG <= SLAB_L - SLOT_LEN - 1.0 + 1e-9, "dog notches run into the dog-block slot"
 CHOP_CX = LEGS_X[0] + LEG_W / 2
 
 
@@ -303,9 +309,9 @@ def section(path):
     for name, w, cls in (("main", MAIN, "wood"), ("backing", BACK, "face"), ("dog strip", STRIP, "leg"), ("laminate", LAM, "wood")):
         d.rect(y, 0, y + w, TOP_T, cls)
         y += w
-    # square dog notch cut in the dog strip (open to the backing strip)
+    # square dog notch: cut through the 1 in strip piece, closed by the backing and the laminate
     fy1 = W - DOG_FRONT1
-    d.rect(fy1, 0, fy1 + DOG, DOG, "hole")
+    d.rect(W - DOG_FRONT1, 0, W - DOG_FRONT0, TOP_T, "hole")
     # ledges + bridge
     d.rect(SLAB, LEDGE_DROP, SLAB + LEDGE_W, LEDGE_DROP + LEDGE_H, "leg")
     d.rect(SLAB + GAP - LEDGE_W, LEDGE_DROP, SLAB + GAP, LEDGE_DROP + LEDGE_H, "leg")
@@ -320,7 +326,7 @@ def section(path):
     d.leader(d.x(SLAB + GAP / 2), d.y(0) - 2, d.x(SLAB + GAP / 2 - 1.5), d.y(0) - 34, f"bridge {frac(BRIDGE_W)} × {frac(BRIDGE_T)}", "end", "red")
     d.leader(d.x(SLAB + LEDGE_W / 2), d.y(LEDGE_DROP + LEDGE_H), d.x(SLAB - 2.2), d.y(TOP_T) + 28, f"ledge {frac(LEDGE_W)} × {frac(LEDGE_H)}", "end")
     d.leader(d.x(sy), d.y(3.0), d.x(sy - 2.0), d.y(TOP_T) + 28, "tail-vise screw (est. 5½″ from front)", "end")
-    d.leader(d.x(fy1 + DOG / 2), d.y(0.4), d.x(fy1 - 4.2), d.y(0) - 24, "¾″ square dog notch", "end")
+    d.leader(d.x(fy1 + DOG / 2), d.y(0.4), d.x(fy1 - 4.2), d.y(0) - 24, "¾″ dog notch through the 1″ strip", "end")
     # dimensions
     yb = d.y(TOP_T) + 60
     d.dim_h(0, SLAB, yb, frac(SLAB), d.y(TOP_T))
@@ -333,7 +339,7 @@ def section(path):
     d.dim_v(0, TOP_T, d.x(-1.2), frac(TOP_T), d.x(0))
     d.text(d.x(W - LAM - STRIP / 2), yb - 4 + 28 * 0, "", "n")
     d.text(d.x(0), d.y(TOP_T) + 110, "rear", "n", "start")
-    d.text(d.x(0), d.y(TOP_T) + 140, f"Front slab, back to front: main {frac(MAIN)}, backing {frac(BACK)}, dog strip {frac(STRIP)}, laminate {frac(LAM)} (est.). Notch is cut in the strip and closed by the backing.", "n", "start")
+    d.text(d.x(0), d.y(TOP_T) + 140, f"Front slab, back to front: main {frac(MAIN)}, backing {frac(BACK)}, dog strip {frac(STRIP)}, laminate {frac(LAM)}. Laminate and 1¾″ strip are Benchcrafted's; the split is chosen.", "n", "start")
     d.text(d.x(W), d.y(TOP_T) + 110, "front", "n", "end")
     d.save(path, "Split-top Roubo bench, top cross-section with gap bridge and dog strip", EXTRA)
 
@@ -390,11 +396,11 @@ def tailvise(path):
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    front(os.path.join(OUT, "roubo-front.svg"))
-    plan(os.path.join(OUT, "roubo-plan.svg"))
-    end(os.path.join(OUT, "roubo-end.svg"))
-    section(os.path.join(OUT, "roubo-top-section.svg"))
-    tailvise(os.path.join(OUT, "roubo-tail-vise.svg"))
+    front(os.path.join(OUT, "roubo-outfeed-front.svg"))
+    plan(os.path.join(OUT, "roubo-outfeed-plan.svg"))
+    end(os.path.join(OUT, "roubo-outfeed-end.svg"))
+    section(os.path.join(OUT, "roubo-outfeed-top-section.svg"))
+    tailvise(os.path.join(OUT, "roubo-outfeed-tail-vise.svg"))
     print("legs", frac(LEG_LEN), "slab length", frac(SLAB_L), "gap", frac(GAP), "bridge", frac(BRIDGE_W))
     print("main", frac(MAIN), "dog notch from front", frac(DOG_FRONT0), "-", frac(DOG_FRONT1))
-    print("last dog x", DOG_X0 + (DOG_N - 1) * DOG_PITCH)
+    print("dog notches:", DOG_N, "from", DOG_X0, "to", DOG_X0 + (DOG_N - 1) * DOG_PITCH, "(slot starts", SLAB_L - SLOT_LEN, ")")

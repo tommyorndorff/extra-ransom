@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Drawings for the steam-bent teardrop landing net with a curved handle
-(src/content/docs/docs/woodworking/projects/teardrop-net.md).
+(src/content/docs/docs/rods-and-fishing/making/accessories/teardrop-net.md).
 
 Usage: python3 tools/woodworking/teardrop_net_drawings.py
 Writes public/static/woodworking/teardrop-net-{overview,form,details,form-template,handle-template}.svg

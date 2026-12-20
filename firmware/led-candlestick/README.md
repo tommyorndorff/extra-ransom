@@ -1,6 +1,6 @@
 # LED candlestick firmware
 
-PlatformIO / Arduino firmware for the LED candlestick lamp: a DFRobot FireBeetle 2 ESP32-E, one 3 V LED filament switched by a transistor, and a brass collar on a touch pin. Parts, drawings and build steps are on the site page (`src/content/docs/docs/miscellany/led-candlestick.md`); the printed parts come from `public/static/led-candlestick/generate_candlestick.py`.
+PlatformIO / Arduino firmware for the LED candlestick lamp: a DFRobot FireBeetle 2 ESP32-E, one 3 V LED filament switched by a transistor, and a brass collar on a touch pin. Parts, drawings and build steps are on the site page (`src/content/docs/docs/electronics/led-candlestick.md`); the printed parts come from `public/static/led-candlestick/generate_candlestick.py`.
 
 ## What it does
 
