@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1010" width="960" height="1010" role="img" aria-label="Plan view of the outfeed table on the saw">
+<title>Plan view of the outfeed table on the saw</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .iron{fill:#cfd3d8;stroke:#4b5560;stroke-width:1.2}
+  .cabn{fill:#3a3f46;stroke:#1b1e22;stroke-width:1.2}
+  .steel{fill:#9aa4ad;stroke:#4b5560;stroke-width:1.1}
+  .ply{fill:#f1dcb3;stroke:#4a3320;stroke-width:1.2}
+  .oak{fill:#e0b87c;stroke:#4a3320;stroke-width:1.2}
+  .oak2{fill:#c99a5d;stroke:#4a3320;stroke-width:1.2}
+  .leg2{fill:#d9a96a;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a9099;stroke-width:1;stroke-dasharray:6 4}
+  .arc{fill:none;stroke:#b3402a;stroke-width:1.3;stroke-dasharray:7 4}
+  .base{fill:#555b63;stroke:#222;stroke-width:1.1}
+  .port{fill:#8d9298;stroke:#333;stroke-width:1}
+  .warn{font:600 11px 'Helvetica Neue',Arial,sans-serif;fill:#b3402a}
+  .hinge{fill:#6e757d;stroke:#222;stroke-width:1}
+  .cut{fill:#2b1a0f;stroke:none}
+  .bay{fill:#f6ead0;stroke:#4a3320;stroke-width:.8;stroke-dasharray:3 2}
+  .clamp{fill:#444b53;stroke:#111;stroke-width:1}
+</style>
+<rect class="bg" width="960" height="1010"/>
+<rect class="iron" x="70.00" y="532.50" width="762.75" height="364.50"/>
+<rect class="face" x="238.75" y="532.50" width="270.00" height="364.50"/>
+<rect class="steel" x="70.00" y="530.81" width="762.75" height="1.69"/>
+<rect class="cut" x="301.19" y="532.50" width="10.12" height="364.50"/>
+<rect class="cut" x="449.69" y="532.50" width="10.12" height="364.50"/>
+<rect class="cut" x="346.75" y="660.75" width="67.50" height="121.50"/>
+<line x1="380.5" y1="640.5" x2="380.5" y2="802.5" stroke="#b3402a" stroke-width="2"/>
+<rect class="oak2" x="232.00" y="510.56" width="432.00" height="20.25"/>
+<rect class="clamp" x="262.38" y="525.41" width="20.25" height="32.40"/>
+<rect class="clamp" x="356.88" y="525.41" width="20.25" height="32.40"/>
+<rect class="clamp" x="518.88" y="525.41" width="20.25" height="32.40"/>
+<rect class="clamp" x="613.38" y="525.41" width="20.25" height="32.40"/>
+<rect class="ply" x="232.00" y="117.80" width="432.00" height="390.23"/>
+<rect class="cut" x="297.81" y="117.80" width="16.88" height="392.77"/>
+<rect class="cut" x="446.31" y="117.80" width="16.88" height="392.77"/>
+<rect class="bay" x="240.44" y="129.61" width="33.75" height="20.25"/>
+<rect class="bay" x="621.81" y="129.61" width="33.75" height="20.25"/>
+<line class="hid" x1="232.0" y1="509.3" x2="664.0" y2="509.3"/>
+<line class="ext" x1="232.0" y1="97.8" x2="232.0" y2="117.8"/>
+<line class="ext" x1="664.0" y1="97.8" x2="664.0" y2="117.8"/>
+<line class="dim" x1="232.0" y1="97.8" x2="664.0" y2="97.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="448.0" y="92.8" text-anchor="middle">deck 32″</text>
+<line class="ext" x1="232.0" y1="67.8" x2="232.0" y2="97.8"/>
+<line class="ext" x1="380.5" y1="67.8" x2="380.5" y2="97.8"/>
+<line class="dim" x1="232.0" y1="67.8" x2="380.5" y2="67.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="306.2" y="62.8" text-anchor="middle">11″ left of the blade</text>
+<line class="ext" x1="380.5" y1="67.8" x2="380.5" y2="97.8"/>
+<line class="ext" x1="664.0" y1="67.8" x2="664.0" y2="97.8"/>
+<line class="dim" x1="380.5" y1="67.8" x2="664.0" y2="67.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="522.2" y="62.8" text-anchor="middle">21″ right of the blade</text>
+<line class="ext" x1="70.0" y1="927.0" x2="70.0" y2="897.0"/>
+<line class="ext" x1="832.8" y1="927.0" x2="832.8" y2="897.0"/>
+<line class="dim" x1="70.0" y1="927.0" x2="832.8" y2="927.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="451.4" y="942.0" text-anchor="middle">saw table, about 56½″ wide (est.)</text>
+<line class="ext" x1="707.2" y1="117.8" x2="664.0" y2="117.8"/>
+<line class="ext" x1="707.2" y1="508.0" x2="664.0" y2="508.0"/>
+<line class="dim" x1="707.2" y1="117.8" x2="707.2" y2="508.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(721.2,312.9) rotate(-90)" text-anchor="middle">29″</text>
+<line class="ext" x1="707.2" y1="508.0" x2="664.0" y2="508.0"/>
+<line class="ext" x1="707.2" y1="532.5" x2="664.0" y2="532.5"/>
+<line class="dim" x1="707.2" y1="508.0" x2="707.2" y2="532.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(721.2,520.3) rotate(-90)" text-anchor="middle"></text>
+<text class="t" x="723.2" y="524.3" text-anchor="start">1 13/16″ gap</text>
+<line class="ext" x1="22.8" y1="532.5" x2="70.0" y2="532.5"/>
+<line class="ext" x1="22.8" y1="897.0" x2="70.0" y2="897.0"/>
+<line class="dim" x1="22.8" y1="532.5" x2="22.8" y2="897.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(16.8,714.8) rotate(-90)" text-anchor="middle">27″</text>
+<line class="ext" x1="306.2" y1="171.8" x2="205.0" y2="171.8"/>
+<text class="n" x="202.0" y="175.8" text-anchor="end">relief 1¼″ wide</text>
+<text class="n" x="201.0" y="188.8" text-anchor="end">× ½″ deep, routed</text>
+<line class="ext" x1="454.8" y1="171.8" x2="522.2" y2="198.8"/>
+<text class="n" x="525.2" y="202.8" text-anchor="start">same at the right slot</text>
+<line class="ext" x1="380.5" y1="640.5" x2="259.0" y2="613.5"/>
+<text class="n" x="256.0" y="617.5" text-anchor="end">blade (est. position)</text>
+<line class="ext" x1="257.3" y1="151.5" x2="297.8" y2="198.8"/>
+<text class="n" x="300.8" y="202.8" text-anchor="start">leg bay (legs fold into it)</text>
+<line class="ext" x1="272.5" y1="544.3" x2="151.0" y2="598.3"/>
+<text class="n" x="148.0" y="602.3" text-anchor="end">rail clamp, 4 stations</text>
+<line class="ext" x1="367.0" y1="521.4" x2="421.0" y2="435.6"/>
+<text class="n" x="424.0" y="439.6" text-anchor="start">ledger</text>
+<line class="ext" x1="650.5" y1="509.3" x2="738.2" y2="483.3"/>
+<text class="n" x="741.2" y="487.3" text-anchor="start">hinge pin</text>
+<text class="h" x="480.0" y="26.0" text-anchor="middle">Plan view: where the deck sits on the saw</text>
+<text class="n" x="480.0" y="996.0" text-anchor="middle">Saw table drawn plain; its widths and the blade position are estimates. Measure yours.</text>
+</svg>
