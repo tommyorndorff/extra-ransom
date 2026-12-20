@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Roubo workbench with round dog holes, leg-vise leg and chop">
+<title>Roubo workbench with round dog holes, leg-vise leg and chop</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .chop{fill:#cfa972;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .cap{fill:#c99a63;stroke:#4a3320;stroke-width:1.3}
+  .ghost{fill:#eef1f4;fill-opacity:.7;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .metal{fill:#d9dde1;stroke:#4a525a;stroke-width:1.2}
+  .scr{stroke:#4a525a;stroke-width:3}
+  .hole{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .outl{fill:none;stroke:#7a6a5a;stroke-width:1.2;stroke-dasharray:5 3}
+  .slot{fill:#fff4d6;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:5 3}
+  .cav{fill:#e9eef5;stroke:#1f5fa8;stroke-width:1.2;stroke-dasharray:5 3}
+  .ten{fill:#fff;stroke:#4a3320;stroke-width:1.1;stroke-dasharray:3 2}
+  .arrow{stroke:#b0452b;stroke-width:2;fill:none}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+</style>
+<rect class="bg" width="1000" height="720"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Leg-vise leg (left) and chop (right), seen from the front (1 in = 16 px)</text>
+<line class="floor" x1="42.0" y1="626.0" x2="714.0" y2="626.0"/>
+<rect class="leg" x="202.00" y="130.00" width="86.00" height="496.00"/>
+<rect class="ghost" x="154.00" y="66.00" width="182.00" height="64.00"/>
+<text class="n" x="245.0" y="102.0" text-anchor="middle">benchtop</text>
+<rect class="outl" x="221.00" y="322.00" width="48.00" height="288.00"/>
+<rect class="outl" x="223.00" y="276.00" width="44.00" height="44.00"/>
+<circle class="hole" cx="245.0" cy="298.0" r="10.0"/>
+<polygon class="chop" points="458.0,66.0 586.0,66.0 562.0,618.0 482.0,618.0"/>
+<text class="n" x="522.0" y="52.0" text-anchor="middle">chop: cut long, trim flush with the benchtop last</text>
+<rect class="outl" x="498.00" y="322.00" width="48.00" height="288.00"/>
+<rect class="outl" x="500.00" y="276.00" width="44.00" height="44.00"/>
+<circle class="hole" cx="522.0" cy="298.0" r="10.0"/>
+<line class="ext" x1="269.0" y1="466.0" x2="312.2" y2="466.0"/>
+<text class="n" x="315.2" y="470.0" text-anchor="start">Retro mortise 18″ tall × 1-7/16″ deep</text>
+<line class="ext" x1="267.0" y1="274.0" x2="312.2" y2="250.0"/>
+<text class="n" x="315.2" y="254.0" text-anchor="start">bushing mortise 2¾″ × 9/16″ deep</text>
+<line class="ext" x1="254.6" y1="302.0" x2="312.2" y2="308.0"/>
+<text class="n" x="315.2" y="312.0" text-anchor="start">1¼″ screw hole</text>
+<line class="ext" x1="150.8" y1="66.0" x2="202.0" y2="66.0"/>
+<line class="ext" x1="150.8" y1="322.0" x2="202.0" y2="322.0"/>
+<line class="dim" x1="150.8" y1="66.0" x2="150.8" y2="322.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(144.8,194.0) rotate(-90)" text-anchor="middle">16″ to mortise (est.)</text>
+<line class="ext" x1="93.2" y1="66.0" x2="202.0" y2="66.0"/>
+<line class="ext" x1="93.2" y1="298.0" x2="202.0" y2="298.0"/>
+<line class="dim" x1="93.2" y1="66.0" x2="93.2" y2="298.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(87.2,182.0) rotate(-90)" text-anchor="middle">14½″ to screw (est.)</text>
+<line class="ext" x1="298.0" y1="610.0" x2="288.0" y2="610.0"/>
+<line class="ext" x1="298.0" y1="626.0" x2="288.0" y2="626.0"/>
+<line class="dim" x1="298.0" y1="610.0" x2="298.0" y2="626.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(312.0,618.0) rotate(-90)" text-anchor="middle"></text>
+<text class="n" x="304.0" y="604.0" text-anchor="start">1″ min below</text>
+<line class="ext" x1="202.0" y1="650.0" x2="202.0" y2="626.0"/>
+<line class="ext" x1="288.0" y1="650.0" x2="288.0" y2="626.0"/>
+<line class="dim" x1="202.0" y1="650.0" x2="288.0" y2="650.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="245.0" y="645.0" text-anchor="middle">leg 5⅜″</text>
+<line class="ext" x1="458.0" y1="650.0" x2="458.0" y2="626.0"/>
+<line class="ext" x1="586.0" y1="650.0" x2="586.0" y2="626.0"/>
+<line class="dim" x1="458.0" y1="650.0" x2="586.0" y2="650.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="522.0" y="645.0" text-anchor="middle">chop 8″ at the top, 5″ at the foot</text>
+</svg>
