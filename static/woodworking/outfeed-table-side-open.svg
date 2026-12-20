@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Side view of the outfeed table in use">
+<title>Side view of the outfeed table in use</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .iron{fill:#cfd3d8;stroke:#4b5560;stroke-width:1.2}
+  .cabn{fill:#3a3f46;stroke:#1b1e22;stroke-width:1.2}
+  .steel{fill:#9aa4ad;stroke:#4b5560;stroke-width:1.1}
+  .ply{fill:#f1dcb3;stroke:#4a3320;stroke-width:1.2}
+  .oak{fill:#e0b87c;stroke:#4a3320;stroke-width:1.2}
+  .oak2{fill:#c99a5d;stroke:#4a3320;stroke-width:1.2}
+  .leg2{fill:#d9a96a;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a9099;stroke-width:1;stroke-dasharray:6 4}
+  .arc{fill:none;stroke:#b3402a;stroke-width:1.3;stroke-dasharray:7 4}
+  .base{fill:#555b63;stroke:#222;stroke-width:1.1}
+  .port{fill:#8d9298;stroke:#333;stroke-width:1}
+  .warn{font:600 11px 'Helvetica Neue',Arial,sans-serif;fill:#b3402a}
+  .hinge{fill:#6e757d;stroke:#222;stroke-width:1}
+  .cut{fill:#2b1a0f;stroke:none}
+  .bay{fill:#f6ead0;stroke:#4a3320;stroke-width:.8;stroke-dasharray:3 2}
+  .clamp{fill:#444b53;stroke:#111;stroke-width:1}
+</style>
+<rect class="bg" width="1000" height="700"/>
+<line class="floor" x1="-24.0" y1="627.0" x2="984.0" y2="627.0"/>
+<rect class="base" x="424.00" y="599.00" width="65.80" height="15.40"/>
+<rect class="base" x="32.00" y="599.00" width="56.00" height="15.40"/>
+<rect class="cabn" x="113.38" y="173.40" width="271.25" height="425.60"/>
+<rect class="port" x="384.62" y="459.00" width="46.38" height="56.00"/>
+<rect class="iron" x="60.00" y="151.00" width="378.00" height="22.40"/>
+<rect class="steel" x="438.00" y="151.88" width="1.75" height="28.00"/>
+<rect class="oak2" x="439.75" y="151.88" width="21.00" height="31.50"/>
+<rect class="clamp" x="411.75" y="183.38" width="35.00" height="15.40"/>
+<text class="n" x="249.0" y="375.0" text-anchor="middle" style="fill:#d6dade">cabinet</text>
+<rect class="ply" x="463.38" y="151.88" width="404.69" height="10.50"/>
+<rect class="oak" x="463.38" y="162.38" width="21.00" height="21.00"/>
+<rect class="oak" x="484.38" y="162.38" width="373.19" height="21.00"/>
+<rect class="oak2" x="857.56" y="162.38" width="10.50" height="21.00"/>
+<rect class="hinge" x="441.06" y="183.38" width="42.00" height="1.12"/>
+<rect class="oak2" x="845.31" y="162.38" width="12.25" height="21.00"/>
+<rect class="leg2" x="834.81" y="162.38" width="10.50" height="341.25"/>
+<rect class="oak" x="845.31" y="270.00" width="10.50" height="336.00"/>
+<rect class="oak2" x="834.81" y="606.00" width="21.00" height="10.50"/>
+<rect class="steel" x="843.21" y="616.50" width="4.20" height="10.50"/>
+<circle cx="840.1" cy="167.6" r="3" fill="#111"/>
+<line class="ext" x1="15.2" y1="151.0" x2="60.0" y2="151.0"/>
+<line class="ext" x1="15.2" y1="627.0" x2="60.0" y2="627.0"/>
+<line class="dim" x1="15.2" y1="151.0" x2="15.2" y2="627.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(9.2,389.0) rotate(-90)" text-anchor="middle">34″ to the saw table</text>
+<line class="ext" x1="910.1" y1="151.9" x2="868.1" y2="151.9"/>
+<line class="ext" x1="910.1" y1="183.4" x2="868.1" y2="183.4"/>
+<line class="dim" x1="910.1" y1="151.9" x2="910.1" y2="183.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(924.1,167.6) rotate(-90)" text-anchor="middle">2¼″</text>
+<line class="ext" x1="463.4" y1="89.9" x2="463.4" y2="151.9"/>
+<line class="ext" x1="868.1" y1="89.9" x2="868.1" y2="151.9"/>
+<line class="dim" x1="463.4" y1="89.9" x2="868.1" y2="89.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="665.7" y="84.9" text-anchor="middle">deck 29″</text>
+<line class="ext" x1="60.0" y1="109.0" x2="60.0" y2="151.0"/>
+<line class="ext" x1="438.0" y1="109.0" x2="438.0" y2="151.0"/>
+<line class="dim" x1="60.0" y1="109.0" x2="438.0" y2="109.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="249.0" y="104.0" text-anchor="middle">saw table 27″</text>
+<line class="ext" x1="438.0" y1="129.9" x2="438.0" y2="151.9"/>
+<line class="ext" x1="463.4" y1="129.9" x2="463.4" y2="151.9"/>
+<line class="dim" x1="438.0" y1="129.9" x2="463.4" y2="129.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.7" y="124.9" text-anchor="middle"></text>
+<text class="t" x="443.6" y="123.9" text-anchor="middle">gap 1 13/16″</text>
+<line class="ext" x1="896.1" y1="167.6" x2="856.9" y2="167.6"/>
+<line class="ext" x1="896.1" y1="627.0" x2="856.9" y2="627.0"/>
+<line class="dim" x1="896.1" y1="167.6" x2="896.1" y2="627.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(910.1,397.3) rotate(-90)" text-anchor="middle">pivot to floor 32 13/16″</text>
+<line class="ext" x1="518.1" y1="183.9" x2="494.0" y2="256.0"/><circle cx="518.1" cy="183.9" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="498.0" y="260.0" text-anchor="start">continuous hinge, pin in the underside plane</text>
+<line class="ext" x1="588.1" y1="173.6" x2="494.0" y2="291.0"/><circle cx="588.1" cy="173.6" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="498.0" y="295.0" text-anchor="start">frame ribs ¾″ × 1½″ on edge</text>
+<line class="ext" x1="630.1" y1="157.1" x2="494.0" y2="326.0"/><circle cx="630.1" cy="157.1" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="498.0" y="330.0" text-anchor="start">¾″ Baltic-birch top, glued and screwed down</text>
+<line class="ext" x1="837.3" y1="167.6" x2="770.1" y2="207.0"/><circle cx="837.3" cy="167.6" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="766.1" y="211.0" text-anchor="end">leg pivot bolt, ⅜″</text>
+<line class="ext" x1="837.3" y1="389.0" x2="798.1" y2="389.0"/><circle cx="837.3" cy="389.0" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="794.1" y="393.0" text-anchor="end">leg bar A (pivot) over bar B (foot)</text>
+<line class="ext" x1="845.7" y1="618.6" x2="798.1" y2="585.0"/><circle cx="845.7" cy="618.6" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="794.1" y="589.0" text-anchor="end">leveling foot, ±½″</text>
+<line class="ext" x1="425.8" y1="193.2" x2="407.2" y2="312.0"/><circle cx="425.8" cy="193.2" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="411.2" y="316.0" text-anchor="start">rail clamp</text>
+<line class="ext" x1="440.6" y1="165.9" x2="550.0" y2="110.4"/><circle cx="440.6" cy="165.9" r="2.2" fill="#1f5fa8"/>
+<text class="n" x="554.0" y="114.4" text-anchor="start">rear rail (est. profile)</text>
+<text class="h" x="500.0" y="24.0" text-anchor="middle">Side view, open: a section through a centre rib and the left leg</text>
+</svg>
