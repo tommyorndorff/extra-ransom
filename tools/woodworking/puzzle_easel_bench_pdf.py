@@ -20,7 +20,7 @@ PAGE = os.path.join(ROOT, "src/content/docs/docs/woodworking/projects/puzzle-eas
 PUBLIC = os.path.join(ROOT, "public")
 OUT = os.path.join(PUBLIC, "static/woodworking/puzzle-easel-bench.pdf")
 
-ORDER = ["Cut list", "Numbers", "Drawings", "Build sequence", "The felt", "Tray storage", "Printed pivot cheeks (optional)", "Stability", "Open questions"]
+ORDER = ["Cut list", "Numbers", "Drawings", "Build sequence", "The felt", "Tray storage", "Printed pivot cheeks (optional)", "Printed rack blocks", "Stability", "Open questions"]
 
 CSS = """
 @page { size: letter; margin: 0.55in 0.6in 0.6in;

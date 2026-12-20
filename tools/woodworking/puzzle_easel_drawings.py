@@ -47,12 +47,12 @@ CROSS_L = BASE_W - 2 * SIDE_T     # cross rails between the side rails
 # ---- the prop (pivoted under the board near its far edge, foot rod in notches on the base side rails) ----
 SP = BOARD_L - 1.25               # pivot pin, measured up the board from the board's hinge line (near the far edge)
 LP = 11.75                        # pivot pin to rod centre (short enough that the folded rod clears the arm's own notch, see RELIEF)
-ROD = 0.375                       # foot rod diameter: 3/8 in brass rod (chosen)
+ROD = 0.375                       # foot rod diameter: store-bought 3/8 in oak dowel (chosen)
 ANGLES = (15.0, 22.5, 30.0)       # tilt stops
 ARM_W, ARM_T = 1.5, 0.75          # arm: 1-1/2 across, 3/4 in the swing plane
 GAP = 1 / 16                      # arm to side rail
 PIN_D = ARM_T / 2                 # pivot pin centre below the board's underside: the folded arm lies flat against it (chosen)
-PIN_R = 1 / 8                     # 1/4 in brass pivot pin
+PIN_R = 3 / 32                    # 3/16 in brass pivot pin (chosen)
 CHEEK_T = 0.375                   # cherry cheek each side of the arm's tongue, glued to the underside
 TONGUE_T = 0.375                  # the arm's top end is thinned to this
 TONGUE_FIT = 1 / 32               # clearance each side of the tongue
@@ -85,6 +85,14 @@ RELIEF_X = RAIL_BEAR + 1 / 16     # pocket depth into the rail from its inner fa
 RELIEF_D = ARM_T / 2 + ROD / 2 + 1 / 16   # pocket depth below the rail's top edge
 Y_FOLD = SP - LP                  # where the rod lies, from the front, with the board folded flat
 ARM_SPAN = CROSS_L - 2 * GAP      # outside of arm to outside of arm
+
+# ---- the printed rack block: the top of each base side rail, where the oak dowel seats (chosen) ----
+RACK_H = 1.25                     # block height; the cherry rail under it is BASE_H - RACK_H = 3/4 thick
+RACK_Y0 = math.floor((Y_FOLD - 1.2) * 8) / 8                  # from the front, 1 in or so clear of the folded-rod pocket
+RACK_Y1 = math.ceil((FOOT[2] + ROD / 2 + 0.9) * 8) / 8       # and of the 30 degree notch
+RACK_L = RACK_Y1 - RACK_Y0
+RACK_SCREW_END = 0.45             # two #6 x 1-3/4 flat-head screws, down through the block into the cherry step, this far from each end
+RACK_CLR_MM = 0.3                 # notch and pocket oversize on the dowel's diameter, mm
 
 # ---- lid stays: a chain each side stops the open board at STAY_ANGLE so it cannot swing past vertical ----
 STAY_A = 8.0                      # screw-eye distance from the hinge line, on the board and on the base (chosen)
@@ -129,6 +137,12 @@ assert (CHEEK_T - SCREW_CLEAR) / 2 >= 0.1, "too little cherry around the screw h
 assert SP + CHEEK_R + 1 / 16 <= BASE_D - FRONT_T, "folded board: the pivot cheek hits the base back rail"
 assert SCREW_LEN > CHEEK_T + 0.2, "screw barely bites the board"
 assert (FOOT[0] - ROD / 2) - (Y_FOLD + RELIEF_W / 2) >= 0.25, "wall between the relief pocket and the 15 degree notch is too thin"
+assert RACK_H >= RELIEF_D + 0.5, "printed rack block too shallow under the rod pocket"
+assert BASE_H - RACK_H >= 0.5, "cherry step under the rack block too thin"
+assert RACK_L * 25.4 <= 240, f"rack block {RACK_L * 25.4:.0f} mm will not fit a 256 mm bed"
+assert Y_FOLD - RELIEF_W / 2 - RACK_Y0 >= RACK_SCREW_END + 0.14 + 0.3, "screw too near the folded-rod pocket"
+assert RACK_Y1 - (FOOT[2] + ROD / 2) >= RACK_SCREW_END + 0.14 + 0.3, "screw too near the 30 degree notch"
+assert RACK_Y0 > FRONT_T + 0.5 and RACK_Y1 < BASE_D - FRONT_T - 0.5, "rack block runs into a cross rail's Domino"
 assert SIDE_T - RELIEF_X >= 0.2, "relief pocket leaves too thin an outer wall"
 assert Y_FOLD - RELIEF_W / 2 > FRONT_T + 0.5, "relief pocket too near the front rail"
 assert all(b - a > ROD + 0.4 for a, b in zip(FOOT, FOOT[1:])), f"notches too close: {FOOT}"
@@ -151,6 +165,8 @@ EXTRA = """
   .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
   .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .oak{fill:#d9b98a;stroke:#7a5a2c;stroke-width:1}
+  .print{fill:#9fb8c8;stroke:#34505f;stroke-width:1}
   .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
   .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
   .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
@@ -344,26 +360,32 @@ def corner(path):
 # ---- rack rail ---------------------------------------------------------------------------
 def rack(path):
     s = 32
-    d = Drawing(1060, 470, 90, 110, s=s)
+    d = Drawing(1060, 480, 90, 110, s=s)
     d.text(20, 26, f"Base side rail (cut 2), elevation, inside face — 1 in = {s} px", "h", "start")
     d.rect(0, 0, BASE_D, BASE_H, "wood")
+    d.rect(RACK_Y0, 0, RACK_Y1, RACK_H, "print")          # the printed block sits in a rebate across the top (y is up from the rail top here)
     for k, fx in enumerate(FOOT):
         d.add(f'<path class="hid" d="M{d.x(fx - ROD / 2):.1f},{d.y(0):.1f} A{ROD / 2 * s:.1f},{ROD / 2 * s:.1f} 0 0 0 {d.x(fx + ROD / 2):.1f},{d.y(0):.1f}" '
               f'style="fill:#fff"/>')
         d.text(d.x(fx), d.y(0) - 12, f"{ANGLES[k]:g}°", "angt")
     d.rect(Y_FOLD - RELIEF_W / 2, 0, Y_FOLD + RELIEF_W / 2, RELIEF_D, "relief")
     d.leader(d.x(Y_FOLD), d.y(0), d.x(Y_FOLD) - 24, d.y(0) - 40, "folded-rod pocket", "end")
-    d.dim_h(0, FOOT[0], d.y(BASE_H) + 36, f"{frac(FOOT[0])}", pyo=d.y(BASE_H))
-    d.dim_h(FOOT[0], FOOT[1], d.y(BASE_H) + 62, f"{frac(FOOT[1] - FOOT[0])}", pyo=d.y(BASE_H))
-    d.dim_h(FOOT[1], FOOT[2], d.y(BASE_H) + 88, f"{frac(FOOT[2] - FOOT[1])}", pyo=d.y(BASE_H))
-    d.dim_h(0, BASE_D, d.y(BASE_H) + 130, f"{frac(BASE_D)} overall", pyo=d.y(BASE_H))
+    d.dim_h(RACK_Y0, RACK_Y1, d.y(BASE_H) + 24, f"{frac(RACK_L)} printed block", pyo=d.y(BASE_H))
+    d.dim_h(0, FOOT[0], d.y(BASE_H) + 54, f"{frac(FOOT[0])}", pyo=d.y(BASE_H))
+    d.dim_h(FOOT[0], FOOT[1], d.y(BASE_H) + 80, f"{frac(FOOT[1] - FOOT[0])}", pyo=d.y(BASE_H))
+    d.dim_h(FOOT[1], FOOT[2], d.y(BASE_H) + 106, f"{frac(FOOT[2] - FOOT[1])}", pyo=d.y(BASE_H))
+    d.dim_h(0, BASE_D, d.y(BASE_H) + 148, f"{frac(BASE_D)} overall", pyo=d.y(BASE_H))
     d.dim_v(0, BASE_H, d.x(BASE_D) + 34, f"{frac(BASE_H)}", pxo=d.x(BASE_D))
-    d.text(d.x(0), d.y(BASE_H) + 170, f"Notches: {frac(ROD)} half-round, {frac(NOTCH_D)} deep, centres on the top edge, cut across the full rail thickness.", "n", "start")
-    d.text(d.x(0), d.y(BASE_H) + 190, "Drill {0} holes on the drill press with the rail on its edge, then saw/chisel away the top half (or use a {0} core-box bit).".format(frac(ROD)), "n", "start")
-    d.text(d.x(0), d.y(BASE_H) + 210, "Do the notches in both rails clamped together so the rod sits level.", "n", "start")
-    d.text(d.x(0), d.y(BASE_H) + 232, f"Folded-rod pocket: {frac(Y_FOLD)} from the front, {frac(RELIEF_W)} long, {frac(RELIEF_D)} deep, stopped {frac(RELIEF_X)} in from the inner face (outer wall {frac(SIDE_T - RELIEF_X)}).", "n", "start")
-    d.text(d.x(0), d.y(BASE_H) + 252, "Rod ends rest in it when the board is down, so they clear the rail; the rod stays 1/16″ short of the pocket's bottom face.", "n", "start")
-    d.save(path, "Base side rail with three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
+    d.dim_v(0, RACK_H, d.x(BASE_D) + 70, f"{frac(RACK_H)} block", pxo=d.x(BASE_D))
+    y = d.y(BASE_H) + 188
+    for t in (
+        f"Cherry rail: {frac(SIDE_T)} × {frac(BASE_H)} × {frac(BASE_D)}, with a rebate {frac(RACK_Y0)} to {frac(RACK_Y1)} from the front, {frac(RACK_H)} deep, open to both faces and the top (blue).",
+        f"Printed block: {frac(RACK_L)} × {frac(RACK_H)} × {frac(SIDE_T)}, glued into the rebate with epoxy and held by two #6 × 1¾ flat-head screws from the top, {frac(RACK_SCREW_END)} from each end, into 3/32 in pilots in the cherry step.",
+        f"Notches (in the block): {frac(ROD)} half-round, {frac(NOTCH_D)} deep, centres on the top edge; the oak dowel rests in them. Pocket: {frac(Y_FOLD)} from the front, {frac(RELIEF_W)} long, {frac(RELIEF_D)} deep, stopped {frac(RELIEF_X)} in from the inner face.",
+        "Print one block and one mirrored (puzzle_easel_rack_block_left.stl and _right.stl). Mill both rebates clamped together so the blocks sit level.",
+    ):
+        d.text(d.x(0), y, t, "n", "start"); y += 22
+    d.save(path, "Base side rail with a printed rack block set into its top, carrying three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
 
 
 # ---- base section ------------------------------------------------------------------------
@@ -493,7 +515,7 @@ def section_open(path, theta=30.0):
     d.poly([W(u, v) for u, v in arm_outline(pin, foot)], "leg")
     wx, wy = W(*pin)
     d.add(f'<circle cx="{d.x(wx):.1f}" cy="{d.y(wy):.1f}" r="{PIN_R * s:.1f}" class="brass"/>')
-    d.add(f'<circle cx="{d.x(FOOT[k]):.1f}" cy="{d.y(Y(BASE_H)):.1f}" r="{r * s:.1f}" class="brass"/>')
+    d.add(f'<circle cx="{d.x(FOOT[k]):.1f}" cy="{d.y(Y(BASE_H)):.1f}" r="{r * s:.1f}" class="oak"/>')
     hx, hy = W(0, 0)
     d.add(f'<circle cx="{d.x(hx):.1f}" cy="{d.y(hy):.1f}" r="4" class="brass"/>')
     # labels
@@ -505,7 +527,7 @@ def section_open(path, theta=30.0):
     amx, amy = W(mx_, my_)
     d.leader(d.x(amx) - 6, d.y(amy), d.x(amx) - 40, d.y(amy) + 40, f"prop arm {frac(ARM_W)} × {frac(ARM_T)},", "end")
     d.text(d.x(amx) - 43, d.y(amy) + 56, f"top end a full round, thinned to a {frac(TONGUE_T)} tongue", "n", "end")
-    d.leader(d.x(FOOT[k]) - 5, d.y(Y(BASE_H)) - 3, d.x(FOOT[k] - 1.0), d.y(Y(BASE_H)) - 36, f"{frac(ROD)} brass rod in a", "end")
+    d.leader(d.x(FOOT[k]) - 5, d.y(Y(BASE_H)) - 3, d.x(FOOT[k] - 1.0), d.y(Y(BASE_H)) - 36, f"{frac(ROD)} oak dowel in a", "end")
     d.text(d.x(FOOT[k] - 1.0) - 3, d.y(Y(BASE_H)) - 20, f"{frac(NOTCH_D)}-deep half-round notch", "n", "end")
     lx, ly = W(8.0, PANEL_T / 2)
     d.text(d.x(lx) - 20, d.y(ly) - 30, f"board: {frac(PANEL_T)} birch panel, felt, 1 in rails", "n", "end")
@@ -526,11 +548,11 @@ def section_open(path, theta=30.0):
         f"The board's weight pushes the rod forward into the front wall of its notch; the arm leans toward the hinge (pin to rod {frac(LP)}; the arm turns {swing_deg(theta):.0f}° from folded).",
         f"Pivot: {frac(PIN_R * 2)} brass pin through two {frac(CHEEK_T)} cherry cheeks glued to the underside and the arm's {frac(TONGUE_T)} tongue; see the pivot detail.",
         f"Under the closed board the base keeps {frac(BASE_H)} of depth: {frac(BOT_T)} bottom, {frac(BOT_FELT)} felt, {frac(TRAY_H)} trays, then the folded prop.",
-        "Rod: ⅜″ brass epoxied through both arms, roughened first; rod ends rest in the same notch in each side rail.".replace("⅜″", frac(ROD)),
+        "Rod: ⅜″ oak dowel epoxied through both arms; its ends rest in the same notch in each side rail (printed rack blocks).".replace("⅜″", frac(ROD)),
     ]
     for i, t in enumerate(notes):
         d.text(20, 630 + 20 * i, t, "n", "start")
-    d.save(path, f"Side section of the puzzle easel open at {theta:g} degrees, showing the prop arm, the three eighths inch brass rod in its notch, the felted bottom and trays", EXTRA)
+    d.save(path, f"Side section of the puzzle easel open at {theta:g} degrees, showing the prop arm, the three eighths inch oak dowel in its printed notch, the felted bottom and trays", EXTRA)
 
 
 # ---- perspective --------------------------------------------------------------------------
@@ -546,6 +568,7 @@ def _norm(a):
 
 LIGHT = _norm((-0.4, -0.5, 0.75))
 CHERRY, PLY_C, FELT_C, BRASS_C, TRAY_C, GROUND_C = "#d7a074", "#e6c79c", "#8e9a98", "#d4ab3c", "#dfe9f0", "#f1efe9"
+OAK_C = "#d9b98a"
 PIECE_C = ["#c0504d", "#4f81bd", "#9bbb59", "#f2c14e", "#8064a2", "#e08d3c", "#6aa5a0"]
 
 
@@ -718,7 +741,7 @@ def perspective(path):
             B.box(fr, c0, c0 + CHEEK_T, SP - CHEEK_BACK, SP + CHEEK_R, -PIN_D, 0, CHERRY)
             B.rod(fr, c0, c0 + CHEEK_T, SP, -PIN_D, CHEEK_R, CHERRY, stroke=DK)
         B.rod(fr, t0 - TONGUE_FIT - CHEEK_T - 0.03, t1 + TONGUE_FIT + CHEEK_T + 0.03, SP, -PIN_D, PIN_R, BRASS_C, n=10)
-    B.rod(fr, (BASE_W - ROD_L) / 2, (BASE_W + ROD_L) / 2, SP - LP, -ARM_T / 2, ROD / 2, BRASS_C)
+    B.rod(fr, (BASE_W - ROD_L) / 2, (BASE_W + ROD_L) / 2, SP - LP, -ARM_T / 2, ROD / 2, OAK_C)
     bx0 = SIDE_T - BOT_RAB_W + BOT_PLAY / 2
     B.box(G, bx0, BASE_W - bx0, bx0, BASE_D - bx0, 0, BOT_T, PLY_C)
     B.box(G, SIDE_T, BASE_W - SIDE_T, FRONT_T, BASE_D - FRONT_T, BOT_T, FLOOR_TOP, FELT_C)
@@ -738,7 +761,7 @@ def perspective(path):
 
     d.text(250, 640, f"In use: board at 30°, rod in the third notch", "n")
     d.text(745, 640, "Opened: board lifted past the top stop, arms and rod folded against its underside", "n")
-    d.text(500, 668, f"Cherry frame, birch panels, gray felt, {frac(ROD)} brass rod. Dashed green = the largest puzzle ({frac(PUZ_W)} × {frac(PUZ_H)}).", "n")
+    d.text(500, 668, f"Cherry frame, birch panels, gray felt, {frac(ROD)} oak dowel. Dashed green = the largest puzzle ({frac(PUZ_W)} × {frac(PUZ_H)}).", "n")
     d.save(path, "Perspective views of the puzzle easel: in use at 30 degrees, and opened with the board up to show the felted base and three by two trays of puzzle pieces", EXTRA)
 
 
@@ -806,7 +829,7 @@ def pivot_detail(path):
     ]
     for i, t in enumerate(notes):
         d.text(20, 560 + 22 * i, t, "n", "start")
-    d.save(path, "Pivot knuckle for the puzzle easel prop arm: a quarter inch brass pin through two cherry cheeks and the arm's thinned tongue, in section across the width and in side view", EXTRA)
+    d.save(path, "Pivot knuckle for the puzzle easel prop arm: a three sixteenths inch brass pin through two cherry cheeks and the arm's thinned tongue, in section across the width and in side view", EXTRA)
 
 
 def stay(path):

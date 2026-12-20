@@ -31,6 +31,8 @@
   .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
   .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
   .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .oak{fill:#d9b98a;stroke:#7a5a2c;stroke-width:1}
+  .print{fill:#9fb8c8;stroke:#34505f;stroke-width:1}
   .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
   .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
   .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
@@ -53,7 +55,7 @@
 <polygon class="wood" points="90.0,423.0 547.3,159.0 539.0,144.7 81.8,408.7"/>
 <polygon class="leg" points="441.8,441.3 535.3,182.7 535.8,180.6 535.7,178.4 535.0,176.4 533.9,174.6 532.3,173.1 530.4,172.1 528.3,171.7 526.1,171.8 524.1,172.4 522.3,173.6 520.8,175.2 519.8,177.1 426.3,435.7"/>
 <polygon class="face" points="500.8,185.8 530.6,168.6 534.7,175.8 535.5,177.8 535.8,179.9 535.5,182.0 534.7,184.0 533.4,185.7 531.7,187.0 529.7,187.9 527.6,188.1 525.4,187.9 523.4,187.0 521.7,185.7 504.9,193.0"/>
-<circle cx="527.6" cy="179.9" r="2.8" class="brass"/>
+<circle cx="527.6" cy="179.9" r="2.1" class="brass"/>
 <circle cx="439.7" cy="423.0" r="4.1" class="pull"/>
 <text class="angt" x="555.3" y="163.0" text-anchor="start">30°  (far edge 14″ up)</text>
 <circle cx="90.0" cy="423.0" r="4" class="brass"/>

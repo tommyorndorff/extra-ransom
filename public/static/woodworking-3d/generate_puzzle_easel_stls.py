@@ -2,7 +2,7 @@
 """
 Parametric STL generator for the puzzle easel's pivot knuckle (all dimensions in mm).
 
-Two parts:
+Four parts:
   puzzle_easel_cheek.stl          print FOUR (two per prop arm). Flat on top, a full round about
                                   the pivot pin below, a 1/4 in pin hole through it, and a flat tail
                                   toward the board's low edge with two teardrop #6 clearance holes.
@@ -11,8 +11,14 @@ Two parts:
                                   its clearance. Slide it onto the waxed pin between two cheeks
                                   so the cheeks are the right distance apart and their holes line
                                   up while the epoxy cures. It is not part of the finished easel.
+  puzzle_easel_rack_block_left.stl / _right.stl
+                                  print ONE of each (mirror images). The top of a base side rail:
+                                  the three half-round notches the 3/8 in oak dowel seats in and the
+                                  stopped pocket its end rests in when folded. It sits in a rebate
+                                  across the top of the cherry rail. Print bottom face down, notches
+                                  up: no overhangs, no supports.
 
-Print as exported: large face on the bed, pin hole vertical. No overhangs, no supports. The
+Print the cheek and spacer as exported: large face on the bed, pin hole vertical. No overhangs, no supports. The
 cheek carries the arm's push in the plane of its layers, which is the strong direction.
 
 The numbers come from tools/woodworking/puzzle_easel_drawings.py (inches); this script imports
@@ -38,6 +44,8 @@ mm = lambda v: v * IN
 
 PIN_CLEAR = 0.25                    # mm of clearance on the pin hole (epoxy and wax need room)
 SEGMENTS = 96
+EDGE_R = 2.0                        # mm, roundover on the rack blocks' vertical and top edges
+NOTCH_CHAMFER = 1.0                 # mm, ease on the notch rims
 
 
 def profile(tail=True):
@@ -117,6 +125,56 @@ def render_preview(tm, name, size=700, elev=38, azim=225):
     plt.imsave(os.path.join(PREVIEW_DIR, f"{name}.png"), img)
 
 
+def rounded_block(L, T, H, r):
+    """A box with its four vertical edges and every top edge rounded to radius r; the bottom edges stay
+    sharp so the block prints flat and seats square in its rebate."""
+    pts = []
+    for x in (r, L - r):
+        for y in (r, T - r):
+            pts.append(Manifold.sphere(r, 32).translate((x, y, H - r)))
+            pts.append(Manifold.cylinder(0.01, r, r, 32).translate((x, y, 0)))
+    return Manifold.batch_hull(pts)
+
+
+def rack_block(mirror):
+    """Printed top of a base side rail. x along the rail from the front, y across its thickness
+    (0 = outer face, T = inner face), z up (0 = bottom, H = top of the rail). Right-hand block:
+    the folded-rod pocket opens on the inner face (high y); the left one is its mirror image."""
+    L, T, H = mm(P.RACK_L), mm(P.SIDE_T), mm(P.RACK_H)
+    body = rounded_block(L, T, H, EDGE_R)
+    r = mm(P.ROD) / 2 + P.RACK_CLR_MM / 2
+    for fx in P.FOOT:                                           # half-round notches, centres on the top edge
+        c = Manifold.cylinder(T + 2, r, r, SEGMENTS).rotate((90, 0, 0)).translate((mm(fx - P.RACK_Y0), T + 1, H))
+        body = body - c
+        for y0, y1 in ((0.0, 1), (T, -1)):                      # 1 mm chamfer on each notch's two rims, easy on the hand and the dowel
+            cone = Manifold.cylinder(NOTCH_CHAMFER + 0.01, r + NOTCH_CHAMFER, r, 64).rotate((-90 * y1, 0, 0)) \
+                .translate((mm(fx - P.RACK_Y0), y0 - 0.01 * y1, H))
+            body = body - cone
+    pw, pd, px = mm(P.RELIEF_W) + P.RACK_CLR_MM, mm(P.RELIEF_D), mm(P.RELIEF_X)
+    pocket = Manifold.cube((pw, px + 1, pd + 1)).translate((mm(P.Y_FOLD - P.RACK_Y0) - pw / 2, T - px, H - pd))
+    body = body - pocket
+    for e in (P.RACK_SCREW_END, P.RACK_L - P.RACK_SCREW_END):  # #6 flat-head screws, countersunk from the top
+        x = mm(e)
+        hole = Manifold.cylinder(H + 2, mm(P.SCREW_CLEAR) / 2, mm(P.SCREW_CLEAR) / 2, 48).translate((x, T / 2, -1))
+        cone = Manifold.cylinder(2.0, mm(P.SCREW_CLEAR) / 2, 3.6, 48).translate((x, T / 2, H - 1.9))
+        body = body - hole - cone
+    if mirror:
+        body = body.mirror((0, 1, 0)).translate((0, T, 0))
+    return body
+
+
+def make_rack(name, mirror):
+    tm = to_trimesh(rack_block(mirror))
+    tm.apply_translation(-tm.bounds[0])
+    cm3 = tm.volume / 1000
+    dims = " x ".join(f"{d:.2f}" for d in tm.bounds[1])
+    print(f"{name}: qty 1, {len(tm.faces)} tris, {cm3:.2f} cm3, {dims} mm, "
+          f"watertight {'yes' if tm.is_watertight else 'NO <-- BAD'}; about {cm3 * 1.27:.0f} g PETG solid.")
+    tm.export(os.path.join(HERE, f"{name}.stl"))
+    render_preview(tm, name)
+    return bool(tm.is_watertight and tm.volume > 0), tm
+
+
 def make(name, thickness, qty, note, tail=True):
     body = extrude(profile(tail), thickness)
     if tail:
@@ -141,12 +199,18 @@ def main():
     assert abs(2 * P.CHEEK_T + P.TONGUE_T + 2 * P.TONGUE_FIT - P.BLOCK_W) < 1e-9, "block width drifted"
     hole_r = mm(2 * P.PIN_R) / 2 + PIN_CLEAR / 2
     wall = mm(P.PIN_D) - hole_r
+    assert P.PIN_R * 2 * IN + 0.2 <= 2 * hole_r, "pin hole smaller than the pin"
     assert wall >= 4.0, f"only {wall:.1f} mm of plastic above the pin hole"
     sw = (cheek_t - mm(P.SCREW_CLEAR)) / 2
     assert sw >= 2.4, f"only {sw:.1f} mm of plastic beside a screw hole"
     ok1, cheek = make("puzzle_easel_cheek", cheek_t, 4, f"{wall:.1f} mm of plastic above and around the pin hole, {sw:.1f} mm beside each screw hole.")
     ok2, spacer = make("puzzle_easel_pivot_spacer", gap_t, 1, "Setting jig, not part of the easel.", tail=False)
-    ok &= ok1 and ok2
+    ok3, _ = make_rack("puzzle_easel_rack_block_right", False)
+    ok4, _ = make_rack("puzzle_easel_rack_block_left", True)
+    ok &= ok1 and ok2 and ok3 and ok4
+    notch_wall = mm(P.RACK_H - P.NOTCH_D)
+    assert notch_wall >= 15, f"only {notch_wall:.1f} mm of plastic under a notch"
+    assert mm(P.RACK_H - P.RELIEF_D) >= 10, "pocket too near the block's bottom"
     print(f"gap between cheeks {gap_t:.2f} mm = tongue {mm(P.TONGUE_T):.2f} + 2 x {mm(P.TONGUE_FIT):.2f} mm; "
           f"pin {mm(2 * P.PIN_R):.2f} mm in a {2 * hole_r:.2f} mm hole")
     return 0 if ok else 1
