@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760" role="img" aria-label="Solar kiln, south elevation">
+<title>Solar kiln, south elevation</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .glass{fill:#cfe8f5;fill-opacity:.8;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#2b2b2b;stroke:#111;stroke-width:1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2.2;fill:none;marker-end:url(#ar)}
+  .door{fill:#f6eddc;stroke:#4a3320;stroke-width:1.3}
+  .vent{fill:#dfe6ec;stroke:#4a525a;stroke-width:1.2}
+  .bound{fill:none;stroke:#7a6a5a;stroke-width:1.2;stroke-dasharray:6 4}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .gnd{fill:#e9e4da;stroke:#8b8272;stroke-width:1}
+</style>
+<defs>
+  <marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/>
+  </marker>
+</defs>
+<rect class="bg" width="900" height="760"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">South elevation: the glazed roof and low south wall (1 in = 6 px)</text>
+<line class="floor" x1="22.0" y1="704.5" x2="694.0" y2="704.5"/>
+<rect class="ply" x="70.00" y="502.00" width="576.00" height="144.00"/>
+<rect class="glass" x="70.00" y="70.00" width="576.00" height="432.00"/>
+<line class="hid" x1="208.0" y1="70.0" x2="208.0" y2="502.0"/>
+<line class="hid" x1="352.0" y1="70.0" x2="352.0" y2="502.0"/>
+<line class="hid" x1="496.0" y1="70.0" x2="496.0" y2="502.0"/>
+<line class="hid" x1="640.0" y1="70.0" x2="640.0" y2="502.0"/>
+<text class="n" x="142.0" y="286.0" text-anchor="middle">panel 1</text>
+<text class="n" x="280.0" y="286.0" text-anchor="middle">panel 2</text>
+<text class="n" x="424.0" y="286.0" text-anchor="middle">panel 3</text>
+<text class="n" x="568.0" y="286.0" text-anchor="middle">panel 4</text>
+<text class="n" x="358.0" y="574.0" text-anchor="middle">south wall (⅜″ ply, painted)</text>
+<line class="ext" x1="70.0" y1="682.0" x2="70.0" y2="646.0"/>
+<line class="ext" x1="646.0" y1="682.0" x2="646.0" y2="646.0"/>
+<line class="dim" x1="70.0" y1="682.0" x2="646.0" y2="682.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="358.0" y="677.0" text-anchor="middle">96″</text>
+<line class="ext" x1="670.0" y1="70.0" x2="646.0" y2="70.0"/>
+<line class="ext" x1="670.0" y1="502.0" x2="646.0" y2="502.0"/>
+<line class="dim" x1="670.0" y1="70.0" x2="670.0" y2="502.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(684.0,286.0) rotate(-90)" text-anchor="middle">72″ rise = 101-13/16″ of glazing on the slope</text>
+<line class="ext" x1="52.0" y1="502.0" x2="70.0" y2="502.0"/>
+<line class="ext" x1="52.0" y1="646.0" x2="70.0" y2="646.0"/>
+<line class="dim" x1="52.0" y1="502.0" x2="52.0" y2="646.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(46.0,574.0) rotate(-90)" text-anchor="middle">24″</text>
+<text class="n" x="358.0" y="52.0" text-anchor="middle">4 panels of 26″ corrugated polycarbonate per layer, 2 layers, 2″ lap, rafters 24″ on centre</text>
+</svg>

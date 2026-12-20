@@ -190,6 +190,8 @@ You asked how long the lumber has to sit. The honest answer depends on what is s
 | **MC15** or **KD15** | 15% or less | same, but you can shorten the first rest to about 3–4 weeks |
 | **S-GRN** or no kiln stamp, or 4× and 6× timbers | wet; often 25–30% or more | **do not build the top from it.** The old rule of thumb for hardwood is **a year per inch of thickness** in a ventilated stack; 2× stock dries faster than that, but plan on **many months**, and timbers on **years** while they check and split. Buy kiln-dried instead |
 
+**Want it faster?** A small [solar kiln](/docs/woodworking/projects/solar-kiln/) sized to this lumber load (the crosscut 2×12s) can bring the boards to the garage's level in days to a few weeks (est.); the page has the plan, drawings, cost and drying schedule.
+
 (The weeks are my judgment (est.): the grade rules cap the moisture, they do not say how long to wait, and I found no published number of weeks for SYP. What decides it is the meter.)
 
 **Stop when the meter says so, not when the calendar does.**
