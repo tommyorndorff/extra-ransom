@@ -17,7 +17,7 @@ npm run preview   # serve dist/ locally
 
 ## Adding Content
 
-Pages are Markdown files under `src/content/docs/docs/<section>/`, served at `/docs/<section>/<page>/`. Sections: `rods-and-fishing/` (`making/`, `trips/`), `woodworking/`, `coffee-roasting/`, `hydroponics/`, `miscellany/`. A directory's landing page is its `index.md`.
+Pages are Markdown files under `src/content/docs/docs/<section>/`, served at `/docs/<section>/<page>/`. Sections: `rods-and-fishing/` (`making/`, `trips/`), `woodworking/`, `coffee-roasting/`, `hydroponics/`, `electronics/`, `home-and-outdoors/`, `food-and-drink/`. A directory's landing page is its `index.md`.
 
 ```yaml
 ---

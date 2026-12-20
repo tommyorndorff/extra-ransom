@@ -2,7 +2,7 @@
 
 exclude = [
   # makerworld.com refuses automated clients (HTTP 403); loads fine in a browser.
-  # Linked from miscellany/solar-meshtastic-repeater.md.
+  # Linked from electronics/solar-meshtastic-repeater.md.
   '^https://makerworld\.com',
   # Documented as intentionally dead in rod-tapers.md ("expect a 404") -
   # kept alongside its Wayback Machine archive for historical reference.

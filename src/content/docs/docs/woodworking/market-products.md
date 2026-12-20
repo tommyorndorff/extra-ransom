@@ -30,7 +30,7 @@ Ranked by how well each fits a table at a market: sells fast, builds in batches,
 
 ## 1. Mitered picture frames
 
-You already have the dimensioned plan: [Mitered Picture Frame, 1¼″ × ⅞″ profile](/docs/woodworking/furniture-plans/picture-frame/).
+You already have the dimensioned plan: [Mitered Picture Frame, 1¼″ × ⅞″ profile](/docs/woodworking/household/picture-frame/).
 
 - Cut a standard size run: 5×7, 8×10, 11×14 and 16×20. People buy to a size they already own a photo or print for.
 - Offer two or three species or stains (maple, walnut, cherry or oak). Contrast is what makes a rack of frames read well.
@@ -103,7 +103,7 @@ Your largest piece, and it should be a **display anchor**, not a volume item. A 
 
 You have a printer, so use it for two jobs: **traffic builders** that get people to the table, and **print + wood hybrids** that sit in the gift tier. Print-and-forget items also run while you build everything else.
 
-> Small printed pieces for sale are fine, but check any model licence before selling prints. Many free STLs are personal-use only, so print your own designs (see the [parametric tools](/docs/woodworking/printed-tools/) already on this site) or models whose licence allows commercial use.
+> Small printed pieces for sale are fine, but check any model licence before selling prints. Many free STLs are personal-use only, so print your own designs (see the [parametric tools](/docs/woodworking/shop/printed-tools/) already on this site) or models whose licence allows commercial use.
 
 ### Free or near-free draw-ins
 

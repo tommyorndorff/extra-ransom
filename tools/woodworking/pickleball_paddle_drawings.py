@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Drawings for the curly maple pickleball paddle
-(src/content/docs/docs/woodworking/projects/pickleball-paddle.md).
+(src/content/docs/docs/home-and-outdoors/pickleball-paddle.md).
 
 Usage: python3 tools/woodworking/pickleball_paddle_drawings.py
 Writes public/static/woodworking/pickleball-paddle-{face,plan,section,handle,template}.svg

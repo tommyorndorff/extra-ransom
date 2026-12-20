@@ -266,7 +266,7 @@ h1#_top::after {
 .tile > a:hover { transform: translateY(-1px); }
 .tile p { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.98rem; line-height: 1.5; }
 .t-rod { grid-column: span 3; grid-row: span 4; }
-.t-wood, .t-coffee, .t-hydro, .t-misc { grid-column: span 3; }
+.t-wood, .t-coffee, .t-hydro, .t-elec, .t-home, .t-food { grid-column: span 3; }
 .tile-title { text-decoration: none; color: inherit; }
 .tile-title:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 .t-rod h3 { font-size: 1.75rem; letter-spacing: -0.025em; }
@@ -282,7 +282,7 @@ h1#_top::after {
 @media (max-width: 1000px) {
   .bento { grid-template-columns: repeat(2, 1fr); }
   .t-rod { grid-column: span 2; grid-row: auto; }
-  .t-wood, .t-coffee, .t-hydro, .t-misc { grid-column: span 1; }
+  .t-wood, .t-coffee, .t-hydro, .t-elec, .t-home, .t-food { grid-column: span 1; }
 }
 @media (max-width: 700px) {
   .bento { grid-template-columns: 1fr; }

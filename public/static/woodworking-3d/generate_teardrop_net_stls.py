@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the printed jigs of the steam-bent teardrop net with a curved
-handle (src/content/docs/docs/woodworking/projects/teardrop-net.md). All dimensions in mm;
+handle (src/content/docs/docs/rods-and-fishing/making/accessories/teardrop-net.md). All dimensions in mm;
 parts export in print orientation as teardrop_*.stl with previews in previews/.
 
   handle_template -- the handle's plan profile: the wedge-shaped head that fills the gap between

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Drawings for the all-printed pickleball paddle
-(src/content/docs/docs/woodworking/projects/printed-pickleball-paddle.md).
+(src/content/docs/docs/home-and-outdoors/printed-pickleball-paddle.md).
 
 Usage: python3 tools/woodworking/printed_paddle_drawings.py
 Writes public/static/woodworking/printed-paddle-{face,plan,section,handle}.svg

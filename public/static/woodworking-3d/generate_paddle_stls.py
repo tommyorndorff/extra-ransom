@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the curly maple pickleball paddle
-(src/content/docs/docs/woodworking/projects/pickleball-paddle.md).
+(src/content/docs/docs/home-and-outdoors/pickleball-paddle.md).
 All dimensions in mm; parts export in print orientation as paddle_*.stl with previews in
 previews/. x runs along the paddle from the butt, y across it.
 

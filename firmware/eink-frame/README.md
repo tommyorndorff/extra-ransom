@@ -1,6 +1,6 @@
 # E-ink frame firmware
 
-PlatformIO / Arduino firmware for the e-ink gift frames: a DFRobot FireBeetle 2 ESP32-E driving a Waveshare 7.5" V2 panel (800×480, black and white) through a Good Display DESPI-C02 adapter. Build notes, the parts list and the printed case are on the site page (`content/docs/miscellany/eink-gift-frames.md`); the API it calls is `workers/eink-frame/`.
+PlatformIO / Arduino firmware for the e-ink gift frames: a DFRobot FireBeetle 2 ESP32-E driving a Waveshare 7.5" V2 panel (800×480, black and white) through a Good Display DESPI-C02 adapter. Build notes, the parts list and the printed case are on the site page (`content/docs/electronics/eink-gift-frames.md`); the API it calls is `workers/eink-frame/`.
 
 ## What it does
 

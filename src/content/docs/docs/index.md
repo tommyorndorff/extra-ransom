@@ -5,4 +5,4 @@ sidebar:
   order: 1
 ---
 
-Build logs and reference notes: split-cane rodmaking, woodworking, coffee roasting, hydroponics, fishing trip prep, and miscellany.
+Build logs and reference notes: split-cane rodmaking, woodworking, coffee roasting, hydroponics, electronics, home projects, food, and fishing trip prep.

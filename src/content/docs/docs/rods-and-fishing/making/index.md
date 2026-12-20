@@ -19,6 +19,10 @@ Everything about building split-cane bamboo fly rods: the process, the tools, th
 
 - [Rod Builds](/docs/rods-and-fishing/making/builds/) — per-rod logs, plus the reel-seat machining write-up and a chopsticks side project
 
+## Accessories
+
+- [Rod Accessories](/docs/rods-and-fishing/making/accessories/) — landing nets (steam-bent oak and laminated cane hoops) and a coopered rod tube
+
 ## Binders
 
 - [Rod Binders](/docs/rods-and-fishing/making/binders/) — Garrison and Smithwick references, the 3D-printed build, and a design study

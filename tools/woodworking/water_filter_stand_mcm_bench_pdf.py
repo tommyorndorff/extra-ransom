@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bench sheet for the mid-century water-filter stand: a printable letter-size PDF built from the plan page.
 
-Reads src/content/docs/docs/woodworking/furniture-plans/water-filter-stand-mcm.md, reorders it
+Reads src/content/docs/docs/woodworking/household/water-filter-stand-mcm.md, reorders it
 for the shop (cut list, numbers, drawings, build steps as a checklist, taper jig, finish,
 stability, open questions) and writes public/static/woodworking/water-stand-mcm-bench.pdf.
 Edit the page, not this script; re-run after the page or the drawings change.
@@ -16,7 +16,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
-PAGE = os.path.join(ROOT, "src/content/docs/docs/woodworking/furniture-plans/water-filter-stand-mcm.md")
+PAGE = os.path.join(ROOT, "src/content/docs/docs/woodworking/household/water-filter-stand-mcm.md")
 PUBLIC = os.path.join(ROOT, "public")
 OUT = os.path.join(PUBLIC, "static/woodworking/water-stand-mcm-bench.pdf")
 
