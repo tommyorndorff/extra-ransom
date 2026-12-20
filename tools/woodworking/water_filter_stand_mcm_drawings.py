@@ -29,7 +29,7 @@ CUP_D, CUP_H = 3.3, 7.5        # a 30 oz tumbler (est.)
 CUP_Y = FIL_D / 2 + SPIGOT_OUT - 0.4      # tumbler centre, in front of the axis, under the nozzle
 
 # ---- the stand --------------------------------------------------------------------------------------------------
-SEAT = 26.75                   # top of the rails = underside of the filter (chosen: 6 in lower than the first study's 32 3/4)
+SEAT = 32.75                   # top of the rails = underside of the filter (chosen: raised 6 in from 26 3/4, back to the first study height)
 HORN = 1.0                     # leg tops above the seat (chosen: level with the top of the dark base ring)
 SPLAY_DEG = 6.0                # each leg leans out 6 degrees in x and in y (chosen)
 T = math.tan(math.radians(SPLAY_DEG))
@@ -293,7 +293,7 @@ def parts(path):
     th = math.radians(SPLAY_DEG)
     ux, uz = -math.sin(th), math.cos(th)                   # up the inside edge above the taper (x shrinks going up)
     # ---- leg ---------------------------------------------------------------
-    sc = 13.0
+    sc = 10.7
     lx0, ly = 60, 90
     xmin = half_gap(LEG_VERT)
     px = lambda x: lx0 + (x - xmin) * sc
@@ -317,7 +317,7 @@ def parts(path):
                       f"one from each inside face, centred {frac(RAIL_INSET + RAIL_T / 2)} from the outside face,",
                       f"{frac(D_PITCH)} apart, centred {frac(path_along_inside(zr))} along the inside edge from the foot corner ({frac(zr)} up)"],
          (px(half_gap(zr)) + 8, pz(zr)))
-    note(pz(zs_) + 6, ["1 mortise 6×40 for the stretcher, 20 mm deep", "(15.7 mm left after the taper), on the face that looks along the stretcher,",
+    note(pz(zs_) + 6, ["1 mortise 6×40 for the stretcher, 20 mm deep", "(about 17 mm left after the taper), on the face that looks along the stretcher,",
                         f"centred {frac(path_along_inside(zs_))} along the inside edge ({frac(zs_)} up)"], (px(half_gap(zs_)) + 8, pz(zs_)))
     note(pz(ZT) + 44, [f"the taper starts here, {frac(path_along_inside(ZT))} up the edge",
                        f"{frac(LEG_TOP)} → {frac(LEG_FOOT)} on both inside faces; the two outside faces stay flat"], (px(half_gap(ZT)) + 4, pz(ZT)))
@@ -325,7 +325,7 @@ def parts(path):
     yy = pz(0) + 28
     for i, t in enumerate([f"Blank {frac(LEG_TOP)} × {frac(LEG_TOP)} × {frac(math.ceil(BLANK_LONG))}: {frac(BLANK_AXIS)} on its centre line between the cuts, {frac(BLANK_LONG)} to the long points.",
                            "Cut both mortise sets before tapering, on the square stick, from the two faces that will be inside;",
-                           "the stretcher mortise is cut 20 mm deep so 15.7 mm is left after the taper.",
+                           "the stretcher mortise is cut 20 mm deep so about 17 mm is left after the taper.",
                            "Drawn from the front: the other inside face carries the same mortises, so the legs are made as two lefts and two rights."]):
         d.text(20, yy + 15 * i, t, "n", "start")
     # ---- leg sections --------------------------------------------------------
