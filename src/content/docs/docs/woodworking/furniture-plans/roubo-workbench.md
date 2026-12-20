@@ -133,7 +133,7 @@ Rough cost of the main species: SYP about $300–450, soft maple about $600–90
 
 **Soft maple or cherry:** buy about **115–125 bf of 8/4** (rough, 6″+ wide, #1 common or better) and a few feet of 4/4. Rip 8/4 into strips and stand them on edge: **7 strips of 1⅝″** make the rear slab, **5** the front main body. Face-laminate two 8/4 boards for each 3½″ leg; add 4/4 under the end cap's 8/4 to make 3″.
 
-**SYP from a construction yard** (nominal sizes; the board feet above are finished sizes):
+**SYP from a construction yard, narrow stock** (2×6 and 2×8; nominal sizes; the board feet above are finished sizes). If the yard mostly has 2×12s, use the next section instead:
 
 | Stock | Count | For |
 |---|---|---|
@@ -143,6 +143,42 @@ Rough cost of the main species: SYP about $300–450, soft maple about $600–90
 | 2×8 × 8′ | 1 | chop: two plies, glued and planed to 2½″ |
 
 That is about 210 nominal board feet, 14 boards. Pick through the pile yourself: tight, even rings; **no pith** (a pith streak down the centre of a board checks and twists), no wane, no knots near an edge, no wet or "green" tag. A pile of 2×6s is also where **the rip-and-reglue method earns its keep**: cutting a board into strips and turning them on edge lets you throw out any strip with a defect.
+
+### If you buy 2×12 × 16′ or 24′
+
+A 2×12 is 1½″ × 11¼″ actual, so every board is cut into the same parts as above: strips, leg plies, rails and chop plies. The plan below is worked out from the finished sizes (kerf ⅛″ per cut; est., since defects will change it).
+
+**What each part takes out of a 2×12:**
+- **Slab strips.** 15 strips of 1½″ × 4¼″ × 86″ (8 rear slab, 6 front main body, 1 front laminate). Crosscut a 16′ board into **two 86″ lengths** (20″ left over) and rip each length into **two 4¼″ strips from the outer edges**. The middle 2¾″, where the pith runs, is thrown away. That is 4 strips per 16′ board.
+- **Leg plies.** 12 plies of 1½″ × 5⅜″ × 35″ (three per leg). A 35″ length of 2×12 rips in half down the middle into two plies; the centre cut takes out the pith. A 16′ board gives 5 lengths (10 plies), a 24′ board 8 lengths (16 plies). The fit is tight: 5½″ + 5½″ + ⅛″ kerf leaves ⅛″ of a 11¼″ board, so reject wane on the edges.
+- **Chop.** 2 plies of 1½″ × 8″ × 38″, from two 38″ full-width pieces, each ripped to 8″.
+- **Rails.** 4 short (24″) and 2 long (47⅝″) at 1½″ × 3½″. A 97″ piece rips into three 3⅝″ strips: one for the two long rails, one for the four short rails, one spare.
+
+**Buy list, mixed lengths (recommended): 6 × 16′ and 1 × 24′ (120 lineal feet, about 240 nominal board feet).** That is the minimum of 5 × 16′ and 1 × 24′ plus **one extra 16′ board for rejects**.
+
+| Board | Cut it like this | You get |
+|---|---|---|
+| 4 × 16′ (strips) | two 86″ lengths each, rip each into two 4¼″ strips, discard the middle | 16 strips (15 needed, 1 spare) |
+| 1 × 24′ (legs) | eight 35″ lengths, rip each in half | 16 plies (12 needed, 4 spare); about 7″ left over |
+| 1 × 16′ (chop and rails) | one 76″ piece (two 38″ for the chop plies) and one 97″ piece (rails); **173″ + kerfs of 192″** | 18″ left over |
+| 1 × 16′ (spare) | for any board with a bad knot, wane or pith that fails the culling below | |
+
+**If the yard has only one length:**
+
+| Length | Boards | Why |
+|---|---|---|
+| 16′ only | **7** (+1 spare = 8) | 4 for strips; 2 for legs (5 lengths each, 6 needed); 1 for chop and rails |
+| 24′ only | **5** (+1 spare = 6) | 3 for strips (three 86″ lengths each, 6 strips per board); 1 for legs; 1 for chop and rails |
+
+The mixed buy uses the least wood. A 24′ board is also awkward to carry and to sticker, so **ask the yard to crosscut it** into 8′ or 12′ lengths when you buy, and sticker the shorter pieces.
+
+**Culling 2×12s:**
+- Pull out each board and sight down it. Reject **cupped, twisted or bowed** boards, wane, and **any board with a big knot within 2″ of the edges where you will rip**.
+- Look at the end grain. **Pith** is the small dark dot at the centre of the growth rings; boards with the pith near the middle are fine for the strip boards (the middle gets discarded) and for the leg boards (the centre cut removes it), but a board with the pith **off to one side** puts it in a strip or ply. Skip those.
+- **Rip after drying.** Crosscut to length first, sticker the lengths, and rip only after the meter says the board is stable (see below). A wide board released by a rip cup and bows more than a narrow one.
+- Expect to **reject about 1 board in 4** of construction-yard 2×12s (est.); the spare is there for that.
+
+Cost (est., unchecked, not a price check): about $35–60 per 16′ board and $55–90 for the 24′, so the recommended 6 × 16′ + 1 × 24′ comes to about **$270–450**.
 
 ### Drying SYP in your garage
 
@@ -170,7 +206,7 @@ Sources: [Southern Pine seasoning rules](https://www.southernpine.com/seasoning-
 
 | Item | Qty | Notes | Cost (est., unchecked) |
 |---|---|---|---|
-| Main-species lumber | see above | SYP, soft maple or cherry | $300–1,600 |
+| Main-species lumber | see above | SYP (for 2×12s: 6 × 16′ and 1 × 24′), soft maple or cherry | $300–1,600 |
 | Hard maple or white oak, 8/4 | 8–10 bf | dog strip, dog block, end cap | $60–120 |
 | Benchcrafted Classic Tail Vise | 1 | check which handwheel and whether the end-cap hardware is included | about $400 † |
 | Crisscross Retro + Glide leg vise | 1 | owned; confirm the Glide screw, nut, bushing and handwheel are in the box | owned |
