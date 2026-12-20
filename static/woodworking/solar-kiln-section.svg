@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" width="1000" height="990" role="img" aria-label="Solar kiln, north-south section">
+<title>Solar kiln, north-south section</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .glass{fill:#cfe8f5;fill-opacity:.8;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#2b2b2b;stroke:#111;stroke-width:1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2.2;fill:none;marker-end:url(#ar)}
+  .door{fill:#f6eddc;stroke:#4a3320;stroke-width:1.3}
+  .vent{fill:#dfe6ec;stroke:#4a525a;stroke-width:1.2}
+  .bound{fill:none;stroke:#7a6a5a;stroke-width:1.2;stroke-dasharray:6 4}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .gnd{fill:#e9e4da;stroke:#8b8272;stroke-width:1}
+</style>
+<defs>
+  <marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/>
+  </marker>
+</defs>
+<rect class="bg" width="1000" height="990"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Section, looking east: south at the left (1 in = 6.5 px)</text>
+<line class="floor" x1="152.0" y1="834.4" x2="893.0" y2="834.4"/>
+<rect class="leg" x="249.50" y="811.62" width="22.75" height="22.75"/>
+<rect class="leg" x="655.75" y="811.62" width="22.75" height="22.75"/>
+<rect class="ins" x="230.00" y="775.87" width="468.00" height="35.75"/>
+<rect class="ply" x="230.00" y="771.00" width="468.00" height="4.88"/>
+<rect class="ply" x="230.00" y="615.00" width="27.62" height="156.00"/>
+<rect class="ply" x="670.38" y="147.00" width="27.62" height="624.00"/>
+<rect class="ins" x="232.44" y="615.00" width="22.75" height="156.00"/>
+<rect class="ins" x="672.81" y="147.00" width="22.75" height="624.00"/>
+<polygon class="wood" points="216.2,628.8 698.0,147.0 681.9,130.9 200.1,612.7"/>
+<polygon class="glass" points="193.2,605.8 675.0,124.0 672.7,121.7 190.9,603.5"/>
+<polygon class="glass" points="184.0,596.6 665.8,114.8 663.5,112.5 181.7,594.3"/>
+<polygon class="wood" points="213.9,598.9 230.0,582.8 223.1,575.9 207.0,592.0"/>
+<polygon class="wood" points="204.7,589.7 220.8,573.6 213.9,566.7 197.8,582.8"/>
+<polygon class="wood" points="330.9,481.9 347.0,465.8 340.1,458.9 324.0,475.0"/>
+<polygon class="wood" points="321.7,472.7 337.8,456.6 330.9,449.7 314.8,465.8"/>
+<polygon class="wood" points="447.9,364.9 464.0,348.8 457.1,341.9 441.0,358.0"/>
+<polygon class="wood" points="438.7,355.7 454.8,339.6 447.9,332.7 431.8,348.8"/>
+<polygon class="wood" points="564.9,247.9 581.0,231.8 574.1,224.9 558.0,241.0"/>
+<polygon class="wood" points="555.7,238.7 571.8,222.6 564.9,215.7 548.8,231.8"/>
+<polygon class="wood" points="675.0,137.8 691.1,121.7 684.2,114.8 668.1,130.9"/>
+<polygon class="wood" points="665.8,128.6 681.9,112.5 675.0,105.6 658.9,121.7"/>
+<rect class="leg" x="360.00" y="748.25" width="22.75" height="22.75"/>
+<rect class="leg" x="545.25" y="748.25" width="22.75" height="22.75"/>
+<rect class="wood" x="347.00" y="738.50" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="738.50" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="738.50" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="733.62" width="234.00" height="4.88"/>
+<rect class="wood" x="347.00" y="723.87" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="723.87" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="723.87" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="719.00" width="234.00" height="4.88"/>
+<rect class="wood" x="347.00" y="709.25" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="709.25" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="709.25" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="704.37" width="234.00" height="4.88"/>
+<rect class="wood" x="347.00" y="694.62" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="694.62" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="694.62" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="689.75" width="234.00" height="4.88"/>
+<rect class="wood" x="347.00" y="680.00" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="680.00" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="680.00" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="675.12" width="234.00" height="4.88"/>
+<rect class="wood" x="347.00" y="665.37" width="73.12" height="9.75"/>
+<rect class="wood" x="427.44" y="665.37" width="73.12" height="9.75"/>
+<rect class="wood" x="507.88" y="665.37" width="73.12" height="9.75"/>
+<rect class="face" x="347.00" y="660.50" width="234.00" height="4.88"/>
+<rect class="blk" x="347.00" y="657.25" width="234.00" height="3.25"/>
+<rect class="ply" x="577.75" y="264.00" width="6.50" height="393.25"/>
+<rect class="fan" x="573.20" y="290.00" width="15.60" height="130.00"/>
+<rect class="vent" x="670.38" y="329.00" width="27.62" height="52.00"/>
+<line class="air" x1="529.0" y1="355.0" x2="620.0" y2="355.0"/>
+<line class="air" x1="625.7" y1="420.0" x2="625.7" y2="675.1"/>
+<line class="air" x1="574.5" y1="714.1" x2="360.0" y2="714.1"/>
+<line class="air" x1="296.6" y1="662.1" x2="296.6" y2="600.4"/>
+<line class="air" x1="322.6" y1="561.4" x2="503.0" y2="381.0"/>
+<line class="ext" x1="295.0" y1="567.0" x2="204.0" y2="545.0"/>
+<text class="n" x="201.0" y="549.0" text-anchor="end">double glazing, 45°, 2×4 spacers</text>
+<line class="ext" x1="581.0" y1="304.0" x2="490.0" y2="284.0"/>
+<text class="n" x="487.0" y="288.0" text-anchor="end">baffle: ½″ ply, roof to pile cover</text>
+<line class="ext" x1="573.2" y1="414.0" x2="477.0" y2="450.0"/>
+<text class="n" x="474.0" y="454.0" text-anchor="end">2 × 20″ fans in the baffle</text>
+<line class="ext" x1="698.0" y1="355.0" x2="738.0" y2="331.0"/>
+<text class="n" x="741.0" y="335.0" text-anchor="start">4 vents, 16″ × 8″</text>
+<line class="ext" x1="464.0" y1="765.6" x2="334.0" y2="930.4"/>
+<text class="n" x="337.0" y="934.4" text-anchor="start">pile: 3 across × 6 layers, black cover</text>
+<line class="ext" x1="243.8" y1="693.0" x2="204.0" y2="753.0"/>
+<text class="n" x="201.0" y="757.0" text-anchor="end">2×4 wall, R-11, ⅜″ ply both sides</text>
+<line class="ext" x1="557.6" y1="797.7" x2="685.0" y2="954.4"/>
+<text class="n" x="682.0" y="958.4" text-anchor="end">2×6 joists, R-19, ¾″ deck on 4×4 skids</text>
+<line class="ext" x1="230.0" y1="862.4" x2="230.0" y2="834.4"/>
+<line class="ext" x1="698.0" y1="862.4" x2="698.0" y2="834.4"/>
+<line class="dim" x1="230.0" y1="862.4" x2="698.0" y2="862.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="464.0" y="857.4" text-anchor="middle">72″ outside</text>
+<line class="ext" x1="230.0" y1="890.4" x2="230.0" y2="834.4"/>
+<line class="ext" x1="257.6" y1="890.4" x2="257.6" y2="834.4"/>
+<line class="dim" x1="230.0" y1="890.4" x2="257.6" y2="890.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="243.8" y="885.4" text-anchor="middle">4¼″ wall</text>
+<line class="ext" x1="191.0" y1="615.0" x2="230.0" y2="615.0"/>
+<line class="ext" x1="191.0" y1="771.0" x2="230.0" y2="771.0"/>
+<line class="dim" x1="191.0" y1="615.0" x2="191.0" y2="771.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(185.0,693.0) rotate(-90)" text-anchor="middle">24″ south wall</text>
+<line class="ext" x1="789.0" y1="147.0" x2="698.0" y2="147.0"/>
+<line class="ext" x1="789.0" y1="771.0" x2="698.0" y2="771.0"/>
+<line class="dim" x1="789.0" y1="147.0" x2="789.0" y2="771.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(803.0,459.0) rotate(-90)" text-anchor="middle">96″ north wall</text>
+<line class="ext" x1="257.6" y1="631.2" x2="257.6" y2="657.2"/>
+<line class="ext" x1="347.0" y1="631.2" x2="347.0" y2="657.2"/>
+<line class="dim" x1="257.6" y1="631.2" x2="347.0" y2="631.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="302.3" y="626.2" text-anchor="middle">13¾″ clear</text>
+<line class="ext" x1="581.0" y1="631.2" x2="581.0" y2="657.2"/>
+<line class="ext" x1="670.4" y1="631.2" x2="670.4" y2="657.2"/>
+<line class="dim" x1="581.0" y1="631.2" x2="670.4" y2="631.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="625.7" y="626.2" text-anchor="middle">13¾″ clear</text>
+</svg>
