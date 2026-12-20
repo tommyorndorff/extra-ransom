@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Parametric STL generator for the all-printed pickleball paddle
-(src/content/docs/docs/woodworking/projects/printed-pickleball-paddle.md).
+(src/content/docs/docs/home-and-outdoors/printed-pickleball-paddle.md).
 All dimensions in mm; parts export in print orientation as printed_paddle_*.stl with
 previews in previews/. x runs along the paddle from the butt, y across it, z up from the plate.
 
