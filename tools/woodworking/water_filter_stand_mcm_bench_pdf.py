@@ -72,7 +72,7 @@ def main():
     intro = secs[""].split("\n\n")
     html = ["<h1>Water-Filter Floor Stand, Mid-Century (Walnut)</h1>",
             "<p class='lead'>Bench sheet. Four tapered legs splayed 6&deg; both ways, four rails, two stretchers and a plank, "
-            "for a BOROUX 3-Gallon (9&frac12;&Prime; base) on a 26&frac34;&Prime; seat. Tags: <b>(maker)</b> a filter maker's figure, "
+            "for a BOROUX 3-Gallon (9&frac12;&Prime; base) on a 32&frac34;&Prime; seat. Tags: <b>(maker)</b> a filter maker's figure, "
             "<b>(derived)</b> worked out, <b>(chosen)</b> a design decision, <b>(est.)</b> confirm at the dry fit. "
             "Proposed, not built: test the compound cuts and the taper jig on pine first.</p>"]
     for name in ORDER:
