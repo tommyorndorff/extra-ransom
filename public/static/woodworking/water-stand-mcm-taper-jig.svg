@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img" aria-label="Isometric drawing of the taper jig: a carrier board with an angled rail, a foot stop, and two toggle clamps on riser blocks, holding a leg stick that overhangs the blade edge">
+<title>Isometric drawing of the taper jig: a carrier board with an angled rail, a foot stop, and two toggle clamps on riser blocks, holding a leg stick that overhangs the blade edge</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .oak{fill:#d9b98a;stroke:#7a5a2c;stroke-width:1}
+  .print{fill:#9fb8c8;stroke:#34505f;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+  .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
+  .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
+</style>
+<rect class="bg" width="1100" height="760"/>
+<text class="h" x="20.0" y="32.0" text-anchor="start">TAPER JIG</text>
+<text class="n" x="20.0" y="52.0" text-anchor="start">Carrier board with an angled rail, riding the rip fence. The blade runs along edge B and trims the overhang.</text>
+<polygon points="143.6,605.1 24.6,474.7 20.0,453.8 139.6,583.5" fill="#ccba94" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="143.6,605.1 1038.4,161.8 1040.9,143.7 139.6,583.5" fill="#d6c29b" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="139.6,583.5 1040.9,143.7 897.8,76.0 20.0,453.8" fill="#edd8ac" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="762.2,223.8 719.4,199.1 720.6,161.0 763.9,185.2" fill="#c6a97e" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="762.2,223.8 825.2,194.4 827.7,156.5 763.9,185.2" fill="#cfb183" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="763.9,185.2 827.7,156.5 784.1,133.5 720.6,161.0" fill="#e6c492" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="419.5,383.4 379.2,351.7 375.7,310.7 416.5,341.9" fill="#c6a97e" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="419.5,383.4 500.6,345.7 498.8,304.8 416.5,341.9" fill="#cfb183" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="416.5,341.9 498.8,304.8 457.1,275.3 375.7,310.7" fill="#e6c492" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="772.7,173.8 744.0,158.0 744.2,154.9 772.8,170.6" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="772.7,173.8 804.5,159.5 804.7,156.4 772.8,170.6" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="772.8,170.6 804.7,156.4 776.0,141.1 744.2,154.9" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="775.1,166.5 752.6,154.3 753.6,127.6 776.4,139.7" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="775.1,166.5 778.9,164.8 780.3,138.0 776.4,139.7" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="776.4,139.7 780.3,138.0 757.5,125.9 753.6,127.6" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="792.5,158.8 770.0,146.7 771.2,120.1 794.0,132.0" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="792.5,158.8 796.3,157.1 797.8,130.4 794.0,132.0" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="794.0,132.0 797.8,130.4 775.0,118.5 771.2,120.1" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="224.7,517.4 210.1,503.9 203.4,460.5 218.1,473.9" fill="#b0865c" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="224.7,517.4 998.9,132.4 1003.4,95.8 218.1,473.9" fill="#b68b5f" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="218.1,473.9 1003.4,95.8 987.1,88.6 203.4,460.5" fill="#cb9b6a" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="254.6,545.2 224.7,517.4 218.1,473.9 248.4,501.3" fill="#7c5d46" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="254.6,545.2 1074.7,125.5 1080.0,89.0 248.4,501.3" fill="#816148" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="248.4,501.3 1080.0,89.0 1046.9,74.9 218.1,473.9" fill="#906c50" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="248.4,501.2 218.1,473.7 1009.6,123.8" fill="#e8a090" stroke="#b0452b" stroke-width="1.0" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="208.2,550.0 177.7,519.2 170.4,475.6 201.2,506.0" fill="#7e9daf" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="208.2,550.0 241.4,533.8 235.1,490.0 201.2,506.0" fill="#83a5b7" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="201.2,506.0 235.1,490.0 203.9,460.3 170.4,475.6" fill="#92b7cb" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="829.2,190.4 825.3,188.3 827.3,158.0 831.2,160.1" fill="#797e82" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="829.2,190.4 833.0,188.6 835.1,158.4 831.2,160.1" fill="#7f8388" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="831.2,160.1 835.1,158.4 831.2,156.3 827.3,158.0" fill="#8d9297" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="829.0,198.1 816.1,191.1 816.3,187.9 829.2,195.0" fill="#333333" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="829.0,198.1 841.8,192.2 842.0,189.0 829.2,195.0" fill="#353535" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="829.2,195.0 842.0,189.0 829.1,182.0 816.3,187.9" fill="#3b3b3b" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="830.2,163.0 763.1,127.5 763.4,120.9 830.6,156.3" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="830.2,163.0 840.9,158.1 841.4,151.4 830.6,156.3" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="830.6,156.3 841.4,151.4 774.1,116.4 763.4,120.9" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="764.5,130.7 723.3,108.9 723.6,99.8 764.9,121.6" fill="#a93225" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="764.5,130.7 772.2,127.4 772.6,118.3 764.9,121.6" fill="#b13427" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="764.9,121.6 772.6,118.3 731.2,96.7 723.6,99.8" fill="#c43a2c" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="421.3,195.9 393.2,176.8 393.0,173.2 421.1,192.2" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="421.3,195.9 464.4,178.6 464.2,175.0 421.1,192.2" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="421.1,192.2 464.2,175.0 435.8,156.6 393.0,173.2" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="425.3,187.2 403.2,172.4 400.8,140.9 423.2,155.5" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="425.3,187.2 430.5,185.2 428.4,153.5 423.2,155.5" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="423.2,155.5 428.4,153.5 406.1,138.9 400.8,140.9" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="448.9,177.8 426.6,163.2 424.6,131.9 447.0,146.3" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="448.9,177.8 454.0,175.8 452.2,144.3 447.0,146.3" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="447.0,146.3 452.2,144.3 429.7,130.0 424.6,131.9" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="488.6,220.2 484.7,217.6 483.0,181.7 486.9,184.2" fill="#797e82" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="488.6,220.2 493.8,218.0 492.2,182.1 486.9,184.2" fill="#7f8388" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="486.9,184.2 492.2,182.1 488.2,179.5 483.0,181.7" fill="#8d9297" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="487.2,229.5 474.2,220.8 474.0,217.1 487.0,225.8" fill="#333333" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="487.2,229.5 504.6,222.1 504.4,218.4 487.0,225.8" fill="#353535" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="487.0,225.8 504.4,218.4 491.4,209.9 474.0,217.1" fill="#3b3b3b" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="484.6,187.7 412.1,140.8 411.6,133.0 484.2,179.7" fill="#b1b5ba" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="484.6,187.7 499.3,181.7 498.9,173.8 484.2,179.7" fill="#b9bec2" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="484.2,179.7 498.9,173.8 426.1,127.6 411.6,133.0" fill="#cdd2d8" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="414.5,144.6 374.1,118.5 373.3,107.8 413.7,133.8" fill="#a93225" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="414.5,144.6 424.9,140.7 424.2,129.9 413.7,133.8" fill="#b13427" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="413.7,133.8 424.2,129.9 383.6,104.1 373.3,107.8" fill="#c43a2c" stroke="#4a3320" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="428.8" y1="177.7" x2="437.3" y2="307.8" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="6 4"/>
+<line class="ext" x1="414.5" y1="142.4" x2="330.0" y2="106.0"/>
+<circle cx="414.5" cy="142.4" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="324.0" y="110.0" text-anchor="end">Toggle clamp (lifted off its riser</text>
+<text class="n" x="324.0" y="125.0" text-anchor="end">for clarity): pad on the stick's</text>
+<text class="n" x="324.0" y="140.0" text-anchor="end">rail-side half, well clear of the blade</text>
+<line class="ext" x1="396.9" y1="340.0" x2="330.0" y2="245.0"/>
+<circle cx="396.9" cy="340.0" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="324.0" y="249.0" text-anchor="end">Riser block, 1½″ thick (= the leg stock),</text>
+<text class="n" x="324.0" y="264.0" text-anchor="end">2⅛″ wide × 3″ long. Screw it</text>
+<text class="n" x="324.0" y="279.0" text-anchor="end">to the carrier from below; the clamp</text>
+<text class="n" x="324.0" y="294.0" text-anchor="end">bolts to it</text>
+<line class="ext" x1="530.7" y1="363.3" x2="760.0" y2="650.0"/>
+<circle cx="530.7" cy="363.3" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="766.0" y="654.0" text-anchor="start">Leg stick, 1½″ square, 35″ blank. The foot</text>
+<text class="n" x="766.0" y="669.0" text-anchor="start">is at the left, the head end leads</text>
+<line class="ext" x1="520.4" y1="335.8" x2="430.0" y2="668.0"/>
+<circle cx="520.4" cy="335.8" r="2.5" fill="#1f5fa8"/>
+<text class="angt" x="436.0" y="672.0" text-anchor="start">Waste: ⅝″ at the foot, nothing at P1.</text>
+<text class="angt" x="436.0" y="687.0" text-anchor="start">The blade removes it</text>
+<line class="ext" x1="873.3" y1="150.5" x2="1090.0" y2="560.0"/>
+<circle cx="873.3" cy="150.5" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="1084.0" y="564.0" text-anchor="end">Rail ¾″ wide × 1½″ tall. Its blade-side face is on</text>
+<text class="n" x="1084.0" y="579.0" text-anchor="end">the line ⅞″ → 1½″ in from B; glue it and screw</text>
+<text class="n" x="1084.0" y="594.0" text-anchor="end">it from below</text>
+<line class="ext" x1="208.6" y1="488.6" x2="30.0" y2="668.0"/>
+<circle cx="208.6" cy="488.6" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="36.0" y="672.0" text-anchor="start">Foot stop block, behind the foot, on the</text>
+<text class="n" x="36.0" y="687.0" text-anchor="start">fence side of B so it is out of the blade's way</text>
+<line class="ext" x1="984.6" y1="181.5" x2="1090.0" y2="420.0"/>
+<circle cx="984.6" cy="181.5" r="2.5" fill="#1f5fa8"/>
+<text class="n" x="1084.0" y="424.0" text-anchor="end">Carrier, ¾″ ply or MDF, 7″ × 36″.</text>
+<text class="n" x="1084.0" y="439.0" text-anchor="end">Edge B (blade side) is the near edge;</text>
+<text class="n" x="1084.0" y="454.0" text-anchor="end">edge A runs along the fence</text>
+<line class="ext" x1="976.4" y1="108.8" x2="1090.0" y2="290.0"/>
+<circle cx="976.4" cy="108.8" r="2.5" fill="#1f5fa8"/>
+<text class="angt" x="1084.0" y="294.0" text-anchor="end">P1, 31″ from the foot:</text>
+<text class="angt" x="1084.0" y="309.0" text-anchor="end">the taper starts here</text>
+<text class="n" x="20.0" y="726.0" text-anchor="start">The rail line is ⅝″ over 31″, about 1.2°. After the first inside face, turn the stick 90° and cut the second; make two lefts and two rights.</text>
+<text class="n" x="20.0" y="746.0" text-anchor="start">Clamps press down on the rail-side half of the stick's top, well clear of the blade. Never use sideways clamps: they would sit in the blade's path.</text>
+</svg>
