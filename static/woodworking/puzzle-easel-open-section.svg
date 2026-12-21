@@ -49,8 +49,9 @@
 <polygon class="wood" points="666.0,464.0 657.0,464.0 657.0,458.0 648.0,458.0 648.0,416.0 666.0,416.0"/>
 <rect class="ply" x="99.75" y="458.00" width="556.50" height="6.00"/>
 <rect class="felt" x="108.00" y="456.50" width="540.00" height="1.50"/>
-<rect class="tray" x="128.00" y="438.50" width="240.00" height="18.00"/>
-<rect class="tray" x="388.00" y="438.50" width="240.00" height="18.00"/>
+<rect class="tray" x="110.25" y="438.50" width="177.00" height="18.00"/>
+<rect class="tray" x="289.50" y="438.50" width="177.00" height="18.00"/>
+<rect class="tray" x="468.75" y="438.50" width="177.00" height="18.00"/>
 <polygon class="ply" points="103.6,408.1 575.2,135.9 569.2,125.5 97.6,397.7"/>
 <polygon class="felt" points="104.8,393.6 562.0,129.6 561.3,128.3 104.0,392.3"/>
 <polygon class="wood" points="90.0,416.0 103.0,408.5 97.0,398.1 104.8,393.6 101.8,388.4 81.0,400.4"/>
