@@ -397,7 +397,7 @@ def parts(path):
     xr2 = pxo + SHELF_W * s3 + 36
     for i, t in enumerate([f"{frac(PLANK_LEN)} long, flush with the back stretcher's outside face",
                            f"half-round front end, {frac(TONGUE_R)} radius, concentric with the cup ({frac(CUP_Y)} in front of the axis)",
-                           "dashed: the two stretchers under it; slots: two #8 × 1¼″ screws up through each stretcher",
+                           "dashed: the two stretchers under it; slots: two #8 × 1¾″ screws up through each stretcher",
                            "no glue: the plank moves across the grain and the stretchers do not",
                            "ease the top edge ⅛″; leave the underside flat; finish all faces"]):
         d.text(xr2, pyo + 14 + 16 * i, t, "n", "start")

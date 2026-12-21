@@ -116,7 +116,7 @@ Stock: **walnut** as drawn (cherry or white oak work without changes). Finished 
 | Stretchers | 2 | ¾″ × 1¼″ × **9 9/16″** (long edge) | Ends **bevelled 7.2°**; **one 6×40 mortise** in each end; two ¼″ × ¾″ slots across the plank up through the top face |
 | Plank | 1 | ⅝″ × **6″** × **15⅝″** | Grain running front to back; front end a 3″ radius about the cup's centre; ease the top edge ⅛″ |
 | Dominos | 20 | 6 × 40 | 16 for the rails (two per end) and 4 for the stretchers; beech is fine indoors; buy a few spares |
-| Screws | 4 | #8 × 1¼″ | Two per stretcher, up through the slots into the plank |
+| Screws | 4 | #8 × 1¾″ | Two per stretcher, up through the slots into the plank (1¼″ of stretcher plus about ½″ of bite into the ⅝″ plank), each with a #8 washer; pilot the plank 1/8″, ⅜″ deep |
 
 **Board feet:** about 2.8 net; buy **about 6 bd ft** (8/4 for the legs, straight and quartersawn or rift; 5/4 for the rails, since 4/4 mills to only about ¹³⁄₁₆″; 4/4 for the stretchers and the plank).
 
@@ -125,13 +125,13 @@ Stock: **walnut** as drawn (cherry or white oak work without changes). Finished 
 1. **Mill** the leg blanks to 1½″ square × 35″ (straight grain, quartersawn or rift; let them rest a day after milling), the rails to ⅞″ × 2¼″ × about 8″, the stretchers to ¾″ × 1¼″ × about 10″ and the plank to ⅝″ × 6″ × about 16″.
 2. **Mark the legs.** Pick the two faces of each leg that will be the *inside* faces (they meet at a corner) and label them. Make two lefts and two rights, so the stretcher mortise falls on the right face.
 3. **Cut the foot end.** Set the saw to a **6° bevel and a 6° mitre** (a sled or a taper jig; test on scrap, and stand a cut piece on a flat bench to check the foot comes out level against a plumb line). The cut slopes toward the outside corner.
-4. **Mortise the legs on the square stick.** Measure along the inside corner edge from the foot plane: the rail mortises are centred **31⅝″ and 32 9/16″**, the stretcher mortise **23⅝″**. Cut the **two 6×40 rail mortises** (15 mm deep) in each inside face, centred **⅝″ from the outside face**, and the **one stretcher mortise** (20 mm deep) on the face that looks along the stretcher. The two rail mortises at a leg's corner clear each other by 3/16″; check on scrap. Use a story stick so all four match.
+4. **Mortise the legs on the square stick.** Measure along the inside corner edge from the foot plane: the rail mortise is centred **32 3/32″** (the midpoint of the two-Domino layout's 31⅝″ and 32 9/16″, so it sits on the rail's centreline), the stretcher mortise **23⅝″**. Cut the **one 6×40 rail mortise** (15 mm deep) in each inside face, centred **⅝″ from the outside face**, and the **one stretcher mortise** (20 mm deep) on the face that looks along the stretcher. Use a story stick so all four match.
 5. **Taper the inside faces** from **31″ up the corner edge** (the underside of the rails) down to **⅞″ square at the foot**, on both inside faces: a taper jig on the table saw (see *Taper jig*; the angle is about 1.2°, not 6°), then plane or sand smooth. The outside faces stay flat. Check that the stretcher mortise still has about 17 mm of depth.
 6. **Cut the top end** level, parallel to the foot cut, with the legs **34¼″** long on the inside corner edge from foot plane to top plane. Compare all four, and ease the arrises 1/16″.
 7. **Cut the rails.** Bevel one end at **6°**, flip the board end for end (same face down) and bevel the other so the long edge measures **7⅝″**. Cut the **two 6×40 mortises** in each end, with the machine flat on the bevelled end (25 mm deep). Do the stretchers the same way at **7.2°**, one mortise per end.
 8. **Glue the side frames.** Glue each pair of legs with a rail and a stretcher (Titebond III, clamped across the legs; use the narrow mortise setting so the Dominos index exactly) on a flat bench. Check that the frame is flat and the legs are mirror images; repeat for the second side.
 9. **Join the side frames** with the other two rails and the other stretcher, and check the stand is square and stands without rocking; measure the diagonals between the horns (they must be equal) and the gap at the seat (**8″** between the rail faces).
-10. **Fit the plank.** Drill the slots in the stretchers' top faces, rest the plank on them with the back flush with the back stretcher's outside face, and screw up through the slots with the four #8 screws (no glue). Check that the tumbler sits under the nozzle's line.
+10. **Fit the plank.** Drill the slots in the stretchers' top faces, rest the plank on them with the back flush with the back stretcher's outside face, and screw up through the slots with the four #8 × 1¾″ screws and washers (no glue). Check that the tumbler sits under the nozzle's line.
 11. **Sand and finish** before the filter goes on (see *Finish*), and set the filter down on the rail tops; it should drop between the horns with about ⅛″ to spare.
 
 ## Taper jig
