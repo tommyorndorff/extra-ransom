@@ -49,12 +49,14 @@
 <polygon class="wood" points="946.0,108.0 928.5,108.0 928.5,94.0 918.0,94.0 918.0,87.0 946.0,87.0"/>
 <rect class="ply" x="61.38" y="157.00" width="873.25" height="7.00"/>
 <rect class="felt" x="71.00" y="155.25" width="854.00" height="1.75"/>
-<rect class="tray" x="74.50" y="134.25" width="280.00" height="21.00"/>
-<text class="n" x="214.5" y="148.8" text-anchor="middle">10″ × 10″ × ¾″ tray</text>
-<rect class="tray" x="358.00" y="134.25" width="280.00" height="21.00"/>
-<text class="n" x="498.0" y="148.8" text-anchor="middle">10″ × 10″ × ¾″ tray</text>
-<rect class="tray" x="641.50" y="134.25" width="280.00" height="21.00"/>
-<text class="n" x="781.5" y="148.8" text-anchor="middle">10″ × 10″ × ¾″ tray</text>
+<rect class="tray" x="73.80" y="134.25" width="210.00" height="21.00"/>
+<text class="n" x="178.8" y="148.8" text-anchor="middle">7½″ × 7⅜″ × ¾″ tray</text>
+<rect class="tray" x="286.60" y="134.25" width="210.00" height="21.00"/>
+<text class="n" x="391.6" y="148.8" text-anchor="middle">7½″ × 7⅜″ × ¾″ tray</text>
+<rect class="tray" x="499.40" y="134.25" width="210.00" height="21.00"/>
+<text class="n" x="604.4" y="148.8" text-anchor="middle">7½″ × 7⅜″ × ¾″ tray</text>
+<rect class="tray" x="712.20" y="134.25" width="210.00" height="21.00"/>
+<text class="n" x="817.2" y="148.8" text-anchor="middle">7½″ × 7⅜″ × ¾″ tray</text>
 <rect class="leg" x="83.25" y="108.00" width="42.00" height="21.00"/>
 <rect class="print" x="71.00" y="108.00" width="10.50" height="24.50"/>
 <rect class="leg" x="870.75" y="108.00" width="42.00" height="21.00"/>
@@ -74,7 +76,7 @@
 <polygon class="wood" points="340.0,349.8 405.6,349.8 405.6,297.2 445.0,297.2 445.0,271.0 340.0,271.0"/>
 <rect class="ply" x="382.66" y="533.50" width="272.34" height="26.25"/>
 <rect class="felt" x="418.75" y="526.94" width="236.25" height="6.56"/>
-<rect class="tray" x="431.88" y="448.19" width="223.12" height="78.75"/>
+<rect class="tray" x="429.25" y="448.19" width="225.75" height="78.75"/>
 <rect class="leg" x="464.69" y="349.75" width="157.50" height="78.75"/>
 <rect class="print" x="418.75" y="349.75" width="39.38" height="91.88"/>
 <line class="hid" x1="655.0" y1="559.8" x2="655.0" y2="271.0"/>
@@ -103,5 +105,5 @@
 <text class="t" transform="translate(685.0,438.3) rotate(-90)" text-anchor="middle">1 11/16″ above the felt</text>
 <text class="n" x="20.0" y="604.0" text-anchor="start">Floor between the rails 30½″ × 22½″. Bottom panel 31 3/16″ × 23 3/16″ × ¼″, 1/16″ play; the rabbet leaves ⅜″ of full-thickness rail outside it.</text>
 <text class="n" x="20.0" y="624.0" text-anchor="start">Clear height under a folded arm: 2″ − 5/16″ floor − ¾″ arm = 15/16″; a ¾″ tray leaves 3/16″.</text>
-<text class="n" x="20.0" y="644.0" text-anchor="start">Trays: 3 across × 2 deep, 10″ × 10″ each, in the 30½″ × 22½″ floor. The rack blocks hang ⅜″ in from each rail with 1/16″ under them: slide the outer trays in under a block, do not drop them past it.</text>
+<text class="n" x="20.0" y="644.0" text-anchor="start">Trays: 4 across × 3 deep, 7½″ × 7⅜″ each, in the 30½″ × 22½″ floor. The rack blocks hang ⅜″ in from each rail with 1/16″ under them: slide the outer trays in under a block, do not drop them past it.</text>
 </svg>

@@ -114,8 +114,8 @@ FLOOR_W, FLOOR_D = CROSS_L, BASE_D - 2 * FRONT_T      # open floor between the f
 BOT_W, BOT_L = FLOOR_W + 2 * BOT_RAB_W - BOT_PLAY, FLOOR_D + 2 * BOT_RAB_W - BOT_PLAY
 FLOOR_TOP = BOT_T + BOT_FELT      # felt surface above the rail bottoms
 UNDER_PROP = BASE_H - FLOOR_TOP - ARM_T                   # clear height under a folded arm (cheeks hang no lower)
-TRAY_H, TRAY_W, TRAY_D = 0.75, 10.0, 10.0                 # (chosen) shallow sorting tray
-TRAYS_ACROSS, TRAYS_DEEP = 3, 2
+TRAY_H, TRAY_W, TRAY_D = 0.75, 7.5, 7.375                 # (chosen) shallow sorting tray, printed: 190.5 x 187.3 mm fits a 256 mm bed
+TRAYS_ACROSS, TRAYS_DEEP = 4, 3
 
 # Mitre spline: one 1/8 in kerf through the full rail thickness, crossing the joint near the outside corner. 1/8 in kerf from the outside corner, along the diagonal. A 5 x 30 Domino (19 mm wide)
 # does NOT fit a 1 in rail: it would break into the rabbet (checked below).
