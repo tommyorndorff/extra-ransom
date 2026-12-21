@@ -78,21 +78,26 @@ def foot_x(theta):
 FOOT = [foot_x(a) for a in ANGLES]
 NOTCH_D = ROD / 2                 # half-round notch, depth = radius, centre on the rail top
 ARM_L = PIN_D + LP + 0.75         # round end beyond the pin, pin to rod centre, rod hole to the arm's foot end
-RAIL_BEAR = 7 / 16                # rod bearing past the side rail's inner face, into the relief pocket
-ROD_L = CROSS_L + 2 * RAIL_BEAR   # rod ends rest in stopped pockets in the base side rails when folded
-RELIEF_W = ROD + 1 / 16           # pocket length along the rail
-RELIEF_X = RAIL_BEAR + 1 / 16     # pocket depth into the rail from its inner face
-RELIEF_D = ARM_T / 2 + ROD / 2 + 1 / 16   # pocket depth below the rail's top edge
+RELIEF_W = ROD + 1 / 16           # folded-rod pocket length along the rail
+RELIEF_D = ARM_T / 2 + ROD / 2 + 1 / 16   # pocket depth below the block's top edge
 Y_FOLD = SP - LP                  # where the rod lies, from the front, with the board folded flat
-ARM_SPAN = CROSS_L - 2 * GAP      # outside of arm to outside of arm
 
-# ---- the printed rack block: the top of each base side rail, where the oak dowel seats (chosen) ----
-RACK_H = 1.25                     # block height; the cherry rail under it is BASE_H - RACK_H = 3/4 thick
-RACK_Y0 = math.floor((Y_FOLD - 1.2) * 8) / 8                  # from the front, 1 in or so clear of the folded-rod pocket
-RACK_Y1 = math.ceil((FOOT[2] + ROD / 2 + 0.9) * 8) / 8       # and of the 30 degree notch
+# ---- the printed rack block: on the INSIDE face of each base side rail, flush with its top, where the oak dowel seats (chosen) ----
+# The block hangs from the top edge of the rail and is screwed sideways into it, so the rail stays a plain 3/4 x 2 stick.
+# The arms fold inboard of the blocks.
+RACK_T = 3 / 8                    # block thickness, measured in from the rail's inner face
+RACK_H = 7 / 8                    # block height: the folded-rod pocket (RELIEF_D) plus 1/4 of floor under it
+RACK_TAB = 5 / 8                  # plastic from each end of the block to the nearest notch or pocket edge
+RACK_Y0 = math.floor((Y_FOLD - RELIEF_W / 2 - RACK_TAB) * 16) / 16     # from the front
+RACK_Y1 = math.ceil((FOOT[2] + ROD / 2 + RACK_TAB) * 16) / 16          # to just past the 30 degree notch
 RACK_L = RACK_Y1 - RACK_Y0
-RACK_SCREW_END = 0.45             # two #6 x 1-3/4 flat-head screws, down through the block into the cherry step, this far from each end
+RACK_SCREW_END = 5 / 16           # two #6 x 1 flat-head screws, horizontal through the block into the rail, this far from each end
+RACK_SCREW_LEN = 1.0              # 3/8 through the block, 5/8 into the 3/4 rail
 RACK_CLR_MM = 0.3                 # notch and pocket oversize on the dowel's diameter, mm
+ROD_END = 1 / 16                  # rod end to the rail's inner face; the rod rests on the block for RACK_T - ROD_END
+ROD_L = CROSS_L - 2 * ROD_END
+ARM_X = SIDE_T + RACK_T + GAP     # outside of the base to the arm's outer face: the arms fold inboard of the blocks
+ARM_SPAN = BASE_W - 2 * ARM_X     # outside of arm to outside of arm
 
 # ---- lid stays: a chain each side stops the open board at STAY_ANGLE so it cannot swing past vertical ----
 STAY_A = 8.0                      # screw-eye distance from the hinge line, on the board and on the base (chosen)
@@ -124,6 +129,11 @@ assert SPLINE_HALF < SPLINE_A - 0.1, "spline runs out of the rail"
 assert (SPLINE_A + SPLINE_HALF) / math.sqrt(2) < RAIL_W - RAB_W - 0.05, "spline reaches the rabbet"
 
 # ---- checks ----------------------------------------------------------------------------
+def SCREW_FIT(length):
+    """A rack screw goes through the block and into the rail, leaving at least 1/8 of rail beyond its point."""
+    return length - RACK_T <= SIDE_T - 0.125 + 1e-9
+
+
 assert LP > SP * math.sin(math.radians(max(ANGLES))) - PIN_D * math.cos(math.radians(max(ANGLES))), "prop too short for the top stop"
 assert PIN_D == ARM_T / 2 and BLOCK_W <= ARM_W - 0.25, "pivot block does not sit inside the arm's width"
 assert TONGUE_T + 2 * TONGUE_FIT < ARM_W - 2 * 0.3, "arm shoulders too narrow"
@@ -137,13 +147,16 @@ assert (CHEEK_T - SCREW_CLEAR) / 2 >= 0.1, "too little cherry around the screw h
 assert SP + CHEEK_R + 1 / 16 <= BASE_D - FRONT_T, "folded board: the pivot cheek hits the base back rail"
 assert SCREW_LEN > CHEEK_T + 0.2, "screw barely bites the board"
 assert (FOOT[0] - ROD / 2) - (Y_FOLD + RELIEF_W / 2) >= 0.25, "wall between the relief pocket and the 15 degree notch is too thin"
-assert RACK_H >= RELIEF_D + 0.5, "printed rack block too shallow under the rod pocket"
-assert BASE_H - RACK_H >= 0.5, "cherry step under the rack block too thin"
+assert RACK_H - RELIEF_D >= 0.25, "printed rack block too shallow under the rod pocket"
+assert FLOOR_TOP + TRAY_H <= BASE_H - RACK_H, "trays do not slide under the rack blocks"
+assert SCREW_FIT(RACK_SCREW_LEN), "rack screw would break through the rail's outer face"
+assert RACK_TAB - RACK_SCREW_END >= 0.14 + 0.1, "screw head too near the pocket or notch"
+assert Y_FOLD - RELIEF_W / 2 - RACK_Y0 >= RACK_TAB and RACK_Y1 - (FOOT[2] + ROD / 2) >= RACK_TAB, "block ends too close to the pocket or the 30 degree notch"
+assert RACK_SCREW_END >= 0.14 + 0.1, "screw head too near the block's end"
+assert RACK_T - ROD_END >= 0.25, "rod bearing on the block too short"
+assert ARM_SPAN > 2 * ARM_W + 1, "arms crowd each other"
 assert RACK_L * 25.4 <= 240, f"rack block {RACK_L * 25.4:.0f} mm will not fit a 256 mm bed"
-assert Y_FOLD - RELIEF_W / 2 - RACK_Y0 >= RACK_SCREW_END + 0.14 + 0.3, "screw too near the folded-rod pocket"
-assert RACK_Y1 - (FOOT[2] + ROD / 2) >= RACK_SCREW_END + 0.14 + 0.3, "screw too near the 30 degree notch"
 assert RACK_Y0 > FRONT_T + 0.5 and RACK_Y1 < BASE_D - FRONT_T - 0.5, "rack block runs into a cross rail's Domino"
-assert SIDE_T - RELIEF_X >= 0.2, "relief pocket leaves too thin an outer wall"
 assert Y_FOLD - RELIEF_W / 2 > FRONT_T + 0.5, "relief pocket too near the front rail"
 assert all(b - a > ROD + 0.4 for a, b in zip(FOOT, FOOT[1:])), f"notches too close: {FOOT}"
 assert FOOT[-1] < BASE_D - 6, "notches run off the rack"
@@ -360,15 +373,17 @@ def corner(path):
 # ---- rack rail ---------------------------------------------------------------------------
 def rack(path):
     s = 32
-    d = Drawing(1060, 480, 90, 110, s=s)
+    d = Drawing(1060, 800, 90, 110, s=s)
     d.text(20, 26, f"Base side rail (cut 2), elevation, inside face — 1 in = {s} px", "h", "start")
     d.rect(0, 0, BASE_D, BASE_H, "wood")
-    d.rect(RACK_Y0, 0, RACK_Y1, RACK_H, "print")          # the printed block sits in a rebate across the top (y is up from the rail top here)
+    d.rect(RACK_Y0, 0, RACK_Y1, RACK_H, "print")          # the printed block hangs from the top edge of the rail's inside face (y is down from the rail top here)
     for k, fx in enumerate(FOOT):
         d.add(f'<path class="hid" d="M{d.x(fx - ROD / 2):.1f},{d.y(0):.1f} A{ROD / 2 * s:.1f},{ROD / 2 * s:.1f} 0 0 0 {d.x(fx + ROD / 2):.1f},{d.y(0):.1f}" '
               f'style="fill:#fff"/>')
         d.text(d.x(fx), d.y(0) - 12, f"{ANGLES[k]:g}°", "angt")
     d.rect(Y_FOLD - RELIEF_W / 2, 0, Y_FOLD + RELIEF_W / 2, RELIEF_D, "relief")
+    for e in (RACK_Y0 + RACK_SCREW_END, RACK_Y1 - RACK_SCREW_END):
+        d.add(f'<circle cx="{d.x(e):.1f}" cy="{d.y(RACK_H / 2):.1f}" r="{0.135 * s:.1f}" class="brass"/>')
     d.leader(d.x(Y_FOLD), d.y(0), d.x(Y_FOLD) - 24, d.y(0) - 40, "folded-rod pocket", "end")
     d.dim_h(RACK_Y0, RACK_Y1, d.y(BASE_H) + 24, f"{frac(RACK_L)} printed block", pyo=d.y(BASE_H))
     d.dim_h(0, FOOT[0], d.y(BASE_H) + 54, f"{frac(FOOT[0])}", pyo=d.y(BASE_H))
@@ -377,15 +392,30 @@ def rack(path):
     d.dim_h(0, BASE_D, d.y(BASE_H) + 148, f"{frac(BASE_D)} overall", pyo=d.y(BASE_H))
     d.dim_v(0, BASE_H, d.x(BASE_D) + 34, f"{frac(BASE_H)}", pxo=d.x(BASE_D))
     d.dim_v(0, RACK_H, d.x(BASE_D) + 70, f"{frac(RACK_H)} block", pxo=d.x(BASE_D))
-    y = d.y(BASE_H) + 188
+    y = d.y(BASE_H) + 184
     for t in (
-        f"Cherry rail: {frac(SIDE_T)} × {frac(BASE_H)} × {frac(BASE_D)}, with a rebate {frac(RACK_Y0)} to {frac(RACK_Y1)} from the front, {frac(RACK_H)} deep, open to both faces and the top (blue).",
-        f"Printed block: {frac(RACK_L)} × {frac(RACK_H)} × {frac(SIDE_T)}, glued into the rebate with epoxy and held by two #6 × 1¾ flat-head screws from the top, {frac(RACK_SCREW_END)} from each end, into 3/32 in pilots in the cherry step.",
-        f"Notches (in the block): {frac(ROD)} half-round, {frac(NOTCH_D)} deep, centres on the top edge; the oak dowel rests in them. Pocket: {frac(Y_FOLD)} from the front, {frac(RELIEF_W)} long, {frac(RELIEF_D)} deep, stopped {frac(RELIEF_X)} in from the inner face.",
-        "Print one block and one mirrored (puzzle_easel_rack_block_left.stl and _right.stl). Mill both rebates clamped together so the blocks sit level.",
+        f"Cherry rail: {frac(SIDE_T)} × {frac(BASE_H)} × {frac(BASE_D)}, plain stick, no rebate. The printed block hangs from the top of its inside face, flush with the top.",
+        f"Printed block: {frac(RACK_L)} × {frac(RACK_H)} × {frac(RACK_T)}, held by two #6 × 1 flat-head screws driven sideways through it into the rail, {frac(RACK_SCREW_END)} from each end, {frac(RACK_H / 2)} below the top (3/32 in pilots, 5/8 in deep).",
+        f"Notches (in the block): {frac(ROD)} half-round, {frac(NOTCH_D)} deep, centres on the top edge, cut right through the block's thickness; the oak dowel rests in them.",
+        f"Pocket for the folded rod: {frac(Y_FOLD)} from the front, {frac(RELIEF_W)} long, {frac(RELIEF_D)} deep, open to the top and the inner face; the rail's face is its back wall.",
+        "Print one block and one mirrored (puzzle_easel_rack_block_left.stl and _right.stl). Clamp both rails together and mark the block ends from the front so the notches line up.",
     ):
         d.text(d.x(0), y, t, "n", "start"); y += 22
-    d.save(path, "Base side rail with a printed rack block set into its top, carrying three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
+    # end section across the rail and block, 90 px to the inch
+    dd = Drawing(1060, 800, 90, 560, s=90)
+    X0 = 0.0
+    dd.text(0, 540, "Section across the rail and block (through a screw), looking toward the front", "h", "start")
+    dd.rect(X0, 0, X0 + SIDE_T, BASE_H, "wood")
+    dd.rect(X0 + SIDE_T, 0, X0 + SIDE_T + RACK_T, RACK_H, "print")
+    dd.add(f'<line class="hid" x1="{dd.x(X0 + RACK_T / 2 + SIDE_T / 2 + 0.2):.1f}" y1="{dd.y(RACK_H / 2):.1f}" x2="{dd.x(X0 + SIDE_T + RACK_T - 0.05):.1f}" y2="{dd.y(RACK_H / 2):.1f}"/>')
+    dd.add(f'<rect class="brass" x="{dd.x(X0 + SIDE_T + RACK_T - RACK_SCREW_LEN):.1f}" y="{dd.y(RACK_H / 2) - 3:.1f}" width="{RACK_SCREW_LEN * 90:.1f}" height="6"/>')
+    dd.dim_h(X0, X0 + SIDE_T, dd.y(BASE_H) + 28, f"rail {frac(SIDE_T)}", pyo=dd.y(BASE_H))
+    dd.dim_h(X0 + SIDE_T, X0 + SIDE_T + RACK_T, dd.y(BASE_H) + 28, f"block {frac(RACK_T)}", pyo=dd.y(BASE_H))
+    dd.dim_v(0, RACK_H, dd.x(X0 + SIDE_T + RACK_T) + 36, f"{frac(RACK_H)}", pxo=dd.x(X0 + SIDE_T + RACK_T))
+    dd.text(dd.x(X0 + SIDE_T + RACK_T) + 130, dd.y(RACK_H / 2) + 4, f"#6 × {frac(RACK_SCREW_LEN)} flat-head screw, point {frac(SIDE_T - (RACK_SCREW_LEN - RACK_T))} short of the outer face", "n", "start")
+    dd.text(dd.x(X0 + SIDE_T + RACK_T) + 130, dd.y(BASE_H) - 8, f"arm's outer face {frac(GAP)} inboard of the block; rod end {frac(ROD_END)} short of the rail", "n", "start")
+    d.p.extend(dd.p)
+    d.save(path, "Base side rail with a printed rack block screwed to its inside face, flush with the top, carrying three half-round rod notches at the 15, 22.5 and 30 degree stops", EXTRA)
 
 
 # ---- base section ------------------------------------------------------------------------
@@ -415,10 +445,12 @@ def base_section(path):
         d.rect(x0, Zo(FLOOR_TOP + TRAY_H), x0 + TRAY_W, Zo(FLOOR_TOP), "tray")
         d.text(d.x(x0 + TRAY_W / 2), d.y(Zo(FLOOR_TOP + TRAY_H / 2)) + 4, f"{frac(TRAY_W)} × {frac(TRAY_D)} × {frac(TRAY_H)} tray", "n")
     for m in (False, True):
-        ax = SIDE_T + GAP
+        ax = ARM_X
         xs = (BASE_W - ax - ARM_W, BASE_W - ax) if m else (ax, ax + ARM_W)
         d.rect(xs[0], Zo(BASE_H), xs[1], Zo(BASE_H - ARM_T), "leg")
-    rod_x0, rod_x1 = SIDE_T + GAP + ARM_W, BASE_W - SIDE_T - GAP - ARM_W
+        bx_ = (BASE_W - SIDE_T - RACK_T, BASE_W - SIDE_T) if m else (SIDE_T, SIDE_T + RACK_T)
+        d.rect(bx_[0], Zo(BASE_H), bx_[1], Zo(BASE_H - RACK_H), "print")
+    rod_x0, rod_x1 = ARM_X + ARM_W, BASE_W - ARM_X - ARM_W
     d.rect(rod_x0, Zo(BASE_H - ARM_T / 2 + ROD / 2), rod_x1, Zo(BASE_H - ARM_T / 2 - ROD / 2), "hid")
     d.text(d.x(BASE_W / 2), d.y(Zo(BASE_H - ARM_T / 2)) + 4, f"foot rod, folded, {frac(SP - LP)} from the front (behind the cut)", "n")
     d.text(d.x(BASE_W / 2), d.y(Zo(BASE_H + RAIL_T)) - 10, "board, closed, felt face up", "n")
@@ -437,7 +469,8 @@ def base_section(path):
     dd.rect(px0, Zd(BOT_T), XM, Zd(0), "ply")
     dd.rect(SIDE_T, Zd(FLOOR_TOP), XM, Zd(BOT_T), "felt")
     dd.rect(SIDE_T + gap, Zd(FLOOR_TOP + TRAY_H), XM, Zd(FLOOR_TOP), "tray")
-    dd.rect(SIDE_T + GAP, Zd(BASE_H), SIDE_T + GAP + ARM_W, Zd(BASE_H - ARM_T), "leg")
+    dd.rect(ARM_X, Zd(BASE_H), ARM_X + ARM_W, Zd(BASE_H - ARM_T), "leg")
+    dd.rect(SIDE_T, Zd(BASE_H), SIDE_T + RACK_T, Zd(BASE_H - RACK_H), "print")
     dd.line(XM, Zd(0), XM, Zd(BASE_H + RAIL_T), "hid")
     dd.text(dd.x(XM) - 6, dd.y(Zd(0)) + 18, "section continues across the width", "n", "end")
     px_, py_ = dd.x, (lambda h: dd.y(Zd(h)))
@@ -447,6 +480,7 @@ def base_section(path):
     dd.leader(px_(0.2), py_(2.4), LX, py_(2.4), f"board rail {frac(RAIL_W)} × {frac(RAIL_T)}, rabbet beneath", "end")
     dd.leader(px_(2.5), py_(2.25), RX, py_(2.25), f"{frac(PANEL_T)} board panel, felt {frac(FELT_T)}", "start")
     dd.leader(px_(1.6), py_(BASE_H - ARM_T / 2), RX, py_(BASE_H - ARM_T / 2), f"folded prop arm {frac(ARM_W)} × {frac(ARM_T)}", "start")
+    dd.leader(px_(SIDE_T + RACK_T / 2), py_(BASE_H - RACK_H + 0.12), LX, py_(1.62), f"printed rack block {frac(RACK_T)} × {frac(RACK_H)}", "end")
     dd.leader(px_(2.7), py_(FLOOR_TOP + TRAY_H / 2), RX, py_(FLOOR_TOP + TRAY_H / 2), f"tray, {frac(TRAY_H)} tall", "start")
     dd.leader(px_(2.5), py_(BOT_T + BOT_FELT / 2), RX, py_(BOT_T + BOT_FELT / 2) - 14, f"felt {frac(BOT_FELT)}, glued on after the panel", "start")
     dd.leader(px_(2.5), py_(BOT_T / 2), RX, py_(BOT_T / 2) + 10, f"{frac(BOT_T)} Baltic birch bottom, flush with the rail bottoms", "start")
@@ -456,7 +490,7 @@ def base_section(path):
     notes = [
         f"Floor between the rails {frac(FLOOR_W)} × {frac(FLOOR_D)}. Bottom panel {frac(BOT_W)} × {frac(BOT_L)} × {frac(BOT_T)}, {frac(BOT_PLAY)} play; the rabbet leaves {frac(SIDE_T - BOT_RAB_W)} of full-thickness rail outside it.",
         f"Clear height under a folded arm: {frac(BASE_H)} − {frac(FLOOR_TOP)} floor − {frac(ARM_T)} arm = {frac(UNDER_PROP)}; a {frac(TRAY_H)} tray leaves {frac(UNDER_PROP - TRAY_H)}.",
-        f"Trays: {TRAYS_ACROSS} across × {TRAYS_DEEP} deep, {frac(TRAY_W)} × {frac(TRAY_D)} each, in the {frac(FLOOR_W)} × {frac(FLOOR_D)} floor. Load them with the board lifted well past the top stop.",
+        f"Trays: {TRAYS_ACROSS} across × {TRAYS_DEEP} deep, {frac(TRAY_W)} × {frac(TRAY_D)} each, in the {frac(FLOOR_W)} × {frac(FLOOR_D)} floor. The rack blocks hang {frac(RACK_T)} in from each rail with {frac(BASE_H - RACK_H - FLOOR_TOP - TRAY_H)} under them: slide the outer trays in under a block, do not drop them past it.",
     ]
     for i, t in enumerate(notes):
         d.text(20, 604 + 20 * i, t, "n", "start")
@@ -476,16 +510,17 @@ def section_open(path, theta=30.0):
     k = ANGLES.index(theta)
     r = ROD / 2
     d.text(20, 26, f"Section through a prop arm, board open at {theta:g}° — 1 in = {s} px", "h", "start")
-    d.text(20, 46, "Cut plane runs front to back through the middle of an arm; the side rail beyond it is shown pale.", "n", "start")
+    d.text(20, 46, "Cut plane runs front to back through the middle of an arm; the side rail beyond it is pale, with its printed rack block (blue) on the inside face.", "n", "start")
     d.add(f'<line class="floor" x1="{d.x(-3):.1f}" y1="{d.y(Y(0)):.1f}" x2="{d.x(BASE_D + 5):.1f}" y2="{d.y(Y(0)):.1f}"/>')
     # side rail beyond, with its three half-round notches
-    pts = [(0, Y(0)), (BASE_D, Y(0)), (BASE_D, Y(BASE_H))]
+    d.rect(0, Y(BASE_H), BASE_D, Y(0), "beyond")
+    pts = [(RACK_Y0, Y(BASE_H - RACK_H)), (RACK_Y1, Y(BASE_H - RACK_H)), (RACK_Y1, Y(BASE_H))]
     for fx in sorted(FOOT, reverse=True):
         for j in range(0, 13):
             a = math.pi * j / 12
             pts.append((fx + r * math.cos(a), Y(BASE_H - r * math.sin(a))))
-    pts.append((0, Y(BASE_H)))
-    d.poly(pts, "beyond")
+    pts.append((RACK_Y0, Y(BASE_H)))
+    d.poly(pts, "print")
     d.rect(Y_FOLD - RELIEF_W / 2, Y(BASE_H), Y_FOLD + RELIEF_W / 2, Y(BASE_H - RELIEF_D), "relief")
     d.text(d.x(Y_FOLD) - 14, d.y(Y(BASE_H - RELIEF_D)) + 16, "rod pocket", "n", "end")
     # cross rails (cut), with the bottom rabbet
@@ -548,7 +583,7 @@ def section_open(path, theta=30.0):
         f"The board's weight pushes the rod forward into the front wall of its notch; the arm leans toward the hinge (pin to rod {frac(LP)}; the arm turns {swing_deg(theta):.0f}° from folded).",
         f"Pivot: {frac(PIN_R * 2)} brass pin through two {frac(CHEEK_T)} cherry cheeks glued to the underside and the arm's {frac(TONGUE_T)} tongue; see the pivot detail.",
         f"Under the closed board the base keeps {frac(BASE_H)} of depth: {frac(BOT_T)} bottom, {frac(BOT_FELT)} felt, {frac(TRAY_H)} trays, then the folded prop.",
-        "Rod: ⅜″ oak dowel epoxied through both arms; its ends rest in the same notch in each side rail (printed rack blocks).".replace("⅜″", frac(ROD)),
+        "Rod: ⅜″ oak dowel epoxied through both arms; its ends rest in the same notch of the printed rack block on each side rail.".replace("⅜″", frac(ROD)),
     ]
     for i, t in enumerate(notes):
         d.text(20, 630 + 20 * i, t, "n", "start")
@@ -569,6 +604,7 @@ def _norm(a):
 LIGHT = _norm((-0.4, -0.5, 0.75))
 CHERRY, PLY_C, FELT_C, BRASS_C, TRAY_C, GROUND_C = "#d7a074", "#e6c79c", "#8e9a98", "#d4ab3c", "#dfe9f0", "#f1efe9"
 OAK_C = "#d9b98a"
+PRINT_C = "#7d9db3"
 PIECE_C = ["#c0504d", "#4f81bd", "#9bbb59", "#f2c14e", "#8064a2", "#e08d3c", "#6aa5a0"]
 
 
@@ -688,10 +724,14 @@ def perspective(path):
         if name in ("left", "right"):
             x0 = 0 if name == "left" else BASE_W - SIDE_T
             sc.box(G, x0, x0 + SIDE_T, 0, BASE_D, 0, BASE_H, CHERRY)
+            b0 = x0 + SIDE_T if name == "left" else x0 - RACK_T          # the printed block on the inside face, flush with the top
+            sc.box(G, b0, b0 + RACK_T, RACK_Y0, RACK_Y1, BASE_H - RACK_H, BASE_H, PRINT_C)
             if slots:
                 for fx in FOOT:
-                    sc.quad(G, [(x0, fx - ROD / 2, BASE_H + 0.003), (x0 + SIDE_T, fx - ROD / 2, BASE_H + 0.003),
-                                (x0 + SIDE_T, fx + ROD / 2, BASE_H + 0.003), (x0, fx + ROD / 2, BASE_H + 0.003)], (0, 0, 1), "#4a3a28", 0.5)
+                    sc.quad(G, [(b0, fx - ROD / 2, BASE_H + 0.003), (b0 + RACK_T, fx - ROD / 2, BASE_H + 0.003),
+                                (b0 + RACK_T, fx + ROD / 2, BASE_H + 0.003), (b0, fx + ROD / 2, BASE_H + 0.003)], (0, 0, 1), "#1f3340", 0.5)
+                sc.quad(G, [(b0, Y_FOLD - RELIEF_W / 2, BASE_H + 0.003), (b0 + RACK_T, Y_FOLD - RELIEF_W / 2, BASE_H + 0.003),
+                            (b0 + RACK_T, Y_FOLD + RELIEF_W / 2, BASE_H + 0.003), (b0, Y_FOLD + RELIEF_W / 2, BASE_H + 0.003)], (0, 0, 1), "#1f3340", 0.5)
         elif name == "front":
             sc.box(G, SIDE_T, BASE_W - SIDE_T, 0, FRONT_T, 0, BASE_H, CHERRY)
         else:
@@ -724,12 +764,9 @@ def perspective(path):
     ground(B)
     fr = board(B, 90.0)
     rail(B, "front"); rail(B, "right")
-    xr = BASE_W - SIDE_T
-    B.quad(G, [(xr + 0.003, Y_FOLD - RELIEF_W / 2, BASE_H - RELIEF_D), (xr + 0.003, Y_FOLD + RELIEF_W / 2, BASE_H - RELIEF_D),
-               (xr + 0.003, Y_FOLD + RELIEF_W / 2, BASE_H), (xr + 0.003, Y_FOLD - RELIEF_W / 2, BASE_H)], (-1, 0, 0), "#3b2a1a", 0.8)
     B.quad(G, [(3, 0, BASE_H + 0.003), (5.5, 0, BASE_H + 0.003), (5.5, 0.6, BASE_H + 0.003), (3, 0.6, BASE_H + 0.003)], (0, 0, 1), BRASS_C, 0.6)
     B.quad(G, [(BASE_W - 5.5, 0, BASE_H + 0.003), (BASE_W - 3, 0, BASE_H + 0.003), (BASE_W - 3, 0.6, BASE_H + 0.003), (BASE_W - 5.5, 0.6, BASE_H + 0.003)], (0, 0, 1), BRASS_C, 0.6)
-    ax = SIDE_T + GAP
+    ax = ARM_X
     DK = "#4a3320"
     for a0 in (ax, BASE_W - ax - ARM_W):
         xc = a0 + ARM_W / 2

@@ -20,13 +20,13 @@ Labels: **(stated)** from the brief or the retail box, **(chosen)** a design dec
 
 [![Mitred corner with a spline](/static/woodworking/puzzle-easel-corner.svg)](/static/woodworking/puzzle-easel-corner.svg)
 
-[![Base side rail with a printed rack block carrying the three rod notches](/static/woodworking/puzzle-easel-rack.svg?v=20261223)](/static/woodworking/puzzle-easel-rack.svg?v=20261223)
+[![Base side rail with a printed rack block screwed to its inside face, carrying the three rod notches](/static/woodworking/puzzle-easel-rack.svg?v=20261224)](/static/woodworking/puzzle-easel-rack.svg?v=20261224)
 
-[![Section across the base: rabbeted plywood bottom, felt, trays and folded prop arms](/static/woodworking/puzzle-easel-base-section.svg?v=20261223)](/static/woodworking/puzzle-easel-base-section.svg?v=20261223)
+[![Section across the base: rabbeted plywood bottom, felt, trays and folded prop arms](/static/woodworking/puzzle-easel-base-section.svg?v=20261224)](/static/woodworking/puzzle-easel-base-section.svg?v=20261224)
 
-[![Side section of the easel open at 30°: prop arm, oak dowel in its printed notch, felted bottom and trays](/static/woodworking/puzzle-easel-open-section.svg?v=20261223)](/static/woodworking/puzzle-easel-open-section.svg?v=20261223)
+[![Side section of the easel open at 30°: prop arm, oak dowel in its printed notch, felted bottom and trays](/static/woodworking/puzzle-easel-open-section.svg?v=20261224)](/static/woodworking/puzzle-easel-open-section.svg?v=20261224)
 
-[![Perspective: in use at 30°, and opened with the board up to show the trays](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261223)](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261223)
+[![Perspective: in use at 30°, and opened with the board up to show the trays](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261224)](/static/woodworking/puzzle-easel-open-perspective.svg?v=20261224)
 
 [![Pivot knuckle: brass pin through two cheeks and the arm's tongue](/static/woodworking/puzzle-easel-pivot.svg?v=20261223)](/static/woodworking/puzzle-easel-pivot.svg?v=20261223)
 
@@ -49,15 +49,15 @@ Regenerate with `python3 tools/woodworking/puzzle_easel_drawings.py` (edit the c
 | Base rabbet (underside, inner edge) | ⅜″ wide × ¼″ deep, routed after glue-up, leaving ⅜″ of full-thickness rail outside it **(chosen)** |
 | Base bottom | ¼″ Baltic birch, 31³⁄₁₆″ × 23³⁄₁₆″ (1/16″ play), flush with the rail bottoms, ¹⁄₁₆″ felt on top **(derived)** |
 | Tray floor | 30½″ × 22½″ between the rails; 1¹¹⁄₁₆″ from the felt to the closed board **(derived)** |
-| Clear under a folded arm | ¹⁵⁄₁₆″ (2″ − ⁵⁄₁₆″ floor − ¾″ arm), so ¾″ trays leave ³⁄₁₆″ **(est.)** |
+| Clear under a folded arm | ¹⁵⁄₁₆″ (2″ − ⁵⁄₁₆″ floor − ¾″ arm), so ¾″ trays leave ³⁄₁₆″; a rack block's bottom is 1⅛″ above the table, 1/16″ over a ¾″ tray **(est.)** |
 | Tilt stops | 15°, 22½°, 30° **(chosen)** |
 | Far edge height (base included) | 8³⁄₁₆″, 11³⁄₁₆″, 14″ **(derived)** |
 | Prop | pivot pin 22¾″ up the board and ⅜″ below its underside, pin-to-rod 11¾″; the arm turns about 40° from folded at the top stop **(chosen)** |
 | Pivot | 3/16″ brass pin through two ⅜″ cherry cheeks, glued and screwed (two #6 each) to the underside, and the arm's ⅜″ tongue (1/32″ clear each side) **(chosen)** |
 | Lid stay | a chain each side stops the board at 100°, 12¼″ eye to eye with the eyes 8″ from the hinge line **(chosen)** |
-| Folded rod | lies 11″ from the front; its ends rest in stopped pockets in the base side rails, so they clear the rails **(derived)** |
-| Foot rod | store-bought ⅜″ oak dowel, 31⅜″, epoxied through both arms **(chosen)** |
-| Rack blocks | one printed block (PETG) in a 1¼″ rebate across the top of each base side rail, 9¾″ to 17″ from the front, 7¼″ × 1¼″ × ¾″, carrying the three notches and the folded-rod pocket; epoxy and two #6 × 1¾″ screws from the top **(chosen)** |
+| Folded rod | lies 11″ from the front; its ends rest in pockets in the printed rack blocks, so the arms fold inboard of the blocks **(derived)** |
+| Foot rod | store-bought ⅜″ oak dowel, 30⅜″ (1/16″ short of each rail), epoxied through both arms; its ends rest ⁵⁄₁₆″ on the blocks **(chosen)** |
+| Rack blocks | one printed block (PETG) on the **inside** face of each base side rail, flush with its top, 10⅛″ to 16¾″ from the front, 6⅝″ × ⅞″ × ⅜″ (168 × 22 × 9.5 mm), carrying the three notches and the folded-rod pocket; two #6 × 1″ screws driven sideways through it into the rail **(chosen)** |
 | Rod notches from the front | 11¹¹⁄₁₆″, 12⅞″, 15⅞″ **(derived)** |
 
 The prop leans toward the hinge, so the board's weight pushes the rod forward into the **front wall** of its notch. A half-round notch as deep as the rod's radius holds at any lean up to horizontal. The drawing script asserts that the notches clear the rod, the prop reaches the top stop, the mitre spline stays clear of the rabbet, the pivot block sits inside the arm's width, and the board does not overhang the base.
@@ -82,10 +82,10 @@ My ranking is general experience, not a measurement. **Test:** glue a scrap of e
 
 ## Tray storage
 
-With the board closed, the folded prop uses only the top ¾″ of the base: two arms 1½″ × ¾″ by the side rails and the oak foot rod across between them. Below that the 2″ base is empty, so it gets a floor. A ¼″ plywood bottom sits in a rabbet around the inside bottom edge of the four rails and carries a ¹⁄₁₆″ felt, so trays stay put.
+With the board closed, the folded prop uses only the top ¾″ of the base: two arms 1½″ × ¾″ just inboard of the rack blocks and the oak foot rod across between them. Below that the 2″ base is empty, so it gets a floor. A ¼″ plywood bottom sits in a rabbet around the inside bottom edge of the four rails and carries a ¹⁄₁₆″ felt, so trays stay put.
 
-- **Trays:** about ¾″ tall. Three across by two deep fit the floor as 10″ × 10″ trays (30″ × 20″ of the 30½″ × 22½″ floor), or any mix of shallow sorting trays. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ¹³⁄₁₆″ fit with a hair to spare; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
-- **Loading:** lift the board well past the top stop (past vertical the folded prop stays against it, and a chain each side stops it at 100°) and set the trays in from above. Clear the puzzle first. With the board down, the closed base hides them.
+- **Trays:** about ¾″ tall. Three across by two deep fit the floor as 10″ × 10″ trays (30″ × 20″ of the 30½″ × 22½″ floor), or any mix of shallow sorting trays. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ¹³⁄₁₆″ fit with a hair to spare, but the rack blocks hang only ¹³⁄₁₆″ above it along each rail, so a ¾″ tray clears them by 1/16″ and a deeper one will not slide under; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
+- **Loading:** lift the board well past the top stop (past vertical the folded prop stays against it, and a chain each side stops it at 100°) and set the trays in from above, sliding the two outer trays in under the rack blocks (each block hangs ⅜″ in from its rail, over the outer ¼″ of the end trays; the 10″ trays leave ⅛″ to each rail). Clear the puzzle first. With the board down, the closed base hides them.
 - **Weight:** the bottom is about 4 lb of plywood low in the base **(est.)**, which is the cure proposed under Stability.
 
 ## Printed pivot cheeks (optional)
@@ -109,16 +109,18 @@ Source [`generate_puzzle_easel_stls.py`](/static/woodworking-3d/generate_puzzle_
 
 <img src="/static/woodworking-3d/previews/puzzle_easel_rack_block_right.png" width="260" align="right">
 
-The foot rod is a store-bought ⅜″ oak dowel, so the notches it seats in are printed rather than cut in cherry. One block sits in a rebate across the top of each base side rail; it carries the three half-round notches (15°, 22½°, 30°) and the stopped pocket where the rod's end rests when the board is down.
+The foot rod is a store-bought ⅜″ oak dowel, so the notches it seats in are printed rather than cut in cherry. One thin block is screwed to the **inside** face of each base side rail, flush with the rail's top, like a cleat; it carries the three half-round notches (15°, 22½°, 30°) and the pocket where the rod's end rests when the board is down. The cherry rail stays a plain ¾″ × 2″ stick with no rebate, and the prop arms fold inboard of the blocks.
 
 | Part | Qty | File |
 |---|---|---|
-| Rack block, right-hand rail: 7¼″ × 1¼″ × ¾″ (184 × 32 × 19 mm), three ⅜″ half-round notches, folded-rod pocket opening on the inner face, two countersunk #6 holes | 1 | [`puzzle_easel_rack_block_right.stl`](/static/woodworking-3d/puzzle_easel_rack_block_right.stl) |
+| Rack block, right-hand rail: 6⅝″ × ⅞″ × ⅜″ (168 × 22 × 9.5 mm), three ⅜″ half-round notches and a folded-rod pocket, all cut right through its thickness, two countersunk #6 holes through its thickness | 1 | [`puzzle_easel_rack_block_right.stl`](/static/woodworking-3d/puzzle_easel_rack_block_right.stl) |
 | The same, mirrored for the left-hand rail | 1 | [`puzzle_easel_rack_block_left.stl`](/static/woodworking-3d/puzzle_easel_rack_block_left.stl) |
 
-The vertical edges and the top edges are rounded to 2 mm and the notch rims are chamfered 1 mm, so the block is easy on the hand; the bottom edges stay sharp so it prints flat and sits square in its rebate (the rounded top ends leave a small groove against the rebate's square shoulders, which is cosmetic). Print each block bottom face down (as exported), notches up: no overhangs, no supports. **PETG** (or ASA), 0.2 mm layers, **100 % infill**, at least 5 walls; about 135 g each (**est.**). The notches and pocket are cut 0.3 mm over the dowel's diameter so a real dowel (often a few thousandths under or over ⅜″) turns freely; check the fit with a scrap of your dowel before gluing. The dowel presses down and along the rail, in the plane of the layers, which is the strong direction. Same generator as the cheeks.
+Size is set by three things: ⅞″ tall is the folded-rod pocket (⅝″) plus ¼″ of plastic under it; ⅜″ thick leaves the rod ⁵⁄₁₆″ to rest on and a countersink with a wall behind it; and the ends are ⅝″ past the pocket and the 30° notch, enough for a screw and its head. That is 6⅝″ × ⅞″ × ⅜″ against the earlier rebated block's 7¼″ × 1¼″ × ¾″, about a third of the plastic.
 
-**Fitting.** The cherry rail keeps ¾″ of height under the block, and its Domino joints sit at the rail ends, well clear of the rebate. Epoxy the block into its rebate (sand the printed bottom and end faces with 120 grit and wipe with alcohol first) and add the two screws from the top, which are insurance against the epoxy. **Nothing here is tested:** print one block first, set the dowel in all three notches, and check the stops against the arms before gluing either block.
+The preview shows the block as installed (inside face toward you); the inside-face edges at the ends and top are rounded to 2 mm and the notch rims chamfered 1 mm, so it is easy on the hand. The back face and the top stay square so the block seats flush against the rail and lines up with its top. **Print each block lying on its back face** (as exported, 168 × 22 mm on the bed, ⅜″ high): the notches, the pocket and the screw holes then stand vertical, so no overhangs and no supports. **PETG** (or ASA), 0.2 mm layers, **100 % infill**, at least 5 walls; about 41 g each (**est.**). The notches and pocket are cut 0.3 mm over the dowel's diameter so a real dowel (often a few thousandths under or over ⅜″) turns freely; check the fit with a scrap of your dowel before screwing anything down. The dowel presses down and along the rail, in the plane of the layers when printed this way, which is the strong direction. Same generator as the cheeks.
+
+**Fitting.** Clamp both rails together, face to face, and mark the block's ends 10⅛″ and 16¾″ from the front so the two blocks match. Hold each block against its rail's inside face with its top flush, and drill 3/32″ pilots 5/8″ deep through the two holes at mid-height (⁷⁄₁₆″ below the top), then drive the two #6 × 1″ flat-head screws: ⅜″ through the block and ⁵⁄₈″ into the ¾″ rail, which leaves ⅛″ before the outer face. The screws only locate the block, so no epoxy is needed (a dab of CA on the back face keeps it from creeping while you drill). The rails' Domino joints sit at their ends, well clear. Screw the blocks on after the finish. **Nothing here is tested:** print one block first, set the dowel in all three notches and the pocket, and check the stops and the arms' clearance (1/16″ each side of the arms) before fitting the second.
 
 ## Cut list
 
@@ -128,7 +130,7 @@ Cherry, 4/4 planed to ¾″ unless noted.
 |---|---|---|---|
 | Board long rail | 2 | ¾ × 1 × 32 | long point of the mitre; rabbet the inside lower edge before mitring |
 | Board short rail | 2 | ¾ × 1 × 24 | same |
-| Base side rail | 2 | ¾ × 2 × 24 | 1¼″ rebate across the top, 9¾″ to 17″ from the front, for the printed rack block (which carries the three rod notches and the folded-rod pocket) |
+| Base side rail | 2 | ¾ × 2 × 24 | plain; the printed rack block screws to the top of its inside face (10⅛″ to 16¾″ from the front) |
 | Base back cross rail | 1 | ¾ × 2 × 30½ | one 5×30 Domino per end, centred in the 2″ height (a second would reach the bottom rabbet) |
 | Base front cross rail | 1 | ¾ × 2 × 30½ | same; its ¾″ top takes a narrow hinge leaf |
 | Prop arm | 2 | ¾ × 1½ × 12⅞ | cut 13¼″, trim at the dry fit; the top end is thinned to a ⅜″ tongue and rounded (build step 8) |
@@ -138,9 +140,9 @@ Cherry, 4/4 planed to ¾″ unless noted.
 | Lid stay chain | 2 | 12¼ long | brass chain, each with two #6 screw eyes (4) on the outside faces of the side rails, 8″ from the hinge line |
 | Panel | 1 | ½ × 30¹¹⁄₁₆ × 22¹¹⁄₁₆ | Baltic birch; buy a 24″ × 48″ cut |
 | Base bottom | 1 | ¼ × 31³⁄₁₆ × 23³⁄₁₆ | Baltic birch; the same 24″ × 48″ cut as the panel will do |
-| Foot rod | 1 | ⅜ dia × 31⅜ | store-bought oak dowel (a 36″ length); saw to length, sand the ends smooth |
-| Rack block | 2 | ¾ × 1¼ × 7¼ | printed, one left and one right (see Printed rack blocks); each sits in a 1¼″ rebate across the top of a base side rail |
-| Rack block screw | 4 | #6 × 1¾ | flat head, countersunk into the block; 3/32″ pilots in the cherry step |
+| Foot rod | 1 | ⅜ dia × 30⅜ | store-bought oak dowel (a 36″ length); saw to length, sand the ends smooth |
+| Rack block | 2 | ⅜ × ⅞ × 6⅝ | printed, one left and one right (see Printed rack blocks); each screws to the inside face of a base side rail, flush with its top |
+| Rack block screw | 4 | #6 × 1 | flat head, countersunk into the block; 3/32″ pilots, 5/8″ deep, in the rail |
 
 Hardware: two 2″ **narrow-leaf** butt hinges for the board, brass or stainless; the prop uses no hinges, only the 3/16″ brass pins above. The leaf must be **5⁄8″ or less** to sit on the ¾″ base rail and on the ⅝″ of full-thickness rail beside the rabbet; use #4 screws and drill pilots. Also a spline key (scrap cherry or walnut); ½″ brads; four ⅜″ self-adhesive rubber bumpers. Felt, 1½ yd of 60″ stock (the board face and the base floor), and spray adhesive as above.
 
@@ -152,11 +154,11 @@ Lumber: all 4/4 now, about 3 board feet net (buy 6 for waste and mitres).
 2. **Mitre and spline.** Cut the four 45° mitres to length (32″ and 24″ at the long point). Dry-fit, glue the four corners on a flat table with a band clamp and check the diagonals are equal. When dry, saw a ⅛″ spline slot across each mitre ⁷⁄₁₆″ from the outside corner (a simple mitre-spline jig on the table saw) and glue in a cherry key. A 5×30 Domino does not fit a 1″ rail without breaking into the rabbet, so the spline replaces it. The glued-in panel stiffens the corners further.
 3. **Panel.** Cut the plywood to 30¹¹⁄₁₆″ × 22¹¹⁄₁₆″ and test it in the rabbet from below: it should drop in with 1/32″ each side. Finish the underside only.
 4. **Fit the panel.** Glue it in with Titebond III (rabbet shoulder and edge), then add a few brads through the rabbet wall into the panel edge. Do not fill the gap with glue; the 1/32″ play is for the panel.
-5. **Base.** Cut a rebate across the top of each side rail from 9¾″ to 17″ from the front, 1¼″ deep and through the full ¾″ thickness (clamp both rails together so the steps match; a router or two saw cuts and a chisel). Print the two rack blocks (see Printed rack blocks), dry-fit each in its rebate, then drill 3/32″ pilots in the cherry step under the screw holes, spread epoxy on the step and the rebate's end faces, set the block and drive the two #6 × 1¾″ flat-head screws. The notches and the folded-rod pocket (11″ from the front, ⅝″ deep, 7⁄16″ long, stopped ½″ in from the inner face) are already in the block. Join the cross rails between the side rails with one 5×30 Domino per end, centred in the 2″ height and flush at the top. A second Domino would not fit above the bottom rabbet, and the glued-in plywood bottom takes over the racking strength. The front rail stands at the front end, flush with the rail ends.
+5. **Base.** Join the cross rails between the side rails with one 5×30 Domino per end, centred in the 2″ height and flush at the top. A second Domino would not fit above the bottom rabbet, and the glued-in plywood bottom takes over the racking strength. The front rail stands at the front end, flush with the rail ends. The rack blocks go on after the finish (step 9): print the two blocks (see Printed rack blocks) now so you can test the dowel in them.
 6. **Base bottom.** With the base glued up, rout a ⅜″ × ¼″ rabbet around the inside of the bottom edge with a bearing rabbeting bit (the router rides the rail faces and stops inside the corners, so nothing shows at the rail ends). Square the corners with a chisel, or round the panel's corners to the bit. Cut the ¼″ plywood to 31³⁄₁₆″ × 23³⁄₁₆″ and test it from below: it should drop in flush with 1/32″ each side. Leave it out until the finish is on.
 7. **Hinge the board.** Lay the board face down, set the base on it, and screw the two 2″ hinges between the front rail's top and the board's low rail underside (the ⅝″ of solid rail beside the rabbet), knuckle at the front edge. The board should lift to 30° and fold flat.
-8. **Prop.** Drill the ⅜″ rod holes ¾″ from the foot end of each arm. At the top end, cut a ⅜″ tongue 1½″ long (rabbet both faces, two passes), round it to a ⅜″ radius about the pin hole, and drill the 3/16″ pin hole ⅜″ from the end, reamed 1/64″ oversize. Cut the ⅜″ oak dowel to 31⅜″, sand its ends smooth and epoxy it through the arms (no need to rough it). Stack the four cheeks and drill their pin holes together, then round them about the hole. Drill each cheek's two #6 clearance holes (0.15″) through the tail, 0.55″ and 0.95″ behind the pin. Set each arm on the underside of the panel with its pin centre 22¾″ up the board and a paper shim either side of the tongue; spread epoxy on a cheek's flat face, set it, mark through its holes, lift it, drill 3/32″ pilots ¼″ deep into the panel, then glue and screw it down (#6 × ⅝″), tail toward the low edge. Do the second cheek the same way. Epoxy a pin into the two cheeks and leave it free in the tongue. With printed cheeks, set each pair with the spacer instead of paper shims, as above, then slide the arm in. Fit the lid stays: screw an eye into the outside face of each board side rail and each base side rail, 8″ from the hinge line, and hang a 12¼″ chain between them, trimming it so the board stops at 100°. Check each stop: lift, drop the rod into the notch, board stable. Adjust the arm length if the stops fall off the notches.
-9. **Finish.** Sand to 220 and apply hardwax oil or wiping varnish to the cherry and to the underside of both plywood panels, keeping it off their felt faces. Let it cure for a few days. Glue the base bottom into its rabbet (Titebond III on the shoulder and edge, weights on top, no brads), then glue on both felts.
+8. **Prop.** Drill the ⅜″ rod holes ¾″ from the foot end of each arm. At the top end, cut a ⅜″ tongue 1½″ long (rabbet both faces, two passes), round it to a ⅜″ radius about the pin hole, and drill the 3/16″ pin hole ⅜″ from the end, reamed 1/64″ oversize. Cut the ⅜″ oak dowel to 30⅜″, sand its ends smooth and epoxy it through the arms (no need to rough it). Stack the four cheeks and drill their pin holes together, then round them about the hole. Drill each cheek's two #6 clearance holes (0.15″) through the tail, 0.55″ and 0.95″ behind the pin. Set each arm on the underside of the panel with its outer face 1³⁄₁₆″ in from the board's outside edge (⅜″ rack block, ¹⁄₁₆″ clear, ¾″ rail) and its pin centre 22¾″ up the board and a paper shim either side of the tongue; spread epoxy on a cheek's flat face, set it, mark through its holes, lift it, drill 3/32″ pilots ¼″ deep into the panel, then glue and screw it down (#6 × ⅝″), tail toward the low edge. Do the second cheek the same way. Epoxy a pin into the two cheeks and leave it free in the tongue. With printed cheeks, set each pair with the spacer instead of paper shims, as above, then slide the arm in. Fit the lid stays: screw an eye into the outside face of each board side rail and each base side rail, 8″ from the hinge line, and hang a 12¼″ chain between them, trimming it so the board stops at 100°. Check each stop: lift, drop the rod into the notch, board stable. Adjust the arm length if the stops fall off the notches.
+9. **Finish.** Sand to 220 and apply hardwax oil or wiping varnish to the cherry and to the underside of both plywood panels, keeping it off their felt faces. Let it cure for a few days. Glue the base bottom into its rabbet (Titebond III on the shoulder and edge, weights on top, no brads), then glue on both felts. Screw the two rack blocks to the inside faces of the base side rails (see Printed rack blocks) and drop the rod into each notch to check the three stops.
 10. **Feet.** Stick a ⅜″ rubber bumper on the rail ledge at each corner of the base underside, so the plywood hangs clear of the table and the easel does not creep.
 
 ## Stability
@@ -180,14 +182,16 @@ Pushing on the face presses the back down, so it does not tip in use. A horizont
 - Whether to add a small tray along the low edge for loose pieces; not drawn.
 - **(est.)** Tray size and height: the limit comes from the folded arms (¾″ thick); trays up to ¹³⁄₁₆″ fit; the arm's square foot end dips to about 1.16″ above the table at the 30° stop, so a ⅞″ tray would touch it. Measure the real arms and your trays at the dry fit.
 - **(est.)** The arms push on their cheeks mostly in shear along the underside toward the high edge, plus compression into the panel; it is never a pull-off load. With about 11½ lb of board and puzzle the worst stop is 15°: about 13 lb per arm (6 lb of shear per cheek), and about 35 lb per arm (17 lb per cheek) if someone also pushes 10 lb on the high edge. At 30° it is 4 lb per arm. Epoxy and two #6 screws per cheek should be ample, but shear-test a cheek (cherry or printed) on scrap plywood before gluing any to the board.
-- **(est.)** The folded rod's ends rest in stopped pockets in the side rails 11″ from the front, which leaves only about 0.3″ of cherry between a pocket and the 15° notch. Check the pocket position and the arms' clearance with the cardboard prototype.
+- **(est.)** The folded rod's ends rest in the pockets of the rack blocks 11″ from the front, which leaves only about 0.3″ of plastic between a pocket and the 15° notch (a printed wall, not a cherry one, so it is the stronger case). Check the pocket position and the arms' clearance with the cardboard prototype.
+- **(est.)** The rod rests only ⁵⁄₁₆″ on each block, so a rod that slides sideways by more than ⁵⁄₁₆″ would drop off one side; the arms, 1/16″ clear of the blocks, hold it to well under that. Measure the real arm gap at the dry fit.
+- **(est.)** The sideways screws carry the rod's push as shear on the screw and as bearing on the ⅜″ block, along the rail. About 13 lb per arm at the 15° stop is far below what two #6 screws in cherry take, but the block is printed: print one first and load it.
 
 <!--
 provenance:
   stated: puzzle size 21 x 29 in (retail box), cherry, felt face
   chosen: 1 in rail, mitre spline, rail section, rabbet, tilt stops, base size, prop geometry, pivot knuckle, base bottom and its rabbet, tray size
   est.: panel thickness, felt thickness
-  chosen2: oak dowel foot rod, 3/16 brass pivot pin, printed rack blocks
+  chosen2: oak dowel foot rod, 3/16 brass pivot pin, printed rack blocks screwed to the rails' inside faces (after the user's photo of a printed block against a rail)
   generator: tools/woodworking/puzzle_easel_drawings.py, public/static/woodworking-3d/generate_puzzle_easel_stls.py
   source: user photo of a "Professor Puzzle" felt-backed tilting wooden puzzle easel (not reproduced)
 -->

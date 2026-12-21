@@ -140,6 +140,10 @@ The taper is **not** cut at 6°. The 6° is the leg's lean, and it appears only 
 
 The jig is a **carrier board with an angled rail**. It rides the rip fence, and the face being cut hangs over the blade side.
 
+[![Isometric drawing of the taper jig: carrier board, angled rail, foot stop, two toggle clamps on riser blocks, and a leg stick overhanging the blade edge](/static/woodworking/water-stand-mcm-taper-jig.svg?v=20261224)](/static/woodworking/water-stand-mcm-taper-jig.svg?v=20261224)
+
+Regenerate with `python3 tools/woodworking/water_stand_taper_jig_drawing.py`; its constants repeat the numbers below.
+
 **Build the jig**
 
 1. **Carrier:** ¾″ plywood or MDF, about 7″ × 36″, both long edges jointed straight. Call the blade-side edge **B** and the fence-side edge **A**.
@@ -150,7 +154,7 @@ The jig is a **carrier board with an angled rail**. It rides the rip fence, and 
    Draw the line through them; it is angled about 1.2° to the edge.
 3. **Rail:** a straight ¾″ × 1½″ hardwood strip, its blade-side face on that line. Glue it and screw it from underneath so no screw sits in the blade's path.
 4. **Foot stop:** a small block at the trailing end, set so the stick's foot lands at the 3″ mark. Add it after the first leg, so you can check it against the layout.
-5. **Hold-downs:** two downward toggle clamps on the rail side, with their pads in the right half of the stick's top face, well clear of the cut line. Don't use sideways clamps; they would sit in the blade's path.
+5. **Hold-downs:** two downward toggle clamps on the rail side, with their pads in the right half of the stick's top face, well clear of the cut line. Each clamp bolts to a **riser block** as thick as the leg stock (**1½″**, about 2⅛″ × 3″) screwed to the carrier from below, so the clamp works at the stick's top height; put them about 12″ and 26″ from the trailing end. Don't use sideways clamps; they would sit in the blade's path.
 
 **Cut the taper** (after the foot mitre and the mortises, before the top end is cut; see the build sequence)
 
