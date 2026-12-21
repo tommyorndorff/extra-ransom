@@ -84,9 +84,17 @@ My ranking is general experience, not a measurement. **Test:** glue a scrap of e
 
 With the board closed, the folded prop uses only the top ¾″ of the base: two arms 1½″ × ¾″ just inboard of the rack blocks and the oak foot rod across between them. Below that the 2″ base is empty, so it gets a floor. A ¼″ plywood bottom sits in a rabbet around the inside bottom edge of the four rails and carries a ¹⁄₁₆″ felt, so trays stay put.
 
-- **Trays:** about ¾″ tall. Three across by two deep fit the floor as 10″ × 10″ trays (30″ × 20″ of the 30½″ × 22½″ floor), or any mix of shallow sorting trays. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ¹³⁄₁₆″ fit with a hair to spare, but the rack blocks hang only ¹³⁄₁₆″ above it along each rail, so a ¾″ tray clears them by 1/16″ and a deeper one will not slide under; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
-- **Loading:** lift the board well past the top stop (past vertical the folded prop stays against it, and a chain each side stops it at 100°) and set the trays in from above, sliding the two outer trays in under the rack blocks (each block hangs ⅜″ in from its rail, over the outer ¼″ of the end trays; the 10″ trays leave ⅛″ to each rail). Clear the puzzle first. With the board down, the closed base hides them.
+- **Trays:** about ¾″ tall. Four across by three deep fit the floor as twelve 7½″ × 7⅜″ printed trays (30″ × 22⅛″ of the 30½″ × 22½″ floor; see Printed trays), or any mix of shallow sorting trays. Each is 190 mm, so it prints on a 256 mm Bambu P1S bed; the earlier 10″ trays were 254 mm, too tight to print. The folded arms leave ¹⁵⁄₁₆″ above the felt, so trays up to ¹³⁄₁₆″ fit with a hair to spare, but the rack blocks hang only ¹³⁄₁₆″ above it along each rail, so a ¾″ tray clears them by 1/16″ and a deeper one will not slide under; anything deeper needs a deeper base: 1″ trays want 2¼″ rails, which lifts every far-edge height by ¼″.
+- **Loading:** lift the board well past the top stop (past vertical the folded prop stays against it, and a chain each side stops it at 100°) and set the trays in from above, sliding the two outer trays in under the rack blocks (each block hangs ⅜″ in from its rail, over the outer ⅛″ of the end trays; the 7½″ trays leave ¼″ to each rail). Clear the puzzle first. With the board down, the closed base hides them.
 - **Weight:** the bottom is about 4 lb of plywood low in the base **(est.)**, which is the cure proposed under Stability.
+
+## Printed trays
+
+Twelve identical open trays, **7½″ × 7⅜″ × ¾″** (190.5 × 187.3 × 19.1 mm), each with 2.4 mm walls fluted on the outside (vertical half-round grooves 0.9 mm deep at 5½ mm pitch, starting 2½ mm above the bed so the base stays plain), a 1.2 mm floor, 8 mm outside corners and a thumb scoop in one wall so a fingertip can sweep pieces out. They print flat, open side up, with no supports, and the generator asserts that one fits a **Bambu P1S** bed (256 × 256 mm) with 6 mm free on every side, which leaves 54 mm to spare. A tray is about 70 cm³, so all twelve are about 1.1 kg of PETG **(est.)**, and PLA is fine too. [puzzle_easel_tray.stl](/static/woodworking-3d/puzzle_easel_tray.stl)
+
+- **Size:** `TRAY_W`, `TRAY_D`, `TRAY_H` and the 4 × 3 grid live in `tools/woodworking/puzzle_easel_drawings.py`; `public/static/woodworking-3d/generate_puzzle_easel_stls.py` imports them. Change them there and re-run both scripts. The depth is ⅛″ under the width so three rows leave a little slack in the 22½″ floor.
+- **Print:** 0.2 mm layers, six perimeters, 10% infill (the floor is solid anyway), no brim needed. Print one first and check it against the felt and under a rack block before running the rest.
+- **Fit:** the ¾″ height is set by the rack blocks (a tray clears them by 1/16″) and the folded arms (¹⁄₈″ to spare), so do not make a tray taller without deepening the base.
 
 ## Printed pivot cheeks (optional)
 
