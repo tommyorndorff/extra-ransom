@@ -60,7 +60,7 @@
 <text class="angt" x="555.3" y="163.0" text-anchor="start">30°  (far edge 14″ up)</text>
 <circle cx="90.0" cy="423.0" r="4" class="brass"/>
 <line class="ext" x1="90.0" y1="423.0" x2="62.0" y2="343.0"/>
-<text class="n" x="65.0" y="347.0" text-anchor="start">board hinge (2 × 2″ butt)</text>
+<text class="n" x="65.0" y="347.0" text-anchor="start">board hinges (4 × 1″ broad butt)</text>
 <line class="ext" x1="90.0" y1="497.0" x2="90.0" y2="467.0"/>
 <line class="ext" x1="618.0" y1="497.0" x2="618.0" y2="467.0"/>
 <line class="dim" x1="90.0" y1="497.0" x2="618.0" y2="497.0" marker-start="url(#a)" marker-end="url(#a)"/>
