@@ -274,7 +274,7 @@ def side(path):
         d.text(d.x(far[0]) + 8, d.y(Y(far[1])) + 4, f"{th:g}°  (far edge {frac(far[1])} up)", "angt", "start")
     # hinge
     d.add(f'<circle cx="{d.x(0):.1f}" cy="{d.y(Y(BASE_H)):.1f}" r="4" class="brass"/>')
-    d.leader(d.x(0), d.y(Y(BASE_H)), d.x(0) - 28, d.y(Y(BASE_H)) - 80, "board hinge (2 × 2″ butt)", "start")
+    d.leader(d.x(0), d.y(Y(BASE_H)), d.x(0) - 28, d.y(Y(BASE_H)) - 80, "board hinges (4 × 1″ broad butt)", "start")
     # dims
     d.dim_h(0, BASE_D, d.y(FLOOR) + 30, f"base {frac(BASE_D)} front to back", pyo=d.y(FLOOR))
     d.dim_h(FOOT[0], FOOT[-1], d.y(FLOOR) + 62,
