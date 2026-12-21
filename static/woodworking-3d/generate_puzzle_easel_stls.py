@@ -53,6 +53,7 @@ SEGMENTS = 96
 EDGE_R = 2.0                        # mm, roundover on the rack blocks' vertical and top edges
 TRAY_WALL, TRAY_FLOOR, TRAY_CORNER = 2.4, 1.2, 8.0   # mm: six 0.4 mm perimeters (thick enough to flute), 6 layers at 0.2, outside corner radius
 FLUTE_R, FLUTE_DEPTH, FLUTE_PITCH, FLUTE_FOOT = 1.5, 0.9, 5.5, 2.5   # mm: vertical half-round grooves up the outside, running open through the rim; they start FLUTE_FOOT above the bed, leaving a plain plinth
+TRAY_WALL_PLAIN = 1.6               # mm, plain variant: four perimeters, faster to print
 TRAY_SCOOP_R = 22.0                  # mm, radius of the thumb scoop cut into the front wall
 P1S_BED = 256.0                      # mm, Bambu P1S build plate (X and Y); Z is 256 too
 BED_MARGIN = 6.0                     # mm kept free on every side for skirt/brim and the purge line
@@ -209,16 +210,17 @@ def make(name, thickness, qty, note, tail=True):
     return bool(ok), tm
 
 
-def tray():
+def tray(fluted=True):
     """Open tray, lying on its floor (z = 0 is the underside). Rounded outside corners, a small
     radius where the walls meet the floor, and a half-round thumb scoop cut down into the front wall
     (the y = 0 side) so a fingertip can sweep pieces out. Outside size comes from the drawing script."""
     W, D, H = mm(P.TRAY_W), mm(P.TRAY_D), mm(P.TRAY_H)
+    wall = TRAY_WALL if fluted else TRAY_WALL_PLAIN
     outer = CrossSection.square((W, D)).offset(-TRAY_CORNER, quality=SEGMENTS)
     outer = outer.offset(TRAY_CORNER, quality=SEGMENTS)
-    inner = CrossSection.square((W - 2 * TRAY_WALL, D - 2 * TRAY_WALL)).translate((TRAY_WALL, TRAY_WALL))
-    inner = inner.offset(-(TRAY_CORNER - TRAY_WALL), quality=SEGMENTS)
-    inner = inner.offset(TRAY_CORNER - TRAY_WALL, quality=SEGMENTS)
+    inner = CrossSection.square((W - 2 * wall, D - 2 * wall)).translate((wall, wall))
+    inner = inner.offset(-(TRAY_CORNER - wall), quality=SEGMENTS)
+    inner = inner.offset(TRAY_CORNER - wall, quality=SEGMENTS)
     body = Manifold.extrude(outer, H) - Manifold.extrude(inner, H).translate((0, 0, TRAY_FLOOR))
     # vertical flutes on all four outside walls, between the corner radii; the plinth keeps the first layers plain
     span = lambda L: L - 2 * TRAY_CORNER
@@ -232,15 +234,17 @@ def tray():
                 off = -(FLUTE_R - FLUTE_DEPTH) if side == 0 else far + (FLUTE_R - FLUTE_DEPTH)
                 c = Manifold.cylinder(H - FLUTE_FOOT + 1, FLUTE_R, FLUTE_R, 32).translate((0, 0, FLUTE_FOOT))
                 flutes.append(c.translate((t, off, 0) if horizontal else (off, t, 0)))
-    body = body - Manifold.batch_boolean(flutes, OpType.Add)
+    if fluted:
+        body = body - Manifold.batch_boolean(flutes, OpType.Add)
     # thumb scoop: a sphere-ish dish sunk into the top of the front wall and the floor edge, centred on x
     r = TRAY_SCOOP_R
-    scoop = Manifold.sphere(r, SEGMENTS).scale((1.0, 0.9, 0.55)).translate((W / 2, TRAY_WALL / 2, H + r * 0.55 - 9.0))
+    scoop = Manifold.sphere(r, SEGMENTS).scale((1.0, 0.9, 0.55)).translate((W / 2, wall / 2, H + r * 0.55 - 9.0))
     return body - scoop
 
 
-def make_tray():
-    tm = to_trimesh(tray())
+def make_tray(fluted=True):
+    name = "puzzle_easel_tray" if fluted else "puzzle_easel_tray_plain"
+    tm = to_trimesh(tray(fluted))
     tm.apply_translation(-tm.bounds[0])
     x, y, z = tm.bounds[1]
     usable = P1S_BED - 2 * BED_MARGIN
@@ -248,11 +252,11 @@ def make_tray():
     assert abs(x - mm(P.TRAY_W)) < 0.05 and abs(y - mm(P.TRAY_D)) < 0.05 and abs(z - mm(P.TRAY_H)) < 0.05, "tray size drifted from the drawing script"
     cm3 = tm.volume / 1000
     n = P.TRAYS_ACROSS * P.TRAYS_DEEP
-    print(f"puzzle_easel_tray: qty {n}, {len(tm.faces)} tris, {cm3:.1f} cm3, {x:.1f} x {y:.1f} x {z:.1f} mm "
+    print(f"{name}: qty {n}, {len(tm.faces)} tris, {cm3:.1f} cm3, {x:.1f} x {y:.1f} x {z:.1f} mm "
           f"(bed {P1S_BED:.0f} x {P1S_BED:.0f}, {usable - max(x, y):.0f} mm to spare after a {BED_MARGIN:.0f} mm margin each side), "
           f"watertight {'yes' if tm.is_watertight else 'NO <-- BAD'}; {n} = about {n * cm3 * 1.27:.0f} g PETG solid.")
-    tm.export(os.path.join(HERE, "puzzle_easel_tray.stl"))
-    render_preview(tm, "puzzle_easel_tray")
+    tm.export(os.path.join(HERE, f"{name}.stl"))
+    render_preview(tm, name)
     return bool(tm.is_watertight and tm.volume > 0)
 
 
@@ -271,7 +275,7 @@ def main():
     ok2, spacer = make("puzzle_easel_pivot_spacer", gap_t, 1, "Setting jig, not part of the easel.", tail=False)
     ok3, _ = make_rack("puzzle_easel_rack_block_right", False)
     ok4, _ = make_rack("puzzle_easel_rack_block_left", True)
-    ok5 = make_tray()
+    ok5 = make_tray() and make_tray(False)
     ok &= ok1 and ok2 and ok3 and ok4 and ok5
     notch_wall = mm(P.RACK_H - P.NOTCH_D)
     assert notch_wall >= 15, f"only {notch_wall:.1f} mm of plastic under a notch"
