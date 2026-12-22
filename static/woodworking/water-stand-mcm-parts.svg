@@ -36,13 +36,12 @@
 <text class="h" x="20.0" y="26.0" text-anchor="start">Mid-century floor stand — parts and joinery</text>
 <text class="h" x="20.0" y="62.0" text-anchor="start">LEG ×4, face-on (the outside edge is straight; the inside edge tapers)</text>
 <polygon class="post" points="76.0,90.0 60.0,90.0 63.7,124.8 104.6,451.1 114.0,451.1"/>
-<polygon class="cut" points="63.4,122.0 62.5,113.6 68.8,112.9 69.6,121.3"/>
-<polygon class="cut" points="62.3,111.9 61.4,103.5 67.7,102.9 68.6,111.2"/>
+<polygon class="cut" points="62.8,116.9 61.9,108.5 68.2,107.9 69.1,116.3"/>
 <polygon class="cut" points="73.9,206.5 72.9,198.2 81.2,197.1 82.3,205.5"/>
 <line class="ext" x1="70.4" y1="112.7" x2="170.0" y2="102.7"/>
-<text class="t" x="174.0" y="106.7" text-anchor="start">2 mortises 6×40, 15 mm deep, on each inside face</text>
-<text class="n" x="174.0" y="120.7" text-anchor="start">one from each inside face, centred ⅝″ from the outside face,</text>
-<text class="n" x="174.0" y="134.7" text-anchor="start">15/16″ apart, centred 32⅛″ along the inside edge from the foot corner (31⅝″ up)</text>
+<text class="t" x="174.0" y="106.7" text-anchor="start">1 mortise 6×40, 15 mm deep, on each inside face</text>
+<text class="n" x="174.0" y="120.7" text-anchor="start">centred ⅝″ from the outside face,</text>
+<text class="n" x="174.0" y="134.7" text-anchor="start">centred 32⅛″ along the inside edge from the foot corner (31⅝″ up)</text>
 <line class="ext" x1="81.4" y1="202.3" x2="170.0" y2="204.3"/>
 <text class="t" x="174.0" y="208.3" text-anchor="start">1 mortise 6×40 for the stretcher, 20 mm deep</text>
 <text class="n" x="174.0" y="222.3" text-anchor="start">(about 17 mm left after the taper), on the face that looks along the stretcher,</text>
@@ -70,15 +69,13 @@
 <text class="n" x="1015.0" y="188.5" text-anchor="start">⅞″ square</text>
 <text class="h" x="800.0" y="278.0" text-anchor="start">TOP RAIL ×4 (⅞″ thick), long edge down</text>
 <polygon class="ap" points="800.0,349.5 967.2,349.5 962.0,300.0 805.2,300.0"/>
-<polygon class="hid" points="800.6,343.7 802.4,326.5 824.0,328.7 822.1,346.0"/>
-<polygon class="hid" points="802.8,323.0 804.6,305.8 826.1,308.1 824.3,325.3"/>
-<polygon class="hid" points="966.5,343.7 964.7,326.5 943.2,328.7 945.0,346.0"/>
-<polygon class="hid" points="964.4,323.0 962.6,305.8 941.0,308.1 942.8,325.3"/>
+<polygon class="hid" points="801.7,333.4 803.5,316.1 825.0,318.4 823.2,335.6"/>
+<polygon class="hid" points="965.5,333.4 963.6,316.1 942.1,318.4 943.9,335.6"/>
 <line class="ext" x1="800.0" y1="375.5" x2="800.0" y2="349.5"/>
 <line class="ext" x1="967.2" y1="375.5" x2="967.2" y2="349.5"/>
 <line class="dim" x1="800.0" y1="375.5" x2="967.2" y2="375.5" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="883.6" y="390.5" text-anchor="middle">7⅝″ long edge, 7⅛″ short edge</text>
-<text class="n" x="800.0" y="407.5" text-anchor="start">Both ends bevelled 6°; two 6×40 mortises in each end,</text>
+<text class="n" x="800.0" y="407.5" text-anchor="start">Both ends bevelled 6°; one 6×40 mortise centred in each end,</text>
 <text class="n" x="800.0" y="421.5" text-anchor="start">25 mm deep, cut square to the bevel (dashed).</text>
 <text class="h" x="800.0" y="498.0" text-anchor="start">STRETCHER ×2 (¾″ thick), long edge down</text>
 <polygon class="ap" points="800.0,547.5 1010.7,547.5 1007.2,520.0 803.5,520.0"/>
