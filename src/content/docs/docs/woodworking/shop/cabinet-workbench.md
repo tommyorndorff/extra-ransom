@@ -18,20 +18,20 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Top | one slab, 3″ thick, 15 strips of 8/4 on edge | Pekovich's is 2¼″; 3″ grips a holdfast well and weighs about 95 lb (chosen, est.) |
 | Overhangs | 8″ at the vise end, 11½″ at the far end | the far end holds an inset vise later (chosen) |
 | Legs | three at 3″ × 3½″, the vise leg at 5″ × 3½″ | 10.5 sq in against the Roubo's 18.8; the vise leg is sized to the Crisscross (stated minimums) |
-| Mass | a ¾″ plywood case, 32⅜″ × 22″ × 18½″, with eight drawers | about 257 lb empty, more with tools in the drawers (est.) |
+| Mass | a ¾″ plywood case, 32⅜″ × 22″ × 18½″, with eight drawers | about 256 lb empty, more with tools in the drawers (est.) |
 | Front | legs flush with the top's edge; the case sits 1/16″ behind them | work clamps flat against the legs (chosen) |
 | Leg vise | Benchcrafted Classic + Crisscross, left front leg | owned |
 | Far-end support | drawer tops and four ¾″ peg holes in the right front leg | replaces the deadman (chosen) |
 | Tail vise | none now; pocket reserved for a Veritas Inset Vise | see [Tail vise](#tail-vise-later) |
 | Top to base | a stub tenon on each front leg, plus four lags in slots | keeps the front flush while the slab moves (chosen) |
-| Base joints | drawbored mortise and tenon | the Domino DF 500 is too small for these |
+| Base joints | end frames drawbored; long stretchers bolted with Benchcrafted barrel nuts | the base comes apart into two flat frames and two stretchers for a move; the Domino DF 500 is too small for these |
 | Species | soft maple, ash or white oak in 8/4 | see the [call sheet](#lumber-yard-call-sheet) |
 
 ## Drawings (true scale)
 
 **Front elevation**
 
-[![Front elevation: 60 inch top with nine hidden dog holes and a reserved pocket at the right end, the necked chop on the 5 inch vise leg with the Classic handle parked upright, the drawer case with five drawers on the left and three on the right, the set-back stretcher below it and peg holes in the right leg](/static/woodworking/cabinet-bench-front.svg)](/static/woodworking/cabinet-bench-front.svg)
+[![Front elevation: 60 inch top with nine hidden dog holes and a reserved pocket at the right end, the necked chop on the 5 inch vise leg with the Classic handle parked upright, the drawer case with five drawers on the left and three on the right, the set-back stretcher below it with its two hidden bolts and barrel nuts, and peg holes in the right leg](/static/woodworking/cabinet-bench-front-bolted.svg)](/static/woodworking/cabinet-bench-front-bolted.svg)
 
 **Plan**
 
@@ -39,7 +39,7 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 
 **End elevation**
 
-[![End elevation from the vise end: two legs 3½ inches deep and 17 inches apart, upper and lower end rails, the long stretchers in section, the case as a ghost, the stub tenon and lags into the top, the chop, screw, nut and Crisscross mortise](/static/woodworking/cabinet-bench-end.svg)](/static/woodworking/cabinet-bench-end.svg)
+[![End elevation from the vise end: two legs 3½ inches deep and 17 inches apart, upper and lower end rails, the long stretchers in section with their bolts, the case as a ghost, the stub tenon and lags into the top, the chop, screw, nut and Crisscross mortise](/static/woodworking/cabinet-bench-end-bolted.svg)](/static/woodworking/cabinet-bench-end-bolted.svg)
 
 **Drawer case**
 
@@ -47,7 +47,7 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 
 **Vise leg and chop**
 
-[![Vise leg with the 18 inch Crisscross mortise, screw hole, counterbore and rail mortises; the necked chop; and a section through the leg showing the stretcher tenon passing behind the Crisscross mortise and the end-rail tenon beside it](/static/woodworking/cabinet-bench-leg-vise.svg)](/static/woodworking/cabinet-bench-leg-vise.svg)
+[![Vise leg with the 18 inch Crisscross mortise, screw hole, counterbore and rail mortises; the necked chop; and a section through the leg showing the stretcher's bolt passing behind the Crisscross mortise into its barrel nut, and the end-rail tenon beside the mortise](/static/woodworking/cabinet-bench-leg-vise-bolted.svg)](/static/woodworking/cabinet-bench-leg-vise-bolted.svg)
 
 ## Dimensions
 
@@ -61,8 +61,11 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Rear legs | 3½″ × 3″ × 32″ | chosen |
 | Stub tenons | 1″ front to back × 1½″ tall, centred 2″ behind the front face; 3″ wide on the vise leg, 2″ on the plain leg | chosen |
 | End rails (4) | 1¾″ × 3½″ × 22″ (17″ between legs, 2½″ tenons); upper ones under the top, lower ones 8½″ off the floor | chosen |
-| Long stretchers (2) | 1¾″ × 3½″ × 37½″ (2½″ tenons), 4″ off the floor, against the legs' **inside** faces, so 1¾″ behind the front | chosen |
-| Tenons | ⅝″ thick, drawbored with ⅜″ pegs | chosen |
+| Long stretchers (2) | 1¾″ × 3½″ × 34½″ (1″ tenons), 4″ off the floor, against the legs' **inside** faces, so 1¾″ behind the front | chosen |
+| End-rail tenons | ⅝″ thick, drawbored with ⅜″ pegs | chosen |
+| Stretcher tenons | 1″ thick × 1″ long, dry; 7/32″ of tenon each side of the bolt hole | 1″ length stated by Benchcrafted; thickness chosen |
+| Stretcher bolts | four, ½″-13 × 8″, 5¾″ off the floor, centred in the stretcher; 9/16″ hole | length from a dealer's listing (measure); hole stated |
+| Barrel nuts | four, just under 1″ × a little over 2″; 1″ hole, 1½″ deep, from the stretcher's inside face; centred 2⅛″ past the shoulder at the vise leg and 4⅛″ at the plain legs | stated / derived from the 8″ bolt |
 | Lags | four, ⅜″ × 4½″, counterbored 1″ into the upper end rails; 2″ into the top | chosen |
 | Case | 32⅜″ × 22″ × 18½″, on the stretchers, 7½″ to 26″ above the floor | derived |
 | Open shelf over the case | 6″ | derived |
@@ -74,7 +77,7 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Crisscross mortise | 18″ × 1¾″ × 1-7/16″ deep in leg and chop; starts 16″ below the top; 1″ of leg under it | stated / derived |
 | Screw | 14¼″ below the top at most (20¾″ above the floor); 1¼″ hole; 2¾″ × 9/16″ counterbore in the leg's front face | derived / stated |
 | Chop | 2½″ thick, 8″ wide for the top 6″, necked to 5″ by the top of the case, ½″ off the floor | stated limits (5″ to 8″ wide, 2½″ thick) / chosen |
-| Weight | top about 95 lb; bench about 257 lb before hardware and tools | est. |
+| Weight | top about 95 lb; bench about 256 lb before hardware and tools | est. |
 
 ## The leg vise you own
 
@@ -89,7 +92,7 @@ The 5″ leg covers both Crisscross versions. With the mortise 1″ off the floo
 
 **The chop is necked.** A straight 8″ chop would overlap the edge of every drawer in the left bank by ⅝″. This one is 8″ wide for 6″ below the top, then narrows to the leg's 5″ by the top of the case, which leaves ⅞″ between it and the drawer fronts. Park the Classic's handle upright when you want those drawers.
 
-**Rails at the vise leg.** The front stretcher's tenon passes behind the Crisscross mortise with ⅞″ of wood between them, which is why the stretcher sits against the leg's inside face. The end-rail tenons enter from the rear face, beside the mortise, with 7/16″ of wood between. Benchcrafted's own drawing uses a ¾″ tenon and a bolt here; these are 2½″.
+**Rails at the vise leg.** The front stretcher's tenon stops beside the Crisscross mortise, and its bolt passes behind it with ⅞″ of wood between them (9/16″ hole), which is why the stretcher sits against the leg's inside face. The end-rail tenons enter from the rear face, beside the mortise, with 7/16″ of wood between. Benchcrafted's own drawing also uses a short tenon (¾″) and a bolt for the stretcher.
 
 Sources: [Classic Leg Vise instructions](https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf) ([archive](https://web.archive.org/web/2024/https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf)); [Benchcrafted Classic product page](https://benchcrafted.com/products/classic).
 
@@ -127,7 +130,7 @@ Finished sizes. Legs are two plies of 8/4 glued face to face.
 | Front plain-leg plies | 2 | 1¾″ × 3″ × 33½″ | 8/4 |
 | Rear-leg plies | 4 | 1¾″ × 3″ × 32″ | 8/4 |
 | End rails | 4 | 1¾″ × 3½″ × 22″ | 8/4 |
-| Long stretchers | 2 | 1¾″ × 3½″ × 37½″ | 8/4 |
+| Long stretchers | 2 | 1¾″ × 3½″ × 34½″ | 8/4 |
 | Chop (cut long) | 1 | 2½″ × 8″ × 37½″ | 12/4 |
 | Drawer runners | 16 | 9/16″ × ¾″ × 19¼″ | 4/4 |
 | Drawer fronts | 8 | ¾″ × height × 14-15/16″ | 4/4 |
@@ -142,7 +145,7 @@ Also from offcuts: ¼″ × ¾″ edging for the case's front edges, and eight d
 
 | Stock | Net | As rough blanks | To order (× 1.3) |
 |---|---|---|---|
-| 8/4 | 48.1 bf | 68.9 bf | **90 bf** |
+| 8/4 | 47.9 bf | 68.6 bf | **90 bf** |
 | 12/4 (chop) | 5.2 bf | 6.8 bf | **9 bf** |
 | 4/4 | 11.0 bf | 21.2 bf | **28 bf** |
 
@@ -152,19 +155,38 @@ A rough blank is the part plus ½″ of width and 1″ of length at the rough th
 
 - **Top.** Strips on edge, glued in three sets of five, each set flattened, then the sets joined. Ripping flat-sawn 8/4 and standing the strips on edge puts the growth rings near vertical, which roughly halves the slab's movement.
 - **End frames.** Each is two legs and two rails, drawbored. Tenons are ⅝″ × 2½″ long. Haunch the upper rails' tenons so ¾″ of leg stays above the mortise.
-- **Long stretchers.** Drawbored into the legs, 2½″ tenons. This bench does not knock down.
-- **Pegs in the vise leg.** Drill the front stretcher's peg holes from the leg's rear face and stop them 1¾″ deep. A hole run through to the front would break into the Crisscross mortise.
+- **Long stretchers.** Short dry tenons, one bolt and barrel nut per joint, no glue. The tenon locates the stretcher and stops it twisting; the bolt does the clamping. See [Stretcher bolts](#stretcher-bolts).
 - **Case.** Top and bottom capture the sides and divider; Dominos (5 × 30) at every joint; the ½″ back sits between top and bottom and is glued and screwed, which keeps the box square. Runner dados are ¼″ deep. The right bank's middle runner sits 1″ above that drawer's mid-height so dados on the two faces of the divider never meet.
 - **Case to base.** Screw the case bottom to both stretchers. Shim the 1/16″ gaps and screw each case side to the two legs beside it, near the top and bottom of the case; at the vise leg keep the screws more than 1½″ behind the front face. The case is the bench's shear panel along its length, and fixing it stops it tipping forward when a loaded drawer is open.
 - **Top to base.** The stub tenons on the two front legs sit in mortises in the underside, dry, 1½″ deep (1½″ of top left above them). They take the leg vise's push and keep the front flush. The four lags only hold the top down: slot the front pair about ⅛″ and the rear pair 3/16″ each way.
 - **Drawers.** Half-blind dovetails at the front, a dado for the back, ¼″ plywood bottoms in grooves. Each side has a ¾″ groove, 5/16″ deep, for its runner.
 
+## Stretcher bolts
+
+One set of [Benchcrafted Barrel Nut Hardware](https://benchcrafted.com/products/bench-hardware) ([archive](https://web.archive.org/web/2024/https://benchcrafted.com/products/bench-hardware)), $51, does all four joints. The nuts go in from the stretchers' inside faces, under the case, so nothing shows from the front. Benchcrafted says they work best in a 1¾″ rail, which is what these are (stated).
+
+> **Measure a bolt before you drill.** The part of Benchcrafted's page I could read does not give the length; 8″ comes from [a UK dealer's listing](https://classichandtools.com/benchcrafted-benchmakers-hardware/p253) ([archive](https://web.archive.org/web/2024/https://classichandtools.com/benchcrafted-benchmakers-hardware/p253)) of the same four-nut set. A 6″ bolt would put the nut almost at the shoulder of the vise-leg joint. If yours differ, change `BOLT_L` in the script and re-run it.
+
+The order below follows [Benchcrafted's instructions](https://benchcrafted.blogspot.com/2015/02/how-to-install-barrel-nuts.html) ([archive](https://web.archive.org/web/2024/https://benchcrafted.blogspot.com/2015/02/how-to-install-barrel-nuts.html)):
+
+1. Run each bolt fully through its nut a few times, with a drop of oil. The zinc plating can clog the threads.
+2. Drill ½″ through each leg on the drill press, into the centre of the stretcher mortise. The bolts enter from the legs' outer faces, toward the ends of the bench.
+3. Dry-assemble the base, clamp it, and drill through the leg holes into the ends of the stretchers. Take the leg off to finish the depth if the bit runs out.
+4. Lay a bolt in the stretcher's hole, carry its line onto the inside face, and mark the nut's centre with ¼″ of bolt past the nut. The 2⅛″ and 4⅛″ figures above are only a check.
+5. Drill the 1″ nut holes 1½″ deep. Stop there: ¼″ of wood stays at the front face.
+6. Open the ½″ holes to 9/16″ so the bolts stay loose as the wood moves.
+7. Thread every bolt by hand and use the wrench only for the last turn or two. If one resists, stop; these cross-thread easily. Snug them again in midwinter.
+
+The bolt heads and washers sit on the surface. A counterbore moves the nut further into the stretcher by the same depth.
+
+**Taking it apart.** Pull the drawers. Back out the four lags and lift the top off the stub tenons (about 95 lb, two people). Unscrew the case and slide it out. Then undo the four bolts: the base is two glued end frames, each 24″ × 33½″, and two 34½″ stretchers.
+
 ## Stability and wood movement
 
 - **Movement.** A 24″ soft maple top moves about 3/16″ across a 5-point moisture swing with the rings vertical, and about ⅜″ if they are flat (est.). The fixed line is the stub tenons, 2″ from the front, so the front edge moves about 1/64″ and the rest goes to the rear.
-- **Racking along the length.** One stretcher each side is springy by itself. The screwed-in case does the work. Do not skip those screws.
+- **Racking along the length.** One bolted stretcher each side is springy by itself. The screwed-in case does the work. Do not skip those screws, and put them back after a move. If you expect several moves, use threaded inserts and machine screws there, since wood screws loosen with reuse.
 - **Racking across the width.** The end frames' four drawbored joints, 20″ apart in height, handle it.
-- **Weight.** About 257 lb empty against the Roubo's 250 lb, and the drawers add whatever you put in them (est.).
+- **Weight.** About 256 lb empty against the Roubo's 250 lb, and the drawers add whatever you put in them (est.).
 - **Holdfasts.** Gramercy says its holdfasts suit tops 1¾″ and thicker, and its blog says 3″ works; counterbore from below only if one slips (stated). The post is about 8¾″ long, so it hangs up to 5¾″ under the top, inside the 6″ shelf space (est.).
 
 Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLDFAST.XX) ([archive](https://web.archive.org/web/2024/https://toolsforworkingwood.com/store/item/MS-HOLDFAST.XX)); [Gramercy's tips](https://toolsforworkingwood.com/store/blog/251/Some%20Tips%20on%20Using%20Our%20Gramercy%20Holdfasts) ([archive](https://web.archive.org/web/2024/https://toolsforworkingwood.com/store/blog/251/Some%20Tips%20on%20Using%20Our%20Gramercy%20Holdfasts)).
@@ -177,9 +199,9 @@ Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLD
 4. **Legs.** Glue the plies, plane to 3½″. Leave the front legs 33½″ long.
 5. **Mortise the legs** on the square blanks: stretcher mortises on the inner faces, end-rail mortises on the faces that look across the bench. Then cut the stub tenons on the front legs.
 6. **Vise leg and chop.** Cut the Crisscross mortise in both together, from Benchcrafted's layout, then the screw hole and the counterbore. Band-saw the chop's neck and drill the four peg holes in the right front leg.
-7. **Rails and stretchers.** Cut and fit the tenons. Drill for the drawbore pegs.
+7. **Rails and stretchers.** Cut and fit the tenons. Drill the end rails for the drawbore pegs.
 8. **Glue the two end frames.** Check them for square and for a flat front face.
-9. **Join the frames** with the stretchers.
+9. **Join the frames** with the stretchers, dry. Drill for the bolts and barrel nuts in the order under [Stretcher bolts](#stretcher-bolts), then bolt up. No glue.
 10. **Case.** Cut the plywood, rout the runner dados, Domino and glue the box around the back. Glue in the runners. Edge the front.
 11. **Fit the case** into the base, 1/16″ behind the legs, and screw it to the stretchers and legs.
 12. **Top on.** Mark the stub-tenon mortises from the base, cut them, drop the top on, and lag it through the slots.
@@ -192,6 +214,7 @@ Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLD
 | Item | Qty | Cost |
 |---|---|---|
 | Benchcrafted Classic Leg Vise + Crisscross | 1 | owned |
+| Benchcrafted Barrel Nut Hardware (four nuts, four bolts) | 1 set | $51 |
 | ⅜″ × 4½″ lag screws and washers | 4 | about $8 (est.) |
 | ⅜″ oak dowel for drawbore pegs | 6 ft | about $8 (est.) |
 | #10 × 2″ screws, case to legs and stretchers | 16 | about $6 (est.) |
@@ -203,10 +226,11 @@ Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLD
 
 ## What the script checks
 
-`python3 tools/woodworking/cabinet_workbench_drawings.py` stops if any of these fail: the drawer fronts fill their openings; the Crisscross and chop minimums; ½″ or more between the chop and the left drawers; the screw and nut clear both end rails; the stretcher and end-rail tenons clear the Crisscross mortise and each other; the stub tenons leave 1¼″ of top; the peg holes miss every mortise; runner dados on the divider's two faces never meet; a holdfast clears the case; no dog or holdfast hole sits over a leg or rail; the inset-vise pocket clears the right leg. Change a constant and re-run, then update the tables here by hand.
+`python3 tools/woodworking/cabinet_workbench_drawings.py` stops if any of these fail: the drawer fronts fill their openings; the Crisscross and chop minimums; ½″ or more between the chop and the left drawers; the screw and nut clear both end rails; the stretcher and end-rail tenons clear the Crisscross mortise and each other; the bolt holes clear the Crisscross mortise, the end-rail mortises and the tenon's cheeks; the barrel nuts sit at least 1½″ past the shoulder and leave ¼″ of stretcher in front; the stub tenons leave 1¼″ of top; the peg holes miss every mortise; runner dados on the divider's two faces never meet; a holdfast clears the case; no dog or holdfast hole sits over a leg or rail; the inset-vise pocket clears the right leg. Change a constant and re-run, then update the tables here by hand.
 
 ## Open questions
 
+- **How long are the barrel-nut bolts?** 8″ is from a dealer. Measure one before drilling.
 - **Which Crisscross is it, Solo or Retro?** The 5″ leg takes either. The Retro adds the stepped top to the mortise; the Solo needs a ⅜″ pin hole instead.
 - **Do you already have a chop?** If so, measure it. One that is still 8″ wide more than 9″ below the top will overlap the left drawers; neck it or narrow the case.
 - **Screw height.** Drawn at its lowest, 14¼″ below the top. Raising it gains leverage at the top of the jaw and loses capacity for wide boards.
@@ -265,6 +289,7 @@ provenance:
     - Benchcrafted Tail Vise Classic instructions, Oct 2018 (end cap, overhang, cavity): https://benchcrafted.com/cdn/shop/files/file-tail_vise_classic-instructions.pdf
     - Veritas Inset Vise instructions INS-429 (pocket, travel, dog spacing); prices Highland $109 (read), Lee Valley $122 (search snippet)
     - Lee Valley tail vise screw 70G01.52: search snippet only
+    - Benchcrafted Barrel Nut Hardware: product page from the owner's screenshot ($51, over 2 in long, 1 in hole, best in 1-3/4 rail); installation blog post 2015-02-16 (1 in stub tenon, 1/2 in hole opened to 9/16 or 5/8, 1/4 in of bolt past the nut); 8 in x 1/2-13 bolts from Classic Hand Tools' listing (all read 2026-12-22)
     - Gramercy holdfast page and blog (top thickness); post length 8-3/4 from a Lee Valley snippet
   notes: |
     (Pekovich) figures read off the photo: slab 2-1/4 x 24-1/2 x 58, legs 1-7/8 x 3, case about 38 x 19, 36-1/4 high, 13 in vise-end overhang. Nothing else on this page is his.
