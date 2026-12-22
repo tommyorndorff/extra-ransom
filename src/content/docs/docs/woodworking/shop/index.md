@@ -10,7 +10,7 @@ Workbenches, jigs and shop equipment made to build other things.
 ## Benches and shop equipment
 
 - [Split-Top Roubo Workbench, ¾″ Round Dog Holes](/docs/woodworking/shop/roubo-workbench/) — 87″ × 24″ × 35″ Benchcrafted-style bench with a Retro leg vise, a Classic Tail Vise and 14 round dog holes; drawings, cut list, BOM and yellow-pine drying notes — designed, not yet built
-- [Split-Top Roubo Bench + Table-Saw Outfeed](/docs/woodworking/shop/split-top-roubo-outfeed-bench/) — the same bench arranged so its plain end doubles as a table-saw outfeed table — designed, not yet built
+- [Cabinet-Base Workbench with a Leg Vise](/docs/woodworking/shop/cabinet-workbench/) — a lighter 60″ × 24″ × 35″ bench: 3″ solid top, slim legs, a plywood drawer case inside the base for mass, flush front, Benchcrafted Classic leg vise; drawings, cut list and a lumber-yard call sheet — designed, not yet built
 - [Solar Kiln for Pre-Drying Yellow Pine](/docs/woodworking/shop/solar-kiln/) — a 96″ × 72″ insulated box with a 45° double-glazed roof and two fans, sized for the Roubo's 2×12 pine (about 260 bf) — designed, not yet built
 - [3D-Printed Shop Tools](/docs/woodworking/shop/printed-tools/) — printable jigs and tools for woodworking
 - [Tool Links](/docs/woodworking/shop/tool-links/) — tools and suppliers worth knowing about

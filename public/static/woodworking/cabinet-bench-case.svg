@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1370 560" width="1370" height="560" role="img" aria-label="Cabinet-base workbench, drawer case">
+<title>Cabinet-base workbench, drawer case</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .chop{fill:#cfa972;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .ply{fill:#f1e3c4;stroke:#4a3320;stroke-width:1.2}
+  .dr{fill:#f6ecd6;stroke:#4a3320;stroke-width:1.1}
+  .ghost{fill:#eef1f4;fill-opacity:.7;stroke:#6b7885;stroke-width:1.2;stroke-dasharray:6 4}
+  .metal{fill:#d9dde1;stroke:#4a525a;stroke-width:1.2}
+  .scr{stroke:#4a525a;stroke-width:3}
+  .hole{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .outl{fill:none;stroke:#7a6a5a;stroke-width:1.2;stroke-dasharray:5 3}
+  .slot{fill:#fff4d6;stroke:#b0452b;stroke-width:1.2;stroke-dasharray:5 3}
+  .ten{fill:#fff;stroke:#4a3320;stroke-width:1.1;stroke-dasharray:3 2}
+  .mort{fill:#e9eef5;stroke:#1f5fa8;stroke-width:1.2;stroke-dasharray:5 3}
+</style>
+<rect class="bg" width="1370" height="560"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Drawer case: front view and section through the left bank (1 in = 20 px)</text>
+<rect class="ply" x="80.00" y="80.00" width="647.50" height="370.00"/>
+<rect class="hole" x="95.00" y="95.00" width="301.25" height="340.00"/>
+<rect class="hole" x="411.25" y="95.00" width="301.25" height="340.00"/>
+<rect class="dr" x="96.25" y="96.25" width="298.75" height="50.00"/>
+<circle class="metal" cx="245.6" cy="121.2" r="6.0"/>
+<text class="t" x="305.6" y="125.2" text-anchor="middle">2½″</text>
+<rect class="dr" x="96.25" y="147.50" width="298.75" height="60.00"/>
+<circle class="metal" cx="245.6" cy="177.5" r="6.0"/>
+<text class="t" x="305.6" y="181.5" text-anchor="middle">3″</text>
+<rect class="dr" x="96.25" y="208.75" width="298.75" height="70.00"/>
+<circle class="metal" cx="245.6" cy="243.8" r="6.0"/>
+<text class="t" x="305.6" y="247.8" text-anchor="middle">3½″</text>
+<rect class="dr" x="96.25" y="280.00" width="298.75" height="72.50"/>
+<circle class="metal" cx="245.6" cy="316.2" r="6.0"/>
+<text class="t" x="305.6" y="320.2" text-anchor="middle">3⅝″</text>
+<rect class="dr" x="96.25" y="353.75" width="298.75" height="80.00"/>
+<circle class="metal" cx="245.6" cy="393.8" r="6.0"/>
+<text class="t" x="305.6" y="397.8" text-anchor="middle">4″</text>
+<rect class="dr" x="412.50" y="96.25" width="298.75" height="90.00"/>
+<circle class="metal" cx="561.9" cy="141.2" r="6.0"/>
+<text class="t" x="621.9" y="145.2" text-anchor="middle">4½″</text>
+<rect class="dr" x="412.50" y="187.50" width="298.75" height="110.00"/>
+<circle class="metal" cx="561.9" cy="242.5" r="6.0"/>
+<text class="t" x="621.9" y="246.5" text-anchor="middle">5½″</text>
+<rect class="dr" x="412.50" y="298.75" width="298.75" height="135.00"/>
+<circle class="metal" cx="561.9" cy="366.2" r="6.0"/>
+<text class="t" x="621.9" y="370.2" text-anchor="middle">6¾″</text>
+<line class="ext" x1="80.0" y1="474.0" x2="80.0" y2="450.0"/>
+<line class="ext" x1="95.0" y1="474.0" x2="95.0" y2="450.0"/>
+<line class="dim" x1="80.0" y1="474.0" x2="95.0" y2="474.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="87.5" y="469.0" text-anchor="middle"></text>
+<line class="ext" x1="95.0" y1="474.0" x2="95.0" y2="450.0"/>
+<line class="ext" x1="396.2" y1="474.0" x2="396.2" y2="450.0"/>
+<line class="dim" x1="95.0" y1="474.0" x2="396.2" y2="474.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="245.6" y="469.0" text-anchor="middle">15-1/16″ bay</text>
+<line class="ext" x1="411.2" y1="474.0" x2="411.2" y2="450.0"/>
+<line class="ext" x1="712.5" y1="474.0" x2="712.5" y2="450.0"/>
+<line class="dim" x1="411.2" y1="474.0" x2="712.5" y2="474.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="561.9" y="469.0" text-anchor="middle">15-1/16″ bay</text>
+<line class="ext" x1="80.0" y1="502.0" x2="80.0" y2="450.0"/>
+<line class="ext" x1="727.5" y1="502.0" x2="727.5" y2="450.0"/>
+<line class="dim" x1="80.0" y1="502.0" x2="727.5" y2="502.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="403.8" y="497.0" text-anchor="middle">32⅜″</text>
+<line class="ext" x1="48.0" y1="80.0" x2="80.0" y2="80.0"/>
+<line class="ext" x1="48.0" y1="450.0" x2="80.0" y2="450.0"/>
+<line class="dim" x1="48.0" y1="80.0" x2="48.0" y2="450.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(42.0,265.0) rotate(-90)" text-anchor="middle">18½″</text>
+<text class="n" x="403.8" y="70.0" text-anchor="middle">¾″ plywood; 1/16″ reveal round every front; fronts 14-15/16″ wide</text>
+<rect class="ply" x="857.50" y="80.00" width="440.00" height="15.00"/>
+<rect class="ply" x="857.50" y="435.00" width="440.00" height="15.00"/>
+<rect class="ply" x="857.50" y="95.00" width="10.00" height="340.00"/>
+<rect class="dr" x="897.50" y="96.25" width="400.00" height="50.00"/>
+<rect class="dr" x="897.50" y="147.50" width="400.00" height="60.00"/>
+<rect class="dr" x="897.50" y="208.75" width="400.00" height="70.00"/>
+<rect class="dr" x="897.50" y="280.00" width="400.00" height="72.50"/>
+<rect class="dr" x="897.50" y="353.75" width="400.00" height="80.00"/>
+<rect class="leg" x="897.50" y="113.75" width="385.00" height="15.00"/>
+<rect class="leg" x="897.50" y="170.00" width="385.00" height="15.00"/>
+<rect class="leg" x="897.50" y="236.25" width="385.00" height="15.00"/>
+<rect class="leg" x="897.50" y="308.75" width="385.00" height="15.00"/>
+<rect class="leg" x="897.50" y="386.25" width="385.00" height="15.00"/>
+<text class="n" x="1077.5" y="70.0" text-anchor="middle">section: rear at the left, drawer fronts flush at the right</text>
+<line class="ext" x1="977.5" y1="393.8" x2="917.5" y2="510.0"/>
+<text class="n" x="920.5" y="514.0" text-anchor="start">runner ¾″ × 9/16″, ¼″ in a dado, in a groove in the drawer side</text>
+<line class="ext" x1="862.5" y1="265.0" x2="837.5" y2="235.0"/>
+<text class="n" x="834.5" y="239.0" text-anchor="end">½″ back</text>
+<line class="ext" x1="857.5" y1="474.0" x2="857.5" y2="450.0"/>
+<line class="ext" x1="1297.5" y1="474.0" x2="1297.5" y2="450.0"/>
+<line class="dim" x1="857.5" y1="474.0" x2="1297.5" y2="474.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1077.5" y="469.0" text-anchor="middle">22″</text>
+<line class="ext" x1="897.5" y1="502.0" x2="897.5" y2="450.0"/>
+<line class="ext" x1="1297.5" y1="502.0" x2="1297.5" y2="450.0"/>
+<line class="dim" x1="897.5" y1="502.0" x2="1297.5" y2="502.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1097.5" y="497.0" text-anchor="middle">drawer 20″</text>
+</svg>

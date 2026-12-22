@@ -11,7 +11,7 @@ Notes on furniture, shop builds and household projects outside the bamboo rod be
 ## Pages
 
 - [Furniture Plans](/docs/woodworking/furniture-plans/) — dimensioned plans for tables, consoles, chests, a banquette and wall pieces
-- [Shop: Benches, Jigs & Tools](/docs/woodworking/shop/) — the Roubo workbench and outfeed bench, a solar kiln, jigs, a dust arm, [3D-printed shop tools](/docs/woodworking/shop/printed-tools/) and [tool links](/docs/woodworking/shop/tool-links/)
+- [Shop: Benches, Jigs & Tools](/docs/woodworking/shop/) — two workbenches (the split-top Roubo and a lighter cabinet-base bench), a solar kiln, jigs, a dust arm, [3D-printed shop tools](/docs/woodworking/shop/printed-tools/) and [tool links](/docs/woodworking/shop/tool-links/)
 - [Household & Yard](/docs/woodworking/household/) — plant hangers, water-filter stands, a picture frame, a puzzle easel, birdhouses, a niche arch and a stair railing
 - [Kitchen](/docs/woodworking/kitchen/) — cutting boards, a serving tray, a dough whisk and a pizza wheel cutter
 - [Vernacular Furniture](/docs/woodworking/vernacular-furniture/) — a learning path into Welsh stick chairs and creepies: research, a first-build stick stool and what comes next
