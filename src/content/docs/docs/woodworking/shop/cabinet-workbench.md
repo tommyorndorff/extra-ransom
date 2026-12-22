@@ -27,6 +27,16 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Base joints | end frames drawbored; long stretchers bolted with Benchcrafted barrel nuts | the base comes apart into two flat frames and two stretchers for a move; the Domino DF 500 is too small for these |
 | Species | soft maple, ash or white oak in 8/4 | see the [call sheet](#lumber-yard-call-sheet) |
 
+## Working drawings (printable)
+
+**[Download the three-sheet set (PDF, 24″ × 18″)](/static/woodworking/cabinet-bench-working-drawings.pdf).** At full size (US "Arch C", 100%, no "fit to page") the views are to scale. At half size on 12″ × 9″ paper every scale halves. Work from the written sizes either way.
+
+1. **General arrangement:** top, front and left end views at 1½″ = 1′-0″, and a pictorial view.
+2. **[Base parts](/static/woodworking/cabinet-bench-sheet-2.svg):** every leg, rail and stretcher, and the chop, with mortises and bolt holes, at 3″ = 1′-0″.
+3. **[Case, joint and cut list](/static/woodworking/cabinet-bench-sheet-3.svg):** the drawer case at 3″ = 1′-0″ and the bolted vise-leg joint at 6″ = 1′-0″.
+
+[![Sheet 1, general arrangement: a pictorial view of the bench with the leg vise open, and dimensioned top, left end and front views](/static/woodworking/cabinet-bench-sheet-1.svg)](/static/woodworking/cabinet-bench-sheet-1.svg)
+
 ## Drawings (true scale)
 
 **Front elevation**
@@ -283,6 +293,7 @@ provenance:
   tags: [stated, Pekovich, chosen, derived, est.]
   generators:
     - tools/woodworking/cabinet_workbench_drawings.py
+    - tools/woodworking/cabinet_workbench_sheets.py (24 x 18 working drawings; imports the constants above)
   sources:
     - brief: a lighter second workbench adapting a Mike Pekovich bench from the owner's photo of a book spread (2026-12-22); 60 in, solid slab, flush front, no deadman, Classic leg vise kept, room for a tail vise later
     - Benchcrafted Classic Leg Vise instructions, Feb 2025: https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf (read 2026-12-22)
