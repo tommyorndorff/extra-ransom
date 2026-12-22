@@ -46,7 +46,9 @@
 <rect class="outl" x="222.00" y="322.00" width="40.00" height="64.00"/>
 <circle class="hole" cx="242.0" cy="294.0" r="10.0"/>
 <circle class="outl" cx="242.0" cy="294.0" r="22.0"/>
-<rect class="ten" x="242.00" y="506.00" width="40.00" height="56.00"/>
+<rect class="ten" x="266.00" y="506.00" width="16.00" height="56.00"/>
+<rect class="outl" x="202.00" y="530.00" width="80.00" height="8.00"/>
+<rect class="metal" x="195.00" y="527.60" width="7.00" height="12.80"/>
 <rect class="ten" x="263.00" y="434.00" width="10.00" height="56.00"/>
 <rect class="ten" x="263.00" y="126.00" width="10.00" height="44.00"/>
 <rect class="leg" x="218.00" y="90.00" width="48.00" height="24.00"/>
@@ -64,7 +66,7 @@
 <line class="ext" x1="273.0" y1="466.0" x2="336.4" y2="410.0"/>
 <text class="n" x="339.4" y="414.0" text-anchor="start">end-rail mortises (from the rear face)</text>
 <line class="ext" x1="282.0" y1="546.0" x2="336.4" y2="523.6"/>
-<text class="n" x="339.4" y="527.6" text-anchor="start">stretcher mortise</text>
+<text class="n" x="339.4" y="527.6" text-anchor="start">stretcher mortise 1″ deep; 9/16″ bolt hole through</text>
 <line class="ext" x1="146.0" y1="66.0" x2="202.0" y2="66.0"/>
 <line class="ext" x1="146.0" y1="322.0" x2="202.0" y2="322.0"/>
 <line class="dim" x1="146.0" y1="66.0" x2="146.0" y2="322.0" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -89,15 +91,25 @@
 <text class="n" x="942.0" y="170.0" text-anchor="middle">(rear at the top; the two rails are at different heights)</text>
 <rect class="leg" x="842.00" y="274.00" width="200.00" height="140.00"/>
 <rect class="mort" x="907.00" y="356.50" width="70.00" height="57.50"/>
-<rect class="wood" x="1042.00" y="274.00" width="128.00" height="70.00"/>
-<rect class="ten" x="942.00" y="296.50" width="100.00" height="25.00"/>
+<rect class="wood" x="1042.00" y="274.00" width="176.00" height="70.00"/>
+<rect class="ten" x="1002.00" y="289.00" width="40.00" height="40.00"/>
+<rect class="metal" x="1107.00" y="244.00" width="40.00" height="85.00"/>
+<rect class="metal" x="842.00" y="299.00" width="315.00" height="20.00"/>
+<rect class="metal" x="837.00" y="285.00" width="5.00" height="48.00"/>
+<rect class="metal" x="824.50" y="294.00" width="12.50" height="30.00"/>
+<line class="ext" x1="1127.0" y1="252.0" x2="1163.0" y2="226.0"/>
+<text class="n" x="1166.0" y="230.0" text-anchor="start">barrel nut</text>
+<line class="ext" x1="1042.0" y1="370.0" x2="1042.0" y2="344.0"/>
+<line class="ext" x1="1127.0" y1="370.0" x2="1127.0" y2="344.0"/>
+<line class="dim" x1="1042.0" y1="370.0" x2="1127.0" y2="370.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1084.5" y="365.0" text-anchor="middle">2⅛″</text>
 <rect class="wood" x="972.00" y="186.00" width="70.00" height="88.00"/>
 <rect class="ten" x="994.50" y="274.00" width="25.00" height="100.00"/>
 <text class="n" x="942.0" y="430.0" text-anchor="middle">front face (flush with the top)</text>
 <line class="ext" x1="942.0" y1="390.0" x2="834.0" y2="458.0"/>
 <text class="n" x="837.0" y="462.0" text-anchor="start">Crisscross mortise</text>
-<line class="ext" x1="1122.0" y1="309.0" x2="1058.0" y2="458.0"/>
-<text class="n" x="1061.0" y="462.0" text-anchor="start">front stretcher, tenon 2½″</text>
-<line class="ext" x1="1007.0" y1="210.0" x2="1072.0" y2="270.0"/>
-<text class="n" x="1075.0" y="274.0" text-anchor="start">lower end rail, tenon 2½″</text>
+<line class="ext" x1="1062.0" y1="332.0" x2="1058.0" y2="458.0"/>
+<text class="n" x="1061.0" y="462.0" text-anchor="start">front stretcher, dry tenon 1″</text>
+<line class="ext" x1="984.0" y1="226.0" x2="956.0" y2="226.0"/>
+<text class="n" x="953.0" y="230.0" text-anchor="end">lower end rail, tenon 2½″</text>
 </svg>

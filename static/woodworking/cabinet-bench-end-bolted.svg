@@ -46,7 +46,9 @@
 <rect class="wood" x="206.00" y="138.00" width="272.00" height="56.00"/>
 <rect class="wood" x="206.00" y="458.00" width="272.00" height="56.00"/>
 <rect class="wood" x="178.00" y="530.00" width="28.00" height="56.00"/>
+<circle class="metal" cx="192.0" cy="558.0" r="4.0"/>
 <rect class="wood" x="478.00" y="530.00" width="28.00" height="56.00"/>
+<circle class="metal" cx="492.0" cy="558.0" r="4.0"/>
 <rect class="ten" x="494.00" y="114.00" width="16.00" height="24.00"/>
 <line class="scr" x1="238.0" y1="178.0" x2="238.0" y2="106.0"/>
 <line class="scr" x1="446.0" y1="178.0" x2="446.0" y2="106.0"/>
@@ -67,7 +69,7 @@
 <text class="n" x="419.0" y="78.0" text-anchor="end">stub tenon 1″ × 1½″ into the top</text>
 <text class="n" x="357.5" y="406.0" text-anchor="middle">case (ghost) on the</text>
 <text class="n" x="357.5" y="420.0" text-anchor="middle">two long stretchers</text>
-<text class="n" x="342.0" y="562.0" text-anchor="middle">← long stretchers (in section) →</text>
+<text class="n" x="342.0" y="562.0" text-anchor="middle">← stretchers, bolted →</text>
 <line class="ext" x1="150.0" y1="704.0" x2="150.0" y2="650.0"/>
 <line class="ext" x1="534.0" y1="704.0" x2="534.0" y2="650.0"/>
 <line class="dim" x1="150.0" y1="704.0" x2="534.0" y2="704.0" marker-start="url(#a)" marker-end="url(#a)"/>
