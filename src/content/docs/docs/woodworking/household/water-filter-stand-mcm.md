@@ -76,7 +76,7 @@ Filter sizes are the makers' published figures, rounded; measure yours (see the 
 
 **Parts and joinery**
 
-[![The leg face-on with its Domino mortises and taper, the leg section with its two mortises, the top rail and the stretcher with their bevelled ends and mortises, and the plank with its slots](/static/woodworking/water-stand-mcm-parts.svg)](/static/woodworking/water-stand-mcm-parts.svg)
+[![The leg face-on with its Domino mortises and taper, the leg section with its mortises, the top rail and the stretcher with their bevelled ends and mortises, and the plank with its slots](/static/woodworking/water-stand-mcm-parts.svg)](/static/woodworking/water-stand-mcm-parts.svg)
 
 ## The numbers
 
@@ -89,7 +89,7 @@ Filter sizes are the makers' published figures, rounded; measure yours (see the 
 | Stretcher | ¾″ × 1¼″ × **9 9/16″** long edge, **9¼″** short edge; ends bevelled **7.2°** (6° lean + the 1.17° taper); top at **23⅞″**; the leg is **1⅜″** wide there |
 | Plank | ⅝″ × 6″ × **15⅝″**, flush with the back stretcher's outside face; front end a **3″ radius** about the cup's centre |
 | Tongue | **1 7/16″** past the feet, **4¼″** past the front stretcher |
-| Rail Dominos (6×40) | **two** per rail end, **15/16″** (24 mm) apart, centred **31⅝″ up**; in the leg, at **31⅝″** and **32 9/16″** along the inside corner edge from the foot plane |
+| Rail Dominos (6×40) | **one** per rail end, centred on the rail's height, **31⅝″ up**; in the leg, at **32 3/32″** along the inside corner edge from the foot plane |
 | Stretcher Dominos (6×40) | **one** per end, in the leg at **23⅝″** along the edge (**23¼″** up) |
 | Leg mortises | 15 mm deep (20 mm for the stretcher mortise, which leaves about 17 mm after the taper); rail mortises 25 mm deep |
 
@@ -111,11 +111,11 @@ Stock: **walnut** as drawn (cherry or white oak work without changes). Finished 
 
 | Part | Qty | T × W × L | Notes |
 |---|---|---|---|
-| Legs | 4 | 1½″ × 1½″ × **35″** blank | Compound-mitre the foot end, cut the mortises, taper the two inside faces, then cut the top end level (see *Build sequence*). **Two 6×40 mortises** at the rails on each inside face and **one 6×40** at the stretcher on the face that looks along the stretcher. Make two lefts and two rights |
-| Top rails | 4 | ⅞″ × 2¼″ × **7⅝″** (long edge) | Both ends **bevelled 6°**, long edge down (7⅛″ on top); **two 6×40 mortises in each end**, cut square to the bevel |
+| Legs | 4 | 1½″ × 1½″ × **35″** blank | Compound-mitre the foot end, cut the mortises, taper the two inside faces, then cut the top end level (see *Build sequence*). **One 6×40 mortise** at the rail on each inside face and **one 6×40** at the stretcher on the face that looks along the stretcher. Make two lefts and two rights |
+| Top rails | 4 | ⅞″ × 2¼″ × **7⅝″** (long edge) | Both ends **bevelled 6°**, long edge down (7⅛″ on top); **one 6×40 mortise in each end**, centred, cut square to the bevel |
 | Stretchers | 2 | ¾″ × 1¼″ × **9 9/16″** (long edge) | Ends **bevelled 7.2°**; **one 6×40 mortise** in each end; two ¼″ × ¾″ slots across the plank up through the top face |
 | Plank | 1 | ⅝″ × **6″** × **15⅝″** | Grain running front to back; front end a 3″ radius about the cup's centre; ease the top edge ⅛″ |
-| Dominos | 20 | 6 × 40 | 16 for the rails (two per end) and 4 for the stretchers; beech is fine indoors; buy a few spares |
+| Dominos | 12 | 6 × 40 | 8 for the rails (one per end) and 4 for the stretchers; beech is fine indoors; buy a few spares |
 | Screws | 4 | #8 × 1¾″ | Two per stretcher, up through the slots into the plank (1¼″ of stretcher plus about ½″ of bite into the ⅝″ plank), each with a #8 washer; pilot the plank 1/8″, ⅜″ deep |
 
 **Board feet:** about 2.8 net; buy **about 6 bd ft** (8/4 for the legs, straight and quartersawn or rift; 5/4 for the rails, since 4/4 mills to only about ¹³⁄₁₆″; 4/4 for the stretchers and the plank).
@@ -128,7 +128,7 @@ Stock: **walnut** as drawn (cherry or white oak work without changes). Finished 
 4. **Mortise the legs on the square stick.** Measure along the inside corner edge from the foot plane: the rail mortise is centred **32 3/32″** (the midpoint of the two-Domino layout's 31⅝″ and 32 9/16″, so it sits on the rail's centreline), the stretcher mortise **23⅝″**. Cut the **one 6×40 rail mortise** (15 mm deep) in each inside face, centred **⅝″ from the outside face**, and the **one stretcher mortise** (20 mm deep) on the face that looks along the stretcher. Use a story stick so all four match.
 5. **Taper the inside faces** from **31″ up the corner edge** (the underside of the rails) down to **⅞″ square at the foot**, on both inside faces: a taper jig on the table saw (see *Taper jig*; the angle is about 1.2°, not 6°), then plane or sand smooth. The outside faces stay flat. Check that the stretcher mortise still has about 17 mm of depth.
 6. **Cut the top end** level, parallel to the foot cut, with the legs **34¼″** long on the inside corner edge from foot plane to top plane. Compare all four, and ease the arrises 1/16″.
-7. **Cut the rails.** Bevel one end at **6°**, flip the board end for end (same face down) and bevel the other so the long edge measures **7⅝″**. Cut the **two 6×40 mortises** in each end, with the machine flat on the bevelled end (25 mm deep). Do the stretchers the same way at **7.2°**, one mortise per end.
+7. **Cut the rails.** Bevel one end at **6°**, flip the board end for end (same face down) and bevel the other so the long edge measures **7⅝″**. Cut the **one 6×40 mortise** in each end, centred, with the machine flat on the bevelled end (25 mm deep). Do the stretchers the same way at **7.2°**, one mortise per end.
 8. **Glue the side frames.** Glue each pair of legs with a rail and a stretcher (Titebond III, clamped across the legs; use the narrow mortise setting so the Dominos index exactly) on a flat bench. Check that the frame is flat and the legs are mirror images; repeat for the second side.
 9. **Join the side frames** with the other two rails and the other stretcher, and check the stand is square and stands without rocking; measure the diagonals between the horns (they must be equal) and the gap at the seat (**8″** between the rail faces).
 10. **Fit the plank.** Drill the slots in the stretchers' top faces, rest the plank on them with the back flush with the back stretcher's outside face, and screw up through the slots with the four #8 × 1¾″ screws and washers (no glue). Check that the tumbler sits under the nozzle's line.
@@ -143,6 +143,12 @@ The jig is a **carrier board with an angled rail**. It rides the rip fence, and 
 [![Isometric drawing of the taper jig: carrier board, angled rail, foot stop, two toggle clamps on riser blocks, and a leg stick overhanging the blade edge](/static/woodworking/water-stand-mcm-taper-jig.svg?v=20261224)](/static/woodworking/water-stand-mcm-taper-jig.svg?v=20261224)
 
 Regenerate with `python3 tools/woodworking/water_stand_taper_jig_drawing.py`; its constants repeat the numbers below.
+
+**Top-down dimensions.** The plan below gives every distance from the carrier's trailing end and from edge B, the layout stations for the rail line, and an end-on view of how the stick sits. Measure to the rail face that touches the stick, which is its blade-side face. Check the line at the middle: at the 18½″ mark it must read exactly 1 3/16″.
+
+[![Top-down plan of the taper jig: the 7″ × 36″ carrier, the rail line from ⅞″ at the 3″ mark to 1½″ at the 34″ mark, foot stop, risers and pads, the leg stick overhanging edge B, a table of layout distances, and an end-on view](/static/woodworking/water-stand-mcm-taper-jig-plan.svg?v=20261221)](/static/woodworking/water-stand-mcm-taper-jig-plan.svg?v=20261221)
+
+Regenerate with `python3 tools/woodworking/water_stand_taper_jig_plan.py`; it imports its numbers from the isometric script.
 
 **Build the jig**
 
@@ -187,7 +193,7 @@ Water **will** drip on this stand. Use something water-resistant: wipe-on or spr
 - **The taper cut is the fussiest operation:** two tapered faces on a leaning leg. Cut it with a jig on a test blank first. A straight (untapered) ⅞″-at-the-floor leg is not an option, since it would be too thin for the mortises; a 1″ leg all the way down is.
 - **The plank's tongue** sticks about 1½″ past the feet at 24½″ high. A 2½″ radius or a shorter plank would pull it in, at the cost of margin around the tumbler.
 - **A lighter leg** (1⅜″ at the rails, ¾″ at the floor) would look slimmer still, and the Domino depths still clear; I kept 1½″ for margin. Change `LEG_TOP` and `LEG_FOOT` and re-run.
-- **Rail Domino fit:** two 6×40 Dominos 24 mm apart fill 44 mm of a 57 mm rail end, and the 6° bevel tips each one by about 2.6 mm over its depth. That leaves about 3.5 mm to the rail's edge: dry-fit on scrap.
+- **Rail Domino fit:** one centred 6×40 Domino is 20 mm wide in a 57 mm rail end, and the 6° bevel tips it by about 2.6 mm over its depth. That leaves about 17 mm to each edge of the rail. A single Domino lets the rail pivot a little on the leg until the glue sets, so clamp across the legs and check the frame is square; a ⅛″ brass pin through the leg would add insurance. Dry-fit on scrap.
 - **Spigot height and reach** are as in the X stand's *Open questions*: the nozzle underside is ¼″ above the seat, its reach about 2⅝″ (**est.**). Check that the cup circle lands on the plank under it.
 - **Hardware:** the wall anchor and the cork pads aren't in the cut list, and neither is the glue (Titebond III).
 
