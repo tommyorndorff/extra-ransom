@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0in" height="18.0in" viewBox="0 0 2400 1800" role="img" aria-label="CASE, JOINT, CUT LIST">
+<title>CASE, JOINT, CUT LIST</title><style>
+  text{font-family:'Helvetica Neue',Arial,sans-serif;fill:#111}
+  .o{fill:#fff;stroke:#111;stroke-width:1.8;stroke-linejoin:round}
+  .l{fill:none;stroke:#111;stroke-width:1.8;stroke-linejoin:round}
+  .f{fill:none;stroke:#111;stroke-width:1}
+  .h{fill:none;stroke:#444;stroke-width:1.1;stroke-dasharray:7 4}
+  .c{fill:none;stroke:#666;stroke-width:.8;stroke-dasharray:16 4 4 4}
+  .m{fill:#e4e4e4;stroke:#111;stroke-width:1.3}
+  .s{fill:#f1f1f1;stroke:#111;stroke-width:1.8}
+  .d{fill:none;stroke:#333;stroke-width:.8}
+  .b{fill:none;stroke:#111;stroke-width:3}
+  .t{font-size:14px} .n{font-size:14px} .v{font-size:23px;font-style:italic}
+  .k{font-size:15px;font-weight:600} .T{font-size:36px;font-weight:700} .S{font-size:22px;font-weight:600}
+</style>
+<defs><marker id="a" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="11" markerHeight="7"
+ markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,3 L0,6 z" fill="#333"/></marker></defs><rect width="2400" height="1800" fill="#fff"/>
+<rect class="b" x="50.0" y="50.0" width="2300.0" height="1700.0"/>
+<line class="b" x1="1180.0" y1="1640.0" x2="2350.0" y2="1640.0" />
+<line class="b" x1="1180.0" y1="1640.0" x2="1180.0" y2="1750.0" />
+<line class="b" x1="1830.0" y1="1640.0" x2="1830.0" y2="1750.0" />
+<line class="b" x1="2210.0" y1="1640.0" x2="2210.0" y2="1750.0" />
+<text class="T" x="1205.0" y="1688.0" text-anchor="start">CABINET-BASE WORKBENCH</text>
+<text class="n" x="1205.0" y="1720.0" text-anchor="start">60″ × 24″ × 35″. Designed, not built. All sizes in inches.</text>
+<text class="S" x="1850.0" y="1680.0" text-anchor="start">CASE, JOINT, CUT LIST</text>
+<text class="n" x="1850.0" y="1706.0" text-anchor="start">Case 3″ = 1′-0″ (1:4); joint 6″ = 1′-0″ (1:2)</text>
+<text class="n" x="1850.0" y="1728.0" text-anchor="start">at full size, 24″ × 18″. 2026-12-22</text>
+<text class="n" x="2280.0" y="1680.0" text-anchor="middle">SHEET</text>
+<text class="T" x="2280.0" y="1722.0" text-anchor="middle">3 of 3</text>
+<rect class="o" x="190.0" y="227.5" width="809.4" height="462.5"/>
+<line class="l" x1="190.0" y1="671.2" x2="999.4" y2="671.2" />
+<line class="l" x1="190.0" y1="246.2" x2="999.4" y2="246.2" />
+<line class="l" x1="208.8" y1="671.2" x2="208.8" y2="246.2" />
+<line class="l" x1="585.3" y1="671.2" x2="585.3" y2="246.2" />
+<line class="l" x1="604.1" y1="671.2" x2="604.1" y2="246.2" />
+<line class="l" x1="980.6" y1="671.2" x2="980.6" y2="246.2" />
+<rect class="f" x="210.3" y="247.8" width="373.4" height="62.5"/>
+<circle class="m" cx="397.0" cy="279.1" r="10.0"/>
+<rect class="f" x="210.3" y="311.9" width="373.4" height="75.0"/>
+<circle class="m" cx="397.0" cy="349.4" r="10.0"/>
+<rect class="f" x="210.3" y="388.4" width="373.4" height="87.5"/>
+<circle class="m" cx="397.0" cy="432.2" r="10.0"/>
+<rect class="f" x="210.3" y="477.5" width="373.4" height="90.6"/>
+<circle class="m" cx="397.0" cy="522.8" r="10.0"/>
+<rect class="f" x="210.3" y="569.7" width="373.4" height="100.0"/>
+<circle class="m" cx="397.0" cy="619.7" r="10.0"/>
+<rect class="f" x="605.6" y="247.8" width="373.4" height="112.5"/>
+<circle class="m" cx="792.3" cy="304.1" r="10.0"/>
+<rect class="f" x="605.6" y="361.9" width="373.4" height="137.5"/>
+<circle class="m" cx="792.3" cy="430.6" r="10.0"/>
+<rect class="f" x="605.6" y="500.9" width="373.4" height="168.8"/>
+<circle class="m" cx="792.3" cy="585.3" r="10.0"/>
+<line class="d" x1="185.0" y1="247.8" x2="149.0" y2="247.8" />
+<line class="d" x1="185.0" y1="310.3" x2="149.0" y2="310.3" />
+<line class="d" x1="155.0" y1="247.8" x2="155.0" y2="310.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="150.0" y="279.1" text-anchor="middle" transform="rotate(-90 150.0 279.1)">2½″</text>
+<line class="d" x1="185.0" y1="311.9" x2="149.0" y2="311.9" />
+<line class="d" x1="185.0" y1="386.9" x2="149.0" y2="386.9" />
+<line class="d" x1="155.0" y1="311.9" x2="155.0" y2="386.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="150.0" y="349.4" text-anchor="middle" transform="rotate(-90 150.0 349.4)">3″</text>
+<line class="d" x1="185.0" y1="388.4" x2="149.0" y2="388.4" />
+<line class="d" x1="185.0" y1="475.9" x2="149.0" y2="475.9" />
+<line class="d" x1="155.0" y1="388.4" x2="155.0" y2="475.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="150.0" y="432.2" text-anchor="middle" transform="rotate(-90 150.0 432.2)">3½″</text>
+<line class="d" x1="185.0" y1="477.5" x2="149.0" y2="477.5" />
+<line class="d" x1="185.0" y1="568.1" x2="149.0" y2="568.1" />
+<line class="d" x1="155.0" y1="477.5" x2="155.0" y2="568.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="150.0" y="522.8" text-anchor="middle" transform="rotate(-90 150.0 522.8)">3⅝″</text>
+<line class="d" x1="185.0" y1="569.7" x2="149.0" y2="569.7" />
+<line class="d" x1="185.0" y1="669.7" x2="149.0" y2="669.7" />
+<line class="d" x1="155.0" y1="569.7" x2="155.0" y2="669.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="150.0" y="619.7" text-anchor="middle" transform="rotate(-90 150.0 619.7)">4″</text>
+<line class="d" x1="1004.4" y1="247.8" x2="1040.4" y2="247.8" />
+<line class="d" x1="1004.4" y1="360.3" x2="1040.4" y2="360.3" />
+<line class="d" x1="1034.4" y1="247.8" x2="1034.4" y2="360.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1029.4" y="304.1" text-anchor="middle" transform="rotate(-90 1029.4 304.1)">4½″</text>
+<line class="d" x1="1004.4" y1="361.9" x2="1040.4" y2="361.9" />
+<line class="d" x1="1004.4" y1="499.4" x2="1040.4" y2="499.4" />
+<line class="d" x1="1034.4" y1="361.9" x2="1034.4" y2="499.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1029.4" y="430.6" text-anchor="middle" transform="rotate(-90 1029.4 430.6)">5½″</text>
+<line class="d" x1="1004.4" y1="500.9" x2="1040.4" y2="500.9" />
+<line class="d" x1="1004.4" y1="669.7" x2="1040.4" y2="669.7" />
+<line class="d" x1="1034.4" y1="500.9" x2="1034.4" y2="669.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1029.4" y="585.3" text-anchor="middle" transform="rotate(-90 1029.4 585.3)">6¾″</text>
+<line class="d" x1="185.0" y1="227.5" x2="94.0" y2="227.5" />
+<line class="d" x1="185.0" y1="690.0" x2="94.0" y2="690.0" />
+<line class="d" x1="100.0" y1="227.5" x2="100.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="95.0" y="458.8" text-anchor="middle" transform="rotate(-90 95.0 458.8)">18½″</text>
+<line class="d" x1="190.0" y1="222.5" x2="190.0" y2="196.5" />
+<line class="d" x1="208.8" y1="222.5" x2="208.8" y2="196.5" />
+<line class="d" x1="170.0" y1="202.5" x2="190.0" y2="202.5" marker-end="url(#a)"/>
+<line class="d" x1="228.8" y1="202.5" x2="208.8" y2="202.5" marker-end="url(#a)"/>
+<text class="t" x="232.8" y="207.5" text-anchor="start">¾″</text>
+<line class="d" x1="208.8" y1="695.0" x2="208.8" y2="726.0" />
+<line class="d" x1="585.3" y1="695.0" x2="585.3" y2="726.0" />
+<line class="d" x1="208.8" y1="720.0" x2="585.3" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="397.0" y="715.0" text-anchor="middle">15-1/16″</text>
+<line class="d" x1="604.1" y1="695.0" x2="604.1" y2="726.0" />
+<line class="d" x1="980.6" y1="695.0" x2="980.6" y2="726.0" />
+<line class="d" x1="604.1" y1="720.0" x2="980.6" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="792.3" y="715.0" text-anchor="middle">15-1/16″</text>
+<line class="d" x1="190.0" y1="695.0" x2="190.0" y2="758.0" />
+<line class="d" x1="999.4" y1="695.0" x2="999.4" y2="758.0" />
+<line class="d" x1="190.0" y1="752.0" x2="999.4" y2="752.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="594.7" y="747.0" text-anchor="middle">32⅜″</text>
+<text class="v" x="594.7" y="795.0" text-anchor="middle">Drawer Case, Front View</text>
+<text class="n" x="594.7" y="815.0" text-anchor="middle">¾″ plywood; drawer fronts 14-15/16″ wide; 1/16″ reveals</text>
+<rect class="s" x="1190.0" y="246.2" width="12.5" height="425.0"/>
+<rect class="s" x="1190.0" y="671.2" width="550.0" height="18.8"/>
+<rect class="s" x="1190.0" y="227.5" width="550.0" height="18.8"/>
+<rect class="f" x="1240.0" y="247.8" width="500.0" height="62.5"/>
+<line class="f" x1="1721.2" y1="310.3" x2="1721.2" y2="247.8" />
+<rect class="f" x="1240.0" y="311.9" width="500.0" height="75.0"/>
+<line class="f" x1="1721.2" y1="386.9" x2="1721.2" y2="311.9" />
+<rect class="f" x="1240.0" y="388.4" width="500.0" height="87.5"/>
+<line class="f" x1="1721.2" y1="475.9" x2="1721.2" y2="388.4" />
+<rect class="f" x="1240.0" y="477.5" width="500.0" height="90.6"/>
+<line class="f" x1="1721.2" y1="568.1" x2="1721.2" y2="477.5" />
+<rect class="f" x="1240.0" y="569.7" width="500.0" height="100.0"/>
+<line class="f" x1="1721.2" y1="669.7" x2="1721.2" y2="569.7" />
+<rect class="h" x="1240.0" y="269.7" width="481.2" height="18.8"/>
+<line class="d" x1="1745.0" y1="279.1" x2="1909.0" y2="279.1" />
+<line class="d" x1="1745.0" y1="690.0" x2="1909.0" y2="690.0" />
+<line class="d" x1="1903.0" y1="279.1" x2="1903.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1898.0" y="484.5" text-anchor="middle" transform="rotate(-90 1898.0 484.5)">16-7/16″</text>
+<rect class="h" x="1240.0" y="340.0" width="481.2" height="18.8"/>
+<line class="d" x1="1745.0" y1="349.4" x2="1877.0" y2="349.4" />
+<line class="d" x1="1745.0" y1="690.0" x2="1877.0" y2="690.0" />
+<line class="d" x1="1871.0" y1="349.4" x2="1871.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1866.0" y="519.7" text-anchor="middle" transform="rotate(-90 1866.0 519.7)">13⅝″</text>
+<rect class="h" x="1240.0" y="422.8" width="481.2" height="18.8"/>
+<line class="d" x1="1745.0" y1="432.2" x2="1845.0" y2="432.2" />
+<line class="d" x1="1745.0" y1="690.0" x2="1845.0" y2="690.0" />
+<line class="d" x1="1839.0" y1="432.2" x2="1839.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1834.0" y="561.1" text-anchor="middle" transform="rotate(-90 1834.0 561.1)">10-5/16″</text>
+<rect class="h" x="1240.0" y="513.4" width="481.2" height="18.8"/>
+<line class="d" x1="1745.0" y1="522.8" x2="1813.0" y2="522.8" />
+<line class="d" x1="1745.0" y1="690.0" x2="1813.0" y2="690.0" />
+<line class="d" x1="1807.0" y1="522.8" x2="1807.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1802.0" y="606.4" text-anchor="middle" transform="rotate(-90 1802.0 606.4)">6-11/16″</text>
+<rect class="h" x="1240.0" y="610.3" width="481.2" height="18.8"/>
+<line class="d" x1="1745.0" y1="619.7" x2="1781.0" y2="619.7" />
+<line class="d" x1="1745.0" y1="690.0" x2="1781.0" y2="690.0" />
+<line class="d" x1="1775.0" y1="619.7" x2="1775.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1770.0" y="654.8" text-anchor="middle" transform="rotate(-90 1770.0 654.8)">2-13/16″</text>
+<line class="d" x1="1190.0" y1="695.0" x2="1190.0" y2="758.0" />
+<line class="d" x1="1740.0" y1="695.0" x2="1740.0" y2="758.0" />
+<line class="d" x1="1190.0" y1="752.0" x2="1740.0" y2="752.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1465.0" y="747.0" text-anchor="middle">22″</text>
+<line class="d" x1="1240.0" y1="695.0" x2="1240.0" y2="726.0" />
+<line class="d" x1="1740.0" y1="695.0" x2="1740.0" y2="726.0" />
+<line class="d" x1="1240.0" y1="720.0" x2="1740.0" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1490.0" y="715.0" text-anchor="middle">20″</text>
+<line class="d" x1="1190.0" y1="222.5" x2="1190.0" y2="196.5" />
+<line class="d" x1="1202.5" y1="222.5" x2="1202.5" y2="196.5" />
+<line class="d" x1="1170.0" y1="202.5" x2="1190.0" y2="202.5" marker-end="url(#a)"/>
+<line class="d" x1="1222.5" y1="202.5" x2="1202.5" y2="202.5" marker-end="url(#a)"/>
+<text class="t" x="1226.5" y="207.5" text-anchor="start">½″</text>
+<text class="v" x="1465.0" y="795.0" text-anchor="middle">Section, Left Bank</text>
+<text class="n" x="1465.0" y="815.0" text-anchor="middle">front at the right; runners dashed, heights to their centres</text>
+<text class="n" x="1465.0" y="835.0" text-anchor="middle">Right-bank runner centres: 4-3/16″, 11⅜″, 15-7/16″</text>
+<rect class="s" x="260.0" y="1115.0" width="250.0" height="175.0"/>
+<rect class="o" x="341.2" y="1218.1" width="87.5" height="71.9"/>
+<polygon class="o" points="460.0,1183.8 510.0,1183.8 510.0,1202.5 770.0,1202.5 770.0,1115.0 510.0,1115.0 510.0,1133.8 460.0,1133.8"/>
+<rect class="f" x="591.2" y="1115.0" width="50.0" height="75.0"/>
+<rect class="m" x="592.2" y="1077.5" width="48.0" height="106.2"/>
+<rect class="f" x="260.0" y="1144.7" width="356.2" height="28.1"/>
+<rect class="m" x="260.0" y="1146.2" width="393.8" height="25.0"/>
+<rect class="m" x="253.8" y="1128.8" width="6.2" height="60.0"/>
+<rect class="m" x="238.1" y="1140.0" width="15.6" height="37.5"/>
+<line class="d" x1="260.0" y1="1295.0" x2="260.0" y2="1334.0" />
+<line class="d" x1="510.0" y1="1295.0" x2="510.0" y2="1334.0" />
+<line class="d" x1="260.0" y1="1328.0" x2="510.0" y2="1328.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="385.0" y="1323.0" text-anchor="middle">5″</text>
+<line class="d" x1="510.0" y1="1207.5" x2="510.0" y2="1248.5" />
+<line class="d" x1="616.2" y1="1207.5" x2="616.2" y2="1248.5" />
+<line class="d" x1="510.0" y1="1242.5" x2="616.2" y2="1242.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="563.1" y="1237.5" text-anchor="middle">2⅛″</text>
+<line class="d" x1="775.0" y1="1202.5" x2="816.0" y2="1202.5" />
+<line class="d" x1="775.0" y1="1290.0" x2="816.0" y2="1290.0" />
+<line class="d" x1="810.0" y1="1202.5" x2="810.0" y2="1290.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="805.0" y="1246.2" text-anchor="middle" transform="rotate(-90 805.0 1246.2)">1¾″</text>
+<line class="d" x1="775.0" y1="1115.0" x2="816.0" y2="1115.0" />
+<line class="d" x1="775.0" y1="1202.5" x2="816.0" y2="1202.5" />
+<line class="d" x1="810.0" y1="1115.0" x2="810.0" y2="1202.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="805.0" y="1158.8" text-anchor="middle" transform="rotate(-90 805.0 1158.8)">1¾″</text>
+<line class="d" x1="336.2" y1="1218.1" x2="315.2" y2="1218.1" />
+<line class="d" x1="336.2" y1="1290.0" x2="315.2" y2="1290.0" />
+<line class="d" x1="321.2" y1="1218.1" x2="321.2" y2="1290.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="316.2" y="1254.1" text-anchor="middle" transform="rotate(-90 316.2 1254.1)">1-7/16″</text>
+<line class="d" x1="460.0" y1="1110.0" x2="460.0" y2="1081.0" />
+<line class="d" x1="510.0" y1="1110.0" x2="510.0" y2="1081.0" />
+<line class="d" x1="460.0" y1="1087.0" x2="510.0" y2="1087.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="485.0" y="1082.0" text-anchor="middle">1″</text>
+<line class="d" x1="690.2" y1="1075.0" x2="640.2" y2="1095.0" marker-end="url(#a)"/>
+<text class="n" x="695.2" y="1080.0" text-anchor="start">barrel nut</text>
+<line class="d" x1="310.0" y1="1071.2" x2="290.0" y2="1146.2" marker-end="url(#a)"/>
+<text class="n" x="315.0" y="1076.2" text-anchor="start">½″ × 8″ bolt</text>
+<line class="d" x1="535.0" y1="1343.0" x2="385.0" y2="1255.0" marker-end="url(#a)"/>
+<text class="n" x="540.0" y="1348.0" text-anchor="start">Crisscross mortise</text>
+<text class="v" x="490.0" y="1415.0" text-anchor="middle">Vise Leg and Front Stretcher</text>
+<text class="n" x="490.0" y="1435.0" text-anchor="middle">section at the bolt, looking down; front face at the bottom</text>
+<text class="k" x="1010.0" y="930.0" text-anchor="start">CUT LIST (finished sizes; tenons included)</text>
+<text class="k" x="1010.0" y="958.0" text-anchor="start">Qty</text>
+<text class="k" x="1120.0" y="958.0" text-anchor="start">Part</text>
+<text class="k" x="1560.0" y="958.0" text-anchor="start">T</text>
+<text class="k" x="1700.0" y="958.0" text-anchor="start">W</text>
+<text class="k" x="1850.0" y="958.0" text-anchor="start">L</text>
+<text class="k" x="2010.0" y="958.0" text-anchor="start">Stock</text>
+<line class="f" x1="1010.0" y1="965.0" x2="2130.0" y2="965.0" />
+<text class="n" x="1010.0" y="983.0" text-anchor="start">15</text>
+<text class="n" x="1120.0" y="983.0" text-anchor="start">Top strips (on edge)</text>
+<text class="n" x="1560.0" y="983.0" text-anchor="start">1⅝″</text>
+<text class="n" x="1700.0" y="983.0" text-anchor="start">3″</text>
+<text class="n" x="1850.0" y="983.0" text-anchor="start">60″</text>
+<text class="n" x="2010.0" y="983.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1008.0" text-anchor="start">2</text>
+<text class="n" x="1120.0" y="1008.0" text-anchor="start">Vise-leg plies</text>
+<text class="n" x="1560.0" y="1008.0" text-anchor="start">1¾″</text>
+<text class="n" x="1700.0" y="1008.0" text-anchor="start">5″</text>
+<text class="n" x="1850.0" y="1008.0" text-anchor="start">33½″</text>
+<text class="n" x="2010.0" y="1008.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1033.0" text-anchor="start">2</text>
+<text class="n" x="1120.0" y="1033.0" text-anchor="start">Front plain-leg plies</text>
+<text class="n" x="1560.0" y="1033.0" text-anchor="start">1¾″</text>
+<text class="n" x="1700.0" y="1033.0" text-anchor="start">3″</text>
+<text class="n" x="1850.0" y="1033.0" text-anchor="start">33½″</text>
+<text class="n" x="2010.0" y="1033.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1058.0" text-anchor="start">4</text>
+<text class="n" x="1120.0" y="1058.0" text-anchor="start">Rear-leg plies</text>
+<text class="n" x="1560.0" y="1058.0" text-anchor="start">1¾″</text>
+<text class="n" x="1700.0" y="1058.0" text-anchor="start">3″</text>
+<text class="n" x="1850.0" y="1058.0" text-anchor="start">32″</text>
+<text class="n" x="2010.0" y="1058.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1083.0" text-anchor="start">4</text>
+<text class="n" x="1120.0" y="1083.0" text-anchor="start">End rails</text>
+<text class="n" x="1560.0" y="1083.0" text-anchor="start">1¾″</text>
+<text class="n" x="1700.0" y="1083.0" text-anchor="start">3½″</text>
+<text class="n" x="1850.0" y="1083.0" text-anchor="start">22″</text>
+<text class="n" x="2010.0" y="1083.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1108.0" text-anchor="start">2</text>
+<text class="n" x="1120.0" y="1108.0" text-anchor="start">Long stretchers</text>
+<text class="n" x="1560.0" y="1108.0" text-anchor="start">1¾″</text>
+<text class="n" x="1700.0" y="1108.0" text-anchor="start">3½″</text>
+<text class="n" x="1850.0" y="1108.0" text-anchor="start">34½″</text>
+<text class="n" x="2010.0" y="1108.0" text-anchor="start">8/4</text>
+<text class="n" x="1010.0" y="1133.0" text-anchor="start">1</text>
+<text class="n" x="1120.0" y="1133.0" text-anchor="start">Chop (cut long)</text>
+<text class="n" x="1560.0" y="1133.0" text-anchor="start">2½″</text>
+<text class="n" x="1700.0" y="1133.0" text-anchor="start">8″</text>
+<text class="n" x="1850.0" y="1133.0" text-anchor="start">37½″</text>
+<text class="n" x="2010.0" y="1133.0" text-anchor="start">12/4</text>
+<text class="n" x="1010.0" y="1158.0" text-anchor="start">16</text>
+<text class="n" x="1120.0" y="1158.0" text-anchor="start">Drawer runners</text>
+<text class="n" x="1560.0" y="1158.0" text-anchor="start">9/16″</text>
+<text class="n" x="1700.0" y="1158.0" text-anchor="start">¾″</text>
+<text class="n" x="1850.0" y="1158.0" text-anchor="start">19¼″</text>
+<text class="n" x="2010.0" y="1158.0" text-anchor="start">4/4</text>
+<text class="n" x="1010.0" y="1183.0" text-anchor="start">8</text>
+<text class="n" x="1120.0" y="1183.0" text-anchor="start">Drawer fronts</text>
+<text class="n" x="1560.0" y="1183.0" text-anchor="start">¾″</text>
+<text class="n" x="1700.0" y="1183.0" text-anchor="start">each height</text>
+<text class="n" x="1850.0" y="1183.0" text-anchor="start">14-15/16″</text>
+<text class="n" x="2010.0" y="1183.0" text-anchor="start">4/4</text>
+<text class="n" x="1010.0" y="1208.0" text-anchor="start">16</text>
+<text class="n" x="1120.0" y="1208.0" text-anchor="start">Drawer sides</text>
+<text class="n" x="1560.0" y="1208.0" text-anchor="start">⅝″</text>
+<text class="n" x="1700.0" y="1208.0" text-anchor="start">each height</text>
+<text class="n" x="1850.0" y="1208.0" text-anchor="start">20″</text>
+<text class="n" x="2010.0" y="1208.0" text-anchor="start">4/4</text>
+<text class="n" x="1010.0" y="1233.0" text-anchor="start">8</text>
+<text class="n" x="1120.0" y="1233.0" text-anchor="start">Drawer backs</text>
+<text class="n" x="1560.0" y="1233.0" text-anchor="start">⅝″</text>
+<text class="n" x="1700.0" y="1233.0" text-anchor="start">height less ¾″</text>
+<text class="n" x="1850.0" y="1233.0" text-anchor="start">14-5/16″</text>
+<text class="n" x="2010.0" y="1233.0" text-anchor="start">4/4</text>
+<text class="n" x="1010.0" y="1258.0" text-anchor="start">2</text>
+<text class="n" x="1120.0" y="1258.0" text-anchor="start">Case top and bottom</text>
+<text class="n" x="1560.0" y="1258.0" text-anchor="start">¾″</text>
+<text class="n" x="1700.0" y="1258.0" text-anchor="start">22″</text>
+<text class="n" x="1850.0" y="1258.0" text-anchor="start">32⅜″</text>
+<text class="n" x="2010.0" y="1258.0" text-anchor="start">¾ ply</text>
+<text class="n" x="1010.0" y="1283.0" text-anchor="start">3</text>
+<text class="n" x="1120.0" y="1283.0" text-anchor="start">Case sides and divider</text>
+<text class="n" x="1560.0" y="1283.0" text-anchor="start">¾″</text>
+<text class="n" x="1700.0" y="1283.0" text-anchor="start">21½″</text>
+<text class="n" x="1850.0" y="1283.0" text-anchor="start">17″</text>
+<text class="n" x="2010.0" y="1283.0" text-anchor="start">¾ ply</text>
+<text class="n" x="1010.0" y="1308.0" text-anchor="start">1</text>
+<text class="n" x="1120.0" y="1308.0" text-anchor="start">Case back (between top and bottom)</text>
+<text class="n" x="1560.0" y="1308.0" text-anchor="start">½″</text>
+<text class="n" x="1700.0" y="1308.0" text-anchor="start">17″</text>
+<text class="n" x="1850.0" y="1308.0" text-anchor="start">32⅜″</text>
+<text class="n" x="2010.0" y="1308.0" text-anchor="start">½ ply</text>
+<text class="n" x="1010.0" y="1333.0" text-anchor="start">8</text>
+<text class="n" x="1120.0" y="1333.0" text-anchor="start">Drawer bottoms</text>
+<text class="n" x="1560.0" y="1333.0" text-anchor="start">¼″</text>
+<text class="n" x="1700.0" y="1333.0" text-anchor="start">19½″</text>
+<text class="n" x="1850.0" y="1333.0" text-anchor="start">14-5/16″</text>
+<text class="n" x="2010.0" y="1333.0" text-anchor="start">¼ ply</text>
+<text class="n" x="1010.0" y="1367.0" text-anchor="start">Drawer heights: left 2½″, 3″, 3½″, 3⅝″, 4″; right 4½″, 5½″, 6¾″</text>
+<text class="n" x="1010.0" y="1391.0" text-anchor="start">Top strips are 1.6″ thick exactly, to total 24″.</text>
+</svg>
