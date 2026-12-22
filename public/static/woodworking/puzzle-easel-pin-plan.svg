@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1420" width="1200" height="1420" role="img" aria-label="Underside plan of the puzzle easel board: the pivot pins 1 15/16 inches in from each outside edge and 1 1/4 inches from the high edge, with the cheeks, screws and folded arm">
+<title>Underside plan of the puzzle easel board: the pivot pins 1 15/16 inches in from each outside edge and 1 1/4 inches from the high edge, with the cheeks, screws and folded arm</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .ply{fill:#c9a36a;stroke:#4a3320;stroke-width:1.3}
+  .felt{fill:#9aa3a6;stroke:#4d5558;stroke-width:1}
+  .ang{stroke:#b0452b;stroke-width:1.3;fill:none}
+  .angt{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .ghost{fill:none;stroke:#8a7a68;stroke-width:1.1;stroke-dasharray:6 4}
+  .puz{fill:#e8f0e6;stroke:#4f7a4a;stroke-width:1.2;stroke-dasharray:6 3}
+  .brass{fill:#c9a24a;stroke:#6b5420;stroke-width:1}
+  .oak{fill:#d9b98a;stroke:#7a5a2c;stroke-width:1}
+  .print{fill:#9fb8c8;stroke:#34505f;stroke-width:1}
+  .tray{fill:#dde7ee;stroke:#3d5a73;stroke-width:1.2}
+  .beyond{fill:#f6efe3;stroke:#9a8a7a;stroke-width:1.1}
+  .relief{fill:#d9c9b0;stroke:#6b5a48;stroke-width:1.1;stroke-dasharray:4 3}
+</style>
+<rect class="bg" width="1200" height="1420"/>
+<text class="h" x="20.0" y="30.0" text-anchor="start">PUZZLE EASEL: WHERE THE PIVOT PINS GO (UNDERSIDE OF THE BOARD)</text>
+<text class="n" x="20.0" y="50.0" text-anchor="start">The board lies face down on the bench, low (hinged) edge at the bottom, high edge at the top. Measure from the board's OUTSIDE faces.</text>
+<text class="n" x="20.0" y="66.0" text-anchor="start">Pin centre: 1 15/16″ in from the side edge, 22¾″ up from the low edge's outside face (1¼″ down from the high edge). Same on the other side, mirrored.</text>
+<rect class="wood" x="90.0" y="140.0" width="768.0" height="576.0" />
+<rect class="hid" x="105.0" y="155.0" width="738.0" height="546.0"/>
+<line class="ang" x1="90.0" y1="170.0" x2="858.0" y2="170.0" stroke-dasharray="8 4"/>
+<text class="angt" x="474.0" y="188.0" text-anchor="middle">pivot axis: one line across the board, 22¾″ up from the low edge</text>
+<rect class="ghost" x="118.5" y="161.0" width="36.0" height="309.0" fill="none"/>
+<rect class="brass" x="122.2" y="161.0" width="9.0" height="37.5" fill="#cfa86a" stroke="#6b5420"/>
+<rect class="brass" x="141.8" y="161.0" width="9.0" height="37.5" fill="#cfa86a" stroke="#6b5420"/>
+<line x1="121.5" y1="170.0" x2="151.5" y2="170.0" stroke="#6b5420" stroke-width="3"/>
+<circle cx="136.5" cy="170.0" r="3" fill="#1f5fa8"/>
+<rect class="ghost" x="793.5" y="161.0" width="36.0" height="309.0" fill="none"/>
+<rect class="brass" x="797.2" y="161.0" width="9.0" height="37.5" fill="#cfa86a" stroke="#6b5420"/>
+<rect class="brass" x="816.8" y="161.0" width="9.0" height="37.5" fill="#cfa86a" stroke="#6b5420"/>
+<line x1="796.5" y1="170.0" x2="826.5" y2="170.0" stroke="#6b5420" stroke-width="3"/>
+<circle cx="811.5" cy="170.0" r="3" fill="#1f5fa8"/>
+<text class="n" x="474.0" y="446.0" text-anchor="middle">folded arm and rod (dashed): the arm hangs 10¼″ from the low edge to its foot; rod at 11″</text>
+<text class="t" x="474.0" y="738.0" text-anchor="middle">LOW EDGE: the hinge line (outside face of the board's low rail)</text>
+<text class="t" x="474.0" y="84.0" text-anchor="middle">HIGH EDGE (far edge): the prop pivots near here</text>
+<line class="ext" x1="90.0" y1="114.0" x2="90.0" y2="170.0"/>
+<line class="ext" x1="136.5" y1="114.0" x2="136.5" y2="170.0"/>
+<line class="dim" x1="90.0" y1="114.0" x2="136.5" y2="114.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="113.2" y="108.0" text-anchor="middle">1 15/16″ to the pin</text>
+<line class="ext" x1="811.5" y1="114.0" x2="811.5" y2="170.0"/>
+<line class="ext" x1="858.0" y1="114.0" x2="858.0" y2="170.0"/>
+<line class="dim" x1="811.5" y1="114.0" x2="858.0" y2="114.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="834.8" y="108.0" text-anchor="middle">1 15/16″ to the pin</text>
+<line class="ext" x1="50.0" y1="716.0" x2="90.0" y2="716.0"/>
+<line class="ext" x1="50.0" y1="170.0" x2="90.0" y2="170.0"/>
+<line class="dim" x1="50.0" y1="716.0" x2="50.0" y2="170.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(42.0,443.0) rotate(-90)" text-anchor="middle">22¾″ from the low edge</text>
+<line class="ext" x1="858.0" y1="140.0" x2="898.0" y2="140.0"/>
+<line class="ext" x1="858.0" y1="170.0" x2="898.0" y2="170.0"/>
+<line class="dim" x1="898.0" y1="140.0" x2="898.0" y2="170.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="906.0" y="160.0" text-anchor="start">1¼″</text>
+<text class="n" x="906.0" y="176.0" text-anchor="start">to the high edge</text>
+<line class="ext" x1="90.0" y1="716.0" x2="90.0" y2="762.0"/>
+<line class="ext" x1="858.0" y1="716.0" x2="858.0" y2="762.0"/>
+<line class="dim" x1="90.0" y1="762.0" x2="858.0" y2="762.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="474.0" y="778.0" text-anchor="middle">32″ board, outside to outside; the two pins are 28⅛″ apart</text>
+<text class="h" x="20" y="850">CORNER DETAIL, TO SCALE (a high-edge corner; the other side is the mirror image)</text>
+<rect class="wood" x="90.0" y="1000.0" width="430.0" height="360.0"/>
+<rect class="hid" x="152.5" y="1062.5" width="367.5" height="297.5"/>
+<line class="ext" x1="190.0" y1="1100.0" x2="520.0" y2="1100.0"/>
+<line class="ext" x1="190.0" y1="1100.0" x2="190.0" y2="1360.0"/>
+<rect class="ghost" x="208.8" y="1087.5" width="150.0" height="272.5" fill="none"/>
+<rect x="224.4" y="1087.5" width="37.5" height="156.2" fill="#cfa86a" stroke="#6b5420" stroke-width="1.3"/>
+<circle cx="243.1" cy="1180.0" r="7.5" fill="#fff" stroke="#6b5420" stroke-width="1.2"/>
+<circle cx="243.1" cy="1220.0" r="7.5" fill="#fff" stroke="#6b5420" stroke-width="1.2"/>
+<rect x="305.6" y="1087.5" width="37.5" height="156.2" fill="#cfa86a" stroke="#6b5420" stroke-width="1.3"/>
+<circle cx="324.4" cy="1180.0" r="7.5" fill="#fff" stroke="#6b5420" stroke-width="1.2"/>
+<circle cx="324.4" cy="1220.0" r="7.5" fill="#fff" stroke="#6b5420" stroke-width="1.2"/>
+<rect x="265.0" y="1087.5" width="37.5" height="132.8" fill="none" stroke="#7a6a5a" stroke-dasharray="5 3"/>
+<line x1="221.2" y1="1125.0" x2="346.2" y2="1125.0" stroke="#6b5420" stroke-width="5"/>
+<circle cx="283.8" cy="1125.0" r="4" fill="#1f5fa8"/>
+<line class="ang" x1="283.8" y1="1000.0" x2="283.8" y2="1360.0" stroke-dasharray="8 4"/>
+<line class="ext" x1="90.0" y1="912.0" x2="90.0" y2="1000.0"/>
+<line class="ext" x1="208.8" y1="912.0" x2="208.8" y2="1100.0"/>
+<line class="dim" x1="90.0" y1="912.0" x2="208.8" y2="912.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="218.8" y="916.0" text-anchor="start">1 3/16″ to the arm's outer face</text>
+<line class="ext" x1="90.0" y1="942.0" x2="90.0" y2="1000.0"/>
+<line class="ext" x1="224.4" y1="942.0" x2="224.4" y2="1100.0"/>
+<line class="dim" x1="90.0" y1="942.0" x2="224.4" y2="942.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="234.4" y="946.0" text-anchor="start">1 11/32″ to the outer cheek's outer face</text>
+<line class="ext" x1="90.0" y1="972.0" x2="90.0" y2="1000.0"/>
+<line class="ext" x1="283.8" y1="972.0" x2="283.8" y2="1125.0"/>
+<line class="dim" x1="90.0" y1="972.0" x2="283.8" y2="972.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="293.8" y="976.0" text-anchor="start">1 15/16″ to the PIN centre</text>
+<text class="n" x="80.0" y="970.0" text-anchor="end">outside edge</text>
+<line class="ext" x1="42.0" y1="1087.5" x2="90.0" y2="1087.5"/>
+<line class="ext" x1="42.0" y1="1125.0" x2="90.0" y2="1125.0"/>
+<line class="dim" x1="42.0" y1="1000.0" x2="42.0" y2="1125.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<line class="ext" x1="42.0" y1="1000.0" x2="90.0" y2="1000.0"/>
+<text class="t" transform="translate(34.0,1062.5) rotate(-90)" text-anchor="middle">1¼″ to the pin</text>
+<line class="ext" x1="343.8" y1="1125.0" x2="554.0" y2="1031.0"/>
+<text class="t" x="560.0" y="1035.0" text-anchor="start">Pin: 3/16″ brass rod, 1 1/4″ long, centred 1 15/16″ from the outside edge</text>
+<text class="n" x="560.0" y="1050.0" text-anchor="start">and 1¼″ down from the high edge. Epoxy it into the two cheeks; leave it free in the tongue.</text>
+<line class="ext" x1="343.1" y1="1155.0" x2="554.0" y2="1151.0"/>
+<text class="t" x="560.0" y="1155.0" text-anchor="start">Cheeks: two ⅜″ thick, 1 9/16″ long, 7/16″ apart</text>
+<text class="n" x="560.0" y="1170.0" text-anchor="start">(the arm's ⅜″ tongue plus 1/32″ clear each side). Outer faces 1 11/32″ and 2 17/32″ from the edge.</text>
+<text class="n" x="560.0" y="1185.0" text-anchor="start">The cheek's far end is 7/8″ from the high edge; its tail runs toward the hinge.</text>
+<line class="ext" x1="333.1" y1="1220.0" x2="554.0" y2="1261.0"/>
+<text class="t" x="560.0" y="1265.0" text-anchor="start">Screws: two #6 per cheek, 9/16″ and 15/16″ behind the pin (3/32″ pilots in the panel).</text>
+<text class="n" x="560.0" y="1280.0" text-anchor="start">Arm (dashed): 1½″ wide, outer face 1 3/16″ from the board's outside edge, so its centre line is the pin's.</text>
+<text class="n" x="20.0" y="1380.0" text-anchor="start">Mark the pin from the board's outside edge and the high edge's outside face, not from the frame's inner edge or the panel.</text>
+<text class="n" x="20.0" y="1398.0" text-anchor="start">Set both cheeks of a pair with the arm's tongue between them (paper shims or the printed spacer) before the epoxy sets, so the pin turns freely.</text>
+</svg>

@@ -30,6 +30,10 @@ Labels: **(stated)** from the brief or the retail box, **(chosen)** a design dec
 
 [![Pivot knuckle: brass pin through two cheeks and the arm's tongue](/static/woodworking/puzzle-easel-pivot.svg?v=20261223)](/static/woodworking/puzzle-easel-pivot.svg?v=20261223)
 
+Where the pins go, measured from the board's outside edges: **1 15/16″** in from each side edge and **22¾″** up from the low edge's outside face (**1¼″** down from the high edge), with the cheeks, screws and folded arm to scale. Regenerate with `python3 tools/woodworking/puzzle_easel_pin_plan.py`.
+
+[![Underside plan of the board: the pivot pins 1 15/16″ in from each side edge and 22¾″ up from the low edge, with a to-scale corner detail of the cheeks, screws and folded arm](/static/woodworking/puzzle-easel-pin-plan.svg?v=20261221)](/static/woodworking/puzzle-easel-pin-plan.svg?v=20261221)
+
 [![Lid stay: a brass chain each side stops the board at 100°](/static/woodworking/puzzle-easel-stay.svg?v=20261223)](/static/woodworking/puzzle-easel-stay.svg?v=20261223)
 
 Regenerate with `python3 tools/woodworking/puzzle_easel_drawings.py` (edit the constants, not the SVGs).
