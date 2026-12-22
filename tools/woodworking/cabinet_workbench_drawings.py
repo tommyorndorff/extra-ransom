@@ -49,8 +49,9 @@ BETWEEN = L - OVH_L - VLEG_W - LEG_W - OVH_R    # between the front legs = the c
 RAIL_T, RAIL_H = 1.75, 3.5        # end rails and long stretchers, from 8/4
 STR_Z = 4.0                       # underside of the long stretchers
 END_Z = 8.5                       # underside of the lower end rails (staggered above the stretchers)
-STR_TEN, END_TEN = 2.5, 2.5       # tenon lengths: stretcher into leg, end rail into leg
-TEN_T = 0.625                     # tenon thickness
+STR_TEN, END_TEN = 1.0, 2.5       # tenon lengths: stretcher into leg (dry, bolted), end rail into leg (drawbored)
+TEN_T = 0.625                     # end-rail tenon thickness
+STR_TEN_T = 1.0                   # stretcher tenon thickness (the bolt hole runs down its middle)
 STUB_T, STUB_L = 1.0, 1.5         # stub tenon on each front leg into the top: front to back, height
 STUB_W_V, STUB_W_P = 3.0, 2.0     # its width along the bench: vise leg, plain front leg
 STUB_Y = 2.0                      # stub tenon centre, from the front face
@@ -91,6 +92,15 @@ FLANGE_D = 3.5                    # front flange
 CRISS_TOP = TOP_H - CRISS_BELOW - CRISS_LEN          # mortise starts this far below the top (derived)
 SCREW_DROP = CRISS_TOP - SCREW_TO_CRISS              # screw centre below the top (derived maximum)
 
+# ---- Benchcrafted Barrel Nut Hardware, one per stretcher joint -----------------------------------
+BOLT_L, BOLT_D = 8.0, 0.5         # 1/2-13 x 8, from a dealer's listing of the set: measure before drilling
+BOLT_HOLE = 9 / 16                # Benchcrafted: drill 1/2, then open to 9/16 or 5/8 (stated)
+BOLT_PAST = 0.25                  # bolt end past the nut (stated)
+NUT_HOLE = 1.0                    # nut hole diameter (stated)
+NUT_L = 2.125                     # "over 2" (stated); exact length est.
+NUT_HOLE_DEPTH = 1.5              # blind, from the stretcher's inside face
+WASHER_T = 0.125                  # est.
+
 # ---- Veritas Inset Vise 05G31.01 instructions (stated); not fitted, the top is laid out for it ---
 INSET_L, INSET_W, INSET_DEPTH = 10.75, 3.0, 29 / 32
 INSET_TRAVEL, INSET_DOG_MAX = 4.0, 7.75
@@ -118,6 +128,10 @@ OPEN_H = CASE_H - 2 * PLY
 DR_W = BAY - 2 * REVEAL                          # drawer box and front width
 STR_Y = (LEG_T - RAIL_T, LEG_T)                  # rear stretcher, y range
 STF_Y = (W - LEG_T, W - LEG_T + RAIL_T)          # front stretcher: against the legs' inside face
+BOLT_Z = STR_Z + RAIL_H / 2                      # bolts run down the middle of each stretcher
+BOLT_Y = (STF_Y[0] + STF_Y[1]) / 2               # front pair; the rear pair mirrors it
+NUT_V = BOLT_L - WASHER_T - VLEG_W - BOLT_PAST - NUT_HOLE / 2    # shoulder to nut centre, vise leg
+NUT_P = BOLT_L - WASHER_T - LEG_W - BOLT_PAST - NUT_HOLE / 2     # same, the three plain legs
 RAIL_X = [(VX1 - RAIL_T, VX1), (RX0, RX0 + RAIL_T)]   # end rails, flush with the legs' inner faces
 INSET_X0 = L - INSET_END - INSET_L
 LAG_IN_TOP = LAG_L - (RAIL_H - LAG_CBORE)
@@ -173,12 +187,20 @@ def checks():
     assert CHOP_Z0 + 0.5 <= TOP_H - CRISS_TOP - CRISS_LEN + 1e-9, "under 1/2 of chop below its mortise"
     # joints in the vise leg stay out of the Crisscross mortise
     criss_back = W - CRISS_DEPTH                      # y of the mortise floor
-    st_ten_front = (STF_Y[0] + STF_Y[1]) / 2 + TEN_T / 2
+    st_ten_front = BOLT_Y + STR_TEN_T / 2
     assert criss_back - st_ten_front >= 0.5, "front stretcher tenon too close to the Crisscross mortise"
     end_ten_x0 = (RAIL_X[0][0] + RAIL_X[0][1]) / 2 - TEN_T / 2
     assert end_ten_x0 - (CX + CRISS_W / 2) >= 0.375, "end-rail tenon too close to the Crisscross mortise"
     assert END_Z - (STR_Z + RAIL_H) >= 0.75, "stretcher and end-rail mortises too close in height"
     assert STR_TEN <= LEG_W - 0.5 and END_TEN <= LEG_T - 0.75, "tenon too long for the leg"
+    # stretcher bolts and barrel nuts
+    assert (STR_TEN_T - BOLT_HOLE) / 2 >= 3 / 16, "bolt hole leaves too little stretcher tenon"
+    assert (RAIL_T - STR_TEN_T) / 2 >= 0.375, "stretcher tenon shoulders"
+    assert criss_back - (BOLT_Y + BOLT_HOLE / 2) >= 0.75, "bolt hole too close to the Crisscross mortise"
+    assert END_Z - (BOLT_Z + BOLT_HOLE / 2) >= 1.0, "bolt hole too close to the end-rail mortise"
+    assert min(NUT_V, NUT_P) - NUT_HOLE / 2 >= 1.5, "barrel nut too close to the stretcher's shoulder"
+    assert RAIL_T - NUT_HOLE_DEPTH >= 0.25 and NUT_HOLE_DEPTH > RAIL_T / 2 + BOLT_D / 2, "barrel-nut hole depth"
+    assert CASE_Z0 - (BOLT_Z + NUT_HOLE / 2) >= 1.0, "barrel nut too close to the case"
     # chop clears the drawers; stub tenons; peg holes
     assert CHOP_NECK_Z >= CASE_Z0 + CASE_H and TOP_H - CHOP_FULL > CHOP_NECK_Z, "chop neck must end above the case"
     assert CASE_X0 + PLY + REVEAL - (CX + CHOP_BOT_W / 2) >= 0.5, "chop covers the left drawer bank"
@@ -225,6 +247,20 @@ def chop_pts(c, zy):
             (c + b, zy(CHOP_Z0)), (c - b, zy(CHOP_Z0)), (c - b, zy(CHOP_NECK_Z)), (c - a, zy(TOP_H - CHOP_FULL))]
 
 
+def bolt_front(d, zy, face, leg_w, nut, sgn, stop=None):
+    """One stretcher bolt seen from the front, hidden. face = the leg's outer face; sgn = +1 runs right."""
+    end_x = face + sgn * (BOLT_L - WASHER_T)
+    nx = face + sgn * (leg_w + nut)
+    if stop is not None:
+        end_x = min(end_x, stop)
+    a, b = sorted((face, end_x))
+    d.rect(a, zy(BOLT_Z + BOLT_D / 2), b, zy(BOLT_Z - BOLT_D / 2), "outl")
+    if stop is None:
+        circle(d, nx, zy(BOLT_Z), NUT_HOLE / 2, "outl")
+    a, b = sorted((face, face - sgn * (WASHER_T + 5 / 16)))
+    d.rect(a, zy(BOLT_Z + 0.4), b, zy(BOLT_Z - 0.4), "metal")
+
+
 def runner_z(bank):
     """Runner centre heights above the case underside, top drawer first."""
     out, z = [], CASE_H - PLY
@@ -261,6 +297,8 @@ def front(path):
     d.rect(VX0, zy(LEG_LEN), VX1, zy(0), "leg")
     d.rect(RX0, zy(LEG_LEN), RX1, zy(0), "leg")
     d.rect(VX1, zy(STR_Z + RAIL_H), RX0, zy(STR_Z), "wood")
+    bolt_front(d, zy, VX0, VLEG_W, NUT_V, 1)
+    bolt_front(d, zy, RX1, LEG_W, NUT_P, -1)
     # case and drawers
     d.rect(CASE_X0, zy(CASE_Z0 + CASE_H), CASE_X0 + CASE_W, zy(CASE_Z0), "ply")
     for bank, x0, z1, z0, h in drawer_rects():
@@ -289,12 +327,14 @@ def front(path):
     d.text(d.x((HOLES[1] + HOLES[-1]) / 2), yt - 8, f"{len(HOLES)} × ¾″ dog holes, {frac(DOG_PITCH)} pitch (hidden)", "n")
     d.leader(d.x(INSET_X0 + INSET_L - 1), yt + 4, d.x(L + 1.5), yt - 22, "inset-vise pocket (later)", "start")
     d.leader(d.x((RX0 + RX1) / 2 + 0.4), d.y(zy(PEG_Z[1])), d.x(RX1 + 2), d.y(zy(PEG_Z[1])), "¾″ peg holes", "start")
-    d.leader(d.x(RX0 - 3), d.y(zy(STR_Z + RAIL_H / 2)), d.x(RX1 + 2), d.y(zy(STR_Z + RAIL_H / 2)) + 4,
+    d.leader(d.x(RX0 - 1), d.y(zy(STR_Z + 0.6)), d.x(RX1 + 2), d.y(zy(STR_Z + 0.6)) + 4,
              f"stretcher {frac(RAIL_T)} × {frac(RAIL_H)}, set back {frac(LEG_T - RAIL_T)}", "start")
     d.leader(d.x(RX0 - 1), d.y(zy(CASE_Z0 + CASE_H + GAP_OVER / 2)), d.x(RX1 + 2), d.y(zy(CASE_Z0 + CASE_H + GAP_OVER / 2)),
              f"{frac(GAP_OVER)} open shelf", "start")
     d.leader(d.x(CASE_X0 + CASE_W - 0.4), d.y(zy(CASE_Z0 + 6)), d.x(RX1 + 2), d.y(zy(CASE_Z0 + 6)),
              f"plywood case {frac(CASE_W)} × {frac(CASE_H)}", "start")
+    d.leader(d.x(VX0 - 0.4), d.y(zy(BOLT_Z)), d.x(VX0 - 3), d.y(zy(BOLT_Z)), f"½″ × {frac(BOLT_L)} bolt, barrel nut", "end")
+    d.text(d.x(VX0 - 3) - 3, d.y(zy(BOLT_Z)) + 16, "behind the stretcher", "n", "end")
     # dimensions
     base = d.y(zy(0)) + 24
     for a, b in ((0, VX0), (VX0, VX1), (VX1, RX0), (RX0, RX1), (RX1, L)):
@@ -374,6 +414,7 @@ def end(path):
         d.rect(LEG_T, zy(z0 + RAIL_H), W - LEG_T, zy(z0), "wood")
     for y0, y1 in (STR_Y, STF_Y):
         d.rect(y0, zy(STR_Z + RAIL_H), y1, zy(STR_Z), "wood")
+        circle(d, (y0 + y1) / 2, zy(BOLT_Z), BOLT_D / 2, "metal")
     d.rect(W - STUB_Y - STUB_T / 2, zy(LEG_LEN + STUB_L), W - STUB_Y + STUB_T / 2, zy(LEG_LEN), "ten")
     # lags
     for yl in (LAG_REAR, LAG_FRONT):
@@ -395,7 +436,7 @@ def end(path):
     d.leader(d.x(W - STUB_Y), d.y(zy(LEG_LEN + STUB_L / 2)), d.x(W - 7), d.y(zy(TOP_H)) - 16, f"stub tenon {frac(STUB_T)} × {frac(STUB_L)} into the top", "end")
     d.text(d.x((CASE_Y0 + W) / 2), d.y(zy(CASE_Z0 + CASE_H / 2 - 1.5)), "case (ghost) on the", "n")
     d.text(d.x((CASE_Y0 + W) / 2), d.y(zy(CASE_Z0 + CASE_H / 2 - 1.5)) + 14, "two long stretchers", "n")
-    d.text(d.x(W / 2), d.y(zy(STR_Z + RAIL_H / 2)) + 4, "← long stretchers (in section) →", "n")
+    d.text(d.x(W / 2), d.y(zy(STR_Z + RAIL_H / 2)) + 4, "← stretchers, bolted →", "n")
     # dims
     base = d.y(zy(0)) + 26
     d.dim_h(0, W, base + 28, frac(W), d.y(zy(0)))
@@ -482,6 +523,7 @@ def legvise(path):
     circle(d, lc, zy(zc), BUSH_W / 2, "outl")
     # rail mortises in the leg's inner (right) face and rear face, hidden
     d.rect(x0 + VLEG_W - STR_TEN, zy(STR_Z + RAIL_H), x0 + VLEG_W, zy(STR_Z), "ten")
+    bolt_front(d, zy, x0, VLEG_W, NUT_V, 1, stop=x0 + VLEG_W)
     rc = x0 + VLEG_W - RAIL_T / 2
     d.rect(rc - TEN_T / 2, zy(END_Z + RAIL_H), rc + TEN_T / 2, zy(END_Z), "ten")
     d.rect(rc - TEN_T / 2, zy(LEG_LEN - 0.75), rc + TEN_T / 2, zy(LEG_LEN - RAIL_H), "ten")
@@ -495,7 +537,7 @@ def legvise(path):
     d.leader(d.x(lc + CRISS_W / 2 + RETRO_STEP), d.y(zy(zm0 - 2)), lx, d.y(zy(zm0 - 2)), f"Retro only: top {frac(RETRO_STEP_H)} is {frac(RETRO_STEP)} wider each side", "start")
     d.leader(d.x(lc + BUSH_W / 2), d.y(zy(zc + 0.6)), lx, d.y(zy(zc + 2.2)), f"{frac(SCREW_HOLE)} hole; {frac(BUSH_W)} × {frac(BUSH_D)} counterbore", "start")
     d.leader(d.x(rc + TEN_T / 2), d.y(zy(END_Z + 1.5)), lx, d.y(zy(END_Z + 5)), "end-rail mortises (from the rear face)", "start")
-    d.leader(d.x(x0 + VLEG_W), d.y(zy(STR_Z + 1)), lx, d.y(zy(STR_Z + 2.4)), "stretcher mortise", "start")
+    d.leader(d.x(x0 + VLEG_W), d.y(zy(STR_Z + 1)), lx, d.y(zy(STR_Z + 2.4)), f"stretcher mortise {frac(STR_TEN)} deep; {frac(BOLT_HOLE)} bolt hole through", "start")
     d.dim_v(zy(TOP_H), zy(zm0), d.x(x0 - 3) - 8, frac(CRISS_TOP) + " to the mortise", d.x(x0))
     d.dim_v(zy(TOP_H), zy(zc), d.x(x0 - 3) - 44, frac(SCREW_DROP) + " to the screw (max)", d.x(x0))
     d.dim_v_text(zy(zm1), zy(0), d.x(x0) - 10, frac(CRISS_BELOW), d.x(x0), side="left")
@@ -511,15 +553,22 @@ def legvise(path):
     d.rect(px(VX0), py(W - LEG_T), px(VX1), py(W), "leg")
     d.rect(px(CX - CRISS_W / 2), py(W - CRISS_DEPTH), px(CX + CRISS_W / 2), py(W), "mort")
     ty = (STF_Y[0] + STF_Y[1]) / 2
-    d.rect(px(VX1), py(STF_Y[0]), px(VX1 + 3.2), py(STF_Y[1]), "wood")
-    d.rect(px(VX1 - STR_TEN), py(ty - TEN_T / 2), px(VX1), py(ty + TEN_T / 2), "ten")
+    d.rect(px(VX1), py(STF_Y[0]), px(VX1 + 4.4), py(STF_Y[1]), "wood")
+    d.rect(px(VX1 - STR_TEN), py(ty - STR_TEN_T / 2), px(VX1), py(ty + STR_TEN_T / 2), "ten")
+    nx, nut_front = VX1 + NUT_V, STF_Y[0] + NUT_HOLE_DEPTH - 0.125
+    d.rect(px(nx - NUT_HOLE / 2), py(nut_front - NUT_L), px(nx + NUT_HOLE / 2), py(nut_front), "metal")
+    d.rect(px(VX0), py(ty - BOLT_D / 2), px(VX0 + BOLT_L - WASHER_T), py(ty + BOLT_D / 2), "metal")
+    d.rect(px(VX0 - WASHER_T), py(ty - 0.6), px(VX0), py(ty + 0.6), "metal")
+    d.rect(px(VX0 - WASHER_T - 5 / 16), py(ty - 0.375), px(VX0 - WASHER_T), py(ty + 0.375), "metal")
+    d.leader(d.x(px(nx)), d.y(py(nut_front - NUT_L + 0.2)), d.x(px(nx + 0.9)), d.y(py(W - LEG_T - 1.2)), "barrel nut", "start")
+    d.dim_h(px(VX1), px(nx), d.y(py(STF_Y[1])) + 26, frac(NUT_V), d.y(py(STF_Y[1])))
     rx = (RAIL_X[0][0] + RAIL_X[0][1]) / 2
     d.rect(px(RAIL_X[0][0]), py(W - LEG_T - 2.2), px(RAIL_X[0][1]), py(W - LEG_T), "wood")
     d.rect(px(rx - TEN_T / 2), py(W - LEG_T), px(rx + TEN_T / 2), py(W - LEG_T + END_TEN), "ten")
     d.text(d.x(px(CX)), d.y(py(W)) + 16, "front face (flush with the top)", "n")
     d.leader(d.x(px(CX)), d.y(py(W - 0.6)), d.x(px(VX0)) - 8, d.y(py(W)) + 44, "Crisscross mortise", "start")
-    d.leader(d.x(px(VX1 + 2)), d.y(py(ty)), d.x(px(VX1 + 0.4)), d.y(py(W)) + 44, f"front stretcher, tenon {frac(STR_TEN)}", "start")
-    d.leader(d.x(px(rx)), d.y(py(W - LEG_T - 1.6)), d.x(px(VX1)) + 30, d.y(sy) - 4, f"lower end rail, tenon {frac(END_TEN)}", "start")
+    d.leader(d.x(px(VX1 + 0.5)), d.y(py(STF_Y[1] - 0.3)), d.x(px(VX1 + 0.4)), d.y(py(W)) + 44, f"front stretcher, dry tenon {frac(STR_TEN)}", "start")
+    d.leader(d.x(px(RAIL_X[0][0] + 0.3)), d.y(py(W - LEG_T - 1.2)), d.x(px(RAIL_X[0][0])) - 16, d.y(py(W - LEG_T - 1.2)), f"lower end rail, tenon {frac(END_TEN)}", "end")
     d.save(path, "Cabinet-base workbench, vise leg and chop", EXTRA)
 
 
@@ -590,7 +639,10 @@ def numbers():
     print("Crisscross mortise starts", frac(CRISS_TOP), "below the top; screw", frac(SCREW_DROP), "below the top (max),",
           frac(TOP_H - SCREW_DROP), "above the floor")
     print("front stretcher set back", frac(LEG_T - RAIL_T), "; wood between its tenon and the Crisscross mortise",
-          frac(W - CRISS_DEPTH - ((STF_Y[0] + STF_Y[1]) / 2 + TEN_T / 2)))
+          frac(W - CRISS_DEPTH - (BOLT_Y + STR_TEN_T / 2)), "; bolt hole to that mortise",
+          frac(W - CRISS_DEPTH - BOLT_Y - BOLT_HOLE / 2))
+    print("barrel nuts:", frac(BOLT_L), "bolt puts the nut centre", frac(NUT_V), "past the shoulder at the vise leg,",
+          frac(NUT_P), "at the plain legs; bolt centre", frac(BOLT_Z), "above the floor")
     print("end rails", frac(END_RAIL_L), "between legs,", frac(END_RAIL_L + 2 * END_TEN), "with tenons; stretchers",
           frac(BETWEEN + 2 * STR_TEN), "with tenons")
     print("lag", frac(LAG_L), ":", frac(LAG_IN_TOP), "into the top, leaving", frac(TOP_T - LAG_IN_TOP))
@@ -610,9 +662,9 @@ def numbers():
 if __name__ == "__main__":
     checks()
     os.makedirs(OUT, exist_ok=True)
-    front(os.path.join(OUT, "cabinet-bench-front.svg"))
+    front(os.path.join(OUT, "cabinet-bench-front-bolted.svg"))
     plan(os.path.join(OUT, "cabinet-bench-plan.svg"))
-    end(os.path.join(OUT, "cabinet-bench-end.svg"))
+    end(os.path.join(OUT, "cabinet-bench-end-bolted.svg"))
     case(os.path.join(OUT, "cabinet-bench-case.svg"))
-    legvise(os.path.join(OUT, "cabinet-bench-leg-vise.svg"))
+    legvise(os.path.join(OUT, "cabinet-bench-leg-vise-bolted.svg"))
     numbers()
