@@ -47,8 +47,8 @@ TONGUE_R = SHELF_W / 2         # half-round front end, concentric with the tumbl
 
 # ---- Festool Domino joinery -------------------------------------------------------------------------------------
 D_T, D_W, D_LEN = 6 * MM, 20 * MM, 40 * MM      # 6x40: 6 mm thick, 20 mm wide, 40 mm long
-D_LEG, D_RAIL = 15 * MM, 25 * MM                # 15 mm into the leg and 25 mm into the rail, so two mortises at a leg's corner miss each other
-D_PITCH = 24 * MM                               # two per rail end, side by side up the end
+D_LEG, D_RAIL = 15 * MM, 25 * MM                # 15 mm into the leg and 25 mm into the rail, so the two mortises at a leg's corner (one from each inside face) miss each other
+                                                # one Domino per rail end, centred on the rail's height (chosen)
 
 
 def outer(z):
@@ -129,7 +129,7 @@ def checks():
     b = (ctr - D_T / 2, ctr + D_T / 2)                          # ... and across y
     a2 = (ctr - D_T / 2, ctr + D_T / 2)                         # the y-face mortise, along x
     assert a[0] > a2[1] + 0.05, "the leg's two Domino mortises collide"
-    assert D_PITCH + D_W + 2 * D_RAIL * T < RAIL_H - 0.2, "two Dominos don't fit the rail's end face"   # the bevel tips each one up or down
+    assert D_W + 2 * D_RAIL * T < RAIL_H - 0.2, "the Domino doesn't fit the rail's end face"   # the bevel tips each one up or down
     assert D_T < RAIL_T / 2 and D_T < STR_T / 2
 
 
@@ -301,9 +301,8 @@ def parts(path):
     d.text(20, ly - 28, "LEG ×4, face-on (the outside edge is straight; the inside edge tapers)", "h", "start")
     d.s = sc
     poly(d, [(px(x), pz(z)) for x, z in leg_profile(1, LEG_VERT)], "post")
-    for sgn in (-1, 1):                                    # the two rail mortises, square to the inside face above the taper
-        zc = SEAT - RAIL_H / 2 + sgn * D_PITCH * uz / 2
-        mortise(d, (px(half_gap(zc)), pz(zc)), (ux, -uz), (math.cos(th), -math.sin(th) * -1 * -1), D_W, D_LEG)
+    zc = SEAT - RAIL_H / 2                                 # the rail mortise, centred on the rail, square to the inside face above the taper
+    mortise(d, (px(half_gap(zc)), pz(zc)), (ux, -uz), (math.cos(th), -math.sin(th) * -1 * -1), D_W, D_LEG)
     zs_ = STR_TOP - STR_H / 2                                # the stretcher mortise, square to the tapered face
     la = math.atan((half_gap(zs_ - 1) - half_gap(zs_ + 1)) / 2)
     mortise(d, (px(half_gap(zs_)), pz(zs_)), (-math.sin(la), -math.cos(la)), (math.cos(la), -math.sin(la)), D_W, 20 * MM)
@@ -313,9 +312,9 @@ def parts(path):
         d.add(f'<line class="ext" x1="{tgt[0]:.1f}" y1="{tgt[1]:.1f}" x2="{xr - 4:.1f}" y2="{y - 4:.1f}"/>')
         for i, t in enumerate(lines):
             d.text(xr, y + 14 * i, t, "n" if i else "t", "start")
-    note(pz(zr) - 6, ["2 mortises 6×40, 15 mm deep, on each inside face",
-                      f"one from each inside face, centred {frac(RAIL_INSET + RAIL_T / 2)} from the outside face,",
-                      f"{frac(D_PITCH)} apart, centred {frac(path_along_inside(zr))} along the inside edge from the foot corner ({frac(zr)} up)"],
+    note(pz(zr) - 6, ["1 mortise 6×40, 15 mm deep, on each inside face",
+                      f"centred {frac(RAIL_INSET + RAIL_T / 2)} from the outside face,",
+                      f"centred {frac(path_along_inside(zr))} along the inside edge from the foot corner ({frac(zr)} up)"],
          (px(half_gap(zr)) + 8, pz(zr)))
     note(pz(zs_) + 6, ["1 mortise 6×40 for the stretcher, 20 mm deep", "(about 17 mm left after the taper), on the face that looks along the stretcher,",
                         f"centred {frac(path_along_inside(zs_))} along the inside edge ({frac(zs_)} up)"], (px(half_gap(zs_)) + 8, pz(zs_)))
@@ -355,13 +354,12 @@ def parts(path):
     d.s = sB
     bu, bn = (math.sin(th), math.cos(th)), (math.cos(th), -math.sin(th))
     for end in (0, 1):
-        for sgn in (-1, 1):
-            zc = RAIL_H / 2 + sgn * D_PITCH * math.cos(th) / 2
-            xe = off * zc / RAIL_H if end == 0 else RAIL_BOT_LEN - off * zc / RAIL_H
-            sg_ = 1 if end == 0 else -1
-            mortise(d, bp(xe, zc), (sg_ * bu[0], -bu[1]), (sg_ * bn[0], -bn[1]), D_W, D_RAIL, "hid")
+        zc = RAIL_H / 2
+        xe = off * zc / RAIL_H if end == 0 else RAIL_BOT_LEN - off * zc / RAIL_H
+        sg_ = 1 if end == 0 else -1
+        mortise(d, bp(xe, zc), (sg_ * bu[0], -bu[1]), (sg_ * bn[0], -bn[1]), D_W, D_RAIL, "hid")
     hdim(d, ax, ax + RAIL_BOT_LEN * sB, ay + RAIL_H * sB + 26, f"{frac(RAIL_BOT_LEN)} long edge, {frac(RAIL_TOP_LEN)} short edge", ay + RAIL_H * sB)
-    d.text(ax, ay + RAIL_H * sB + 58, f"Both ends bevelled {SPLAY_DEG:g}°; two 6×40 mortises in each end,", "n", "start")
+    d.text(ax, ay + RAIL_H * sB + 58, f"Both ends bevelled {SPLAY_DEG:g}°; one 6×40 mortise centred in each end,", "n", "start")
     d.text(ax, ay + RAIL_H * sB + 72, "25 mm deep, cut square to the bevel (dashed).", "n", "start")
     # ---- stretcher -----------------------------------------------------------
     sy2 = 520
@@ -411,7 +409,7 @@ def report():
     print(f"feet: {frac(2 * FOOT_OUT)} outside, {frac(2 * half_gap(0))} between;  taper {math.degrees(math.atan((LEG_TOP - LEG_FOOT) / ZT)):.2f} deg from {frac(ZT)} up;  lean {SPLAY_DEG:g} deg, diagonal {math.degrees(math.atan(T * math.sqrt(2))):.1f} deg")
     top_in = outer(LEG_VERT) - LEG_TOP
     print(f"horn clearance {math.hypot(top_in, top_in) - FIL_D / 2:.3f}; rim on each rail {2 * math.sqrt((FIL_D / 2) ** 2 - (rail_face(SEAT) - RAIL_T) ** 2):.2f}; rail face at {frac(rail_face(SEAT))} on the axis")
-    print(f"rail: {frac(RAIL_BOT_LEN)} long edge / {frac(RAIL_TOP_LEN)} short edge, {frac(RAIL_T)} x {frac(RAIL_H)}; Dominos centred {frac(SEAT - RAIL_H / 2)} up, {frac(D_PITCH)} apart;  along the inside edge {frac(path_along_inside(SEAT - RAIL_H / 2 - D_PITCH / 2))} and {frac(path_along_inside(SEAT - RAIL_H / 2 + D_PITCH / 2))}")
+    print(f"rail: {frac(RAIL_BOT_LEN)} long edge / {frac(RAIL_TOP_LEN)} short edge, {frac(RAIL_T)} x {frac(RAIL_H)}; one Domino per end centred {frac(SEAT - RAIL_H / 2)} up;  along the inside edge {frac(path_along_inside(SEAT - RAIL_H / 2))}")
     print(f"stretcher: {frac(STR_BOT_LEN)} / {frac(STR_TOP_LEN)}, {frac(STR_T)} x {frac(STR_H)}, bevel {STR_BEVEL:.2f} deg, top at {frac(STR_TOP)}; leg is {frac(leg_w(STR_TOP))} wide there; mortise {frac(path_along_inside(STR_TOP - STR_H / 2))} along the edge ({frac(STR_TOP - STR_H / 2)} up)")
     print(f"shelf top {frac(SHELF_TOP)}; gap between the front legs at the shelf {frac(2 * half_gap(SHELF_TOP))}; plank {frac(SHELF_T)} x {frac(SHELF_W)} x {frac(PLANK_LEN)}; tongue {frac(CUP_Y + TONGUE_R - FOOT_OUT)} past the feet, {frac(CUP_Y + TONGUE_R - str_face(STR_TOP))} past the front stretcher")
     print(f"under the nozzle: {frac(SEAT + SPIGOT_UP - SHELF_TOP)} (tumbler {frac(CUP_H)}); lid {frac(SEAT + FIL_H)}; cup centre {frac(CUP_Y)} in front of the axis")
