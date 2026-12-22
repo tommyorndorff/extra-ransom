@@ -7,7 +7,7 @@ sidebar:
 
 A **proposed** build: a Benchcrafted-style **split-top Roubo workbench**, 87″ × 24″ × 35″, with a **Crisscross Retro leg vise** (owned) on the left, a **tail vise** on the right (to buy) and a single row of **¾″ round dog holes** down the front slab, so the same holes take round bench dogs and ¾″ holdfasts. Built from **southern yellow pine (SYP)** if I can find dry stock, otherwise **soft maple** or **cherry**.
 
-It is a sibling of the [Split-Top Roubo Bench + Table-Saw Outfeed](/docs/woodworking/shop/split-top-roubo-outfeed-bench/) page: same Benchcrafted envelope, but no saw end, no gap bridge, and round holes instead of square notches. The front-slab build-up here comes from Benchcrafted's own tail-vise template, so it is more reliable than the estimate on that page (see Open questions).
+The front-slab build-up comes from Benchcrafted's own tail-vise template. For a lighter, shorter bench that gets its mass from a drawer case instead of from heavy legs, see the [Cabinet-Base Workbench](/docs/woodworking/shop/cabinet-workbench/).
 
 > **How the numbers are tagged.** **(stated)** = from a Benchcrafted manual or preview drawing. **(derived)** = worked out so the stated ones close. **(chosen)** = my decision. **(est.)** = a guess to be checked against the hardware or the lumber in hand. The drawings come from `tools/woodworking/roubo_workbench_drawings.py`, which asserts that the hardware's minimums are met.
 
@@ -281,7 +281,6 @@ About **75 hours** of work over **4–5 months** if the lumber needs to dry, or 
 - **Retro mortise width, the screw-to-mortise spacing, the cavity's width and depth and the screw's offset from the front** are not in the text of the manuals I could read; they are in the drawings. The plan draws them as estimates; take them from the templates.
 - **Leg tenons glued or loose?** Glued is simpler and stiffer. A dry fit would let the top come off the base (with a 250 lb top and gravity, it won't go anywhere), but I would only do it if you need to move the bench through a door.
 - **Species mix.** If the SYP can't be found dry, the first choice is soft maple for the top and legs, with hard maple for the strip, block and cap.
-- **Outfeed page.** The outfeed bench now uses the same tail-vise template numbers (laminate 1½″, strip / slot 1¾″, notches stopping short of the slot); only its dog pitch and screw offset remain estimates.
 
 ## Build log
 
@@ -298,5 +297,5 @@ provenance:
   generators:
     - tools/woodworking/roubo_workbench_drawings.py
   notes: |
-    **(stated)** = from the Benchcrafted Classic Tail Vise instructions (Oct 2018), the Crisscross Solo/Retro and Glide instructions (Oct 2025), or the split-top preview drawings already recorded on the outfeed page. **(chosen)** = my decision. **(derived)** = worked out so the stated numbers close. **(est.)** = not in the manuals I could read: the Retro mortise width and spacing to the screw, the cavity width and depth, screw offset from the front, the dog-hole pitch against the vise travel (a reseller's 12-1/4), all prices, drying times and species weights. Drawings come from `tools/woodworking/roubo_workbench_drawings.py`; change a constant and re-run. Prices unchecked as of 2026-12-19.
+    **(stated)** = from the Benchcrafted Classic Tail Vise instructions (Oct 2018), the Crisscross Solo/Retro and Glide instructions (Oct 2025), or Benchcrafted's split-top preview drawings. **(chosen)** = my decision. **(derived)** = worked out so the stated numbers close. **(est.)** = not in the manuals I could read: the Retro mortise width and spacing to the screw, the cavity width and depth, screw offset from the front, the dog-hole pitch against the vise travel (a reseller's 12-1/4), all prices, drying times and species weights. Drawings come from `tools/woodworking/roubo_workbench_drawings.py`; change a constant and re-run. Prices unchecked as of 2026-12-19.
 -->

@@ -8,9 +8,9 @@ Inches throughout. x runs along the bench: 0 = the leg-vise end, L = the tail-vi
 y runs from the rear face (0) to the front face (W). z is height above the floor.
 Edit the constants and re-run; the cut-list numbers printed at the end come from the same constants.
 
-Sibling of split_top_roubo_drawings.py (the outfeed version, square dog notches). That script's
-front-slab build-up is an estimate; this one uses the numbers in Benchcrafted's Classic Tail Vise
-template (front laminate 1-1/2, dog strip / slot 1-3/4, screw 2-3/4 below the top).
+The front-slab build-up uses the numbers in Benchcrafted's Classic Tail Vise template (front
+laminate 1-1/2, dog strip / slot 1-3/4, screw 2-3/4 below the top).
+Sibling of cabinet_workbench_drawings.py (the lighter cabinet-base bench).
 """
 import math
 import os
