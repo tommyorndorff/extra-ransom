@@ -26,6 +26,8 @@ The tower stands up to **180 cm (about 6 ft)** with all three pot sizes stacked,
 
 Look for a manufacturer-stated PPFD (or PAR) figure at a stated distance, not just "equivalent to 1000 W" claims. Give the light its **own timer** (14–16 h on). The pump runs its interval cycle around the clock on a **separate** timer.
 
+Lights that run 14–16 h shine out of the window after dark in winter. The [motorized shutter](/docs/hydroponics/light-shutter/) is the plan for that.
+
 ## Timers and power
 
 - **A timer for the lights** (14–16 h on) and a **separate timer for the pump** (15 min on, 15–45 off, around the clock) so the schedules are independent.
