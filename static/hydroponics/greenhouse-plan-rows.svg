@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 880" width="1380" height="880" role="img" aria-label="Plan, row layout (year one)">
+<title>Plan, row layout (year one)</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .glass{fill:#cfe8f5;fill-opacity:.7;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#d9d6cf;stroke:#6b665c;stroke-width:1.1}
+  .conc{fill:#c9c9c4;stroke:#777;stroke-width:1}
+  .grav{fill:#ece7dc;stroke:#b5ab97;stroke-width:.8}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .crop{fill:#a9d08e;fill-opacity:.75;stroke:#48752c;stroke-width:1.1}
+  .chan{fill:#fff;stroke:#555;stroke-width:1.1}
+  .tank{fill:#8fa9b8;stroke:#33505f;stroke-width:1.1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2;fill:none;marker-end:url(#ar)}
+  .sunw{stroke:#d08a00;stroke-width:1.5;stroke-dasharray:9 5;fill:none}
+  .suns{stroke:#c2410c;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+  .brace{stroke:#4a525a;stroke-width:1.6;fill:none}
+  .foam{fill:#bcd7f0;stroke:#3f6d99;stroke-width:.9}
+  .earth{fill:#e4d9c5;stroke:none}
+  .n,.b,.t{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .b{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/></marker></defs>
+<rect class="bg" width="1380" height="880"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Plan, row layout (year one), north at the top</text>
+<rect class="blk" x="130.00" y="100.00" width="928.80" height="619.20"/>
+<rect class="grav" x="162.79" y="132.79" width="863.22" height="553.62"/>
+<rect class="conc" x="742.21" y="132.79" width="283.80" height="553.62"/>
+<rect class="glass" x="130.00" y="719.20" width="928.80" height="6.88"/>
+<rect class="glass" x="123.12" y="306.40" width="6.88" height="412.80"/>
+<rect class="glass" x="1058.80" y="100.00" width="6.88" height="412.80"/>
+<rect class="ply" x="130.00" y="93.12" width="928.80" height="6.88"/>
+<rect class="ply" x="123.12" y="100.00" width="6.88" height="206.40"/>
+<rect class="ply" x="1058.80" y="512.80" width="6.88" height="206.40"/>
+<rect class="chan" x="1026.01" y="316.61" width="39.67" height="154.80"/>
+<line class="brace" x1="1065.7" y1="316.6" x2="1220.5" y2="316.6"/>
+<path class="hid" d="M1220.5,316.6 A154.8,154.8 0 0 1 1065.7,471.4"/>
+<rect class="fan" x="1026.01" y="220.40" width="49.99" height="68.80"/>
+<rect class="fan" x="112.80" y="521.40" width="49.99" height="86.00"/>
+<rect class="fan" x="112.80" y="418.20" width="49.99" height="86.00"/>
+<rect class="fan" x="184.82" y="87.10" width="199.95" height="12.90"/>
+<rect class="fan" x="494.43" y="87.10" width="199.95" height="12.90"/>
+<rect class="fan" x="804.02" y="87.10" width="199.95" height="12.90"/>
+<line class="brace" x1="742.2" y1="132.8" x2="742.2" y2="316.6"/>
+<line class="brace" x1="742.2" y1="471.4" x2="742.2" y2="686.4"/>
+<line class="hid" x1="742.2" y1="316.6" x2="742.2" y2="471.4"/>
+<rect class="face" x="746.51" y="132.79" width="167.70" height="103.20"/>
+<rect class="tank" x="914.21" y="132.79" width="107.50" height="103.20"/>
+<rect class="face" x="746.51" y="583.21" width="275.20" height="103.20"/>
+<rect class="crop" x="750.81" y="587.51" width="47.30" height="94.60"/>
+<rect class="crop" x="803.27" y="587.51" width="47.30" height="94.60"/>
+<rect class="crop" x="855.73" y="587.51" width="47.30" height="94.60"/>
+<rect class="crop" x="908.19" y="587.51" width="47.30" height="94.60"/>
+<rect class="crop" x="960.65" y="587.51" width="47.30" height="94.60"/>
+<text class="b" x="830.4" y="175.8" text-anchor="middle">potting bench</text>
+<text class="n" x="830.4" y="190.8" text-anchor="middle">39″ × 24″</text>
+<text class="b" x="968.0" y="188.4" text-anchor="middle">sink</text>
+<text class="b" x="884.1" y="540.2" text-anchor="middle">seed bench: 5 trays in the sun,</text>
+<text class="b" x="884.1" y="555.2" text-anchor="middle">4 on the lit shelf below</text>
+<text class="n" x="884.1" y="398.0" text-anchor="middle">concrete floor</text>
+<rect class="conc" x="162.79" y="316.61" width="579.42" height="154.80"/>
+<rect class="chan" x="200.41" y="617.18" width="516.00" height="18.06"/>
+<circle class="crop" cx="217.6" cy="626.2" r="14.6"/>
+<circle class="crop" cx="252.0" cy="626.2" r="14.6"/>
+<circle class="crop" cx="286.4" cy="626.2" r="14.6"/>
+<circle class="crop" cx="320.8" cy="626.2" r="14.6"/>
+<circle class="crop" cx="355.2" cy="626.2" r="14.6"/>
+<circle class="crop" cx="389.6" cy="626.2" r="14.6"/>
+<circle class="crop" cx="424.0" cy="626.2" r="14.6"/>
+<circle class="crop" cx="458.4" cy="626.2" r="14.6"/>
+<circle class="crop" cx="492.8" cy="626.2" r="14.6"/>
+<circle class="crop" cx="527.2" cy="626.2" r="14.6"/>
+<circle class="crop" cx="561.6" cy="626.2" r="14.6"/>
+<circle class="crop" cx="596.0" cy="626.2" r="14.6"/>
+<circle class="crop" cx="630.4" cy="626.2" r="14.6"/>
+<circle class="crop" cx="664.8" cy="626.2" r="14.6"/>
+<circle class="crop" cx="699.2" cy="626.2" r="14.6"/>
+<rect class="chan" x="200.41" y="582.78" width="516.00" height="18.06"/>
+<circle class="crop" cx="217.6" cy="591.8" r="14.6"/>
+<circle class="crop" cx="252.0" cy="591.8" r="14.6"/>
+<circle class="crop" cx="286.4" cy="591.8" r="14.6"/>
+<circle class="crop" cx="320.8" cy="591.8" r="14.6"/>
+<circle class="crop" cx="355.2" cy="591.8" r="14.6"/>
+<circle class="crop" cx="389.6" cy="591.8" r="14.6"/>
+<circle class="crop" cx="424.0" cy="591.8" r="14.6"/>
+<circle class="crop" cx="458.4" cy="591.8" r="14.6"/>
+<circle class="crop" cx="492.8" cy="591.8" r="14.6"/>
+<circle class="crop" cx="527.2" cy="591.8" r="14.6"/>
+<circle class="crop" cx="561.6" cy="591.8" r="14.6"/>
+<circle class="crop" cx="596.0" cy="591.8" r="14.6"/>
+<circle class="crop" cx="630.4" cy="591.8" r="14.6"/>
+<circle class="crop" cx="664.8" cy="591.8" r="14.6"/>
+<circle class="crop" cx="699.2" cy="591.8" r="14.6"/>
+<rect class="chan" x="200.41" y="548.38" width="516.00" height="18.06"/>
+<circle class="crop" cx="217.6" cy="557.4" r="14.6"/>
+<circle class="crop" cx="252.0" cy="557.4" r="14.6"/>
+<circle class="crop" cx="286.4" cy="557.4" r="14.6"/>
+<circle class="crop" cx="320.8" cy="557.4" r="14.6"/>
+<circle class="crop" cx="355.2" cy="557.4" r="14.6"/>
+<circle class="crop" cx="389.6" cy="557.4" r="14.6"/>
+<circle class="crop" cx="424.0" cy="557.4" r="14.6"/>
+<circle class="crop" cx="458.4" cy="557.4" r="14.6"/>
+<circle class="crop" cx="492.8" cy="557.4" r="14.6"/>
+<circle class="crop" cx="527.2" cy="557.4" r="14.6"/>
+<circle class="crop" cx="561.6" cy="557.4" r="14.6"/>
+<circle class="crop" cx="596.0" cy="557.4" r="14.6"/>
+<circle class="crop" cx="630.4" cy="557.4" r="14.6"/>
+<circle class="crop" cx="664.8" cy="557.4" r="14.6"/>
+<circle class="crop" cx="699.2" cy="557.4" r="14.6"/>
+<rect class="chan" x="200.41" y="513.98" width="516.00" height="18.06"/>
+<circle class="crop" cx="217.6" cy="523.0" r="14.6"/>
+<circle class="crop" cx="252.0" cy="523.0" r="14.6"/>
+<circle class="crop" cx="286.4" cy="523.0" r="14.6"/>
+<circle class="crop" cx="320.8" cy="523.0" r="14.6"/>
+<circle class="crop" cx="355.2" cy="523.0" r="14.6"/>
+<circle class="crop" cx="389.6" cy="523.0" r="14.6"/>
+<circle class="crop" cx="424.0" cy="523.0" r="14.6"/>
+<circle class="crop" cx="458.4" cy="523.0" r="14.6"/>
+<circle class="crop" cx="492.8" cy="523.0" r="14.6"/>
+<circle class="crop" cx="527.2" cy="523.0" r="14.6"/>
+<circle class="crop" cx="561.6" cy="523.0" r="14.6"/>
+<circle class="crop" cx="596.0" cy="523.0" r="14.6"/>
+<circle class="crop" cx="630.4" cy="523.0" r="14.6"/>
+<circle class="crop" cx="664.8" cy="523.0" r="14.6"/>
+<circle class="crop" cx="699.2" cy="523.0" r="14.6"/>
+<rect class="chan" x="200.41" y="479.58" width="516.00" height="18.06"/>
+<circle class="crop" cx="217.6" cy="488.6" r="14.6"/>
+<circle class="crop" cx="252.0" cy="488.6" r="14.6"/>
+<circle class="crop" cx="286.4" cy="488.6" r="14.6"/>
+<circle class="crop" cx="320.8" cy="488.6" r="14.6"/>
+<circle class="crop" cx="355.2" cy="488.6" r="14.6"/>
+<circle class="crop" cx="389.6" cy="488.6" r="14.6"/>
+<circle class="crop" cx="424.0" cy="488.6" r="14.6"/>
+<circle class="crop" cx="458.4" cy="488.6" r="14.6"/>
+<circle class="crop" cx="492.8" cy="488.6" r="14.6"/>
+<circle class="crop" cx="527.2" cy="488.6" r="14.6"/>
+<circle class="crop" cx="561.6" cy="488.6" r="14.6"/>
+<circle class="crop" cx="596.0" cy="488.6" r="14.6"/>
+<circle class="crop" cx="630.4" cy="488.6" r="14.6"/>
+<circle class="crop" cx="664.8" cy="488.6" r="14.6"/>
+<circle class="crop" cx="699.2" cy="488.6" r="14.6"/>
+<rect class="chan" x="205.25" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="205.2" cy="265.0" r="24.1"/>
+<circle class="crop" cx="248.2" cy="265.0" r="24.1"/>
+<rect class="chan" x="295.55" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="295.5" cy="265.0" r="24.1"/>
+<circle class="crop" cx="338.5" cy="265.0" r="24.1"/>
+<rect class="chan" x="385.85" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="385.9" cy="265.0" r="24.1"/>
+<circle class="crop" cx="428.8" cy="265.0" r="24.1"/>
+<rect class="chan" x="476.15" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="476.1" cy="265.0" r="24.1"/>
+<circle class="crop" cx="519.1" cy="265.0" r="24.1"/>
+<rect class="chan" x="566.45" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="566.5" cy="265.0" r="24.1"/>
+<circle class="crop" cx="609.5" cy="265.0" r="24.1"/>
+<rect class="chan" x="656.75" y="239.21" width="43.00" height="51.60"/>
+<circle class="crop" cx="656.8" cy="265.0" r="24.1"/>
+<circle class="crop" cx="699.8" cy="265.0" r="24.1"/>
+<line class="brace" x1="183.8" y1="265.0" x2="721.2" y2="265.0"/>
+<text class="n" x="452.5" y="432.7" text-anchor="middle">5 channels × 15 = 75 lettuce; 10′ channels fall 2⅜″ to the tank under the table</text>
+<text class="n" x="452.5" y="346.7" text-anchor="middle">6 Dutch buckets, 2 plants each, 21″ apart</text>
+<text class="b" x="452.5" y="398.0" text-anchor="middle">36″ concrete aisle</text>
+<line class="air" x1="18.2" y1="512.8" x2="104.2" y2="512.8"/>
+<line class="air" x1="1084.6" y1="254.8" x2="1170.6" y2="254.8"/>
+<text class="red" x="61.2" y="396.7" text-anchor="middle">air in</text>
+<text class="red" x="61.2" y="411.7" text-anchor="middle">2 × 20″</text>
+<text class="red" x="61.2" y="426.7" text-anchor="middle">shutters</text>
+<text class="red" x="1174.9" y="258.8" text-anchor="start">16″ fan, high</text>
+<text class="red" x="594.4" y="77.1" text-anchor="middle">SOLID INSULATED NORTH WALL, 3 high vents</text>
+<text class="red" x="594.4" y="743.2" text-anchor="middle">GLAZED SOUTH WALL</text>
+<line class="ext" x1="162.8" y1="775.2" x2="162.8" y2="686.4"/>
+<line class="ext" x1="742.2" y1="775.2" x2="742.2" y2="686.4"/>
+<line class="dim" x1="162.8" y1="775.2" x2="742.2" y2="775.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="452.5" y="770.2" text-anchor="middle">134¾″ growing bay</text>
+<line class="ext" x1="742.2" y1="775.2" x2="742.2" y2="686.4"/>
+<line class="ext" x1="1026.0" y1="775.2" x2="1026.0" y2="686.4"/>
+<line class="dim" x1="742.2" y1="775.2" x2="1026.0" y2="775.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="884.1" y="770.2" text-anchor="middle">66″</text>
+<line class="ext" x1="130.0" y1="807.2" x2="130.0" y2="719.2"/>
+<line class="ext" x1="1058.8" y1="807.2" x2="1058.8" y2="719.2"/>
+<line class="dim" x1="130.0" y1="807.2" x2="1058.8" y2="807.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="594.4" y="802.2" text-anchor="middle">18′ outside</text>
+<line class="ext" x1="1260.5" y1="100.0" x2="1070.8" y2="100.0"/>
+<line class="ext" x1="1260.5" y1="719.2" x2="1070.8" y2="719.2"/>
+<line class="dim" x1="1260.5" y1="100.0" x2="1260.5" y2="719.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(1274.5,409.6) rotate(-90)" text-anchor="middle">12′ outside</text>
+</svg>

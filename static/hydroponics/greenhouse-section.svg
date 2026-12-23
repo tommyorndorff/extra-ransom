@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1120" width="1240" height="1120" role="img" aria-label="Greenhouse section, row layout">
+<title>Greenhouse section, row layout</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .glass{fill:#cfe8f5;fill-opacity:.7;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#d9d6cf;stroke:#6b665c;stroke-width:1.1}
+  .conc{fill:#c9c9c4;stroke:#777;stroke-width:1}
+  .grav{fill:#ece7dc;stroke:#b5ab97;stroke-width:.8}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .crop{fill:#a9d08e;fill-opacity:.75;stroke:#48752c;stroke-width:1.1}
+  .chan{fill:#fff;stroke:#555;stroke-width:1.1}
+  .tank{fill:#8fa9b8;stroke:#33505f;stroke-width:1.1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2;fill:none;marker-end:url(#ar)}
+  .sunw{stroke:#d08a00;stroke-width:1.5;stroke-dasharray:9 5;fill:none}
+  .suns{stroke:#c2410c;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+  .brace{stroke:#4a525a;stroke-width:1.6;fill:none}
+  .foam{fill:#bcd7f0;stroke:#3f6d99;stroke-width:.9}
+  .earth{fill:#e4d9c5;stroke:none}
+  .n,.b,.t{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .b{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/></marker></defs>
+<rect class="bg" width="1240" height="1120"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Section through the growing bay, looking west (south at the left), row layout</text>
+<rect class="earth" x="60.00" y="920.00" width="980.00" height="130.00"/>
+<text class="n" x="965.0" y="936.0" text-anchor="start">outside ground, 6″ below the floor</text>
+<rect class="conc" x="169.06" y="970.00" width="80.00" height="40.00"/>
+<rect class="conc" x="850.94" y="970.00" width="80.00" height="40.00"/>
+<rect class="blk" x="190.00" y="770.00" width="38.12" height="40.00"/>
+<rect class="blk" x="190.00" y="810.00" width="38.12" height="40.00"/>
+<rect class="blk" x="190.00" y="850.00" width="38.12" height="40.00"/>
+<rect class="blk" x="190.00" y="890.00" width="38.12" height="40.00"/>
+<rect class="blk" x="190.00" y="930.00" width="38.12" height="40.00"/>
+<rect class="blk" x="871.88" y="770.00" width="38.12" height="40.00"/>
+<rect class="blk" x="871.88" y="810.00" width="38.12" height="40.00"/>
+<rect class="blk" x="871.88" y="850.00" width="38.12" height="40.00"/>
+<rect class="blk" x="871.88" y="890.00" width="38.12" height="40.00"/>
+<rect class="blk" x="871.88" y="930.00" width="38.12" height="40.00"/>
+<rect class="foam" x="180.00" y="770.00" width="10.00" height="200.00"/>
+<rect class="foam" x="910.00" y="770.00" width="10.00" height="200.00"/>
+<rect class="grav" x="228.12" y="890.00" width="643.75" height="30.00"/>
+<rect class="conc" x="478.12" y="890.00" width="180.00" height="20.00"/>
+<rect class="wood" x="190.00" y="470.00" width="27.50" height="300.00"/>
+<rect class="glass" x="185.35" y="470.00" width="4.65" height="300.00"/>
+<rect class="ins" x="882.50" y="239.17" width="27.50" height="530.83"/>
+<rect class="ply" x="910.00" y="239.17" width="4.00" height="530.83"/>
+<rect class="chan" x="878.50" y="248.33" width="4.00" height="521.67"/>
+<rect class="fan" x="882.50" y="290.00" width="31.50" height="80.00"/>
+<polygon class="wood" points="142.6,495.0 939.5,229.3 939.5,191.1 142.6,456.8"/>
+<polygon class="glass" points="142.6,456.8 939.5,191.1 939.5,186.2 142.6,451.9"/>
+<rect class="hid" x="320.00" y="640.00" width="100.00" height="100.00"/>
+<rect class="hid" x="440.00" y="640.00" width="100.00" height="100.00"/>
+<rect class="wood" x="278.12" y="720.00" width="200.00" height="17.50"/>
+<rect class="leg" x="283.12" y="737.50" width="17.50" height="152.50"/>
+<rect class="leg" x="455.62" y="737.50" width="17.50" height="152.50"/>
+<rect class="tank" x="313.12" y="770.00" width="130.00" height="120.00"/>
+<circle class="crop" cx="298.1" cy="687.5" r="18.5"/>
+<rect class="chan" x="287.62" y="710.00" width="21.00" height="10.00"/>
+<circle class="crop" cx="338.1" cy="687.5" r="18.5"/>
+<rect class="chan" x="327.62" y="710.00" width="21.00" height="10.00"/>
+<circle class="crop" cx="378.1" cy="687.5" r="18.5"/>
+<rect class="chan" x="367.62" y="710.00" width="21.00" height="10.00"/>
+<circle class="crop" cx="418.1" cy="687.5" r="18.5"/>
+<rect class="chan" x="407.62" y="710.00" width="21.00" height="10.00"/>
+<circle class="crop" cx="458.1" cy="687.5" r="18.5"/>
+<rect class="chan" x="447.62" y="710.00" width="21.00" height="10.00"/>
+<rect class="wood" x="658.12" y="820.00" width="120.00" height="17.50"/>
+<rect class="leg" x="663.12" y="837.50" width="17.50" height="52.50"/>
+<rect class="leg" x="755.62" y="837.50" width="17.50" height="52.50"/>
+<rect class="chan" x="688.12" y="770.00" width="60.00" height="50.00"/>
+<rect class="crop" x="678.12" y="480.00" width="80.00" height="280.00"/>
+<line class="ext" x1="718.1" y1="470.0" x2="718.1" y2="770.0"/>
+<line class="sunw" x1="40.0" y1="673.4" x2="415.2" y2="890.0"/>
+<line class="sunw" x1="40.0" y1="393.4" x2="878.5" y2="877.5"/>
+<line class="suns" x1="346.6" y1="267.9" x2="478.8" y2="890.0"/>
+<line class="suns" x1="666.6" y1="161.2" x2="821.5" y2="890.0"/>
+<text class="n" x="90.0" y="375.4" text-anchor="middle">winter noon sun, about 30°</text>
+<text class="n" x="310.0" y="239.2" text-anchor="middle">summer noon sun, nearly 80°</text>
+<line class="ext" x1="920.0" y1="515.0" x2="960.0" y2="515.0"/>
+<text class="n" x="963.0" y="519.0" text-anchor="start"></text>
+<text class="n" x="965.0" y="519.0" text-anchor="start">insulated north wall:</text>
+<text class="n" x="965.0" y="533.0" text-anchor="start">white panel, vapor barrier,</text>
+<text class="n" x="965.0" y="547.0" text-anchor="start">2×6 with R-23, sheathing,</text>
+<text class="n" x="965.0" y="561.0" text-anchor="start">siding</text>
+<line class="ext" x1="910.0" y1="330.0" x2="960.0" y2="330.0"/>
+<text class="n" x="963.0" y="334.0" text-anchor="start">3 high vents</text>
+<line class="ext" x1="690.0" y1="271.2" x2="620.0" y2="112.5"/>
+<text class="n" x="620.0" y="116.5" text-anchor="middle">16 mm triple-wall polycarbonate on 2×8 rafters, 24″ on centre</text>
+<text class="n" x="378.1" y="834.0" text-anchor="middle">nutrient tank</text>
+<text class="b" x="378.1" y="625.0" text-anchor="middle">lettuce channels</text>
+<text class="n" x="520.0" y="630.0" text-anchor="start">intake shutters (dashed)</text>
+<text class="b" x="718.1" y="450.0" text-anchor="middle">tomato trellis</text>
+<text class="b" x="568.1" y="860.0" text-anchor="middle">aisle</text>
+<line class="ext" x1="180.0" y1="860.0" x2="130.0" y2="900.0"/>
+<text class="n" x="127.0" y="904.0" text-anchor="end">2″ foam</text>
+<line class="ext" x1="170.0" y1="990.0" x2="120.0" y2="990.0"/>
+<text class="n" x="117.0" y="994.0" text-anchor="end">footing 16″ × 8″</text>
+<line class="ext" x1="130.0" y1="770.0" x2="180.0" y2="770.0"/>
+<line class="ext" x1="130.0" y1="890.0" x2="180.0" y2="890.0"/>
+<line class="dim" x1="130.0" y1="770.0" x2="130.0" y2="890.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(124.0,830.0) rotate(-90)" text-anchor="middle"></text>
+<text class="t" x="125.0" y="820.0" text-anchor="end">24″ block</text>
+<line class="ext" x1="50.0" y1="470.0" x2="190.0" y2="470.0"/>
+<line class="ext" x1="50.0" y1="890.0" x2="190.0" y2="890.0"/>
+<line class="dim" x1="50.0" y1="470.0" x2="50.0" y2="890.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(44.0,680.0) rotate(-90)" text-anchor="middle">7′ to the plate</text>
+<line class="ext" x1="1110.0" y1="239.2" x2="910.0" y2="239.2"/>
+<line class="ext" x1="1110.0" y1="890.0" x2="910.0" y2="890.0"/>
+<line class="dim" x1="1110.0" y1="239.2" x2="1110.0" y2="890.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(1124.0,564.6) rotate(-90)" text-anchor="middle">10′-10-3/16″ to the plate</text>
+<line class="ext" x1="228.1" y1="1044.0" x2="228.1" y2="890.0"/>
+<line class="ext" x1="278.1" y1="1044.0" x2="278.1" y2="890.0"/>
+<line class="dim" x1="228.1" y1="1044.0" x2="278.1" y2="1044.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="253.1" y="1039.0" text-anchor="middle">10″</text>
+<line class="ext" x1="278.1" y1="1044.0" x2="278.1" y2="890.0"/>
+<line class="ext" x1="478.1" y1="1044.0" x2="478.1" y2="890.0"/>
+<line class="dim" x1="278.1" y1="1044.0" x2="478.1" y2="1044.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="378.1" y="1039.0" text-anchor="middle">40″</text>
+<line class="ext" x1="478.1" y1="1044.0" x2="478.1" y2="890.0"/>
+<line class="ext" x1="658.1" y1="1044.0" x2="658.1" y2="890.0"/>
+<line class="dim" x1="478.1" y1="1044.0" x2="658.1" y2="1044.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="568.1" y="1039.0" text-anchor="middle">36″</text>
+<line class="ext" x1="658.1" y1="1044.0" x2="658.1" y2="890.0"/>
+<line class="ext" x1="778.1" y1="1044.0" x2="778.1" y2="890.0"/>
+<line class="dim" x1="658.1" y1="1044.0" x2="778.1" y2="1044.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="718.1" y="1039.0" text-anchor="middle">24″</text>
+<line class="ext" x1="778.1" y1="1044.0" x2="778.1" y2="890.0"/>
+<line class="ext" x1="871.9" y1="1044.0" x2="871.9" y2="890.0"/>
+<line class="dim" x1="778.1" y1="1044.0" x2="871.9" y2="1044.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="825.0" y="1039.0" text-anchor="middle">18¾″</text>
+<line class="ext" x1="228.1" y1="1076.0" x2="228.1" y2="1044.0"/>
+<line class="ext" x1="871.9" y1="1076.0" x2="871.9" y2="1044.0"/>
+<line class="dim" x1="228.1" y1="1076.0" x2="871.9" y2="1076.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="550.0" y="1071.0" text-anchor="middle">128¾″ inside the block</text>
+<line class="ext" x1="190.0" y1="1108.0" x2="190.0" y2="1044.0"/>
+<line class="ext" x1="910.0" y1="1108.0" x2="910.0" y2="1044.0"/>
+<line class="dim" x1="190.0" y1="1108.0" x2="910.0" y2="1108.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="550.0" y="1103.0" text-anchor="middle">12′ outside</text>
+</svg>
