@@ -19,5 +19,7 @@ Notes on growing food hydroponically through the winter in an unheated-ish garag
 - [Seed Starting for Hydroponics](/docs/hydroponics/seed-starting/) — rockwool and plug starts, germination temperatures, lighting, and when to move seedlings into the tower
 - [Plant Selection for the Tower](/docs/hydroponics/plant-selection/) — cool- and warm-season plants with pH, PPM, days to maturity and tower position, plus a [drag-and-drop picker](/plant-picker/)
 - [Garage Grow Setup](/docs/hydroponics/garage-grow-setup/) — lights, timers, meters, and a shopping list for a winter garage
+- [Hydroponic Greenhouse, 18 × 12 ft](/docs/hydroponics/greenhouse/) — the plan for a year-round backyard greenhouse with a potting and seed-starting area: how it works, layouts, seasons, cost and build outline — designed, not yet built
+- [Greenhouse Research and Build Data](/docs/hydroponics/greenhouse-research/) — the sources, calculations, cut list, itemized budget and detailed steps behind it
 - [Build Log](/docs/hydroponics/build-log/) — running notes from the build, including the seedling water and nutrient plan and a notes section for the hydroponics work
 - [Continuous pH and EC Meter (ESP32)](/docs/hydroponics/ph-ec-meter/) — an ESP32 build that shows pH, EC and temperature on a small OLED; parts, wiring, firmware, calibration

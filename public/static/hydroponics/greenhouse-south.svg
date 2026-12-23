@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 830" width="1130" height="830" role="img" aria-label="Greenhouse south elevation">
+<title>Greenhouse south elevation</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .glass{fill:#cfe8f5;fill-opacity:.7;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#d9d6cf;stroke:#6b665c;stroke-width:1.1}
+  .conc{fill:#c9c9c4;stroke:#777;stroke-width:1}
+  .grav{fill:#ece7dc;stroke:#b5ab97;stroke-width:.8}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .crop{fill:#a9d08e;fill-opacity:.75;stroke:#48752c;stroke-width:1.1}
+  .chan{fill:#fff;stroke:#555;stroke-width:1.1}
+  .tank{fill:#8fa9b8;stroke:#33505f;stroke-width:1.1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2;fill:none;marker-end:url(#ar)}
+  .sunw{stroke:#d08a00;stroke-width:1.5;stroke-dasharray:9 5;fill:none}
+  .suns{stroke:#c2410c;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+  .brace{stroke:#4a525a;stroke-width:1.6;fill:none}
+  .foam{fill:#bcd7f0;stroke:#3f6d99;stroke-width:.9}
+  .earth{fill:#e4d9c5;stroke:none}
+  .n,.b,.t{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .b{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/></marker></defs>
+<rect class="bg" width="1130" height="830"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">South elevation: three 6′ sheets on the wall and three on the roof</text>
+<rect class="glass" x="101.40" y="77.35" width="946.00" height="228.44"/>
+<rect class="glass" x="110.00" y="315.49" width="928.80" height="258.00"/>
+<rect class="blk" x="110.00" y="573.49" width="928.80" height="129.00"/>
+<line class="hid" x1="113.2" y1="77.4" x2="113.2" y2="573.5"/>
+<line class="hid" x1="213.2" y1="77.4" x2="213.2" y2="573.5"/>
+<line class="hid" x1="316.4" y1="77.4" x2="316.4" y2="573.5"/>
+<line class="hid" x1="419.6" y1="77.4" x2="419.6" y2="573.5"/>
+<line class="hid" x1="522.8" y1="77.4" x2="522.8" y2="573.5"/>
+<line class="hid" x1="626.0" y1="77.4" x2="626.0" y2="573.5"/>
+<line class="hid" x1="729.2" y1="77.4" x2="729.2" y2="573.5"/>
+<line class="hid" x1="832.4" y1="77.4" x2="832.4" y2="573.5"/>
+<line class="hid" x1="935.6" y1="77.4" x2="935.6" y2="573.5"/>
+<line class="hid" x1="1035.6" y1="77.4" x2="1035.6" y2="573.5"/>
+<line class="brace" x1="419.6" y1="77.4" x2="419.6" y2="573.5"/>
+<line class="brace" x1="729.2" y1="77.4" x2="729.2" y2="573.5"/>
+<rect class="wood" x="101.40" y="303.65" width="946.00" height="30.21"/>
+<line class="brace" x1="114.3" y1="564.9" x2="415.3" y2="349.9"/>
+<line class="brace" x1="114.3" y1="349.9" x2="415.3" y2="564.9"/>
+<line class="brace" x1="733.5" y1="564.9" x2="1034.5" y2="349.9"/>
+<line class="brace" x1="733.5" y1="349.9" x2="1034.5" y2="564.9"/>
+<line class="floor" x1="41.2" y1="702.5" x2="1107.6" y2="702.5"/>
+<text class="n" x="574.4" y="225.2" text-anchor="middle">roof, seen foreshortened: rafters (dashed) every 24″, H-profile joints at 6′ and 12′</text>
+<text class="n" x="574.4" y="435.9" text-anchor="middle">wall sheet 2 of 3</text>
+<text class="n" x="264.8" y="536.2" text-anchor="middle">steel X-brace behind the glazing</text>
+<text class="n" x="884.0" y="536.2" text-anchor="middle">steel X-brace</text>
+<text class="n" x="574.4" y="633.7" text-anchor="middle">block stem wall, foam and stucco or cement board outside</text>
+<line class="ext" x1="110.0" y1="762.7" x2="110.0" y2="676.7"/>
+<line class="ext" x1="1038.8" y1="762.7" x2="1038.8" y2="676.7"/>
+<line class="dim" x1="110.0" y1="762.7" x2="1038.8" y2="762.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="574.4" y="757.7" text-anchor="middle">18′</text>
+<line class="ext" x1="110.0" y1="730.7" x2="110.0" y2="676.7"/>
+<line class="ext" x1="419.6" y1="730.7" x2="419.6" y2="676.7"/>
+<line class="dim" x1="110.0" y1="730.7" x2="419.6" y2="730.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="264.8" y="725.7" text-anchor="middle">72″</text>
+<line class="ext" x1="419.6" y1="730.7" x2="419.6" y2="676.7"/>
+<line class="ext" x1="729.2" y1="730.7" x2="729.2" y2="676.7"/>
+<line class="dim" x1="419.6" y1="730.7" x2="729.2" y2="730.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="574.4" y="725.7" text-anchor="middle">72″</text>
+<line class="ext" x1="729.2" y1="730.7" x2="729.2" y2="676.7"/>
+<line class="ext" x1="1038.8" y1="730.7" x2="1038.8" y2="676.7"/>
+<line class="dim" x1="729.2" y1="730.7" x2="1038.8" y2="730.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="884.0" y="725.7" text-anchor="middle">72″</text>
+<line class="ext" x1="75.6" y1="573.5" x2="110.0" y2="573.5"/>
+<line class="ext" x1="75.6" y1="676.7" x2="110.0" y2="676.7"/>
+<line class="dim" x1="75.6" y1="573.5" x2="75.6" y2="676.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(69.6,625.1) rotate(-90)" text-anchor="middle">24″</text>
+<line class="ext" x1="75.6" y1="315.5" x2="110.0" y2="315.5"/>
+<line class="ext" x1="75.6" y1="573.5" x2="110.0" y2="573.5"/>
+<line class="dim" x1="75.6" y1="315.5" x2="75.6" y2="573.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(69.6,444.5) rotate(-90)" text-anchor="middle">60″</text>
+<line class="ext" x1="1081.8" y1="77.4" x2="1047.4" y2="77.4"/>
+<line class="ext" x1="1081.8" y1="676.7" x2="1047.4" y2="676.7"/>
+<line class="dim" x1="1081.8" y1="77.4" x2="1081.8" y2="676.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(1095.8,377.0) rotate(-90)" text-anchor="middle">11′-7⅜″ to the high edge of the roof</text>
+</svg>
