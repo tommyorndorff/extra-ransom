@@ -1,5 +1,5 @@
 ---
-title: 'Motorized Grow-Light Shutter (ESP32 or D1 mini)'
+title: 'Motorized Grow-Light Shutter (ESP32)'
 date: 2026-12-23T00:00:00.000Z
 sidebar:
   order: 32
@@ -8,30 +8,19 @@ sidebar:
 
 A louvered wooden shutter for the grow-room window. It closes before sunset, so the grow lights don't shine at the neighbors, and opens after sunrise to let the daylight in. One hobby servo turns all the slats, and an ESP32 works out sunrise and sunset by itself.
 
-> **Status (2026-12-23):** designed, not yet built. The window size is a placeholder: **measure yours before cutting anything.** The firmware compiles for both boards and its sunrise math is tested, but nothing has been cut, printed or run on hardware.
+> **Status (2026-12-23):** designed, not yet built. The window size is a placeholder: **measure yours before cutting anything.** The firmware compiles and its sunrise math is tested, but nothing has been cut, printed or run on hardware.
 
 [![Side section of the shutter closed, with lapped slats, and open, with the slats level](/static/hydroponics/shutter-section.svg)](/static/hydroponics/shutter-section.svg)
 
 ## The short version
 
-- **Shutter, not mini blind.** These slats lap by about ½″ and close against stops. A mini blind leaks light at both sides and between its slats. If you want the quick version anyway, see [Mini blinds instead](#mini-blinds-instead).
-- **Use an ESP32 you already have.** The D1 mini would do the job too, and the firmware builds for both.
+- **There are two ways to build it.** The easier one is a [store-bought blind with a DIY servo](#store-bought-blind-diy-servo), which is what I plan to do first. The rest of the page is the wooden shutter, which blocks more light: its slats lap by about ½″ and close against stops.
+- **The electronics and firmware are the same** for both.
+- **It runs on an ESP32 dev board**, which I already have.
 - **It follows the sun, not the grow lights.** Once it's dark out it is shut, whether the lights are on or not, so there is nothing to wire to the lights.
-- **Expect to spend about $80–120** (est.), mostly wood, servo and power supply.
+- **The wooden shutter should cost about $80–120** (est.), mostly wood, servo and power supply.
 
 At 14–16 hours a day the lights have to run after dark in winter: a December day is only about 10 hours long at mid-US latitudes. Setting the light timer to start near dawn puts all the dark hours in the evening, instead of also lighting the window at 4 am. Daylight through the window is a bonus, so don't cut the [light schedule](/docs/hydroponics/garage-grow-setup/) because of it.
-
-## Which board
-
-| | ESP32 dev board | LOLIN (Wemos) D1 mini |
-|---|---|---|
-| Chip | ESP32, dual core, Wi-Fi and Bluetooth | ESP8266, the older chip; one core, Wi-Fi only |
-| Size | About 28 × 55 mm (est.) | About 26 × 34 mm (est.) |
-| Pins | Plenty | 11 digital, 1 analog |
-| Watch for | Nothing here | D3, D4 and D8 affect booting, so keep the servo and button off them. This build uses D5 and D6. |
-| Verdict | **Use this**, since it's in the drawer | Fine, and a good choice if you're buying a few for small Wi-Fi jobs |
-
-Both are programmed the same way, both run at 3.3 V, and neither can power a servo from its own regulator.
 
 ## Numbers
 
@@ -82,7 +71,7 @@ Prices are estimates, not checked listings.
 | 20 kg·cm metal-gear servo, 180°, 25-tooth (DS3218 type) | 1 | Several makers use this name, so go by the listing's numbers. | $15 |
 | Round aluminium 25T servo horn, M3 holes | 1 | | $4 |
 | 5 V supply, 4 A or more, UL or ETL listed | 1 | | $12 |
-| ESP32 dev board or D1 mini | 1 | On hand | $0 |
+| ESP32 dev board | 1 | On hand | $0 |
 | 1000 µF 10 V capacitor, 3 A inline fuse, push button, wire | | | $6 |
 | M3 × 20 screws and nuts (2), M3 flat-head screws (2), M4 × 12 screws and nuts (4), #6 × ¾″ screws (4) | | Shoe, coupler, servo, bracket | $4 |
 
@@ -128,15 +117,15 @@ If this window is a required emergency exit, don't screw a box over it.
 
 ## Wiring
 
-[![Wiring: 5 V supply through a 3 A fuse to the servo and board, capacitor across the supply, signal to the servo, button to ground](/static/hydroponics/shutter-wiring.svg)](/static/hydroponics/shutter-wiring.svg)
+[![Wiring: 5 V supply through a 3 A fuse to the servo and board, capacitor across the supply, signal to the servo, button to ground](/static/hydroponics/shutter-wiring.svg?v=20261223b)](/static/hydroponics/shutter-wiring.svg?v=20261223b)
 
 | From | To |
 |---|---|
 | 5 V supply + | 3 A fuse, then the servo's red wire and the board's 5V (or VIN) pin |
 | 5 V supply − | Servo's brown or black wire, and the board's GND |
 | 1000 µF capacitor | Across 5 V and ground near the servo, stripe to ground |
-| ESP32 GPIO13, or D1 mini D5 | Servo's orange or white signal wire |
-| ESP32 GPIO27, or D1 mini D6 | Push button, other side to ground |
+| ESP32 GPIO13 | Servo's orange or white signal wire |
+| ESP32 GPIO27 | Push button, other side to ground |
 
 - **Power the servo from the supply, never through the board.**
 - Unplug the 5 V supply before connecting the board to a computer by USB.
@@ -150,7 +139,7 @@ It lives in `firmware/light-shutter/` in the site's repository and builds with P
 ```bash
 cd firmware/light-shutter
 cp include/local.example.h include/local.h   # Wi-Fi, latitude, longitude, time zone
-pio run -e esp32 -t upload                   # or -e d1mini
+pio run -t upload
 pio device monitor
 ```
 
@@ -177,19 +166,53 @@ Do this with the servo **out of the bracket** first.
 2. After dark, with the grow lights on, look at the window from the neighbors' side. Add tape or brush strip where light shows.
 3. Watch one sunset and one sunrise.
 
-## Mini blinds instead
+## Store-bought blind, DIY servo
 
-The same board, servo, wiring and firmware can turn the tilt rod of a cheap 1″ or 2″ blind. It's an afternoon's work, but it leaks more light.
+**This is the version I plan to build first:** a SelectBlinds 2″ faux wood blind with its tilt gearbox swapped for a servo. The ESP32, [wiring](#wiring) and [firmware](#firmware) are the same as for the wooden shutter. Only the mechanical parts change.
 
-- Pull the tilt mechanism out of the headrail and drive its rod (often hexagonal or square) directly from the servo horn with a printed adapter. That part isn't drawn here; it depends on the blind.
-- Full tilt is usually up to 180° of rod turn, which a 180° servo just covers. Use only the half from level to closed, and set the two angles in `config.h`.
-- A small blind needs much less torque than this shutter.
-- Choose slats without cord holes ("routeless"), mount the blind outside the opening with a few inches of overlap, and add black side channels.
+It won't be quite as dark as the shutter, since the slat ends have no stops or brush strip.
 
-If light still gets out, a blackout roller shade in side channels beats both, but it needs a motor that turns many times and a way to sense its ends.
+### Which blind
+
+| Blind | Notes |
+|---|---|
+| [SelectBlinds 2″ Lightblock Cordless](https://www.selectblinds.com/products/2-inch-faux-wood-blinds-routeless) | **The pick.** No cord holes through the slats, which are a main source of light leaks. |
+| [SelectBlinds 2″ Privacy Grain Cordless](https://www.selectblinds.com/products/2-inch-privacy-faux-wood-blinds-value) | Also made without the holes. |
+| Lowe's allen + roth 2″ cordless | Easy to buy in person, but I found no version listed without holes. |
+
+- Order **wand tilt** if there's a choice.
+- Order an **outside mount**, 2–3″ wider than the opening on each side.
+- Buy one blind before buying more, and before buying the servo. Rods and headrails (the top rail) differ between models.
+- Changing the tilt mechanism will probably void the warranty.
+
+### Measure it when it arrives
+
+| Measurement | Value |
+|---|---|
+| Tilt rod shape (square, hex, notched) and size | |
+| Headrail inside width, at the top and at the bottom | |
+| Headrail inside height | |
+| Free length in the headrail once the gearbox is out | |
+| Rod turn from level to fully closed, each way | |
+
+Other builders found a [0.24″ square rod](https://community.home-assistant.io/t/esp8266-window-blinds-mqtt/14863?page=4) that was loose in a ¼″ coupler, and [notched rods and headrails narrower at the bottom](https://community.smartthings.com/t/release-esp8266-arduino-servo-controlled-smart-blinds/75998?page=9) on some store brands. I haven't found these sizes for the SelectBlinds model.
+
+### Fit the servo
+
+The adapter and mount aren't designed yet. They depend on the measurements above.
+
+1. Mount the blind and check that it tilts and lifts properly by hand.
+2. Take it down, open the headrail and remove the wand's gearbox. It takes many turns of the wand to tilt the slats, and a servo only makes about half a turn, so the servo has to drive the rod directly.
+3. Turn the rod by hand. It should move freely, and the cordless lift should still work.
+4. Join the servo horn to the rod with a printed adapter. Put the servo inside the headrail if it fits, or on the end if it doesn't. Don't cut the rod until the adapter fits.
+5. [Set the angles](#set-the-angles) with the web page. Use only the travel from level to closed, and stop as soon as the slats close. The 83° between the two angles is for the wooden shutter, so expect a different number here.
+6. Check it from outside after dark. Add black side strips if the edges glow.
+
+The servo only tilts the slats. Raising and lowering stays manual, so leave the blind down.
 
 ## Open questions
 
+- **The store-bought blind's rod and headrail sizes**, and so the adapter, the mount and whether the servo fits inside.
 - **Window size, trim and what the neighbors see.** The 30″ × 36″ here is made up.
 - **Servo and horn dimensions**, as above.
 - **Slat movement.** Wide, thin slats in a humid room may cup. Paint every face, including the ends. If they cup anyway, 9 mm plywood is flatter but heavier.
@@ -205,9 +228,9 @@ If light still gets out, a blackout roller shade in side channels beats both, bu
 
 ## Sources
 
-- D1 mini pins and limits: [LOLIN's D1 mini page](https://www.wemos.cc/en/latest/d1/d1_mini.html) ([archive](https://web.archive.org/web/2024/https://www.wemos.cc/en/latest/d1/d1_mini.html)). Boot pins: [Last Minute Engineers' pinout guide](https://lastminuteengineers.com/wemos-d1-mini-pinout-reference) ([archive](https://web.archive.org/web/2024/https://lastminuteengineers.com/wemos-d1-mini-pinout-reference)).
 - Servo torque (19 kg·cm at 5 V) and body size (40 × 20 × 40.5 mm): retail listings for the DS3218, read as search results on 2026-12-23. No datasheet was found, and none of the listings gave a stall current, so the 4 A supply is a guess with room to spare.
 - Sunrise and sunset: NOAA's general solar position equations.
+- Blinds with a servo or motor on the tilt rod: [a Printables headrail mount](https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo) ([archive](https://web.archive.org/web/2024/https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo)), [TiltForge, an ESP32 retrofit](https://www.hackster.io/thejoehill/tiltforge-hidden-matter-blind-tilt-retrofit-cb8b9d) ([archive](https://web.archive.org/web/2024/https://www.hackster.io/thejoehill/tiltforge-hidden-matter-blind-tilt-retrofit-cb8b9d)), and the two forum threads linked above. These and the blind listings were read as search results on 2026-12-23, not in full.
 - Everything about the shutter itself is my own design and arithmetic.
 
 ## Build log
