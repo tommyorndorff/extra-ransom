@@ -86,6 +86,23 @@ Prices are estimates, not checked listings.
 | Stop strips | 2 | ½″ × ¾″ × 30½″ |
 | Wall cleats | 2 | ¾″ × 1½″ × 30″ |
 
+### Option: ¼″ plywood slats
+
+Scrap ¼″ plywood can replace the ⅜″ solid slats. It won't cup, though a strip can still bow along its length. The box's stiles stay ¾″: the pivot holes go ⅝″ into them and they carry the servo.
+
+| | ⅜″ poplar (as drawn) | ¼″ plywood |
+|---|---|---|
+| Weight of 12 slats | 8 lb | About 5½ lb (est.) |
+| Sag across 30″ when level | About 0.01″ (est.) | About 1/16″ (est.) |
+| Lap when closed | 9/16″ | About ½″ |
+| Pivots | 3/16″ pins in drilled ends | Printed end caps with a built-in pin; the ply is too thin to drill for the pins |
+
+- Cut 12 strips, 3½″ × 30⅛″, with the **face grain running lengthwise**. Cross-grain strips sag noticeably more.
+- Use the same plywood for all 12 and measure it with calipers. "¼″" is often nearer 0.2″, and the caps and the servo shoe have to fit it.
+- Sight down each strip and reject any that aren't straight.
+- Paint both faces and every edge.
+- You need 23 end caps, plus the servo shoe on the driven slat. **The caps aren't designed yet**, and the shoe has to be regenerated for the thinner slat, so don't print the shoe linked below for this version. The drawings and cut list still show ⅜″ slats.
+
 ### Printed parts
 
 Print in PETG with 5 walls, as exported, no supports.
@@ -215,7 +232,7 @@ The servo only tilts the slats. Raising and lowering stays manual, so leave the 
 - **The store-bought blind's rod and headrail sizes**, and so the adapter, the mount and whether the servo fits inside.
 - **Window size, trim and what the neighbors see.** The 30″ × 36″ here is made up.
 - **Servo and horn dimensions**, as above.
-- **Slat movement.** Wide, thin slats in a humid room may cup. Paint every face, including the ends. If they cup anyway, 9 mm plywood is flatter but heavier.
+- **Slat movement.** Wide, thin slats in a humid room may cup. Paint every face, including the ends. If they cup anyway, use the [¼″ plywood option](#option--plywood-slats).
 - **Brush drag** is the biggest and least certain part of the effort estimate.
 - **Slop in the screw eyes** may leave a slat slightly open. Printed links would be tighter.
 - **Heat.** Check the room isn't hotter with the window covered and the lights on.
