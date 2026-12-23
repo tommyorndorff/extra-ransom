@@ -109,7 +109,8 @@ INSET_END = 0.0                   # the pocket runs out through the end of the t
 
 # ---- estimates -----------------------------------------------------------------------------------
 HOLDFAST_BELOW = 5.5              # holdfast shank below a 3 top holding 3/4 stock (est.)
-DENSITY, PLY_DENSITY = 38.0, 34.0  # lb/ft3: soft maple, birch plywood (est.)
+DENSITY = {"maple": 38.0, "cherry": 35.0, "secondary": 38.0}    # lb/ft3: soft maple, black cherry (est.)
+PLY_DENSITY = 34.0                # birch plywood (est.)
 
 # ---- derived -----------------------------------------------------------------------------------
 LEG_LEN = TOP_H - TOP_T
@@ -578,6 +579,15 @@ def legvise(path):
 ROUGH = {"8/4": 2.0, "12/4": 3.0, "4/4": 1.0}
 
 
+def species(name):
+    """Maple top and chop; cherry base and drawer fronts (two owned 8/4 boards); anything stable for the hidden drawer parts."""
+    if name.startswith(("Top strips", "Chop")):
+        return "maple"
+    if name.startswith(("Drawer sides", "Drawer back", "Drawer runners")):
+        return "secondary"
+    return "cherry"
+
+
 def cutlist():
     # (name, qty, T, W, L, stock)
     solid = [
@@ -610,11 +620,12 @@ def numbers():
     for name, q, t, w, l, st in solid:
         b = q * t * w * l / 144.0
         r = q * ROUGH[st] * (w + 0.5) * (l + 1.0) / 144.0
-        net[st] = net.get(st, 0) + b
-        rough[st] = rough.get(st, 0) + r
-        print(f"{q} x {name}: {frac(t)} x {frac(w)} x {frac(l)}  ({b:.1f} bf net, {st})")
+        k = f"{species(name)} {st}"
+        net[k] = net.get(k, 0) + b
+        rough[k] = rough.get(k, 0) + r
+        print(f"{q} x {name}: {frac(t)} x {frac(w)} x {frac(l)}  ({b:.1f} bf net, {species(name)} {st})")
     for st in net:
-        print(f"{st}: net {net[st]:.1f} bf; as rough blanks {rough[st]:.1f} bf; x1.3 to order = {rough[st]*1.3:.0f} bf")
+        print(f"{st}: net {net[st]:.1f} bf; as rough blanks {rough[st]:.1f} bf; x1.3 to order, rounded up = {math.ceil(rough[st]*1.3)} bf")
     dr = [x for x in solid if x[0].startswith("Drawer ") and "runner" not in x[0]]
     print(f"  of the 4/4: drawer parts net {sum(q*t*w*l for _n, q, t, w, l, _s in dr)/144:.1f} bf")
     print("---- plywood ----")
@@ -624,12 +635,12 @@ def numbers():
         print(f"{q} x {name}: {frac(t)} x {frac(w)} x {frac(l)}  ({st})")
     for st, a in area.items():
         print(f"{st}: {a/144:.1f} sq ft = {a/(48*96)*100:.0f}% of a 4x8 sheet")
-    vol_s = sum(q * t * w * l for _n, q, t, w, l, _s in solid) / 1728.0
+    solid_lb = sum(q * t * w * l * DENSITY[species(n)] for n, q, t, w, l, _s in solid) / 1728.0
     vol_p = sum(q * t * w * l for _n, q, t, w, l, _s in ply) / 1728.0
-    top_lb = L * W * TOP_T / 1728.0 * DENSITY
+    top_lb = L * W * TOP_T / 1728.0 * DENSITY["maple"]
     print("---- weight (est.) ----")
-    print(f"top {top_lb:.0f} lb; all solid wood {vol_s*DENSITY:.0f} lb; plywood {vol_p*PLY_DENSITY:.0f} lb; "
-          f"empty bench about {vol_s*DENSITY + vol_p*PLY_DENSITY:.0f} lb before hardware and tools")
+    print(f"top {top_lb:.0f} lb; all solid wood {solid_lb:.0f} lb; plywood {vol_p*PLY_DENSITY:.0f} lb; "
+          f"empty bench about {solid_lb + vol_p*PLY_DENSITY:.0f} lb before hardware and tools")
     print(f"leg section: plain {LEG_T*LEG_W:.1f} sq in, vise {LEG_T*VLEG_W:.1f} sq in")
     print("---- layout ----")
     print("between legs", frac(BETWEEN), " case", frac(CASE_W), "x", frac(CASE_D), "x", frac(CASE_H),
