@@ -18,14 +18,14 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Top | one slab, 3″ thick, 15 strips of 8/4 on edge | Pekovich's is 2¼″; 3″ grips a holdfast well and weighs about 95 lb (chosen, est.) |
 | Overhangs | 8″ at the vise end, 11½″ at the far end | the far end holds an inset vise later (chosen) |
 | Legs | three at 3″ × 3½″, the vise leg at 5″ × 3½″ | 10.5 sq in against the Roubo's 18.8; the vise leg is sized to the Crisscross (stated minimums) |
-| Mass | a ¾″ plywood case, 32⅜″ × 22″ × 18½″, with eight drawers | about 256 lb empty, more with tools in the drawers (est.) |
+| Mass | a ¾″ plywood case, 32⅜″ × 22″ × 18½″, with eight drawers | about 250 lb empty, more with tools in the drawers (est.) |
 | Front | legs flush with the top's edge; the case sits 1/16″ behind them | work clamps flat against the legs (chosen) |
 | Leg vise | Benchcrafted Classic + Crisscross, left front leg | owned |
 | Far-end support | drawer tops and four ¾″ peg holes in the right front leg | replaces the deadman (chosen) |
 | Tail vise | none now; pocket reserved for a Veritas Inset Vise | see [Tail vise](#tail-vise-later) |
 | Top to base | a stub tenon on each front leg, plus four lags in slots | keeps the front flush while the slab moves (chosen) |
 | Base joints | end frames drawbored; long stretchers bolted with Benchcrafted barrel nuts | the base comes apart into two flat frames and two stretchers for a move; the Domino DF 500 is too small for these |
-| Species | soft maple, ash or white oak in 8/4 | see the [call sheet](#lumber-yard-call-sheet) |
+| Species | maple top and chop; cherry legs, rails, stretchers and drawer fronts | two 8/4 cherry boards are on hand; see the [call sheet](#lumber-yard-call-sheet) |
 
 ## Working drawings (printable)
 
@@ -87,7 +87,7 @@ The idea comes from a Mike Pekovich bench, read off a photo of a book spread: li
 | Crisscross mortise | 18″ × 1¾″ × 1-7/16″ deep in leg and chop; starts 16″ below the top; 1″ of leg under it | stated / derived |
 | Screw | 14¼″ below the top at most (20¾″ above the floor); 1¼″ hole; 2¾″ × 9/16″ counterbore in the leg's front face | derived / stated |
 | Chop | 2½″ thick, 8″ wide for the top 6″, necked to 5″ by the top of the case, ½″ off the floor | stated limits (5″ to 8″ wide, 2½″ thick) / chosen |
-| Weight | top about 95 lb; bench about 256 lb before hardware and tools | est. |
+| Weight | top about 95 lb; bench about 250 lb before hardware and tools | est. |
 
 ## The leg vise you own
 
@@ -135,31 +135,61 @@ Finished sizes. Legs are two plies of 8/4 glued face to face.
 
 | Part | Qty | T × W × L | Stock |
 |---|---|---|---|
-| Top strips, on edge | 15 | 1⅝″ × 3″ × 60″ | 8/4 |
-| Vise-leg plies | 2 | 1¾″ × 5″ × 33½″ | 8/4 |
-| Front plain-leg plies | 2 | 1¾″ × 3″ × 33½″ | 8/4 |
-| Rear-leg plies | 4 | 1¾″ × 3″ × 32″ | 8/4 |
-| End rails | 4 | 1¾″ × 3½″ × 22″ | 8/4 |
-| Long stretchers | 2 | 1¾″ × 3½″ × 34½″ | 8/4 |
-| Chop (cut long) | 1 | 2½″ × 8″ × 37½″ | 12/4 |
-| Drawer runners | 16 | 9/16″ × ¾″ × 19¼″ | 4/4 |
-| Drawer fronts | 8 | ¾″ × height × 14-15/16″ | 4/4 |
-| Drawer sides | 16 | ⅝″ × height × 20″ | 4/4 |
-| Drawer backs | 8 | ⅝″ × (height less ¾″) × 14-5/16″ | 4/4 |
+| Top strips, on edge | 15 | 1⅝″ × 3″ × 60″ | 8/4 maple |
+| Vise-leg plies | 2 | 1¾″ × 5″ × 33½″ | 8/4 cherry |
+| Front plain-leg plies | 2 | 1¾″ × 3″ × 33½″ | 8/4 cherry |
+| Rear-leg plies | 4 | 1¾″ × 3″ × 32″ | 8/4 cherry |
+| End rails | 4 | 1¾″ × 3½″ × 22″ | 8/4 cherry |
+| Long stretchers | 2 | 1¾″ × 3½″ × 34½″ | 8/4 cherry |
+| Chop (cut long) | 1 | 2½″ × 8″ × 37½″ | 12/4 maple |
+| Drawer runners | 16 | 9/16″ × ¾″ × 19¼″ | 4/4 secondary |
+| Drawer fronts | 8 | ¾″ × height × 14-15/16″ | 8/4 cherry, resawn |
+| Drawer sides | 16 | ⅝″ × height × 20″ | 4/4 secondary |
+| Drawer backs | 8 | ⅝″ × (height less ¾″) × 14-5/16″ | 4/4 secondary |
 | Case top and bottom | 2 | ¾″ × 22″ × 32⅜″ | ¾″ plywood |
 | Case sides and divider | 3 | ¾″ × 21½″ × 17″ | ¾″ plywood |
 | Case back | 1 | ½″ × 17″ × 32⅜″ | ½″ plywood |
 | Drawer bottoms | 8 | ¼″ × 19½″ × 14-5/16″ | ¼″ plywood |
 
-Also from offcuts: ¼″ × ¾″ edging for the case's front edges, and eight drawer stops.
+Also from cherry offcuts: ¼″ × ¾″ edging for the case's front edges, and eight drawer stops.
 
-| Stock | Net | As rough blanks | To order (× 1.3) |
+| Stock | Net | As rough blanks | To buy (× 1.3) |
 |---|---|---|---|
-| 8/4 | 47.9 bf | 68.6 bf | **90 bf** |
-| 12/4 (chop) | 5.2 bf | 6.8 bf | **9 bf** |
-| 4/4 | 11.0 bf | 21.2 bf | **28 bf** |
+| 8/4 maple (top) | 30.0 bf | 44.5 bf | **58 bf** |
+| 8/4 cherry (legs, rails, stretchers) | 17.9 bf | 24.1 bf | none: on hand |
+| 12/4 maple (chop) | 5.2 bf | 6.8 bf | **9 bf** |
+| Cherry drawer fronts, figured as 4/4 | 2.6 bf | 4.1 bf | none: resawn from the 8/4 on hand |
+| 4/4 secondary (drawer sides, backs, runners) | 8.4 bf | 17.0 bf | **23 bf** |
 
-A rough blank is the part plus ½″ of width and 1″ of length at the rough thickness. The 4/4 figure is high because ⅝″ parts are planed from 1″ boards.
+A rough blank is the part plus ½″ of width and 1″ of length at the rough thickness. Orders are rounded up. The secondary figure is high because ⅝″ parts are planed from 1″ boards.
+
+### Cutting the two cherry boards
+
+Both boards are 8/4, about 10″ × 12′ (owner's estimate; measure them first), or about 40 bf together. Widths and lengths below are rough.
+
+| Board | Crosscut | Rip into | Used |
+|---|---|---|---|
+| 1 | 2 pieces at 34½″ | from each: one vise-leg ply at 5½″ and one front plain-leg ply at 3½″ | |
+| 1 | 2 pieces at 33″ | from each: two rear-leg plies at 3½″ | about 136″ of 144″ |
+| 2 | 1 piece at 35½″ | both long stretchers at 4″ | |
+| 2 | 2 pieces at 23″ | from each: two end rails at 4″ | |
+| 2 | 3 pieces at 16″ | blanks for the drawer fronts (table below) | about 131″ of 144″ |
+
+Each blank for the fronts is resawn into two, so pair fronts of similar height and rip to the taller one:
+
+| 16″ piece | Rip to | Resaw into fronts |
+|---|---|---|
+| first | 7¼″ | 6¾″ and 5½″ |
+| second | 5″ and 4⅛″ | 4½″ and 4″; 3⅝″ and 3½″ |
+| third | 3½″ | 3″ and 2½″ |
+
+That makes all eight, with no spares except what is left of the third piece. Let resawn pieces rest before final planing, since they can cup.
+
+**Check before cutting:**
+
+- **Width:** at least 9⅛″ clear where the vise-leg plies come out, and more if the edges are not straight.
+- **Length:** board 1 has about 8″ to spare. If end checks or a knot take more, cut that ply from board 2 and buy 4/4 cherry for the fronts.
+- **Thickness:** at least 1⅞″, since the plies finish at 1¾″.
 
 ## Joinery
 
@@ -196,7 +226,7 @@ The bolt heads and washers sit on the surface. A counterbore moves the nut furth
 - **Movement.** A 24″ soft maple top moves about 3/16″ across a 5-point moisture swing with the rings vertical, and about ⅜″ if they are flat (est.). The fixed line is the stub tenons, 2″ from the front, so the front edge moves about 1/64″ and the rest goes to the rear.
 - **Racking along the length.** One bolted stretcher each side is springy by itself. The screwed-in case does the work. Do not skip those screws, and put them back after a move. If you expect several moves, use threaded inserts and machine screws there, since wood screws loosen with reuse.
 - **Racking across the width.** The end frames' four drawbored joints, 20″ apart in height, handle it.
-- **Weight.** About 256 lb empty against the Roubo's 250 lb, and the drawers add whatever you put in them (est.).
+- **Weight.** About 250 lb empty, the same as the Roubo, and the drawers add whatever you put in them (est.).
 - **Holdfasts.** Gramercy says its holdfasts suit tops 1¾″ and thicker, and its blog says 3″ works; counterbore from below only if one slips (stated). The post is about 8¾″ long, so it hangs up to 5¾″ under the top, inside the 6″ shelf space (est.).
 
 Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLDFAST.XX) ([archive](https://web.archive.org/web/2024/https://toolsforworkingwood.com/store/item/MS-HOLDFAST.XX)); [Gramercy's tips](https://toolsforworkingwood.com/store/blog/251/Some%20Tips%20on%20Using%20Our%20Gramercy%20Holdfasts) ([archive](https://web.archive.org/web/2024/https://toolsforworkingwood.com/store/blog/251/Some%20Tips%20on%20Using%20Our%20Gramercy%20Holdfasts)).
@@ -260,13 +290,22 @@ Sources: [Gramercy holdfasts](https://toolsforworkingwood.com/store/item/MS-HOLD
 
 Read this to the sawyer or the yard. Sizes are rough-sawn; quantities include 30% for defects and milling.
 
-**Hardwood, kiln-dried, one species for everything that shows** (soft maple first; ash or white oak if that is what they have):
+The top and chop are maple. The legs, rails, stretchers and drawer fronts come from **two 8/4 cherry boards already on hand**, about 10″ × 12′ each, so there is no cherry to buy if they measure up (see [Cutting the two cherry boards](#cutting-the-two-cherry-boards)). Everything here is kiln-dried.
+
+**Maple, for the top and chop** (soft maple; hard maple also works and makes the top about 110 lb instead of 95, est.):
 
 | Ask for | Quantity | Details |
 |---|---|---|
-| **8/4** | **90 board feet** | Boards 6″ or wider and 6′ or longer; 8′ and 10′ boards waste the least. Straight grain, no pith. Flat-sawn is fine: the top strips are ripped and turned on edge. Buy it rough, or skip-planed to no less than 1⅞″: the leg plies finish at 1¾″ |
-| **12/4** | **9 board feet**: one piece 9″ × 48″ | For the chop. Skip it if you already have one. Two 8/4 boards glued face to face also work (add 12 bf of 8/4) |
-| **4/4** | **28 board feet** | Drawer fronts, sides, backs and runners. About 5½ bf of it is the eight fronts, which should match the bench; the rest can be poplar or any cheap, stable secondary wood |
+| **8/4 maple** | **58 board feet** | 15 strips, 3″ × 60″ finished. Best buy: four boards 7½″ or wider that measure at least 10′ 2″, which make 16 strips, one spare. Boards 6′ long also work. Avoid 8′ boards: each gives one 5′ length and a 3′ offcut that suits little but a glued-up chop. Flat-sawn is fine, since the strips are turned on edge. Straight grain, no pith |
+| **12/4 maple** | **9 board feet**: one piece 9″ × 48″ | For the chop. Skip it if you already have one. If they have no 12/4, glue up two 8/4 pieces (add 12 bf of 8/4 maple) |
+
+**Secondary wood, for the hidden drawer parts:**
+
+| Ask for | Quantity | Details |
+|---|---|---|
+| **4/4 poplar**, or any cheap, stable wood | **23 board feet** | Drawer sides, backs and runners. Make the runners from maple offcuts if you have them: they wear better than poplar |
+
+**Only if the cherry falls short:** 6 board feet of 4/4 cherry, in boards 7½″ or wider, for the drawer fronts. That frees about 5′ of the second board for a replacement leg ply or rail.
 
 **Sheet goods:**
 
@@ -281,9 +320,9 @@ Read this to the sawyer or the yard. Sizes are rough-sawn; quantities include 30
 1. Is the 8/4 kiln-dried, and to what moisture content? What does it read now?
 2. What widths and lengths are in the stack, and can I pick boards?
 3. Will you straight-line rip one edge or skip-plane it, and what does that cost?
-4. Price per board foot for 8/4 and 4/4, and the upcharge for 12/4.
+4. Price per board foot for the 8/4 and 12/4 maple, and for 4/4 poplar.
 
-**Rough cost (est., unchecked):** 90 bf of 8/4 soft maple at $5 to $8 is $450 to $720; the 4/4 and 12/4 add about $150 to $250; plywood about $130 to $200.
+**Rough cost (est., unchecked):** 8/4 soft maple at $5 to $8 is $290 to $465; the 12/4 maple about $60 to $100; poplar $70 to $115; plywood $130 to $200. In all, about $550 to $880.
 
 **If you want southern yellow pine instead (est., not in the script):** 7 boards of 2 × 8 × 12′ and 1 of 2 × 6 × 10′, kiln-dried, no pith. Five 2 × 8s make 20 top strips; you need 17 or 18 once they are jointed to about 1⅜″, so there is no spare board. Two make the plain-leg plies, rails and stretchers; the 2 × 6 makes the vise-leg plies. Legs become three plies planed to 3½″, and rails come out 1½″ thick instead of 1¾″. Buy the chop and the drawer stock in hardwood.
 
@@ -295,7 +334,7 @@ provenance:
     - tools/woodworking/cabinet_workbench_drawings.py
     - tools/woodworking/cabinet_workbench_sheets.py (24 x 18 working drawings; imports the constants above)
   sources:
-    - brief: a lighter second workbench adapting a Mike Pekovich bench from the owner's photo of a book spread (2026-12-22); 60 in, solid slab, flush front, no deadman, Classic leg vise kept, room for a tail vise later
+    - brief: a lighter second workbench adapting a Mike Pekovich bench from the owner's photo of a book spread (2026-12-22); 60 in, solid slab, flush front, no deadman, Classic leg vise kept, room for a tail vise later; maple top and chop; cherry legs, rails, stretchers and drawer fronts from two 8/4 boards on hand, about 10 in x 12 ft (owner, 2026-12-22)
     - Benchcrafted Classic Leg Vise instructions, Feb 2025: https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf (read 2026-12-22)
     - Benchcrafted Tail Vise Classic instructions, Oct 2018 (end cap, overhang, cavity): https://benchcrafted.com/cdn/shop/files/file-tail_vise_classic-instructions.pdf
     - Veritas Inset Vise instructions INS-429 (pocket, travel, dog spacing); prices Highland $109 (read), Lee Valley $122 (search snippet)
