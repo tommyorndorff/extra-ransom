@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 940" width="960" height="940" role="img" aria-label="Greenhouse south wall details">
+<title>Greenhouse south wall details</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .glass{fill:#cfe8f5;fill-opacity:.7;stroke:#2a6f97;stroke-width:1.2}
+  .blk{fill:#d9d6cf;stroke:#6b665c;stroke-width:1.1}
+  .conc{fill:#c9c9c4;stroke:#777;stroke-width:1}
+  .grav{fill:#ece7dc;stroke:#b5ab97;stroke-width:.8}
+  .ins{fill:#f2d7e0;stroke:#8a5a6a;stroke-width:.9}
+  .ply{fill:#e8d3a6;stroke:#4a3320;stroke-width:1.1}
+  .crop{fill:#a9d08e;fill-opacity:.75;stroke:#48752c;stroke-width:1.1}
+  .chan{fill:#fff;stroke:#555;stroke-width:1.1}
+  .tank{fill:#8fa9b8;stroke:#33505f;stroke-width:1.1}
+  .fan{fill:#fff;stroke:#b0452b;stroke-width:2}
+  .air{stroke:#b0452b;stroke-width:2;fill:none;marker-end:url(#ar)}
+  .sunw{stroke:#d08a00;stroke-width:1.5;stroke-dasharray:9 5;fill:none}
+  .suns{stroke:#c2410c;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+  .brace{stroke:#4a525a;stroke-width:1.6;fill:none}
+  .foam{fill:#bcd7f0;stroke:#3f6d99;stroke-width:.9}
+  .earth{fill:#e4d9c5;stroke:none}
+  .n,.b,.t{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+  .red{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .b{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#b0452b"/></marker></defs>
+<rect class="bg" width="960" height="940"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Details at the south wall (outside at the left)</text>
+<text class="b" x="250.0" y="60.0" text-anchor="middle">Eave</text>
+<rect class="leg" x="250.00" y="330.00" width="93.50" height="25.50"/>
+<rect class="leg" x="250.00" y="355.50" width="93.50" height="25.50"/>
+<rect class="wood" x="250.00" y="381.00" width="93.50" height="102.00"/>
+<polygon class="wood" points="88.7,414.9 250.0,361.2 250.0,330.0 343.5,330.0 488.0,281.8 488.0,151.9 88.7,285.0"/>
+<polygon class="pull" points="88.7,285.0 488.0,151.9 488.0,149.2 88.7,282.3"/>
+<polygon class="glass" points="68.3,289.1 488.0,149.2 488.0,137.9 68.3,277.8"/>
+<rect class="glass" x="236.74" y="343.60" width="10.71" height="139.40"/>
+<line class="ext" x1="284.0" y1="211.0" x2="216.0" y2="161.0"/>
+<text class="n" x="216.0" y="165.0" text-anchor="middle">16 mm sheet, flutes down the slope, UV side out</text>
+<line class="ext" x1="403.0" y1="179.0" x2="522.0" y2="184.2"/>
+<text class="n" x="525.0" y="188.2" text-anchor="start">EPDM glazing tape on every rafter</text>
+<line class="ext" x1="71.7" y1="284.6" x2="90.0" y2="351.8"/>
+<text class="n" x="93.0" y="355.8" text-anchor="start"></text>
+<text class="n" x="20.0" y="363.8" text-anchor="start">U-profile with weep</text>
+<text class="n" x="20.0" y="377.8" text-anchor="start">holes over vented tape</text>
+<line class="ext" x1="335.0" y1="335.1" x2="522.0" y2="338.5"/>
+<text class="n" x="525.0" y="342.5" text-anchor="start">seat 5½″ level, heel cut 1-13/16″; metal tie each end</text>
+<line class="ext" x1="343.5" y1="449.0" x2="522.0" y2="415.0"/>
+<text class="n" x="525.0" y="419.0" text-anchor="start">2×6 post under every rafter</text>
+<text class="b" x="250.0" y="545.0" text-anchor="middle">Sill and stem wall</text>
+<rect class="wood" x="250.00" y="569.50" width="93.50" height="85.00"/>
+<rect class="leg" x="250.00" y="654.50" width="93.50" height="25.50"/>
+<rect class="blk" x="250.00" y="680.00" width="129.62" height="238.00"/>
+<line class="brace" x1="250.0" y1="809.2" x2="379.6" y2="809.2"/>
+<rect class="foam" x="216.00" y="686.80" width="34.00" height="231.20"/>
+<rect class="glass" x="236.74" y="569.50" width="10.71" height="102.00"/>
+<polygon class="pull" points="250.0,674.0 199.0,688.5 199.0,714.0 202.4,714.0 202.4,686.0 250.0,671.5"/>
+<rect class="pull" x="292.50" y="640.90" width="8.50" height="158.10"/>
+<line class="ext" x1="300.1" y1="765.0" x2="522.0" y2="782.0"/>
+<text class="n" x="525.0" y="786.0" text-anchor="start">½″ anchor bolt grouted into the core</text>
+<line class="ext" x1="343.5" y1="668.1" x2="522.0" y2="668.1"/>
+<text class="n" x="525.0" y="672.1" text-anchor="start">treated 2×6 sill on foam sill seal</text>
+<line class="ext" x1="379.6" y1="714.0" x2="522.0" y2="714.0"/>
+<text class="n" x="525.0" y="718.0" text-anchor="start">8″ block, 2⅛″ ledge inside</text>
+<line class="ext" x1="216.0" y1="850.0" x2="182.0" y2="850.0"/>
+<text class="n" x="179.0" y="854.0" text-anchor="end">2″ foam, covered</text>
+<line class="ext" x1="199.0" y1="697.0" x2="165.0" y2="697.0"/>
+<text class="n" x="162.0" y="701.0" text-anchor="end">sloped flashing</text>
+</svg>
