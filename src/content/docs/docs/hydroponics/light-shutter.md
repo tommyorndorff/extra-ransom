@@ -1,5 +1,5 @@
 ---
-title: 'Motorized Grow-Light Shutter (ESP32 or D1 mini)'
+title: 'Motorized Grow-Light Shutter (ESP32)'
 date: 2026-12-23T00:00:00.000Z
 sidebar:
   order: 32
@@ -8,30 +8,18 @@ sidebar:
 
 A louvered wooden shutter for the grow-room window. It closes before sunset, so the grow lights don't shine at the neighbors, and opens after sunrise to let the daylight in. One hobby servo turns all the slats, and an ESP32 works out sunrise and sunset by itself.
 
-> **Status (2026-12-23):** designed, not yet built. The window size is a placeholder: **measure yours before cutting anything.** The firmware compiles for both boards and its sunrise math is tested, but nothing has been cut, printed or run on hardware.
+> **Status (2026-12-23):** designed, not yet built. The window size is a placeholder: **measure yours before cutting anything.** The firmware compiles and its sunrise math is tested, but nothing has been cut, printed or run on hardware.
 
 [![Side section of the shutter closed, with lapped slats, and open, with the slats level](/static/hydroponics/shutter-section.svg)](/static/hydroponics/shutter-section.svg)
 
 ## The short version
 
 - **Shutter, not mini blind.** These slats lap by about ½″ and close against stops. A mini blind leaks light at both sides and between its slats. If you want the quick version anyway, see [Mini blinds instead](#mini-blinds-instead).
-- **Use an ESP32 you already have.** The D1 mini would do the job too, and the firmware builds for both.
+- **It runs on an ESP32 dev board**, which I already have.
 - **It follows the sun, not the grow lights.** Once it's dark out it is shut, whether the lights are on or not, so there is nothing to wire to the lights.
 - **Expect to spend about $80–120** (est.), mostly wood, servo and power supply.
 
 At 14–16 hours a day the lights have to run after dark in winter: a December day is only about 10 hours long at mid-US latitudes. Setting the light timer to start near dawn puts all the dark hours in the evening, instead of also lighting the window at 4 am. Daylight through the window is a bonus, so don't cut the [light schedule](/docs/hydroponics/garage-grow-setup/) because of it.
-
-## Which board
-
-| | ESP32 dev board | LOLIN (Wemos) D1 mini |
-|---|---|---|
-| Chip | ESP32, dual core, Wi-Fi and Bluetooth | ESP8266, the older chip; one core, Wi-Fi only |
-| Size | About 28 × 55 mm (est.) | About 26 × 34 mm (est.) |
-| Pins | Plenty | 11 digital, 1 analog |
-| Watch for | Nothing here | D3, D4 and D8 affect booting, so keep the servo and button off them. This build uses D5 and D6. |
-| Verdict | **Use this**, since it's in the drawer | Fine, and a good choice if you're buying a few for small Wi-Fi jobs |
-
-Both are programmed the same way, both run at 3.3 V, and neither can power a servo from its own regulator.
 
 ## Numbers
 
@@ -82,7 +70,7 @@ Prices are estimates, not checked listings.
 | 20 kg·cm metal-gear servo, 180°, 25-tooth (DS3218 type) | 1 | Several makers use this name, so go by the listing's numbers. | $15 |
 | Round aluminium 25T servo horn, M3 holes | 1 | | $4 |
 | 5 V supply, 4 A or more, UL or ETL listed | 1 | | $12 |
-| ESP32 dev board or D1 mini | 1 | On hand | $0 |
+| ESP32 dev board | 1 | On hand | $0 |
 | 1000 µF 10 V capacitor, 3 A inline fuse, push button, wire | | | $6 |
 | M3 × 20 screws and nuts (2), M3 flat-head screws (2), M4 × 12 screws and nuts (4), #6 × ¾″ screws (4) | | Shoe, coupler, servo, bracket | $4 |
 
@@ -128,15 +116,15 @@ If this window is a required emergency exit, don't screw a box over it.
 
 ## Wiring
 
-[![Wiring: 5 V supply through a 3 A fuse to the servo and board, capacitor across the supply, signal to the servo, button to ground](/static/hydroponics/shutter-wiring.svg)](/static/hydroponics/shutter-wiring.svg)
+[![Wiring: 5 V supply through a 3 A fuse to the servo and board, capacitor across the supply, signal to the servo, button to ground](/static/hydroponics/shutter-wiring.svg?v=20261223b)](/static/hydroponics/shutter-wiring.svg?v=20261223b)
 
 | From | To |
 |---|---|
 | 5 V supply + | 3 A fuse, then the servo's red wire and the board's 5V (or VIN) pin |
 | 5 V supply − | Servo's brown or black wire, and the board's GND |
 | 1000 µF capacitor | Across 5 V and ground near the servo, stripe to ground |
-| ESP32 GPIO13, or D1 mini D5 | Servo's orange or white signal wire |
-| ESP32 GPIO27, or D1 mini D6 | Push button, other side to ground |
+| ESP32 GPIO13 | Servo's orange or white signal wire |
+| ESP32 GPIO27 | Push button, other side to ground |
 
 - **Power the servo from the supply, never through the board.**
 - Unplug the 5 V supply before connecting the board to a computer by USB.
@@ -150,7 +138,7 @@ It lives in `firmware/light-shutter/` in the site's repository and builds with P
 ```bash
 cd firmware/light-shutter
 cp include/local.example.h include/local.h   # Wi-Fi, latitude, longitude, time zone
-pio run -e esp32 -t upload                   # or -e d1mini
+pio run -t upload
 pio device monitor
 ```
 
@@ -205,7 +193,6 @@ If light still gets out, a blackout roller shade in side channels beats both, bu
 
 ## Sources
 
-- D1 mini pins and limits: [LOLIN's D1 mini page](https://www.wemos.cc/en/latest/d1/d1_mini.html) ([archive](https://web.archive.org/web/2024/https://www.wemos.cc/en/latest/d1/d1_mini.html)). Boot pins: [Last Minute Engineers' pinout guide](https://lastminuteengineers.com/wemos-d1-mini-pinout-reference) ([archive](https://web.archive.org/web/2024/https://lastminuteengineers.com/wemos-d1-mini-pinout-reference)).
 - Servo torque (19 kg·cm at 5 V) and body size (40 × 20 × 40.5 mm): retail listings for the DS3218, read as search results on 2026-12-23. No datasheet was found, and none of the listings gave a stall current, so the 4 A supply is a guess with room to spare.
 - Sunrise and sunset: NOAA's general solar position equations.
 - Everything about the shutter itself is my own design and arithmetic.

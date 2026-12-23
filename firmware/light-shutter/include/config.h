@@ -6,13 +6,8 @@
 #include "local.example.h"
 #endif
 
-#ifdef ESP8266
-#define PIN_SERVO   14    // D5
-#define PIN_BUTTON  12    // D6, to GND
-#else
 #define PIN_SERVO   13
 #define PIN_BUTTON  27    // to GND
-#endif
 
 #define HOSTNAME  "shutter"         // http://shutter.local/
 

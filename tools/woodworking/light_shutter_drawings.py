@@ -277,12 +277,12 @@ def wiring():
     for y, t in ((114, "V+ (red)"), (219, "GND (brown)"), (249, "signal (orange)")):
         d.add(f'<text class="wt" x="652" y="{y}">{t}</text>')
     d.add('<text class="wt" x="740" y="165" text-anchor="middle">servo</text>')
-    box(400, 280, 170, 110, "pcb"); d.text(485, 335, "ESP32 or D1 mini", "t")
+    box(400, 280, 170, 110, "pcb"); d.text(485, 335, "ESP32", "t")
     wire([(440, 110), (440, 280)], "w5"); d.text(436, 296, "5V / VIN", "n", "start")
     wire([(520, 215), (520, 280)], "w0"); d.text(520, 296, "GND", "n", "start")
-    wire([(570, 320), (610, 320), (610, 245), (640, 245)], "ws"); d.text(578, 338, "GPIO13 (ESP32) or D5 (D1 mini)", "n", "start")
+    wire([(570, 320), (610, 320), (610, 245), (640, 245)], "ws"); d.text(578, 338, "GPIO13", "n", "start")
     wire([(400, 350), (250, 350)], "ws"); box(200, 338, 50, 24, "psu"); d.text(225, 354, "button", "n")
-    d.text(262, 342, "GPIO27 or D6", "n", "start")
+    d.text(262, 342, "GPIO27", "n", "start")
     wire([(200, 350), (175, 350), (175, 215)], "w0")
     for x, y, c in ((330, 110, "#c0392b"), (440, 110, "#c0392b"), (330, 215, "#222"), (520, 215, "#222"), (175, 215, "#222")):
         d.add(f'<circle cx="{x}" cy="{y}" r="4" fill="{c}"/>')

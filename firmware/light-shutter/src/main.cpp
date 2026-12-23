@@ -3,19 +3,11 @@
 #include <Arduino.h>
 #include <EEPROM.h>
 #include <time.h>
-#ifdef ESP8266
-#include <ESP8266WiFi.h>
-#include <ESP8266WebServer.h>
-#include <ESP8266mDNS.h>
-#include <Servo.h>
-ESP8266WebServer server(80);
-#else
 #include <WiFi.h>
 #include <WebServer.h>
 #include <ESPmDNS.h>
 #include <ESP32Servo.h>
 WebServer server(80);
-#endif
 #include "config.h"
 #include "solar.h"
 
@@ -151,11 +143,7 @@ void setup() {
   WiFi.hostname(HOSTNAME);
   WiFi.setAutoReconnect(true);
   WiFi.begin(WIFI_SSID, WIFI_PASS);      // not waited for: the button works without a network
-#ifdef ESP8266
-  configTime(TIME_ZONE, "pool.ntp.org", "time.nist.gov");
-#else
   configTzTime(TIME_ZONE, "pool.ntp.org", "time.nist.gov");
-#endif
   server.on("/", HTTP_GET, page);
   server.on("/set", HTTP_POST, set);
   server.begin();
@@ -168,9 +156,6 @@ void loop() {
     mdns = MDNS.begin(HOSTNAME);
     Serial.printf("http://%s.local/ or http://%s/\n", HOSTNAME, WiFi.localIP().toString().c_str());
   }
-#ifdef ESP8266
-  if (mdns) MDNS.update();
-#endif
   server.handleClient();
   readButton();
   if ((int32_t)(millis() - checkAt) >= 0) {
