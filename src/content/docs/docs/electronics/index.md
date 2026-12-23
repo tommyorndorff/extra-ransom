@@ -5,7 +5,7 @@ sidebar:
   label: Overview
 ---
 
-Things with a microcontroller, a battery or a server in them: ESP32 gadgets with printed cases and firmware, a solar mesh repeater and a homelab. The hydroponics [pH/EC meter](/docs/hydroponics/ph-ec-meter/) and the [fluid-bed roaster](/docs/coffee-roasting/fluid-bed-roaster/) firmware live with the projects they serve.
+Things with a microcontroller, a battery or a server in them: ESP32 gadgets with printed cases and firmware, a solar mesh repeater and a homelab. The hydroponics [pH/EC meter](/docs/hydroponics/ph-ec-meter/) and [grow-light shutter](/docs/hydroponics/light-shutter/), and the [fluid-bed roaster](/docs/coffee-roasting/fluid-bed-roaster/) firmware live with the projects they serve.
 
 ## Pages
 
