@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="Shutter wiring">
+<title>Shutter wiring</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .slat{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.2}
+  .bar{fill:#c98f52;stroke:#4a3320;stroke-width:1.2}
+  .strip{fill:#a9835a;stroke:#4a3320;stroke-width:1.2}
+  .wall{fill:#ddd;stroke:#777;stroke-width:1}
+  .open{fill:none;stroke:#2d5f8a;stroke-width:1.3;stroke-dasharray:7 4}
+  .glass{fill:#9ec6e8;stroke:#2d5f8a;stroke-width:1}
+  .pr{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.2}
+  .sv{fill:#555;stroke:#222;stroke-width:1.2}
+  .al{fill:#c9ced4;stroke:#555;stroke-width:1.2}
+  .pin{fill:#888;stroke:#333;stroke-width:1}
+  .pile{fill:#333;stroke:none}
+  .pcb{fill:#dcebdc;stroke:#2f6b3a;stroke-width:1.5}
+  .psu{fill:#eee;stroke:#444;stroke-width:1.5}
+  .w5{stroke:#c0392b;stroke-width:2.4;fill:none}
+  .w0{stroke:#222;stroke-width:2.4;fill:none}
+  .ws{stroke:#d68910;stroke-width:2.4;fill:none}
+</style>
+<rect class="bg" width="820" height="430"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Wiring</text>
+<rect class="psu" x="30.00" y="110.00" width="130.00" height="120.00"/>
+<text class="t" x="95.0" y="160.0" text-anchor="middle">5 V supply</text>
+<text class="n" x="95.0" y="178.0" text-anchor="middle">4 A or more</text>
+<rect class="psu" x="190.00" y="96.00" width="60.00" height="28.00"/>
+<text class="n" x="220.0" y="114.0" text-anchor="middle">3 A fuse</text>
+<polyline class="w5" points="160,110 190,110"/>
+<polyline class="w5" points="250,110 640,110"/>
+<polyline class="w0" points="160,215 640,215"/>
+<polyline class="w5" points="330,110 330,150"/>
+<polyline class="w0" points="330,175 330,215"/>
+<rect class="al" x="312.00" y="150.00" width="36.00" height="25.00"/>
+<text class="n" x="356.0" y="160.0" text-anchor="start">1000 µF</text>
+<text class="n" x="356.0" y="174.0" text-anchor="start">10 V, + up</text>
+<rect class="sv" x="640.00" y="90.00" width="140.00" height="170.00"/>
+<style>.wt{font:12px Arial,sans-serif;fill:#fff}</style>
+<text class="wt" x="652" y="114">V+ (red)</text>
+<text class="wt" x="652" y="219">GND (brown)</text>
+<text class="wt" x="652" y="249">signal (orange)</text>
+<text class="wt" x="740" y="165" text-anchor="middle">servo</text>
+<rect class="pcb" x="400.00" y="280.00" width="170.00" height="110.00"/>
+<text class="t" x="485.0" y="335.0" text-anchor="middle">ESP32 or D1 mini</text>
+<polyline class="w5" points="440,110 440,280"/>
+<text class="n" x="436.0" y="296.0" text-anchor="start">5V / VIN</text>
+<polyline class="w0" points="520,215 520,280"/>
+<text class="n" x="520.0" y="296.0" text-anchor="start">GND</text>
+<polyline class="ws" points="570,320 610,320 610,245 640,245"/>
+<text class="n" x="578.0" y="338.0" text-anchor="start">GPIO13 (ESP32) or D5 (D1 mini)</text>
+<polyline class="ws" points="400,350 250,350"/>
+<rect class="psu" x="200.00" y="338.00" width="50.00" height="24.00"/>
+<text class="n" x="225.0" y="354.0" text-anchor="middle">button</text>
+<text class="n" x="262.0" y="342.0" text-anchor="start">GPIO27 or D6</text>
+<polyline class="w0" points="200,350 175,350 175,215"/>
+<circle cx="330" cy="110" r="4" fill="#c0392b"/>
+<circle cx="440" cy="110" r="4" fill="#c0392b"/>
+<circle cx="330" cy="215" r="4" fill="#222"/>
+<circle cx="520" cy="215" r="4" fill="#222"/>
+<circle cx="175" cy="215" r="4" fill="#222"/>
+<text class="n" x="20.0" y="415.0" text-anchor="start">Red 5 V, black ground, orange 3.3 V signal. Wires cross without joining unless there is a dot.</text>
+</svg>

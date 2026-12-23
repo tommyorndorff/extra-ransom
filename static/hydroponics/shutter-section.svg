@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 690" width="640" height="690" role="img" aria-label="Grow-light shutter section, closed and open">
+<title>Grow-light shutter section, closed and open</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .slat{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.2}
+  .bar{fill:#c98f52;stroke:#4a3320;stroke-width:1.2}
+  .strip{fill:#a9835a;stroke:#4a3320;stroke-width:1.2}
+  .wall{fill:#ddd;stroke:#777;stroke-width:1}
+  .open{fill:none;stroke:#2d5f8a;stroke-width:1.3;stroke-dasharray:7 4}
+  .glass{fill:#9ec6e8;stroke:#2d5f8a;stroke-width:1}
+  .pr{fill:#e7a15a;stroke:#7a3d10;stroke-width:1.2}
+  .sv{fill:#555;stroke:#222;stroke-width:1.2}
+  .al{fill:#c9ced4;stroke:#555;stroke-width:1.2}
+  .pin{fill:#888;stroke:#333;stroke-width:1}
+  .pile{fill:#333;stroke:none}
+  .pcb{fill:#dcebdc;stroke:#2f6b3a;stroke-width:1.5}
+  .psu{fill:#eee;stroke:#444;stroke-width:1.5}
+  .w5{stroke:#c0392b;stroke-width:2.4;fill:none}
+  .w0{stroke:#222;stroke-width:2.4;fill:none}
+  .ws{stroke:#d68910;stroke-width:2.4;fill:none}
+</style>
+<rect class="bg" width="640" height="690"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Side section: closed and open (window left, room right)</text>
+<rect class="wall" x="121.70" y="588.00" width="16.80" height="59.50"/>
+<rect class="wall" x="121.70" y="35.70" width="16.80" height="48.30"/>
+<rect class="glass" x="126.60" y="84.00" width="2.80" height="504.00"/>
+<rect class="leg" x="138.50" y="591.50" width="63.00" height="10.50"/>
+<rect class="leg" x="138.50" y="70.00" width="63.00" height="10.50"/>
+<rect class="strip" x="138.50" y="602.00" width="10.50" height="21.00"/>
+<rect class="strip" x="170.65" y="80.50" width="7.00" height="10.50"/>
+<rect class="strip" x="162.35" y="581.00" width="7.00" height="10.50"/>
+<polygon class="slat" points="170.5,589.9 175.7,589.2 169.5,540.6 164.3,541.3"/>
+<circle class="pin" cx="170.0" cy="565.2" r="1.3"/>
+<polygon class="slat" points="170.5,548.2 175.7,547.5 169.5,498.9 164.3,499.6"/>
+<circle class="pin" cx="170.0" cy="523.6" r="1.3"/>
+<polygon class="slat" points="170.5,506.5 175.7,505.9 169.5,457.3 164.3,457.9"/>
+<circle class="pin" cx="170.0" cy="481.9" r="1.3"/>
+<polygon class="slat" points="170.5,464.8 175.7,464.2 169.5,415.6 164.3,416.2"/>
+<circle class="pin" cx="170.0" cy="440.2" r="1.3"/>
+<polygon class="slat" points="170.5,423.2 175.7,422.5 169.5,373.9 164.3,374.5"/>
+<circle class="pin" cx="170.0" cy="398.5" r="1.3"/>
+<polygon class="slat" points="170.5,381.5 175.7,380.8 169.5,332.2 164.3,332.9"/>
+<circle class="pin" cx="170.0" cy="356.8" r="1.3"/>
+<polygon class="slat" points="170.5,339.8 175.7,339.1 169.5,290.5 164.3,291.2"/>
+<circle class="pin" cx="170.0" cy="315.2" r="1.3"/>
+<polygon class="slat" points="170.5,298.1 175.7,297.5 169.5,248.8 164.3,249.5"/>
+<circle class="pin" cx="170.0" cy="273.5" r="1.3"/>
+<polygon class="slat" points="170.5,256.4 175.7,255.8 169.5,207.2 164.3,207.8"/>
+<circle class="pin" cx="170.0" cy="231.8" r="1.3"/>
+<polygon class="slat" points="170.5,214.7 175.7,214.1 169.5,165.5 164.3,166.1"/>
+<circle class="pin" cx="170.0" cy="190.1" r="1.3"/>
+<polygon class="slat" points="170.5,173.1 175.7,172.4 169.5,123.8 164.3,124.5"/>
+<circle class="pin" cx="170.0" cy="148.4" r="1.3"/>
+<polygon class="slat" points="170.5,131.4 175.7,130.7 169.5,82.1 164.3,82.8"/>
+<circle class="pin" cx="170.0" cy="106.8" r="1.3"/>
+<rect class="bar" x="176.59" y="124.05" width="7.00" height="466.90"/>
+<line class="ext" x1="138.5" y1="653.5" x2="138.5" y2="602.0"/>
+<line class="ext" x1="201.5" y1="653.5" x2="201.5" y2="602.0"/>
+<line class="dim" x1="138.5" y1="653.5" x2="201.5" y2="653.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="170.0" y="668.5" text-anchor="middle">4½″ deep</text>
+<line class="ext" x1="96.5" y1="398.5" x2="170.0" y2="398.5"/>
+<line class="ext" x1="96.5" y1="440.2" x2="170.0" y2="440.2"/>
+<line class="dim" x1="96.5" y1="398.5" x2="96.5" y2="440.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(90.5,419.4) rotate(-90)" text-anchor="middle">2.98″</text>
+<text class="t" x="170.0" y="60.0" text-anchor="middle">closed</text>
+<line class="ext" x1="182.6" y1="311.5" x2="212.0" y2="290.5"/>
+<text class="n" x="215.0" y="294.5" text-anchor="start">tilt bar down</text>
+<line class="ext" x1="144.8" y1="613.9" x2="118.2" y2="633.5"/>
+<text class="n" x="115.2" y="637.5" text-anchor="end">cleat</text>
+<line class="ext" x1="128.0" y1="199.5" x2="100.0" y2="185.5"/>
+<text class="n" x="97.0" y="189.5" text-anchor="end">window</text>
+<rect class="wall" x="387.70" y="588.00" width="16.80" height="59.50"/>
+<rect class="wall" x="387.70" y="35.70" width="16.80" height="48.30"/>
+<rect class="glass" x="392.60" y="84.00" width="2.80" height="504.00"/>
+<rect class="leg" x="404.50" y="591.50" width="63.00" height="10.50"/>
+<rect class="leg" x="404.50" y="70.00" width="63.00" height="10.50"/>
+<rect class="strip" x="404.50" y="602.00" width="10.50" height="21.00"/>
+<rect class="strip" x="436.65" y="80.50" width="7.00" height="10.50"/>
+<rect class="strip" x="428.35" y="581.00" width="7.00" height="10.50"/>
+<polygon class="slat" points="411.5,567.9 460.5,567.9 460.5,562.6 411.5,562.6"/>
+<circle class="pin" cx="436.0" cy="565.2" r="1.3"/>
+<polygon class="slat" points="411.5,526.2 460.5,526.2 460.5,520.9 411.5,520.9"/>
+<circle class="pin" cx="436.0" cy="523.6" r="1.3"/>
+<polygon class="slat" points="411.5,484.5 460.5,484.5 460.5,479.3 411.5,479.3"/>
+<circle class="pin" cx="436.0" cy="481.9" r="1.3"/>
+<polygon class="slat" points="411.5,442.8 460.5,442.8 460.5,437.6 411.5,437.6"/>
+<circle class="pin" cx="436.0" cy="440.2" r="1.3"/>
+<polygon class="slat" points="411.5,401.1 460.5,401.1 460.5,395.9 411.5,395.9"/>
+<circle class="pin" cx="436.0" cy="398.5" r="1.3"/>
+<polygon class="slat" points="411.5,359.5 460.5,359.5 460.5,354.2 411.5,354.2"/>
+<circle class="pin" cx="436.0" cy="356.8" r="1.3"/>
+<polygon class="slat" points="411.5,317.8 460.5,317.8 460.5,312.5 411.5,312.5"/>
+<circle class="pin" cx="436.0" cy="315.2" r="1.3"/>
+<polygon class="slat" points="411.5,276.1 460.5,276.1 460.5,270.9 411.5,270.9"/>
+<circle class="pin" cx="436.0" cy="273.5" r="1.3"/>
+<polygon class="slat" points="411.5,234.4 460.5,234.4 460.5,229.2 411.5,229.2"/>
+<circle class="pin" cx="436.0" cy="231.8" r="1.3"/>
+<polygon class="slat" points="411.5,192.7 460.5,192.7 460.5,187.5 411.5,187.5"/>
+<circle class="pin" cx="436.0" cy="190.1" r="1.3"/>
+<polygon class="slat" points="411.5,151.1 460.5,151.1 460.5,145.8 411.5,145.8"/>
+<circle class="pin" cx="436.0" cy="148.4" r="1.3"/>
+<polygon class="slat" points="411.5,109.4 460.5,109.4 460.5,104.1 411.5,104.1"/>
+<circle class="pin" cx="436.0" cy="106.8" r="1.3"/>
+<rect class="bar" x="464.00" y="99.75" width="7.00" height="466.90"/>
+<text class="t" x="436.0" y="60.0" text-anchor="middle">open</text>
+<line class="ext" x1="468.2" y1="311.5" x2="492.0" y2="290.5"/>
+<text class="n" x="495.0" y="294.5" text-anchor="start">tilt bar up</text>
+<line class="ext" x1="443.6" y1="86.1" x2="492.0" y2="108.5"/>
+<text class="n" x="495.0" y="112.5" text-anchor="start">stop strip</text>
+</svg>
