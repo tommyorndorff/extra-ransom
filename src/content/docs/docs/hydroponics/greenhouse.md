@@ -6,6 +6,8 @@ sidebar:
 
 A plan for a backyard greenhouse that grows food in water all year: salad greens in the cold months, tomatoes and cucumbers in summer. It is **18 feet long and 12 feet deep**, with a potting and seed-starting area at one end. It is designed but not built.
 
+**[Download the 5-page summary (PDF)](/static/hydroponics/greenhouse-18x12.pdf?v=20261223)**: front, side and top views, technical specs and the seasons, ready to print.
+
 The sources, calculations, cut list and itemized budget are on a separate page: [Greenhouse Research and Build Data](/docs/hydroponics/greenhouse-research/).
 
 ## At a glance
