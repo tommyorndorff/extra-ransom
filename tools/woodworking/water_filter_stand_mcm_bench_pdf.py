@@ -82,7 +82,7 @@ def main():
             h = h.replace("<ol", "<ol class='steps'", 1)
         cls = " class='pb'" if name in ("Drawings (true scale)", "Build sequence") else ""
         html.append(f"<h2{cls}>{name}</h2>{h}")
-    doc = "<!doctype html><meta charset='utf-8'><title>Puzzle easel bench sheet</title>" + "".join(html)
+    doc = "<!doctype html><meta charset='utf-8'><title>Mid-century water-filter stand bench sheet</title>" + "".join(html)
     with tempfile.TemporaryDirectory() as tmp:
         # weasyprint mangles these SVGs' text, so rasterise them with rsvg-convert (white background)
         def png(m):
