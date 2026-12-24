@@ -7,7 +7,7 @@ sidebar:
 
 How to wire the [LED candlestick](/docs/electronics/led-candlestick/) on a breadboard, one hole at a time, then solder the same circuit for the lamp. It assumes you haven't used a breadboard before.
 
-> **Status (2026-12-23):** the layout has been checked against the circuit on paper, but nobody has built it yet. Use USB power for all of this and leave the battery unplugged until the end.
+> **Status (2026-12-23):** on the breadboard, the filament flashes at power-up and the touch pad reads correctly. The brightness steps, LED current and soldered version haven't been confirmed yet. Use USB power for all of this and leave the battery unplugged until the end.
 
 ## What the circuit does
 
@@ -168,12 +168,26 @@ Once the breadboard version works, build the same connections without the breadb
 
 [![Soldered version: R1 in line with the filament's plus wire, R2 and R3 joined at Q1's base leg, emitter and R3 to ground, stem tube to ground, collar to D7](/static/led-candlestick/candlestick-bb-soldered.svg)](/static/led-candlestick/candlestick-bb-soldered.svg)
 
-1. Swap the stiff breadboard wires for the thin 30 AWG wire.
-2. Twist one end of R2 and one end of R3 around Q1's **middle** leg (B) and solder.
-3. Solder the other end of R3 to Q1's **E** leg, with the ground wire. In the drawing they meet on the ground wire, which is the same connection.
-4. Solder the filament's − wire to Q1's **C** leg, D2's wire to the free end of R2, and R1 between the 3V3 wire and the filament's + wire.
-5. Slide heat-shrink on **before** each joint and cover every bare leg. Q1's three legs are close enough to touch.
-6. Repeat the step 3 checks. A brass stem should beep to GND, and the collar must **not** beep to the stem.
+Unplug USB and keep the battery disconnected. **The wires have to go through the stem before they're soldered to the electronics.** Slide heat-shrink on before each joint and cover every bare leg.
+
+1. **Filament:** swap its stiff breadboard wires for 350 mm of 30 AWG on each tab. Be quick, mark the + wire, and make sure the two joints can't touch.
+2. **Collar:** solder a 350 mm wire to the inside, about 3 mm from one end. Do it away from the printed parts, because hot brass melts them.
+3. **Thread it:** follow [Build the top](/docs/electronics/led-candlestick/#4-build-the-top), then run all three wires down the stem and through the cap. Don't glue yet.
+4. **Test it:** use clip leads to connect the wires to the breadboard circuit (+ to column 20, − to column 16, collar to column 5). Tap RST with hands off, tap the collar, then grip the stem. If all is well, glue the top and the stem.
+5. **Transistor bundle:** hold Q1 with its flat face toward you and its legs down.
+
+   | Joint | Solder together |
+   |---|---|
+   | **B** (middle leg) | one end of R2 and one end of R3 |
+   | **E** (left leg) | the other end of R3 and a GND wire |
+   | **C** (right leg) | the filament's − wire |
+   | R2's free end | the D2 wire |
+   | R1, one end | the 3V3 wire |
+   | R1, other end | the filament's + wire |
+
+6. **FireBeetle:** take off the breadboard wires and solder on 3V3, GND, D7 (collar) and D2, plus a brass stem's ground wire to GND. Leave about 60 mm of slack so the base can open.
+7. **Check with the meter before power:** no steady beep from 3V3 to GND, and none between Q1's neighbouring legs. The collar should beep to D7 but **not** to GND. A brass stem should beep to GND.
+8. Plug in USB first. Connect the battery only once the lamp works on USB.
 
 **With the [printed stem](/docs/electronics/led-candlestick/#optional-printed-stem):** leave out the ground wire to the stem, because plastic doesn't conduct. Everything else is the same, including the ground wire to Q1 and R3, and the brass collar still goes to D7. Three wires run up the bore: filament +, filament − and the collar wire. Without the grounded brass around it, the collar wire may sense a hand through the plastic. If gripping the stem changes the light, lower `TOUCH_RATIO` in `config.h` a little (say 0.70 to 0.60) and load the firmware again. Test this before gluing the stem in.
 
