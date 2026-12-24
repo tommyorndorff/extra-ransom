@@ -95,6 +95,7 @@ Use a USB-C cable that carries data; some only charge.
 | `pio: command not found` | Open a new terminal, or run `~/.local/bin/pio`. |
 | `Permission denied: '/dev/ttyUSB0'` | You haven't logged out since step 2. `groups` should list `dialout`. |
 | No `/dev/ttyUSB` device | Try another cable and port, then unplug, replug and run `sudo dmesg \| tail -20`. If it mentions `brltty` taking the port, and you don't use a braille display, run `sudo apt remove brltty` and replug. |
+| Loads fine, blinks once, but touch readings are always 0 | The ESP32 library is a version with a [touch bug](https://github.com/espressif/arduino-esp32/issues/13181). `platformio.ini` should say `platform = espressif32@6.5.0`; fix it and upload again. |
 | It picks the wrong port | `pio run -t upload --upload-port /dev/ttyUSB0` |
 | Stuck on `Connecting...` | Hold a wire between the **D5** (or **0**) pad and **GND**, tap RST, start the upload, and remove the wire once it starts writing. Tap RST again afterwards. |
 
