@@ -54,8 +54,8 @@ All sizes are millimetres. **(stated)** is from the shop listing, **(est.)** is 
 | ESP32 board with LiPo charger and USB-C | 1 | [DFRobot FireBeetle 2 ESP32-E (DFR0654)](https://www.dfrobot.com/product-2195.html) | 60 × 25.4 mm, no headers soldered. Also at [Mouser (426-DFR0654)](https://www.mouser.com/en/ProductDetail/DFRobot/DFR0654); don't order the -F version, which has headers and won't fit the bowl. |
 | LiPo pouch cell, 3.7 V, 2000 mAh, 10 × 34 × 50 mm | 1 | [Soldered 333433](https://www.mouser.com/ProductDetail/392-333433) (Mouser 392-333433; "103450", **with protection circuit**, JST-PH 2 mm lead) | **Check the lead polarity against the FireBeetle's socket before plugging in.** The datasheet doesn't give it. |
 | LED filament, 3 V, 25 mm, warm white, single-ended | 1 | [Adafruit 6141](https://www.adafruit.com/product/6141) | Both leads at one end; the one with the small hole is the anode. Buy a spare. |
-| NPN transistor, 2N3904 (or 2N2222) | 1 | [Mouser 512-2N3904BU](https://mou.sr/4jKqIdR) (bulk, TO-92) | Q1. Buy a few. |
-| Resistors, ¼ W | | | R1 22 Ω to start (have 10 Ω, 15 Ω and 33 Ω to hand), R2 1 kΩ, R3 10 kΩ. |
+| NPN transistor, 2N3904 (or PN2222A) | 1 | [Mouser 512-2N3904BU](https://mou.sr/4jKqIdR) (bulk, TO-92) | Q1. Buy a few. A **P2N2222A** has its emitter and collector legs swapped; see the [wiring page](/docs/electronics/led-candlestick-wiring/). |
+| Resistors, ¼ W | | | R1 20 Ω or 22 Ω to start (have 10 Ω, 15 Ω and 33 Ω to hand), R2 1 kΩ, R3 10 kΩ. |
 | Wire-wrap wire, 30 AWG, three colours | about 1.5 m | | Four runs of about 350 mm up the stem. |
 | M3 heat-set inserts, 5 mm long or shorter | 3 | | 4.0 mm holes in the cap. |
 | M3 × 25 socket-head cap screws | 3 | | Up through the bowl's columns. |
@@ -83,19 +83,21 @@ Bambu P1S, soldering iron (also sets the inserts), multimeter, razor saw or fine
 
 ## Wiring
 
+**New to breadboards?** [LED Candlestick Wiring, Step by Step](/docs/electronics/led-candlestick-wiring/) shows the same circuit hole by hole, with the transistor's legs, the board's pads and what to measure.
+
 [![Wiring diagram: 3V3 through R1 to the filament, transistor Q1 switching its cathode to ground from GPIO25 through R2, R3 from base to ground, GPIO13 to the collar, ground to the stem](/static/led-candlestick/candlestick-wiring.svg)](/static/led-candlestick/candlestick-wiring.svg)
 
 | From | To |
 |---|---|
 | 3V3 | R1, then the filament's anode (the lead with the hole) |
 | Filament cathode | Q1 collector |
-| GPIO25 | R2 (1 kΩ), then Q1 base |
+| GPIO25 (pad marked D2 or 25) | R2 (1 kΩ), then Q1 base |
 | Q1 base | R3 (10 kΩ) to GND |
 | Q1 emitter | GND |
-| GPIO13 (touch channel T4) | the brass collar |
+| GPIO13 (pad marked D7 or 13, touch channel T4) | the brass collar |
 | GND | the stem tube |
 
-GPIO numbers are not the FireBeetle's silkscreen labels; check its pinout for the pads. Both pins are set in `firmware/led-candlestick/include/config.h`.
+Both pins are set in `firmware/led-candlestick/include/config.h`.
 
 ## Build steps
 
@@ -118,7 +120,7 @@ GPIO numbers are not the FireBeetle's silkscreen labels; check its pinout for th
 Do this on a breadboard before anything is glued.
 
 1. Flash the firmware: `cd firmware/led-candlestick && pio run -t upload`.
-2. Wire the circuit above with R1 = 22 Ω. Clip the touch wire to the loose collar and lay it on the bench.
+2. Wire the circuit above with R1 = 20 Ω or 22 Ω ([hole-by-hole layout](/docs/electronics/led-candlestick-wiring/)). Clip the touch wire to the loose collar and lay it on the bench.
 3. Plug in USB with your hands off the collar. The filament blinks once (it has taken its touch baseline) and goes dark.
 4. Tap the collar: 30%, 50%, 100%, off. Hold it for 1.5 s to toggle the candle flicker (two blinks on, one blink off).
 5. At 100%, measure the voltage across R1 and divide by its resistance. Aim for **25 to 40 mA** and never more than 50 mA. If it is low, go down to 15 Ω or 10 Ω.
@@ -180,12 +182,12 @@ For a lamp with no brass, print `stem.stl` instead of cutting the tube. It has t
 - **Nothing is built yet.** Fits, clearances and print quality are all untested.
 - **Rim diameter:** 104 mm from the photos against the listing's 12 cm.
 - **LED current:** the filament's forward voltage is near the 3.3 V rail, so R1 has to be found by measurement. If it is still dim with 10 Ω, feed the anode from the board's VCC pin instead and start again at 47 Ω; the brightness will then fall a little as the battery runs down.
-- **Filament through the bore:** the diffuser's bore is 4 mm. I don't have the filament's width; if it won't pass, raise `BORE_D` (up to about 4.6).
+- **Filament through the bore:** the diffuser's bore is 4 mm. The maker's datasheet gives the filament as 1.7 ± 1 mm across, so the body should pass, but it doesn't give the width of the two tabs. If they won't pass, raise `BORE_D` (up to about 4.6).
 - **Touch through a grounded stem:** the touch wire runs 180 mm inside a grounded tube next to the PWM'd LED wires. That adds capacitance and maybe noise. If the readings are poor, twist the two LED wires together, or disconnect the stem's ground wire (the stem will then be slightly touch-sensitive too).
-- **Battery plug:** I haven't checked where the FireBeetle's battery socket points. The rails stop 12 mm short of the USB end to leave room, but confirm the plug clears the wall.
+- **Battery plug (likely clash):** DFRobot's dimension drawing puts the battery socket on a long edge, about 10.6 to 18.6 mm from the USB end, with the plug leaving sideways. The bowl's rail on that side starts 12.5 mm from the USB end, so it probably blocks the plug. Check with the board in the printed bowl; the fix is to cut that rail back, or to start it later with `RAIL_X` and reprint.
 - **USB-C window:** tightened after the first print from 13 × 7.5 to an 11.5 × 6.0 mm slot with round ends, centred on the connector (1 mm tape under a 1.6 mm board). It leaves about 1.3 mm either way around the 9 × 3.3 mm socket, and a cable's moulded head is often 10 to 12 mm wide, so measure yours with calipers and set `USB_W` / `USB_H` before printing again.
 - **Battery cradle:** the walls leave 0.3 mm around the 10 × 34 × 50 mm cell (`CRADLE_CLR`). Real pouch cells swell and vary by a millimetre or two; if yours won't drop in, raise `CRADLE_CLR`.
-- **Battery sense pin:** GPIO34, as assumed for the e-ink frames. Set `PIN_BATTERY_ADC` to -1 if the reading is wrong.
+- **Battery sense pin:** GPIO34, through two 1 MΩ resistors, confirmed on DFRobot's schematic (v1.0) but not yet read on a real board.
 - **Run time:** about 30 hours at 100% and more at 30% is arithmetic (2000 mAh over roughly 35 mA for the LED plus 30 mA for the ESP32 at 80 MHz), not a measurement.
 - **Even glow:** if the ends of the diffuser look dark, try a thicker wall, a wrap of baking paper inside, or sanding the outside.
 
