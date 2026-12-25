@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1100" width="1700" height="1100" role="img" aria-label="Leather stitching pony, assembly sheet">
+<title>Leather stitching pony, assembly sheet</title>
+<style>
+  .bg{fill:#fff}
+  .vis{stroke:#000;stroke-width:1.6;fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .thin{stroke:#000;stroke-width:.8;fill:none}
+  .hid{stroke:#000;stroke-width:.9;stroke-dasharray:6 3;fill:none}
+  .ctr{stroke:#000;stroke-width:.6;stroke-dasharray:20 4 3 4;fill:none}
+  .pha{stroke:#000;stroke-width:.8;stroke-dasharray:14 3 3 3 3 3;fill:none}
+  .cut{stroke:#000;stroke-width:2.2;stroke-dasharray:22 5 4 5;fill:none}
+  .dim{stroke:#000;stroke-width:.7;fill:none}
+  .ext{stroke:#000;stroke-width:.5;fill:none}
+  .t{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#000}
+  .tb{font:600 11px 'Helvetica Neue',Arial,sans-serif;fill:#000}
+  .tl{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#000}
+  .th{font:600 20px 'Helvetica Neue',Arial,sans-serif;fill:#000}
+  .ts{font:9.5px 'Helvetica Neue',Arial,sans-serif;fill:#000}
+</style>
+<defs>
+  <marker id="ar" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="9" markerHeight="5.4" orient="auto-start-reverse"><path d="M0,0 L10,3 L0,6z" fill="#000"/></marker>
+  <pattern id="mp" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width=".6"/></pattern>
+  <pattern id="wp" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width=".6"/><line x1="0" y1="0" x2="6" y2="0" stroke="#000" stroke-width=".6"/></pattern>
+</defs>
+<rect class="bg" width="1700" height="1100"/>
+<rect class="vis" x="20.0" y="20.0" width="1660.0" height="1060.0"/>
+<rect class="thin" x="28.0" y="28.0" width="1644.0" height="1044.0"/>
+<rect class="vis" style="fill:#fff" x="1140.0" y="900.0" width="532.0" height="172.0"/>
+<line class="thin" x1="1140.0" y1="948.0" x2="1672.0" y2="948.0"/>
+<line class="thin" x1="1140.0" y1="992.0" x2="1672.0" y2="992.0"/>
+<line class="thin" x1="1140.0" y1="1021.0" x2="1672.0" y2="1021.0"/>
+<line class="thin" x1="1440.0" y1="992.0" x2="1440.0" y2="1072.0"/>
+<text class="ts" x="1150.0" y="918.0" text-anchor="start">TITLE</text>
+<text class="th" x="1150.0" y="940.0" text-anchor="start">ASSEMBLY</text>
+<text class="t" x="1150.0" y="962.0" text-anchor="start">LEATHER STITCHING PONY, cherry or white oak with walnut jaws</text>
+<text class="ts" x="1150.0" y="980.0" text-anchor="start">Designed, not built. Every size except the overall envelope is chosen.</text>
+<text class="tb" x="1150.0" y="1006.0" text-anchor="start">DWG NO  LSP-01</text>
+<text class="tb" x="1450.0" y="1006.0" text-anchor="start">SHEET  1 OF 2</text>
+<text class="t" x="1150.0" y="1038.0" text-anchor="start">UNITS  inches (fractions to 1/16)</text>
+<text class="t" x="1450.0" y="1038.0" text-anchor="start">SCALE  views 1:4, section 1:1, iso NTS</text>
+<text class="ts" x="1150.0" y="1060.0" text-anchor="start">TOL  +/-1/32 unless noted</text>
+<text class="ts" x="1450.0" y="1060.0" text-anchor="start">BREAK SHARP EDGES 1/32; THIRD ANGLE</text>
+<text class="tl" x="163.8" y="1015.0" text-anchor="middle">FRONT (frame end, arch face)</text>
+<rect class="vis" x="120.0" y="883.2" width="87.5" height="18.8"/>
+<line class="vis" x1="207.5" y1="883.2" x2="207.5" y2="539.5"/>
+<line class="vis" x1="120.0" y1="883.2" x2="120.0" y2="539.5"/>
+<line class="vis" x1="207.5" y1="539.5" x2="120.0" y2="539.5"/>
+<line class="vis" x1="207.5" y1="564.5" x2="120.0" y2="564.5"/>
+<line class="thin" x1="207.5" y1="633.2" x2="182.5" y2="633.2"/>
+<line class="thin" x1="138.8" y1="633.2" x2="120.0" y2="633.2"/>
+<line class="vis" x1="182.5" y1="883.2" x2="182.5" y2="633.2"/>
+<line class="vis" x1="138.8" y1="883.2" x2="138.8" y2="633.2"/>
+<line class="vis" x1="182.5" y1="852.0" x2="138.8" y2="852.0"/>
+<polyline class="vis" points="182.5,633.2 182.3,630.4 181.8,627.6 180.8,624.9 179.6,622.3 178.0,619.9 176.1,617.8 173.9,615.9 171.6,614.3 169.0,613.0 166.3,612.1 163.5,611.6 160.6,611.4 157.8,611.6 155.0,612.1 152.3,613.0 149.7,614.3 147.3,615.9 145.2,617.8 143.3,619.9 141.7,622.3 140.4,624.9 139.5,627.6 138.9,630.4 138.8,633.2"/>
+<rect class="vis" x="163.8" y="827.0" width="18.8" height="25.0"/>
+<rect class="pha" x="163.8" y="800.4" width="18.8" height="26.6"/>
+<rect class="vis" style="fill:#b8b8b8" x="157.5" y="800.4" width="6.2" height="25.0"/>
+<rect class="vis" style="fill:#b8b8b8" x="138.8" y="781.7" width="6.2" height="62.5"/>
+<line class="hid" x1="207.5" y1="828.6" x2="182.5" y2="828.6"/>
+<line class="hid" x1="207.5" y1="766.1" x2="182.5" y2="766.1"/>
+<line class="ctr" x1="160.6" y1="897.0" x2="160.6" y2="581.4"/>
+<line class="ext" x1="120.0" y1="905.0" x2="120.0" y2="945.0"/>
+<line class="ext" x1="207.5" y1="905.0" x2="207.5" y2="945.0"/>
+<line class="dim" x1="120.0" y1="940.0" x2="207.5" y2="940.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="163.8" y="936.0" text-anchor="middle">3½″</text>
+<line class="ext" x1="138.8" y1="905.0" x2="138.8" y2="925.0"/>
+<line class="ext" x1="182.5" y1="905.0" x2="182.5" y2="925.0"/>
+<line class="dim" x1="138.8" y1="920.0" x2="182.5" y2="920.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="160.6" y="916.0" text-anchor="middle">1¾″</text>
+<line class="ext" x1="210.5" y1="902.0" x2="246.5" y2="902.0"/>
+<line class="ext" x1="210.5" y1="539.5" x2="246.5" y2="539.5"/>
+<line class="dim" x1="241.5" y1="902.0" x2="241.5" y2="539.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="254.5" y="720.8" text-anchor="middle" transform="rotate(-90 254.5 720.8)">14½″</text>
+<line class="ext" x1="117.0" y1="633.2" x2="93.0" y2="633.2"/>
+<line class="ext" x1="117.0" y1="539.5" x2="93.0" y2="539.5"/>
+<line class="dim" x1="98.0" y1="633.2" x2="98.0" y2="539.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="94.0" y="586.4" text-anchor="middle" transform="rotate(-90 94.0 586.4)">3¾″ head</text>
+<line class="thin" x1="281.5" y1="752.0" x2="195.0" y2="752.0"/>
+<circle class="thin" style="fill:#fff" cx="281.5" cy="752.0" r="10.0"/>
+<text class="tb" x="281.5" y="756.0" text-anchor="middle">2</text>
+<circle class="thin" style="fill:#000" cx="195.0" cy="752.0" r="1.8"/>
+<line class="thin" x1="58.0" y1="702.0" x2="130.0" y2="714.5"/>
+<circle class="thin" style="fill:#fff" cx="58.0" cy="702.0" r="10.0"/>
+<text class="tb" x="58.0" y="706.0" text-anchor="middle">3</text>
+<circle class="thin" style="fill:#000" cx="130.0" cy="714.5" r="1.8"/>
+<line class="thin" x1="281.5" y1="592.0" x2="163.8" y2="592.0"/>
+<circle class="thin" style="fill:#fff" cx="281.5" cy="592.0" r="10.0"/>
+<text class="tb" x="281.5" y="596.0" text-anchor="middle">4</text>
+<circle class="thin" style="fill:#000" cx="163.8" cy="592.0" r="1.8"/>
+<line class="thin" x1="281.5" y1="842.0" x2="160.0" y2="839.5"/>
+<circle class="thin" style="fill:#fff" cx="281.5" cy="842.0" r="10.0"/>
+<text class="tb" x="281.5" y="846.0" text-anchor="middle">5</text>
+<circle class="thin" style="fill:#000" cx="160.0" cy="839.5" r="1.8"/>
+<line class="thin" x1="58.0" y1="842.0" x2="172.5" y2="839.5"/>
+<circle class="thin" style="fill:#fff" cx="58.0" cy="842.0" r="10.0"/>
+<text class="tb" x="58.0" y="846.0" text-anchor="middle">6</text>
+<circle class="thin" style="fill:#000" cx="172.5" cy="839.5" r="1.8"/>
+<line class="thin" x1="58.0" y1="792.0" x2="140.0" y2="794.5"/>
+<circle class="thin" style="fill:#fff" cx="58.0" cy="792.0" r="10.0"/>
+<text class="tb" x="58.0" y="796.0" text-anchor="middle">7</text>
+<circle class="thin" style="fill:#000" cx="140.0" cy="794.5" r="1.8"/>
+<line class="thin" x1="281.5" y1="807.0" x2="160.5" y2="809.5"/>
+<circle class="thin" style="fill:#fff" cx="281.5" cy="807.0" r="10.0"/>
+<text class="tb" x="281.5" y="811.0" text-anchor="middle">8</text>
+<circle class="thin" style="fill:#000" cx="160.5" cy="809.5" r="1.8"/>
+<line class="thin" x1="281.5" y1="893.2" x2="185.0" y2="893.2"/>
+<circle class="thin" style="fill:#fff" cx="281.5" cy="893.2" r="10.0"/>
+<text class="tb" x="281.5" y="897.2" text-anchor="middle">1</text>
+<circle class="thin" style="fill:#000" cx="185.0" cy="893.2" r="1.8"/>
+<text class="tl" x="670.0" y="1015.0" text-anchor="middle">SIDE (clamp side)</text>
+<rect class="vis" x="470.0" y="883.2" width="400.0" height="18.8"/>
+<polyline class="vis" points="470.0,883.2 470.0,564.5 495.0,539.5 520.0,564.5 520.0,883.2"/>
+<line class="thin" x1="470.0" y1="633.2" x2="520.0" y2="633.2"/>
+<rect class="vis" style="fill:#fff" rx="7.8" x="487.2" y="766.1" width="15.6" height="62.5"/>
+<rect class="pha" x="482.5" y="800.4" width="25.0" height="26.6"/>
+<rect class="pha" x="491.2" y="779.5" width="7.5" height="35.0"/>
+<line class="hid" x1="480.2" y1="902.0" x2="480.2" y2="864.5"/>
+<line class="hid" x1="484.8" y1="902.0" x2="484.8" y2="864.5"/>
+<line class="hid" x1="505.2" y1="902.0" x2="505.2" y2="864.5"/>
+<line class="hid" x1="509.8" y1="902.0" x2="509.8" y2="864.5"/>
+<line class="ctr" x1="455.0" y1="812.9" x2="535.0" y2="812.9"/>
+<line class="cut" x1="437.5" y1="812.9" x2="555.0" y2="812.9"/>
+<line class="vis" x1="437.5" y1="812.9" x2="437.5" y2="788.9"/>
+<polygon class="thin" style="fill:#000" points="437.5,782.9 433.5,792.9 441.5,792.9"/>
+<text class="tl" x="437.5" y="776.9" text-anchor="middle">A</text>
+<line class="vis" x1="555.0" y1="812.9" x2="555.0" y2="788.9"/>
+<polygon class="thin" style="fill:#000" points="555.0,782.9 551.0,792.9 559.0,792.9"/>
+<text class="tl" x="555.0" y="776.9" text-anchor="middle">A</text>
+<line class="ext" x1="470.0" y1="905.0" x2="470.0" y2="945.0"/>
+<line class="ext" x1="870.0" y1="905.0" x2="870.0" y2="945.0"/>
+<line class="dim" x1="470.0" y1="940.0" x2="870.0" y2="940.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="670.0" y="936.0" text-anchor="middle">16″</text>
+<line class="ext" x1="520.0" y1="905.0" x2="520.0" y2="925.0"/>
+<line class="ext" x1="870.0" y1="905.0" x2="870.0" y2="925.0"/>
+<line class="dim" x1="520.0" y1="920.0" x2="870.0" y2="920.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="695.0" y="916.0" text-anchor="middle">14″ seat</text>
+<line class="ext" x1="470.0" y1="905.0" x2="470.0" y2="925.0"/>
+<line class="ext" x1="520.0" y1="905.0" x2="520.0" y2="925.0"/>
+<line class="dim" x1="470.0" y1="920.0" x2="520.0" y2="920.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="495.0" y="916.0" text-anchor="middle">2″</text>
+<line class="ext" x1="467.0" y1="902.0" x2="441.0" y2="902.0"/>
+<line class="ext" x1="467.0" y1="539.5" x2="441.0" y2="539.5"/>
+<line class="dim" x1="446.0" y1="902.0" x2="446.0" y2="539.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="442.0" y="720.8" text-anchor="middle" transform="rotate(-90 442.0 720.8)">14½″</text>
+<line class="ext" x1="467.0" y1="902.0" x2="415.0" y2="902.0"/>
+<line class="ext" x1="467.0" y1="564.5" x2="415.0" y2="564.5"/>
+<line class="dim" x1="420.0" y1="902.0" x2="420.0" y2="564.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="416.0" y="733.2" text-anchor="middle" transform="rotate(-90 416.0 733.2)">13½″ eave</text>
+<line class="ext" x1="523.0" y1="902.0" x2="559.0" y2="902.0"/>
+<line class="ext" x1="523.0" y1="812.9" x2="559.0" y2="812.9"/>
+<line class="dim" x1="554.0" y1="902.0" x2="554.0" y2="812.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="567.0" y="857.5" text-anchor="middle" transform="rotate(-90 567.0 857.5)">39/16″ spindle</text>
+<line class="ext" x1="523.0" y1="766.1" x2="589.0" y2="766.1"/>
+<line class="ext" x1="523.0" y1="828.6" x2="589.0" y2="828.6"/>
+<line class="dim" x1="584.0" y1="766.1" x2="584.0" y2="828.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="597.0" y="797.3" text-anchor="middle" transform="rotate(-90 597.0 797.3)">2½″ slot</text>
+<text class="t" x="720.0" y="894.0" text-anchor="middle">SEAT BOARD: sit on the tail</text>
+<line class="thin" x1="795.0" y1="839.5" x2="795.0" y2="892.6"/>
+<circle class="thin" style="fill:#fff" cx="795.0" cy="839.5" r="10.0"/>
+<text class="tb" x="795.0" y="843.5" text-anchor="middle">1</text>
+<circle class="thin" style="fill:#000" cx="795.0" cy="892.6" r="1.8"/>
+<line class="thin" x1="632.5" y1="702.0" x2="477.5" y2="702.0"/>
+<circle class="thin" style="fill:#fff" cx="632.5" cy="702.0" r="10.0"/>
+<text class="tb" x="632.5" y="706.0" text-anchor="middle">2</text>
+<circle class="thin" style="fill:#000" cx="477.5" cy="702.0" r="1.8"/>
+<line class="thin" x1="632.5" y1="584.5" x2="495.0" y2="584.5"/>
+<circle class="thin" style="fill:#fff" cx="632.5" cy="584.5" r="10.0"/>
+<text class="tb" x="632.5" y="588.5" text-anchor="middle">4</text>
+<circle class="thin" style="fill:#000" cx="495.0" cy="584.5" r="1.8"/>
+<line class="thin" x1="632.5" y1="772.0" x2="495.0" y2="789.5"/>
+<circle class="thin" style="fill:#fff" cx="632.5" cy="772.0" r="10.0"/>
+<text class="tb" x="632.5" y="776.0" text-anchor="middle">9</text>
+<circle class="thin" style="fill:#000" cx="495.0" cy="789.5" r="1.8"/>
+<line class="thin" x1="757.5" y1="827.0" x2="482.5" y2="879.5"/>
+<circle class="thin" style="fill:#fff" cx="757.5" cy="827.0" r="10.0"/>
+<text class="tb" x="757.5" y="831.0" text-anchor="middle">10</text>
+<circle class="thin" style="fill:#000" cx="482.5" cy="879.5" r="1.8"/>
+<text class="ts" x="770.0" y="831.0" text-anchor="start">#8 x 1-1/2 screws, glued</text>
+<text class="tl" x="163.8" y="508.0" text-anchor="middle">TOP</text>
+<rect class="vis" x="120.0" y="70.0" width="87.5" height="400.0"/>
+<rect class="vis" x="120.0" y="420.0" width="87.5" height="50.0"/>
+<line class="vis" x1="207.5" y1="445.0" x2="120.0" y2="445.0"/>
+<line class="hid" x1="182.5" y1="470.0" x2="182.5" y2="420.0"/>
+<line class="hid" x1="138.8" y1="470.0" x2="138.8" y2="420.0"/>
+<rect class="hid" x="182.5" y="437.2" width="25.0" height="15.6"/>
+<rect class="hid" x="163.8" y="429.4" width="18.8" height="31.2"/>
+<rect class="pha" x="163.8" y="432.5" width="66.2" height="25.0"/>
+<circle class="hid" cx="195.0" cy="457.5" r="2.2"/>
+<circle class="hid" cx="195.0" cy="432.5" r="2.2"/>
+<circle class="hid" cx="160.6" cy="457.5" r="2.2"/>
+<circle class="hid" cx="160.6" cy="432.5" r="2.2"/>
+<circle class="hid" cx="129.4" cy="445.0" r="2.2"/>
+<line class="ext" x1="120.0" y1="67.0" x2="120.0" y2="43.0"/>
+<line class="ext" x1="207.5" y1="67.0" x2="207.5" y2="43.0"/>
+<line class="dim" x1="120.0" y1="48.0" x2="207.5" y2="48.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="163.8" y="44.0" text-anchor="middle">3½″</text>
+<line class="ext" x1="117.0" y1="70.0" x2="91.0" y2="70.0"/>
+<line class="ext" x1="117.0" y1="470.0" x2="91.0" y2="470.0"/>
+<line class="dim" x1="96.0" y1="70.0" x2="96.0" y2="470.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="92.0" y="270.0" text-anchor="middle" transform="rotate(-90 92.0 270.0)">16″</text>
+<line class="ext" x1="210.5" y1="420.0" x2="236.5" y2="420.0"/>
+<line class="ext" x1="210.5" y1="470.0" x2="236.5" y2="470.0"/>
+<line class="dim" x1="231.5" y1="420.0" x2="231.5" y2="470.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="244.5" y="445.0" text-anchor="middle" transform="rotate(-90 244.5 445.0)">2″</text>
+<polygon class="vis" style="fill:#ffffff" points="860.0,433.5 555.2,257.5 621.8,219.0 926.7,395.0"/>
+<polygon class="vis" style="fill:#ececec" points="860.0,450.0 926.7,411.5 926.7,395.0 860.0,433.5"/>
+<polygon class="vis" style="fill:#d4d4d4" points="860.0,450.0 555.2,274.0 555.2,257.5 860.0,433.5"/>
+<polygon class="vis" style="fill:#ffffff" points="879.1,395.0 840.9,373.0 874.3,353.8 912.4,375.8"/>
+<polygon class="vis" style="fill:#ececec" points="879.1,422.5 912.4,403.2 912.4,375.8 879.1,395.0"/>
+<polygon class="vis" style="fill:#d4d4d4" points="879.1,422.5 840.9,400.5 840.9,373.0 879.1,395.0"/>
+<polygon class="vis" style="fill:#ffffff" points="912.4,183.2 874.3,161.2 888.6,153.0 926.7,175.0"/>
+<polygon class="vis" style="fill:#ececec" points="912.4,403.2 926.7,395.0 926.7,175.0 912.4,183.2"/>
+<polygon class="vis" style="fill:#d4d4d4" points="912.4,403.2 874.3,381.2 874.3,161.2 912.4,183.2"/>
+<polygon class="vis" style="fill:#c8c8c8" points="902.9,313.9 874.3,297.4 879.1,294.6 907.6,311.1"/>
+<polygon class="vis" style="fill:#a9a9a9" points="902.9,368.9 907.6,366.1 907.6,311.1 902.9,313.9"/>
+<polygon class="vis" style="fill:#8f8f8f" points="902.9,368.9 874.3,352.4 874.3,297.4 902.9,313.9"/>
+<polygon class="vis" style="fill:#ffffff" points="871.9,368.9 848.1,355.1 862.4,346.9 886.2,360.6"/>
+<polygon class="vis" style="fill:#ececec" points="871.9,390.9 886.2,382.6 886.2,360.6 871.9,368.9"/>
+<polygon class="vis" style="fill:#d4d4d4" points="871.9,390.9 848.1,377.1 848.1,355.1 871.9,368.9"/>
+<polygon class="vis" style="fill:#ffffff" points="858.1,350.7 839.0,339.7 864.8,324.9 883.8,335.9"/>
+<polygon class="vis" style="fill:#ececec" points="858.1,374.1 883.8,359.2 883.8,335.9 858.1,350.7"/>
+<polygon class="vis" style="fill:#d4d4d4" points="858.1,374.1 839.0,363.1 839.0,339.7 858.1,350.7"/>
+<polygon class="vis" style="fill:#c8c8c8" points="883.8,335.9 864.8,324.9 869.5,322.1 888.6,333.1"/>
+<polygon class="vis" style="fill:#a9a9a9" points="883.8,357.9 888.6,355.1 888.6,333.1 883.8,335.9"/>
+<polygon class="vis" style="fill:#8f8f8f" points="883.8,357.9 864.8,346.9 864.8,324.9 883.8,335.9"/>
+<polygon class="vis" style="fill:#ffffff" points="860.0,213.5 821.9,191.5 840.9,180.5 879.1,202.5"/>
+<polygon class="vis" style="fill:#ececec" points="860.0,433.5 879.1,422.5 879.1,202.5 860.0,213.5"/>
+<polygon class="vis" style="fill:#d4d4d4" points="860.0,433.5 821.9,411.5 821.9,191.5 860.0,213.5"/>
+<polygon class="vis" style="fill:#333" points="846.9,377.8 835.0,370.9 835.0,315.9 846.9,322.8"/>
+<polygon class="vis" style="fill:#ffffff" points="826.7,364.8 820.9,361.4 838.1,351.6 843.8,354.8"/>
+<polygon class="vis" style="fill:#ececec" points="826.7,373.6 843.8,363.6 843.8,354.8 826.7,364.8"/>
+<polygon class="vis" style="fill:#d4d4d4" points="826.7,373.6 820.9,370.2 820.9,361.4 826.7,364.8"/>
+<polygon class="vis" style="fill:#d4d4d4" points="860.0,213.5 821.9,191.5 821.9,131.0 840.9,120.0 860.0,153.0"/>
+<polygon class="vis" style="fill:#ececec" points="860.0,213.5 879.1,202.5 879.1,202.5 879.2,199.9 879.6,197.2 880.3,194.4 881.3,191.6 882.5,188.8 883.9,186.1 885.6,183.5 887.4,181.0 889.3,178.8 891.4,176.8 893.5,175.0 895.7,173.6 897.9,172.5 900.0,171.8 902.1,171.4 904.1,171.4 905.9,171.7 907.5,172.5 908.9,173.5 910.2,174.9 911.1,176.6 911.8,178.6 912.3,180.8 912.4,183.2 926.7,175.0 926.7,114.5 860.0,153.0"/>
+<polygon class="vis" style="fill:#ffffff" points="860.0,153.0 926.7,114.5 907.6,81.5 840.9,120.0"/>
+<text class="ts" x="607.6" y="234.9" text-anchor="middle">TAIL</text>
+<text class="tl" x="760.0" y="76.0" text-anchor="middle">ISOMETRIC (not to scale)</text>
+<text class="tl" x="1335.0" y="70.0" text-anchor="middle">SECTION A-A at the spindle height (1:1)</text>
+<rect class="vis" style="fill:url(#mp)" x="1410.0" y="291.2" width="100.0" height="68.8"/>
+<rect class="vis" style="fill:url(#mp)" x="1410.0" y="160.0" width="100.0" height="68.8"/>
+<rect class="vis" style="fill:url(#mp)" x="1160.0" y="160.0" width="75.0" height="200.0"/>
+<rect class="vis" style="fill:url(#wp)" x="1235.0" y="185.0" width="25.0" height="150.0"/>
+<rect class="vis" style="fill:url(#wp)" x="1310.0" y="210.0" width="25.0" height="100.0"/>
+<rect class="hid" x="1275.0" y="210.0" width="25.0" height="100.0"/>
+<rect class="vis" style="fill:#8a8a8a" x="1260.0" y="160.0" width="15.0" height="200.0"/>
+<rect class="pha" x="1335.0" y="210.0" width="155.0" height="100.0"/>
+<line class="ctr" x1="1490.0" y1="260.0" x2="1310.0" y2="260.0"/>
+<line class="ctr" x1="1510.0" y1="260.0" x2="1560.0" y2="260.0"/>
+<line class="ext" x1="1160.0" y1="363.0" x2="1160.0" y2="393.0"/>
+<line class="ext" x1="1510.0" y1="363.0" x2="1510.0" y2="393.0"/>
+<line class="dim" x1="1160.0" y1="388.0" x2="1510.0" y2="388.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="1335.0" y="384.0" text-anchor="middle">3½″</text>
+<line class="ext" x1="1235.0" y1="363.0" x2="1235.0" y2="379.0"/>
+<line class="ext" x1="1410.0" y1="363.0" x2="1410.0" y2="379.0"/>
+<line class="dim" x1="1235.0" y1="374.0" x2="1410.0" y2="374.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="1322.5" y="370.0" text-anchor="middle">1¾″ window</text>
+<line class="ext" x1="1260.0" y1="157.0" x2="1260.0" y2="141.0"/>
+<line class="ext" x1="1310.0" y1="157.0" x2="1310.0" y2="141.0"/>
+<line class="dim" x1="1260.0" y1="146.0" x2="1310.0" y2="146.0" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text class="t" x="1285.0" y="142.0" text-anchor="middle">½″ open</text>
+<text class="ts" x="1335.0" y="98.0" text-anchor="middle">JAWS RELEASED. DASHED SHOE = CLOSED ON THE WORK</text>
+<line class="thin" x1="1248.0" y1="320.0" x2="1178.0" y2="428.0"/>
+<text class="ts" x="1178.0" y="440.0" text-anchor="middle">WALNUT PAD (7)</text>
+<line class="thin" x1="1322.0" y1="300.0" x2="1370.0" y2="428.0"/>
+<text class="ts" x="1370.0" y="440.0" text-anchor="middle">WALNUT SHOE (8)</text>
+<line class="thin" x1="1460.0" y1="200.0" x2="1480.0" y2="428.0"/>
+<text class="ts" x="1480.0" y="440.0" text-anchor="middle">NEAR LEG, SLOT (2)</text>
+<text class="ts" x="1514.0" y="164.0" text-anchor="start">WORK (two plies, 0.15)</text>
+<line class="thin" x1="1160.0" y1="470.0" x2="1660.0" y2="470.0"/>
+<text class="tb" x="1166.0" y="488.0" text-anchor="start">NO</text>
+<text class="tb" x="1202.0" y="488.0" text-anchor="start">PART</text>
+<text class="tb" x="1372.0" y="488.0" text-anchor="start">QTY</text>
+<text class="tb" x="1412.0" y="488.0" text-anchor="start">MATERIAL</text>
+<text class="tb" x="1512.0" y="488.0" text-anchor="start">SIZE (T x W x L)</text>
+<line class="thin" x1="1160.0" y1="496.0" x2="1660.0" y2="496.0"/>
+<text class="t" x="1166.0" y="514.0" text-anchor="start">1</text>
+<text class="t" x="1202.0" y="514.0" text-anchor="start">Seat board</text>
+<text class="t" x="1372.0" y="514.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="514.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="514.0" text-anchor="start">¾″ x 3½″ x 16″</text>
+<line class="thin" x1="1160.0" y1="522.0" x2="1660.0" y2="522.0"/>
+<text class="t" x="1166.0" y="540.0" text-anchor="start">2</text>
+<text class="t" x="1202.0" y="540.0" text-anchor="start">Near leg (slot)</text>
+<text class="t" x="1372.0" y="540.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="540.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="540.0" text-anchor="start">1″ x 2″ x 10″</text>
+<line class="thin" x1="1160.0" y1="548.0" x2="1660.0" y2="548.0"/>
+<text class="t" x="1166.0" y="566.0" text-anchor="start">3</text>
+<text class="t" x="1202.0" y="566.0" text-anchor="start">Far leg</text>
+<text class="t" x="1372.0" y="566.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="566.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="566.0" text-anchor="start">¾″ x 2″ x 10″</text>
+<line class="thin" x1="1160.0" y1="574.0" x2="1660.0" y2="574.0"/>
+<text class="t" x="1166.0" y="592.0" text-anchor="start">4</text>
+<text class="t" x="1202.0" y="592.0" text-anchor="start">Head (arch, gable)</text>
+<text class="t" x="1372.0" y="592.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="592.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="592.0" text-anchor="start">3½″ x 2″ x 3¾″</text>
+<line class="thin" x1="1160.0" y1="600.0" x2="1660.0" y2="600.0"/>
+<text class="t" x="1166.0" y="618.0" text-anchor="start">5</text>
+<text class="t" x="1202.0" y="618.0" text-anchor="start">Sill (grain along x)</text>
+<text class="t" x="1372.0" y="618.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="618.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="618.0" text-anchor="start">1¾″ x 2″ x 1¼″</text>
+<line class="thin" x1="1160.0" y1="626.0" x2="1660.0" y2="626.0"/>
+<text class="t" x="1166.0" y="644.0" text-anchor="start">6</text>
+<text class="t" x="1202.0" y="644.0" text-anchor="start">Clamp block</text>
+<text class="t" x="1372.0" y="644.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="644.0" text-anchor="start">Cherry / W. oak</text>
+<text class="t" x="1512.0" y="644.0" text-anchor="start">¾″ x 1¼″ x 1″</text>
+<line class="thin" x1="1160.0" y1="652.0" x2="1660.0" y2="652.0"/>
+<text class="t" x="1166.0" y="670.0" text-anchor="start">7</text>
+<text class="t" x="1202.0" y="670.0" text-anchor="start">Jaw pad</text>
+<text class="t" x="1372.0" y="670.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="670.0" text-anchor="start">Walnut</text>
+<text class="t" x="1512.0" y="670.0" text-anchor="start">¼″ x 1½″ x 2½″</text>
+<line class="thin" x1="1160.0" y1="678.0" x2="1660.0" y2="678.0"/>
+<text class="t" x="1166.0" y="696.0" text-anchor="start">8</text>
+<text class="t" x="1202.0" y="696.0" text-anchor="start">Shoe</text>
+<text class="t" x="1372.0" y="696.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="696.0" text-anchor="start">Walnut</text>
+<text class="t" x="1512.0" y="696.0" text-anchor="start">¼″ x 1″ x 1″</text>
+<line class="thin" x1="1160.0" y1="704.0" x2="1660.0" y2="704.0"/>
+<text class="t" x="1166.0" y="722.0" text-anchor="start">9</text>
+<text class="t" x="1202.0" y="722.0" text-anchor="start">Push-pull toggle clamp</text>
+<text class="t" x="1372.0" y="722.0" text-anchor="start">1</text>
+<text class="t" x="1412.0" y="722.0" text-anchor="start">Purchased</text>
+<text class="t" x="1512.0" y="722.0" text-anchor="start">stroke ½″ or more</text>
+<line class="thin" x1="1160.0" y1="730.0" x2="1660.0" y2="730.0"/>
+<text class="t" x="1166.0" y="748.0" text-anchor="start">10</text>
+<text class="t" x="1202.0" y="748.0" text-anchor="start">Wood screw, flat head</text>
+<text class="t" x="1372.0" y="748.0" text-anchor="start">5</text>
+<text class="t" x="1412.0" y="748.0" text-anchor="start">Steel</text>
+<text class="t" x="1512.0" y="748.0" text-anchor="start">#8 x 1-1/2</text>
+<line class="thin" x1="1160.0" y1="756.0" x2="1660.0" y2="756.0"/>
+<line class="thin" x1="1160.0" y1="470.0" x2="1160.0" y2="756.0"/>
+<line class="thin" x1="1196.0" y1="470.0" x2="1196.0" y2="756.0"/>
+<line class="thin" x1="1366.0" y1="470.0" x2="1366.0" y2="756.0"/>
+<line class="thin" x1="1406.0" y1="470.0" x2="1406.0" y2="756.0"/>
+<line class="thin" x1="1506.0" y1="470.0" x2="1506.0" y2="756.0"/>
+<line class="thin" x1="1660.0" y1="470.0" x2="1660.0" y2="756.0"/>
+<text class="tb" x="1160.0" y="780.0" text-anchor="start">NOTES</text>
+<text class="ts" x="1160.0" y="797.0" text-anchor="start">1. Glue with Titebond III. Sill glued between the legs, side grain to side grain.</text>
+<text class="ts" x="1160.0" y="814.0" text-anchor="start">2. Domino 8 x 40 (near leg) and 5 x 30 (far leg) join the legs to the head.</text>
+<text class="ts" x="1160.0" y="831.0" text-anchor="start">3. Clamp-dependent sizes (block, slot, shoe hole) are set once the clamp is bought.</text>
+<text class="ts" x="1160.0" y="848.0" text-anchor="start">4. Overall 14-1/2 x 16 x 3-1/2 is stated (BuckleGuy); the rest is chosen.</text>
+</svg>
