@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 574" width="528" height="574" role="img" aria-label="Slotted rail, side view">
+<title>Slotted rail, side view</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .gray{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .trim{fill:#e9dfc9;stroke:#7a6a4a;stroke-width:1.2}
+  .t4{fill:#d3e6f6;stroke:#1f5fa8;stroke-width:1.2}
+  .t2{fill:#f6dfcb;stroke:#a85f1f;stroke-width:1.2}
+  .slot{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
+  .stud{stroke:#b0a080;stroke-width:1;stroke-dasharray:2 4}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style><rect class="bg" width="528" height="574"/>
+<text class="h" x="264.0" y="24.0" text-anchor="middle">One rail, side view: 9 slots falling 12° toward the wall</text>
+<rect class="gray" x="23.50" y="60.00" width="16.50" height="453.75"/>
+<text class="n" x="31.8" y="54.0" text-anchor="middle">wall</text>
+<rect class="shelf" x="40.00" y="119.40" width="8.25" height="19.80"/>
+<rect class="face" x="48.25" y="82.00" width="7.81" height="420.75"/>
+<rect class="wood" x="56.06" y="82.00" width="85.25" height="420.75"/>
+<rect class="pull" x="48.25" y="502.75" width="7.81" height="0.00"/>
+<rect class="shelf" x="40.00" y="483.50" width="8.25" height="19.25"/>
+<polygon class="slot" points="74.5,491.8 141.3,477.5 141.3,441.0 67.1,456.8"/>
+<polygon class="slot" points="74.5,448.5 141.3,434.3 141.3,397.7 67.1,413.5"/>
+<polygon class="slot" points="74.5,405.2 141.3,391.0 141.3,354.4 67.1,370.2"/>
+<polygon class="slot" points="74.5,361.9 141.3,347.7 141.3,311.1 67.1,326.9"/>
+<polygon class="slot" points="74.5,318.6 141.3,304.4 141.3,267.8 67.1,283.6"/>
+<polygon class="slot" points="74.5,275.3 141.3,261.1 141.3,224.5 67.1,240.3"/>
+<polygon class="slot" points="74.5,232.0 141.3,217.8 141.3,181.2 67.1,197.0"/>
+<polygon class="slot" points="74.5,188.7 141.3,174.5 141.3,137.9 67.1,153.7"/>
+<polygon class="slot" points="74.5,145.4 141.3,131.2 141.3,94.6 67.1,110.4"/>
+<circle class="t4" cx="87.2" cy="472.2" r="16.5"/>
+<circle class="t4" cx="119.5" cy="465.3" r="16.5"/>
+<circle class="t2" cx="86.1" cy="430.5" r="15.1"/>
+<circle class="t2" cx="115.7" cy="424.2" r="15.1"/>
+<circle class="t4" cx="87.2" cy="385.6" r="16.5"/>
+<circle class="t4" cx="119.5" cy="378.7" r="16.5"/>
+<circle class="t2" cx="86.1" cy="343.9" r="15.1"/>
+<circle class="t2" cx="115.7" cy="337.6" r="15.1"/>
+<circle class="t4" cx="87.2" cy="299.0" r="16.5"/>
+<circle class="t4" cx="119.5" cy="292.1" r="16.5"/>
+<circle class="t2" cx="86.1" cy="257.3" r="15.1"/>
+<circle class="t2" cx="115.7" cy="251.0" r="15.1"/>
+<circle class="t4" cx="87.2" cy="212.4" r="16.5"/>
+<circle class="t4" cx="119.5" cy="205.5" r="16.5"/>
+<circle class="t2" cx="86.1" cy="170.7" r="15.1"/>
+<circle class="t2" cx="115.7" cy="164.4" r="15.1"/>
+<circle class="t4" cx="87.2" cy="125.8" r="16.5"/>
+<circle class="t4" cx="119.5" cy="118.9" r="16.5"/>
+<line class="ext" x1="181.3" y1="82.0" x2="141.3" y2="82.0"/>
+<line class="ext" x1="181.3" y1="502.8" x2="141.3" y2="502.8"/>
+<line class="dim" x1="181.3" y1="82.0" x2="181.3" y2="502.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(175.3,292.4) rotate(-90)" text-anchor="middle">38 ¼″</text>
+<line class="ext" x1="56.1" y1="524.8" x2="56.1" y2="502.8"/>
+<line class="ext" x1="141.3" y1="524.8" x2="141.3" y2="502.8"/>
+<line class="dim" x1="56.1" y1="524.8" x2="141.3" y2="524.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="98.7" y="519.8" text-anchor="middle">plate 7 ¾″</text>
+<line class="ext" x1="40.0" y1="546.8" x2="40.0" y2="502.8"/>
+<line class="ext" x1="141.3" y1="546.8" x2="141.3" y2="502.8"/>
+<line class="dim" x1="40.0" y1="546.8" x2="141.3" y2="546.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="90.7" y="541.8" text-anchor="middle">9 3/16″ from the wall</text>
+<rect class="wood" x="251.3" y="81.4" width="232.5" height="328.5"/>
+<polygon class="slot" points="301.6,255.8 483.8,217.1 483.8,117.4 281.3,160.5"/>
+<circle class="t4" cx="336.2" cy="202.5" r="45.0"/>
+<circle class="t4" cx="424.3" cy="183.8" r="45.0"/>
+<polygon class="slot" points="301.6,373.9 483.8,335.2 483.8,235.5 281.3,278.6"/>
+<circle class="t4" cx="336.2" cy="320.5" r="45.0"/>
+<circle class="t4" cx="424.3" cy="301.8" r="45.0"/>
+<text class="n" x="251.3" y="435.9" text-anchor="start">slot 3 ¼″ wide × 6 ½″ long, 12° down toward the wall</text>
+<text class="n" x="251.3" y="453.9" text-anchor="start">web ⅝″ between slots; pitch 3 15/16″ up the rail</text>
+<text class="n" x="251.3" y="471.9" text-anchor="start">the rear tube rests on the slot's end</text>
+<text class="warn" x="251.3" y="489.9" text-anchor="start">the front tube must come out first</text>
+</svg>

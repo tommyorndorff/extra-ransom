@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" role="img" aria-label="Wall zone with the rod-tube rack">
+<title>Wall zone with the rod-tube rack</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .gray{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .trim{fill:#e9dfc9;stroke:#7a6a4a;stroke-width:1.2}
+  .t4{fill:#d3e6f6;stroke:#1f5fa8;stroke-width:1.2}
+  .t2{fill:#f6dfcb;stroke:#a85f1f;stroke-width:1.2}
+  .slot{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
+  .stud{stroke:#b0a080;stroke-width:1;stroke-dasharray:2 4}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style><rect class="bg" width="900" height="670"/>
+<text class="h" x="450.0" y="24.0" text-anchor="middle">The wall zone, seen from the garage: two rails, nine levels, two tubes deep</text>
+<rect class="gray" x="10.00" y="70.00" width="60.00" height="520.00"/>
+<text class="n" x="40.0" y="310.0" text-anchor="middle">tool wall</text>
+<rect class="trim" x="550.00" y="240.00" width="35.00" height="350.00"/>
+<text class="n" x="567.5" y="370.0" text-anchor="middle">door trim</text>
+<rect class="ghost" x="585.00" y="110.00" width="170.00" height="130.00"/>
+<text class="n" x="595.0" y="215.0" text-anchor="start">wall above the trim runs on ~17″</text>
+<rect class="gray" x="10.00" y="70.00" width="745.00" height="40.00"/>
+<text class="n" x="310.0" y="90.0" text-anchor="middle">garage-door track, underside about 96″ (est.); projection unknown: measure</text>
+<line class="hid" x1="10.0" y1="540.0" x2="550.0" y2="540.0"/>
+<text class="n" x="595.0" y="544.0" text-anchor="start">zone bottom 53″ (est.)</text>
+<rect class="t2" x="82.60" y="484.22" width="454.80" height="27.50"/>
+<rect class="t4" x="150.10" y="441.61" width="319.80" height="30.00"/>
+<rect class="t2" x="82.60" y="405.50" width="454.80" height="27.50"/>
+<rect class="t4" x="150.10" y="362.89" width="319.80" height="30.00"/>
+<rect class="t2" x="82.60" y="326.78" width="454.80" height="27.50"/>
+<rect class="t4" x="150.10" y="284.17" width="319.80" height="30.00"/>
+<rect class="t2" x="82.60" y="248.06" width="454.80" height="27.50"/>
+<rect class="t4" x="150.10" y="205.45" width="319.80" height="30.00"/>
+<rect class="t2" x="82.60" y="169.34" width="454.80" height="27.50"/>
+<rect class="face" x="172.50" y="147.50" width="35.00" height="382.50"/>
+<rect class="wood" x="186.45" y="147.50" width="7.10" height="382.50"/>
+<rect class="slot" x="186.45" y="473.86" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="434.50" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="395.14" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="355.78" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="316.42" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="277.06" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="237.70" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="198.34" width="7.10" height="33.23"/>
+<rect class="slot" x="186.45" y="158.98" width="7.10" height="33.23"/>
+<rect class="face" x="412.50" y="147.50" width="35.00" height="382.50"/>
+<rect class="wood" x="426.45" y="147.50" width="7.10" height="382.50"/>
+<rect class="slot" x="426.45" y="473.86" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="434.50" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="395.14" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="355.78" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="316.42" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="277.06" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="237.70" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="198.34" width="7.10" height="33.23"/>
+<rect class="slot" x="426.45" y="158.98" width="7.10" height="33.23"/>
+<rect class="ghost" x="100.10" y="147.50" width="35.00" height="382.50"/>
+<rect class="ghost" x="484.90" y="147.50" width="35.00" height="382.50"/>
+<rect class="ghost" x="90.00" y="181.50" width="440.00" height="17.50"/>
+<text class="n" x="595.0" y="187.5" text-anchor="start">wall cleat (dashed), behind the rails</text>
+<line class="ext" x1="190.0" y1="558.0" x2="190.0" y2="530.0"/>
+<line class="ext" x1="430.0" y1="558.0" x2="430.0" y2="530.0"/>
+<line class="dim" x1="190.0" y1="558.0" x2="430.0" y2="558.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="310.0" y="553.0" text-anchor="middle">rails 24″ apart</text>
+<line class="ext" x1="70.0" y1="588.0" x2="70.0" y2="530.0"/>
+<line class="ext" x1="550.0" y1="588.0" x2="550.0" y2="530.0"/>
+<line class="dim" x1="70.0" y1="588.0" x2="550.0" y2="588.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="310.0" y="583.0" text-anchor="middle">48″ between the tool wall and the door trim (stated)</text>
+<line class="ext" x1="82.6" y1="125.5" x2="82.6" y2="147.5"/>
+<line class="ext" x1="537.4" y1="125.5" x2="537.4" y2="147.5"/>
+<line class="dim" x1="82.6" y1="125.5" x2="537.4" y2="125.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="310.0" y="120.5" text-anchor="middle">7′ 2-piece tube 45 ½″: 1 ¼″ to spare each end</text>
+<line class="ext" x1="-15.0" y1="147.5" x2="70.0" y2="147.5"/>
+<line class="ext" x1="-15.0" y1="530.0" x2="70.0" y2="530.0"/>
+<line class="dim" x1="-15.0" y1="147.5" x2="-15.0" y2="530.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(-21.0,338.8) rotate(-90)" text-anchor="middle">38 ¼″ of rail</text>
+<text class="n" x="190.0" y="614.0" text-anchor="start">dashed rails: the cleat lets the pair slide from 3.0″ to 17.5″ off the tool wall</text>
+<text class="n" x="70.0" y="634.0" text-anchor="start">blue = 4-piece, orange = 2-piece; the front tube is drawn, a second tube sits behind it at every level</text>
+</svg>
