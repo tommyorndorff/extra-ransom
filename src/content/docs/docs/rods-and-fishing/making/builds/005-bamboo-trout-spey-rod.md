@@ -141,6 +141,7 @@ tube needs to be at least **5.5/64″** **(derived)**.
 | Splice ratio | 22.3:1 on the swelled section, not 24:1 (above) |
 | "Vertical groove" column | The prototype's section tables give a groove depth of 0.866 × strip height. A 60° form groove takes the strip's full height, so **set the form to F2F ÷ 2**. At 0.866 × that, the strips would plane 13% thin: 0.403″ F2F at the butt instead of 0.465″ |
 | Hollow walls | Leave no cavity as written (above) |
+| Blunt tip | The [splice jig](/docs/woodworking/shop/splice-jig/) leaves a 0.030″ tip, which makes each bevel 0.72″ shorter than 24 × F2F. Decide whether the cut lengths grow or the ratio steepens **(derived)** |
 | Attributions | The prototype credits the 8% swell to the Classic Fly Rod Forum and the dam spacing to Bob Clay **(unverified)** |
 
 ## Next steps

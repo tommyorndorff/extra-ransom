@@ -19,7 +19,7 @@ Workbenches, jigs and shop equipment made to build other things.
 ## Jigs
 
 - [Adjustable Scarf Jig](/docs/woodworking/shop/scarf-jig/) — hinged-bed jig for feathered scarf bevels at any ratio 1:8–1:40; used for Rod 002's bamboo splice
-- [Splice Jig for Hex Rod Sections (24:1)](/docs/woodworking/shop/splice-jig/) — fixed-ratio V-groove jig and block plane for the splice bevels of the 10′ tightline and 11′ trout spey rods; compared with the scarf jig — prototype, not drawn
+- [Splice Jig for Hex Rod Sections (24:1)](/docs/woodworking/shop/splice-jig/) — fixed-ratio V-groove jig and block plane for the splice bevels of the 10′ tightline and 11′ trout spey rods; compared with the scarf jig; drawings, stop scale and parts list — designed, not yet built
 - [Miter-Slot Tenoning Jig](/docs/woodworking/shop/tenoning-jig/) — cheek-cutting jig for tenons that rides in a miter slot; shim-set for any tenon thickness, printed brackets and handle
 - [Fence-Riding Taper Jig](/docs/woodworking/shop/taper-jig/) — plywood carrier that rides the rip fence and tapers a leg on the table saw: two dowel pins set the 0.54° angle, four passes per leg (1½″ to ⅞″ over 33⅛″ for the corner table), a moved pin and a riser for the last two faces
 - [Drill Press Fence Table (Ryobi 10″)](/docs/woodworking/shop/drill-press-fence/) — ¾″ Baltic birch table that bolts through the cast table's slots, two T-tracks, and a sliding fence with a stop block for repeatable hole positions
