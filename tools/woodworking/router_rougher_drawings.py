@@ -31,6 +31,7 @@ GROOVE_D = 0.375                               # ⅜″ deep, 60° (Medved)
 SQ_W = 0.375                                   # squaring groove width (chosen)
 PIVOT_X, SCREW_X = 5.25, -5.25
 PIVOT_END = BED_L / 2 - PIVOT_X                # pivot hole from the infeed end
+SPRING_X, KEEPER_X, KEEPER_W = -5.8, -3.9, 0.5 # return spring; keeper that stops the bed twisting
 SCREW_PITCH = 1 / 20                           # ¼″-20 threaded rod
 GUARD_SCREWS_X, GUARD_SCREW_Z = (-2.5, 0.0, 2.5), -0.6
 
@@ -158,7 +159,8 @@ assert BIT_UNDERSIDE_X * FEED_X < 0, "climb cut"
 RATIO = (PIVOT_X - 0) / (PIVOT_X - SCREW_X)     # bed movement at the bit per inch at the screw
 PER_TURN = SCREW_PITCH * RATIO
 SCREW_TRAVEL = (H_OPEN - H_MIN) / RATIO
-assert abs(SCREW_X) < PLATE_W / 2 and PIVOT_X < PLATE_W / 2
+assert max(abs(SCREW_X), abs(SPRING_X), PIVOT_X) < PLATE_W / 2, "hardware off the plate"
+assert KEEPER_X + KEEPER_W / 2 < -GUARD_W / 2 and KEEPER_X - KEEPER_W / 2 > SCREW_X, "keeper clashes"
 TIP_FPM = math.pi * BIT_D * ROUTER_RPM / 12
 CHIP_MM = FEED_IPS * 60 / (ROUTER_RPM * FLUTES) * 25.4
 BIT_STICKOUT = PLATE_T + BIT_Y1                 # bit tip past the router's base face
@@ -276,11 +278,14 @@ def draw_front():
         d.rect(x - 0.4, 2.6, x + 0.4, 3.0, "leg")
         d.rect(x - 0.125, GROOVE_D if x == SCREW_X else GROOVE_D + 0.25, x + 0.125, 3.6, "steel")
         d.circle(x, 3.85, 0.3, "pull")
-    d.line(-7.2, GROOVE_D, -7.2, 4.6, "dim")
-    d.circle(-7.2, 4.6, 0.1, "steel")
+    d.line(SPRING_X, GROOVE_D, SPRING_X, 4.6, "dim")
+    d.circle(SPRING_X, 4.6, 0.1, "steel")
+    d.rect(KEEPER_X - KEEPER_W / 2, -1.7, KEEPER_X + KEEPER_W / 2, -0.4, "leg")
+    d.circle(KEEPER_X, -1.45, 0.08, "steel")
+    d.leader(d.x(KEEPER_X), d.y(-1.55), d.x(-6.9), d.y(-2.0), "keeper: holds the bed to the plate", "middle")
     d.leader(d.x(SCREW_X), d.y(4.2), d.x(-6.3), d.y(5.6), "height screw, ¼″-20", "middle")
     d.leader(d.x(SCREW_X + 0.9), d.y(3.4), d.x(-3.2), d.y(5.1), "stop screw: sets the final size", "start")
-    d.leader(d.x(-7.2), d.y(2.0), d.x(-8.4), d.y(2.6), "spring pulls bed up", "start")
+    d.leader(d.x(SPRING_X), d.y(2.0), d.x(-8.4), d.y(2.6), "spring pulls bed up", "start")
     d.leader(d.x(PIVOT_X), d.y(-0.4), d.x(PIVOT_X + 1), d.y(-2.0), "pivot bolt", "start")
     d.leader(d.x(WHEEL_X + 0.3), d.y(h + 0.8), d.x(4.2), d.y(3.9), "spring hold-down, V-rimmed wheel", "start")
     d.leader(d.x(0), d.y(h + BIT_R), d.x(-1.6), d.y(4.3), "⅝″ straight bit", "end")

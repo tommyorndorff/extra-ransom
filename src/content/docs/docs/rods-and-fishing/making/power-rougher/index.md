@@ -20,6 +20,7 @@ It follows the Medved beveler (see the [survey](/docs/rods-and-fishing/making/po
 | Angle | Set by the bed, not the cutter: a 60° groove, ⅜″ deep, in a 1½″ × 1½″ × 16″ hardwood bar |
 | Height | The bed pivots at the infeed end; a ¼″-20 screw at the other end, a stop screw beside it and a spring |
 | Hold-downs | Two spring arms with V-rimmed wheels, 1″ either side of the bit, on a polycarbonate sheet screwed to the bed |
+| Keeper | A wood L screwed to the plate under the bed, lapping its front face, so the free end cannot twist |
 | Feed | By hand, right to left, against the bit |
 | Squaring | A second bed with a ⅜″ square groove drops on to the same pivot |
 
@@ -106,7 +107,10 @@ Scrap plywood and hardwood take it close to $100. A dial indicator over the heig
 5. Fit the pivot, the spring and the two screws. Check the bed lies against the plate without binding.
 6. **Square the bit to the bed.** Its axis must run parallel to the bed's width; 0.005″ of error over ½″ is over half a degree on every bevel. Cut a test flat on a squared block and check it with a try square, then shim the router base.
 7. Screw the guard sheet to the bed. Mount the arms so both wheels sit on a strip over the groove's center.
-8. Fit the dust nozzle.
+8. Set each wheel's rest stop a little below the strip it will meet, so the strip has to lift it. One builder's plans set the infeed wheel about 1 mm above the groove floor for tips.
+9. Screw the keeper to the plate so it slides on the bed without binding.
+10. Fit the dust nozzle.
+11. After the first test cuts, mark the tip, mid and butt bed positions on the plate beside the bed end.
 
 ## Use
 
@@ -114,7 +118,8 @@ Scrap plywood and hardwood take it close to $100. A dial indicator over the heig
 - Set the stop screw for the pass. Start with the height screw holding the bed low, so the bit barely touches.
 - Back the height screw out a turn at a time until the bed rests on the stop.
 - Run every strip through pass 1, reset the stop, then run every strip through pass 2.
-- Feed without pausing. Push each strip through with the next one.
+- Feed with a moderate push and without pausing; forcing it bogs the router and chews the strip. Once a few inches are out, pull from the far side. Push the tail through with the next strip.
+- Run the shop vac every time. Cane dust is very fine.
 
 ## Safety
 
@@ -123,7 +128,8 @@ Scrap plywood and hardwood take it close to $100. A dial indicator over the heig
 - Both wheels down and the guard on whenever the router runs.
 - Keep fingers outside the guard. Use a push stick or the next strip.
 - Unplug to change bits or beds.
-- Eye protection and a respirator.
+- Eye and ear protection and a respirator.
+- No watch, rings or loose sleeves.
 
 ## Open questions
 
@@ -131,7 +137,8 @@ Scrap plywood and hardwood take it close to $100. A dial indicator over the heig
 2. Do the wheels hold a small tip strip without rolling it off the wall on pass 1, when only one corner touches?
 3. Is one flat cut enough across a node, or does it tear?
 4. Printed arms against brass or plywood ones: is PETG stiff enough?
-5. How long a hardwood bed lasts before the groove wears. Delrin is the usual upgrade.
+5. Whether a nozzle above the cut catches enough. Chips may want a second port low in the guard.
+6. How long a hardwood bed lasts before the groove wears. Delrin is the usual upgrade.
 
 <!--
 provenance:
@@ -142,5 +149,6 @@ provenance:
   sources:
     - "http://www.canerod.com/tools/Docs/MedvedBeveler.pdf (Al Medved plans: 5/8 bit, 1/4 aluminum plate, 1-1/2 square oak or maple bed 12 in long, 3/8 deep 60-degree and square grooves, pivot 2-1/2 from the end, hold-downs on an acrylic sheet)"
     - "https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Jerry_Wall.html (climb cut and turns per pass)"
+    - "Wild Bearings, Baginski Rough Beveler plans (a bought copy, not linked): bed keeper, hold-down preload, feed and safety practice"
     - "https://www.boschtools.com/us/en/products/pr20evs-060160A71A (Colt speed and collet, via search result)"
 -->

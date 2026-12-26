@@ -41,6 +41,17 @@ No machine found was confirmed to power-feed the strip.
 
 What builders added: use polycarbonate rather than acrylic, which cracks; put rollers on the hold-downs and give them more spring; keep them close to the bit; mount them on the bed, not the plate; adjust with one screw and set the size with a second as a dead stop. One reported a cost of about $100 including a new router. See [construction](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Construction.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Construction.html)), [adjusting](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Adjusting.html), [hold-downs](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Holddowns.html) and [use](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Usage.html).
 
+## The Wild Bearings Baginski beveler
+
+Wild Bearings sells plans for a sanding-wheel beveler (read from a bought copy, so not linked). It runs a pair of 60° cone wheels from Monsos Rods with 36-grit belt on a 6″ bench grinder, in a box about 16″ × 12½″ × 4″. The maker reports:
+
+- Feeding under the wheel gave better control and truer angles than their first, top-fed version. Strips go in enamel down.
+- The two spring hold-down wheels (screen door rollers) are the critical part. Without them strips jump and get eaten.
+- A block that stops the bed twisting, and suction that is not optional.
+- One application of abrasive lasts at least three or four two-tip rods.
+
+It stays a good third route if you have a spare bench grinder and can live with the dust.
+
 ## The JW Beveler
 
 From owners' posts on the [Jerry Wall page](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Jerry_Wall.html): a Medved-style router machine with a carbide bit, sturdy and repeatable, with a squaring bed that one owner rates its best feature. It climb cuts; owners turned the height knob one turn after each pass and half a turn before the last, and warn that a heavy cut makes a strip into a spear. Router model, bit size and hold-down design were not stated.
@@ -80,5 +91,5 @@ provenance:
   researched: 2026-12-26
   method: web search and page fetches through summarizing tools; quotes not verified verbatim
   not_fetched: "classicflyrodforum.com (403), quinchat.webs.com (403), jwflyrods.com (timeouts), confluencerods.com (expired certificate), wildbearings.com (429), rodbuildingforum.com (522)"
-  also_seen: "Monsos Rods sells Baginski wheel sets; Wild Bearings lists rough beveler plans (unread); no power rougher found from J.D. Wagner or Tom Morgan"
+  also_seen: "Monsos Rods sells Baginski wheel sets; no power rougher found from J.D. Wagner or Tom Morgan"
 -->
