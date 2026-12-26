@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="420" viewBox="0 0 1300 420" role="img" aria-label="Plan view of the hood and nozzles">
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .gone{fill:#fbf3d0;stroke:#b3541e;stroke-width:1;stroke-dasharray:4 3}
+  .enamel{stroke:#2f7d4f;stroke-width:4;fill:none}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2}
+  .guard{fill:#9fd0e8;fill-opacity:.18;stroke:#2a6f94;stroke-width:1.2}
+  .wheel{fill:#bfe0cd;stroke:#245b41;stroke-width:1.2}
+  .cut{stroke:#c0392b;stroke-width:1.6;fill:none;stroke-dasharray:7 4}
+</style><rect class="bg" width="1300" height="420"/><text class="h" x="650.0" y="26.0" text-anchor="middle">Plan view: hood, nozzles and the lock bolt</text><text class="n" x="650.0" y="46.0" text-anchor="middle">plate along the top; strip feeds right to left in the groove</text><rect class="spacer" x="230.00" y="72.50" width="840.00" height="17.50"/><rect class="wood" x="90.00" y="90.00" width="1120.00" height="105.00"/><line class="hid" x1="90.0" y1="125.0" x2="1210.0" y2="125.0"/><rect class="guard" x="422.50" y="195.00" width="490.00" height="17.50"/><polygon class="guard" points="422.5,93.5 601.6,93.5 601.6,172.9 698.4,172.9 698.4,93.5 755.6,93.5 755.6,172.9 852.4,172.9 852.4,93.5 912.5,93.5 912.5,212.5 422.5,212.5"/><circle class="steel" cx="650.0" cy="124.4" r="34.4" style="fill-opacity:.35"/><circle class="steel" cx="804.0" cy="124.4" r="34.4" style="fill-opacity:.35"/><rect class="leg" x="422.50" y="93.50" width="17.50" height="101.50"/><rect class="leg" x="895.00" y="93.50" width="17.50" height="101.50"/><circle class="steel" cx="475.0" cy="203.4" r="5.6"/><circle class="steel" cx="650.0" cy="203.4" r="5.6"/><circle class="steel" cx="825.0" cy="203.4" r="5.6"/><circle class="steel" cx="888.0" cy="203.4" r="5.6"/><circle class="pull" cx="282.5" cy="167.0" r="21.0"/><circle class="pull" cx="345.5" cy="167.0" r="21.0"/><circle class="pull" cx="244.0" cy="167.0" r="7.0"/><circle class="pull" cx="377.0" cy="209.0" r="22.4"/><line class="dim" x1="377.0" y1="44.5" x2="377.0" y2="209.0"/><circle class="pull" cx="1017.5" cy="142.5" r="21.0"/><text class="n" x="377.0" y="258.0" text-anchor="middle">lock bolt through a plain hole,</text><text class="n" x="377.0" y="275.5" text-anchor="middle">head behind the plate, knob in front</text><text class="n" x="650.0" y="258.0" text-anchor="middle">nozzle over the bit</text><text class="n" x="818.0" y="275.5" text-anchor="middle">low port</text><text class="n" x="667.5" y="307.0" text-anchor="middle">top strip 7″ × 111/16″, a notch for each outlet</text><text class="n" x="90.0" y="328.0" text-anchor="start">height screw, stop screw and spring: 1.1″ from the plate</text><line class="ext" x1="422.5" y1="335.0" x2="422.5" y2="212.5"/><line class="ext" x1="912.5" y1="335.0" x2="912.5" y2="212.5"/><line class="dim" x1="422.5" y1="335.0" x2="912.5" y2="335.0" marker-start="url(#a)" marker-end="url(#a)"/><text class="t" x="667.5" y="350.0" text-anchor="middle">guard 7″</text><line class="ext" x1="895.0" y1="41.0" x2="895.0" y2="90.0"/><line class="ext" x1="912.5" y1="41.0" x2="912.5" y2="90.0"/><line class="dim" x1="895.0" y1="41.0" x2="912.5" y2="41.0" marker-start="url(#a)" marker-end="url(#a)"/><text class="t" x="903.8" y="36.0" text-anchor="middle">infeed baffle</text></svg>
