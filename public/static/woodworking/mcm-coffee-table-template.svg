@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" width="1060" height="600" role="img" aria-label="Full-size quarter template of the oval superellipse top with offsets every 2 inches">
+<title>Full-size quarter template of the oval superellipse top with offsets every 2 inches</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .slat{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.1}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .cut{fill:none;stroke:#111;stroke-width:1.6}
+  .tick{stroke:#b0452b;stroke-width:1}
+</style>
+<rect class="bg" width="1060" height="600"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Oval top, one quarter at full size — print with print_tiles.py --ppi 40 --grid</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Centre of the top is the lower left corner. Flip the pattern on the two centre lines to mark all four quarters.</text>
+<path class="cut" d="M50.0,520.0 L50.0,80.0 L71.6,80.0 L87.6,80.1 L102.1,80.1 L115.5,80.2 L128.3,80.3 L140.6,80.5 L152.5,80.7 L164.1,80.9 L175.3,81.1 L186.3,81.3 L197.1,81.6 L207.6,81.9 L218.0,82.3 L228.2,82.6 L238.3,83.0 L248.2,83.4 L258.0,83.9 L267.6,84.3 L277.2,84.8 L286.6,85.4 L295.9,85.9 L305.1,86.5 L314.2,87.1 L323.3,87.7 L332.2,88.4 L341.0,89.0 L349.8,89.8 L358.5,90.5 L367.1,91.2 L375.6,92.0 L384.0,92.8 L392.4,93.7 L400.7,94.6 L408.9,95.4 L417.1,96.4 L425.2,97.3 L433.2,98.3 L441.2,99.3 L449.1,100.3 L456.9,101.4 L464.7,102.4 L472.4,103.5 L480.1,104.7 L487.7,105.8 L495.2,107.0 L502.7,108.2 L510.1,109.4 L517.4,110.7 L524.7,112.0 L532.0,113.3 L539.2,114.6 L546.3,116.0 L553.4,117.4 L560.4,118.8 L567.4,120.2 L574.3,121.7 L581.1,123.2 L587.9,124.7 L594.7,126.3 L601.4,127.8 L608.0,129.4 L614.6,131.0 L621.1,132.7 L627.6,134.4 L634.0,136.0 L640.4,137.8 L646.7,139.5 L653.0,141.3 L659.2,143.1 L665.4,144.9 L671.5,146.7 L677.5,148.6 L683.6,150.5 L689.5,152.4 L695.4,154.4 L701.2,156.4 L707.0,158.4 L712.8,160.4 L718.5,162.4 L724.1,164.5 L729.7,166.6 L735.2,168.7 L740.7,170.8 L746.1,173.0 L751.5,175.2 L756.8,177.4 L762.1,179.7 L767.3,181.9 L772.4,184.2 L777.5,186.5 L782.6,188.9 L787.6,191.2 L792.5,193.6 L797.4,196.0 L802.3,198.5 L807.1,200.9 L811.8,203.4 L816.5,205.9 L821.1,208.5 L825.7,211.0 L830.2,213.6 L834.6,216.2 L839.1,218.9 L843.4,221.5 L847.7,224.2 L852.0,226.9 L856.1,229.6 L860.3,232.4 L864.4,235.2 L868.4,238.0 L872.4,240.8 L876.3,243.6 L880.1,246.5 L884.0,249.4 L887.7,252.3 L891.4,255.3 L895.1,258.2 L898.6,261.2 L902.2,264.2 L905.6,267.3 L909.1,270.4 L912.4,273.4 L915.7,276.6 L919.0,279.7 L922.2,282.9 L925.3,286.1 L928.4,289.3 L931.5,292.5 L934.4,295.8 L937.3,299.1 L940.2,302.4 L943.0,305.8 L945.8,309.1 L948.4,312.5 L951.1,316.0 L953.7,319.4 L956.2,322.9 L958.6,326.4 L961.0,329.9 L963.4,333.5 L965.7,337.1 L967.9,340.7 L970.1,344.4 L972.2,348.0 L974.3,351.7 L976.3,355.5 L978.2,359.3 L980.1,363.1 L982.0,366.9 L983.7,370.8 L985.5,374.7 L987.1,378.6 L988.7,382.6 L990.3,386.6 L991.8,390.7 L993.2,394.8 L994.6,398.9 L995.9,403.1 L997.1,407.3 L998.3,411.6 L999.5,415.9 L1000.5,420.2 L1001.6,424.7 L1002.5,429.2 L1003.4,433.7 L1004.3,438.3 L1005.1,443.0 L1005.8,447.7 L1006.5,452.6 L1007.1,457.5 L1007.6,462.6 L1008.1,467.7 L1008.6,473.0 L1008.9,478.5 L1009.3,484.1 L1009.5,490.0 L1009.7,496.1 L1009.9,502.7 L1010.0,510.1 L1010.0,520.0 L1010.0,520.0"/>
+<line class="axis" x1="50.0" y1="80.0" x2="50.0" y2="520.0"/>
+<line class="axis" x1="50.0" y1="520.0" x2="1010.0" y2="520.0"/>
+<text class="n" x="56.0" y="536.0" text-anchor="start">centre of the top</text>
+<text class="n" x="530.0" y="536.0" text-anchor="middle">long centre line</text>
+<line class="ext" x1="50.0" y1="520.0" x2="50.0" y2="80.0"/>
+<line class="tick" x1="45.0" y1="80.0" x2="55.0" y2="80.0"/>
+<text class="t" x="54.0" y="300.0" text-anchor="start">11″</text>
+<line class="ext" x1="130.0" y1="520.0" x2="130.0" y2="80.4"/>
+<line class="tick" x1="125.0" y1="80.4" x2="135.0" y2="80.4"/>
+<text class="t" x="134.0" y="300.2" text-anchor="start">11″</text>
+<line class="ext" x1="210.0" y1="520.0" x2="210.0" y2="82.0"/>
+<line class="tick" x1="205.0" y1="82.0" x2="215.0" y2="82.0"/>
+<text class="t" x="214.0" y="301.0" text-anchor="start">10 15/16″</text>
+<line class="ext" x1="290.0" y1="520.0" x2="290.0" y2="85.6"/>
+<line class="tick" x1="285.0" y1="85.6" x2="295.0" y2="85.6"/>
+<text class="t" x="294.0" y="302.8" text-anchor="start">10⅞″</text>
+<line class="ext" x1="370.0" y1="520.0" x2="370.0" y2="91.5"/>
+<line class="tick" x1="365.0" y1="91.5" x2="375.0" y2="91.5"/>
+<text class="t" x="374.0" y="305.8" text-anchor="start">10 11/16″</text>
+<line class="ext" x1="450.0" y1="520.0" x2="450.0" y2="100.4"/>
+<line class="tick" x1="445.0" y1="100.4" x2="455.0" y2="100.4"/>
+<text class="t" x="454.0" y="310.2" text-anchor="start">10½″</text>
+<line class="ext" x1="530.0" y1="520.0" x2="530.0" y2="112.9"/>
+<line class="tick" x1="525.0" y1="112.9" x2="535.0" y2="112.9"/>
+<text class="t" x="534.0" y="316.5" text-anchor="start">10 3/16″</text>
+<line class="ext" x1="610.0" y1="520.0" x2="610.0" y2="129.9"/>
+<line class="tick" x1="605.0" y1="129.9" x2="615.0" y2="129.9"/>
+<text class="t" x="614.0" y="325.0" text-anchor="start">9¾″</text>
+<line class="ext" x1="690.0" y1="520.0" x2="690.0" y2="152.6"/>
+<line class="tick" x1="685.0" y1="152.6" x2="695.0" y2="152.6"/>
+<text class="t" x="694.0" y="336.3" text-anchor="start">9 3/16″</text>
+<line class="ext" x1="770.0" y1="520.0" x2="770.0" y2="183.1"/>
+<line class="tick" x1="765.0" y1="183.1" x2="775.0" y2="183.1"/>
+<text class="t" x="774.0" y="351.6" text-anchor="start">8 7/16″</text>
+<line class="ext" x1="850.0" y1="520.0" x2="850.0" y2="225.6"/>
+<line class="tick" x1="845.0" y1="225.6" x2="855.0" y2="225.6"/>
+<text class="t" x="854.0" y="372.8" text-anchor="start">7⅜″</text>
+<line class="ext" x1="930.0" y1="520.0" x2="930.0" y2="291.0"/>
+<line class="tick" x1="925.0" y1="291.0" x2="935.0" y2="291.0"/>
+<text class="t" x="934.0" y="405.5" text-anchor="start">5¾″</text>
+<line class="ext" x1="1010.0" y1="520.0" x2="1010.0" y2="520.0"/>
+<line class="tick" x1="1005.0" y1="520.0" x2="1015.0" y2="520.0"/>
+<path class="bev" d="M1010.0,520.0 L1010.0,200.0 L1009.5,189.5 L1008.2,179.2 L1005.9,168.9 L1002.8,159.0 L998.8,149.3 L993.9,140.0 L988.3,131.2 L981.9,122.9 L974.9,115.1 L967.1,108.1 L958.8,101.7 L950.0,96.1 L940.7,91.2 L931.0,87.2 L921.1,84.1 L910.8,81.8 L900.5,80.5 L890.0,80.0 L50.0,80.0"/>
+<text class="n" x="1002.0" y="96.0" text-anchor="end">dotted: rectangular top, R 3″</text>
+<rect class="hid" x="660.00" y="220.00" width="70.00" height="70.00"/>
+<text class="n" x="695.0" y="304.0" text-anchor="middle">leg</text>
+<line class="dim" x1="50.0" y1="564.0" x2="1010.0" y2="564.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="530.0" y="579.0" text-anchor="middle">24″ half length</text>
+<line class="dim" x1="1040.0" y1="80.0" x2="1040.0" y2="520.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(1054.0,300.0) rotate(-90)" text-anchor="middle">11″ half width</text>
+</svg>

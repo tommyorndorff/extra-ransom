@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 790" width="960" height="790" role="img" aria-label="The desk's front and back legs: square at the top, tapered on the two inside faces, with the Domino positions for each apron">
+<title>The desk's front and back legs: square at the top, tapered on the two inside faces, with the Domino positions for each apron</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .zone{fill:#b0452b;fill-opacity:.13;stroke:#b0452b;stroke-width:.8;stroke-dasharray:4 3}
+  .kit{fill:#dfe6ee;fill-opacity:.85;stroke:#3d5a7a;stroke-width:1.1}
+  .kitline{fill:none;stroke:#3d5a7a;stroke-width:2.2}
+  .arc{fill:none;stroke:#b0452b;stroke-width:1;stroke-dasharray:6 4}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .steel{fill:#9aa3ad;stroke:#3a4048;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+</style>
+<rect class="bg" width="960" height="790"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Legs — 1 in = 22 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Each leg is shown from the end of the desk, inside face toward the middle. Both inside faces taper; both outside faces stay straight.</text>
+<polygon class="leg" points="130.0,112.0 168.5,112.0 168.5,227.5 154.8,730.8 130.0,730.8"/>
+<text class="t" x="149.2" y="104.0" text-anchor="middle">front leg</text>
+<rect class="dom" x="141.66" y="123.10" width="6.93" height="19.06"/>
+<rect class="dom" x="141.66" y="153.35" width="6.93" height="19.06"/>
+<rect class="hid" x="151.18" y="127.22" width="17.32" height="19.06"/>
+<rect class="hid" x="151.18" y="165.72" width="17.32" height="19.06"/>
+<polygon class="leg" points="344.5,112.0 306.0,112.0 306.0,227.5 319.8,730.8 344.5,730.8"/>
+<text class="t" x="325.2" y="104.0" text-anchor="middle">back leg</text>
+<rect class="dom" x="328.66" y="129.97" width="6.93" height="19.06"/>
+<rect class="dom" x="328.66" y="157.47" width="6.93" height="19.06"/>
+<rect class="dom" x="328.66" y="184.97" width="6.93" height="19.06"/>
+<rect class="hid" x="306.00" y="127.22" width="17.32" height="19.06"/>
+<rect class="hid" x="306.00" y="165.72" width="17.32" height="19.06"/>
+<line class="ext" x1="116.8" y1="117.5" x2="420.4" y2="117.5"/>
+<text class="n" x="427.0" y="121.5" text-anchor="start">apron tops: ¼″ below the leg top</text>
+<line class="ext" x1="116.8" y1="178.0" x2="420.4" y2="178.0"/>
+<text class="n" x="427.0" y="182.0" text-anchor="start">front apron ends 3″ down</text>
+<line class="ext" x1="116.8" y1="194.5" x2="420.4" y2="194.5"/>
+<text class="n" x="427.0" y="198.5" text-anchor="start">end aprons end 3¾″ down</text>
+<line class="ext" x1="116.8" y1="216.5" x2="420.4" y2="216.5"/>
+<text class="n" x="427.0" y="220.5" text-anchor="start">back apron ends 4¾″ down</text>
+<line class="ext" x1="116.8" y1="227.5" x2="420.4" y2="227.5"/>
+<text class="n" x="427.0" y="237.0" text-anchor="start">taper starts 5¼″ below the leg top, on all four legs</text>
+<text class="n" x="427.0" y="292.4" text-anchor="start">Solid: long-apron Dominos, seen end-on (8×40, 20 mm into the leg).</text>
+<text class="n" x="427.0" y="308.4" text-anchor="start">Dashed: end-apron Dominos, plunged into the face toward the other leg.</text>
+<text class="n" x="427.0" y="332.4" text-anchor="start">Centres below the leg top:</text>
+<text class="n" x="427.0" y="348.4" text-anchor="start">front apron 15/16″, 2 5/16″</text>
+<text class="n" x="427.0" y="364.4" text-anchor="start">end aprons 1⅛″, 2⅞″</text>
+<text class="n" x="427.0" y="380.4" text-anchor="start">back apron 1¼″, 2½″, 3¾″</text>
+<line class="ext" x1="94.8" y1="112.0" x2="130.0" y2="112.0"/>
+<line class="ext" x1="94.8" y1="730.8" x2="130.0" y2="730.8"/>
+<line class="dim" x1="94.8" y1="112.0" x2="94.8" y2="730.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(88.8,421.4) rotate(-90)" text-anchor="middle">28⅛″ leg</text>
+<line class="ext" x1="222.4" y1="227.5" x2="168.5" y2="227.5"/>
+<line class="ext" x1="222.4" y1="730.8" x2="168.5" y2="730.8"/>
+<line class="dim" x1="222.4" y1="227.5" x2="222.4" y2="730.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(236.4,479.1) rotate(-90)" text-anchor="middle">22⅞″ taper, 1.6°</text>
+<line class="ext" x1="130.0" y1="84.0" x2="130.0" y2="112.0"/>
+<line class="ext" x1="168.5" y1="84.0" x2="168.5" y2="112.0"/>
+<line class="dim" x1="130.0" y1="84.0" x2="168.5" y2="84.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="149.2" y="79.0" text-anchor="middle">1¾″</text>
+<line class="ext" x1="130.0" y1="752.8" x2="130.0" y2="730.8"/>
+<line class="ext" x1="154.8" y1="752.8" x2="154.8" y2="730.8"/>
+<line class="dim" x1="130.0" y1="752.8" x2="154.8" y2="752.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="142.4" y="767.8" text-anchor="middle">1⅛″ foot</text>
+<line class="ext" x1="319.8" y1="752.8" x2="319.8" y2="730.8"/>
+<line class="ext" x1="344.5" y1="752.8" x2="344.5" y2="730.8"/>
+<line class="dim" x1="319.8" y1="752.8" x2="344.5" y2="752.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="332.1" y="767.8" text-anchor="middle">1⅛″ foot</text>
+</svg>
