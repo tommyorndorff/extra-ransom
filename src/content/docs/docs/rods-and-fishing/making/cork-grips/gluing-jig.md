@@ -5,26 +5,26 @@ sidebar:
   label: Gluing jig
 ---
 
-Designed, not built. Rings go onto a smooth waxed rod and are squeezed between two platens. A spring keeps the pressure on as glue squeezes out and the cork settles. The grip stays on the same rod for [turning](/docs/rods-and-fishing/making/cork-grips/sherline-turning/).
+Designed, not built. Rings go onto a waxed ¼-20 threaded rod and are squeezed between two platens. A spring keeps the pressure on as glue squeezes out and the cork settles. The grip stays on the same rod for [turning](/docs/rods-and-fishing/making/cork-grips/sherline-turning/).
 
 [![Cork gluing jig](/static/rod-tools/cork-grips/glue-jig.svg)](/static/rod-tools/cork-grips/glue-jig.svg)
 
-A smooth rod with threaded ends replaces all-thread, whose threads collect glue and leave a ragged bore. If you already have the [printed M8 cork press](/docs/rods-and-fishing/making/printable-rod-tools/), it does the same job for grips up to about 10″.
+The rod is plain ¼-20 threaded rod, so the same nuts, knobs and washers fit the [printed cork press](/docs/rods-and-fishing/making/printable-rod-tools/#cork-press), which does the same job for grips up to about 10″. The threads collect glue and can leave a ragged bore, so wax the rod well, wipe the squeeze-out and expect to ream the bore afterwards.
 
 ## Parts
 
 | Qty | Part | Note |
 |---|---|---|
-| 1 | ¼″ steel or stainless rod, 12″ | thread ¼-20 for 1¾″ at each end; centre-drill one end for the live centre |
+| 1 | ¼-20 threaded rod (steel or stainless), 12″ | centre-drill one end for the live centre |
 | 2 | [Platen (STL)](/static/rod-tools-3d/cork_glue_platen.stl) | 1¾″ dia × ½″; small enough to clear the Sherline carriage |
 | 2 | [V saddle (STL)](/static/rod-tools-3d/cork_glue_saddle.stl) | holds 1¼″ rings in line with the rod while the glue is wet; print on its side |
 | 1 | compression spring, about 1½″, slides on the rod | rate not specified or tested |
-| 2 | ¼-20 nuts, plus washers | |
+| 2 | ¼-20 nuts, plus washers | or the printed ¼-20 knobs from the cork press |
 | | paste wax, waterproof wood glue | Titebond II and III are the usual picks |
 
 Generator: `public/static/rod-tools-3d/generate_cork_grip_stls.py`.
 
-For an 8 mm or 5/16″ rod, change `ROD_D` in the drawing script and regenerate.
+For a different rod size, change `ROD_D` in the drawing script and regenerate.
 
 ## Glue-up
 
