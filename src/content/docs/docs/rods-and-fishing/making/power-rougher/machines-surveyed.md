@@ -52,6 +52,19 @@ Wild Bearings sells plans for a sanding-wheel beveler (read from a bought copy, 
 
 It stays a good third route if you have a spare bench grinder and can live with the dust.
 
+## McGuire's bench-grinder Baginski
+
+Mike McGuire built one on one end of a 6″ Harbor Freight bench grinder.[^mcguire] The idea came from Tim Anderson's article in Power Fibers 36.[^pf36]
+
+- Two 3″ aluminum discs, about 0.6″ thick, each cut to a 30° bevel, make a V-groove ½″ deep.
+- The abrasive is a 48° slice of a ring cut from sandpaper, its radii 1.155 times the wheel's.
+- A bar bed (later a dovetail slide) is set with a ¼-20 wing nut, 0.050″ a turn.
+- Two or three passes per strip, dry and with flattened nodes. Wet strips clog the wheels, feeding too fast stalls the grinder, and a loosely held strip can launch.
+
+[^mcguire]: [Mike McGuire, "Baginski Beveler"](http://mmcgr.users.sonic.net/Beveler/BaginskiBeveler.html) ([archive](https://web.archive.org/web/2024/http://mmcgr.users.sonic.net/Beveler/BaginskiBeveler.html)). Plain HTTP only. It links photos and Anderson's article as a PDF, not read here.
+
+[^pf36]: [Power Fibers issue 36, July 2009](https://web.archive.org/web/20190911123058/http://www.powerfibers.com/html/july__2009_-_issue_36.html), for later: not read, and the archived page did not load when tried.
+
 ## The JW Beveler
 
 From owners' posts on the [Jerry Wall page](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Jerry_Wall.html): a Medved-style router machine with a carbide bit, sturdy and repeatable, with a squaring bed that one owner rates its best feature. It climb cuts; owners turned the height knob one turn after each pass and half a turn before the last, and warn that a heavy cut makes a strip into a spear. Router model, bit size and hold-down design were not stated.
