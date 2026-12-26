@@ -2,7 +2,7 @@
 """SVG drawings for the mid-century modern desk study (furniture plan).
 
 Usage: python3 tools/woodworking/mcm_desk_drawings.py
-Writes public/static/woodworking/mcm-desk-{plan,front,end,leg,joinery,edge}.svg
+Writes public/static/woodworking/mcm-desk-{plan,front,end,leg,joinery,edge,organizer}.svg
 and prints the numbers, the cut list, board feet and the 60 / 66 / 72 inch
 variants. Geometry is in inches (Domino sizes in mm); edit the constants and
 re-run. Reuses the Drawing helper from modern_craftsman_drawings.py. The page
@@ -14,6 +14,11 @@ ends only; the back edge stays square with a flat underside (the clamp zone).
 Legs are plumb, square at the top and tapered on their two inside faces; the
 aprons are set back from the leg faces and stop short of the leg tops, so the
 top rests on the legs and two cross rails with a shadow line above the aprons.
+
+On the top, at the back, sit two loose organizer units (a pair of small drawers
+under an open slot, the unit's top a shelf), one each side of the monitor. They
+are not fixed to the top. mcm_desk_pedestal_drawings.py imports this file for
+the knee room, so the rolling pedestal is checked against this desk.
 
 Coordinates: x along the length from the centre, y from the front edge to the
 back edge, z up from the floor.
@@ -88,6 +93,29 @@ MOUSE = (10.0, 9.0)              # mouse area
 KEY_IN = 4.0                     # keyboard's front edge in from the desk's front edge: wrist room (chosen)
 BOOM_REACH = 30.0                # horizontal reach of a two-link boom arm (est.)
 BOOM_X = 17.0                    # clamp position along the back edge, from the centre (chosen)
+MON_X = -1.0                     # monitor centre: just left of centre (chosen)
+# desktop organizer: two loose units at the back of the top, one each side of the monitor
+ORG_L_MAX = 16.0                 # unit length (chosen); shorter on the 60 in desk
+ORG_D, ORG_H = 9.5, 5.5          # unit depth and height, without its pads (chosen)
+ORG_T = 0.5                      # case stock (chosen)
+ORG_BACK_T = 0.25                # plywood back (chosen)
+ORG_OPEN_H = 2.5                 # drawer opening height (chosen)
+ORG_DADO = 0.125                 # dado depth for the mid shelf and the divider (chosen)
+ORG_RAB = 0.25                   # corner rabbet depth in the sides (chosen)
+ORG_PAD = 0.125                  # cork pads under each unit (chosen)
+ORG_GAP = 1.0                    # unit end to the monitor panel's edge (chosen)
+ORG_STRIP = 3.0                  # bare top left behind the units for clamps and cables (chosen)
+CLAMP_JAW = 2.75                 # how far a clamp's top jaw and post reach in from the back edge (est.)
+DRW_FRONT_T, DRW_SIDE_T, DRW_BOT_T = 0.5, 0.375, 0.25   # small drawers: front, sides and back, plywood bottom (chosen)
+DRW_GAP = 1 / 16                 # total play, across the width and in height (chosen)
+DRW_NOTCH = (1.5, 0.5)           # finger notch in the top edge of each drawer front: width, depth (chosen)
+ORG_LOAD = 6.0                   # what one unit's drawers and slot hold, lb (est.)
+LAPTOP_WT, MONITOR_WT = 4.0, 14.0   # lb (est.)
+# sight lines, above the desk top (all est.; no source was fetched)
+EYE_UP = 17.0                    # her eyes above the top (about 46 in off the floor at a 29 in desk)
+MON_PANEL_H = 14.4               # 27 inch monitor: panel height with its bezel
+MON_LOW = 2.5                    # panel's lower edge above the stand's foot, stand at its lowest
+LAPTOP_SCREEN_UP = 8.5           # top of an open 14 inch laptop's screen above its base
 # movement, stiffness and weight
 C_TAN = 0.00248                  # black cherry, tangential change per 1% moisture content (est.)
 MC_SWING = 4.0                   # seasonal moisture content swing, percent (est.)
@@ -130,6 +158,46 @@ SCREEN_Y = VIEW - EYE_BACK                          # screen face, from the fron
 STAND_Y0 = SCREEN_Y - MON_SCREEN_AHEAD              # monitor stand, front and back edges
 STAND_Y1 = STAND_Y0 + MONITOR[1]
 KEY_Y1 = KEY_IN + KEYB[1]
+# organizer, front to back and in height
+ORG_Y1 = TOP_W - ORG_STRIP                          # units' back faces, from the front edge
+ORG_Y0 = ORG_Y1 - ORG_D                             # units' front faces
+ORG_SLOT_H = ORG_H - 3 * ORG_T - ORG_OPEN_H         # the open slot above the drawers
+ORG_TOTAL_H = ORG_H + ORG_PAD                       # shelf surface above the desk top
+DRW_H = ORG_OPEN_H - DRW_GAP                        # drawer box height
+DRW_L = ORG_D - ORG_BACK_T - DRW_GAP                # drawer length, front face to back
+DRW_IN_H = DRW_H - 2 * DRW_BOT_T                    # inside height: the bottom sits in a groove 1/4 in up
+DRW_IN_L = DRW_L - DRW_FRONT_T - DRW_SIDE_T
+LAPTOP_TOP = ORG_TOTAL_H + LAPTOP_SCREEN_UP         # top of the laptop's screen, on a unit
+MON_TOP_DESK = MON_LOW + MON_PANEL_H                # top of the monitor's screen, stand on the desk
+MON_TOP_SHELF = MON_TOP_DESK + ORG_TOTAL_H          # ... if it stood on a unit instead
+
+
+def org_unit(length):
+    """One organizer unit of this length: drawer sizes, parts and weight."""
+    u = SimpleNamespace(L=length)
+    u.OPEN_W = (length - 3 * ORG_T) / 2             # each of the two drawer openings
+    u.DRW_W = u.OPEN_W - DRW_GAP
+    u.DRW_IN_W = u.DRW_W - 2 * DRW_SIDE_T
+    u.SLOT_W = length - 2 * ORG_T
+    u.TB_L = length - 2 * (ORG_T - ORG_RAB)         # top and bottom, between the side rabbets
+    u.MID_L = length - 2 * ORG_T + 2 * ORG_DADO
+    u.DIV_H = ORG_OPEN_H + 2 * ORG_DADO
+    inner_d = ORG_D - ORG_BACK_T
+    # (name, qty per unit, t, w, l)
+    u.PARTS = [
+        ("organizer top, bottom", 2, ORG_T, ORG_D, u.TB_L),
+        ("organizer sides", 2, ORG_T, ORG_D, ORG_H),
+        ("organizer mid shelf", 1, ORG_T, inner_d, u.MID_L),
+        ("organizer divider", 1, ORG_T, inner_d, u.DIV_H),
+        ("drawer fronts", 2, DRW_FRONT_T, DRW_H, u.DRW_W),
+        ("drawer sides", 4, DRW_SIDE_T, DRW_H, DRW_L - DRW_FRONT_T + 0.25),
+        ("drawer backs", 2, DRW_SIDE_T, DRW_H - DRW_BOT_T - 0.25, u.DRW_IN_W + 0.25),
+    ]
+    u.PLY = [("organizer back", 1, ORG_BACK_T, ORG_H - 2 * (ORG_T - ORG_RAB), length - 2 * (ORG_T - ORG_RAB)),
+             ("drawer bottoms", 2, DRW_BOT_T, u.DRW_IN_W + 0.375, DRW_IN_L + 0.375)]
+    vol = sum(n * t * w * l for _, n, t, w, l in u.PARTS + u.PLY)
+    u.W = vol / 1728 * DENSITY
+    return u
 
 
 def dom_centres(n, spacing, h):
@@ -183,6 +251,18 @@ def derive(L):
     v.TIP_BACK = v.W * (Y_BL - com_y) / OVER_BACK
     v.TIP_END = v.W * v.XF / OVER_END
     v.KNEE_W = v.LONG_SH
+    # organizer: two units flanking the monitor, as long as the top allows
+    v.ORG_L = min(ORG_L_MAX, math.floor(L / 2 - BEV_W - (abs(MON_X) + MONITOR[0] / 2 + ORG_GAP)))
+    v.ORG = org_unit(v.ORG_L)
+    v.ORG_XL = (MON_X - MONITOR[0] / 2 - ORG_GAP - v.ORG_L, MON_X - MONITOR[0] / 2 - ORG_GAP)   # left unit
+    v.ORG_XR = (MON_X + MONITOR[0] / 2 + ORG_GAP, MON_X + MONITOR[0] / 2 + ORG_GAP + v.ORG_L)   # right unit
+    v.W_KIT = 2 * (v.ORG.W + ORG_LOAD) + LAPTOP_WT + MONITOR_WT          # everything standing at the back
+    y_kit = (ORG_Y0 + ORG_Y1) / 2
+    wk = v.W + v.W_KIT
+    com_k = (v.W * com_y + v.W_KIT * y_kit) / wk
+    v.TIP_FRONT_KIT = wk * (com_k - Y_FL) / OVER_FRONT
+    v.TIP_BACK_KIT = wk * (Y_BL - com_k) / OVER_BACK
+    v.SAG_ORG = v.SAG_BAY * (v.ORG.W + ORG_LOAD + LAPTOP_WT) / LEAN      # one loaded unit in the middle of a bay
     v.TRAY_L = min(TRAY_L, v.LONG_SH - 4)
     # cut list: (name, qty, t, w, l, stock, rough thickness)
     v.N_BOARDS = 5
@@ -199,6 +279,9 @@ def derive(L):
     v.BF = {}
     for name, n, t, w, l, st, rough in v.CUTS:
         v.BF[st] = v.BF.get(st, 0) + bdft(rough, w + 0.25, l + 1, n)
+    # organizer: 1/2 and 3/8 in parts planed from 4/4, both units
+    v.ORG_BF = sum(bdft(1.0, w + 0.25, l + 1, 2 * n) for _, n, t, w, l in v.ORG.PARTS)
+    v.ORG_PLY = sum(2 * n * w * l for _, n, t, w, l in v.ORG.PLY) / 144   # square feet of 1/4 in plywood
     # ---- checks that depend on the length ----
     assert v.SAG_FRONT <= 3 / 32, f"{L:g}: front edge sags {v.SAG_FRONT:.3f} under a {LEAN:g} lb lean"
     assert v.SAG_BAY <= 1 / 32, f"{L:g}: top sags {v.SAG_BAY:.3f} between the rails"
@@ -211,6 +294,11 @@ def derive(L):
     # the kit fits side by side (two rows), with 2 in between things and 2 in at each end
     assert LAPTOP[0] + 2 + MONITOR[0] + 4 <= L, f"{L:g}: laptop and monitor do not fit side by side"
     assert KEYB[0] + 2 + MOUSE[0] + 4 <= L
+    assert v.ORG_L >= LAPTOP[0] + 1, f"{L:g}: organizer unit too short to carry the laptop"
+    assert v.ORG_XL[0] >= -L / 2 + BEV_W and v.ORG_XR[1] <= L / 2 - BEV_W, f"{L:g}: organizer runs off the end"
+    assert v.ORG.DRW_IN_W >= 5.25, f"{L:g}: organizer drawers under 5 1/4 in wide inside"
+    assert v.TIP_BACK_KIT >= v.TIP_BACK and v.TIP_FRONT_KIT >= v.TIP_FRONT, f"{L:g}: the kit makes the desk easier to tip"
+    assert v.SAG_ORG <= 1 / 64, f"{L:g}: a loaded organizer unit sags the top {v.SAG_ORG:.3f}"
     return v
 
 
@@ -224,9 +312,9 @@ MT_CLR_BACK = corner_clear(BA_T, MT_DEPTH)
 WALL_FRONT = SETBACK + FA_T / 2 - DOM_T * MM / 2    # mortise wall to the leg's outside face
 WALL_END = SETBACK + EA_T / 2 - DOM_T * MM / 2
 # use layout along the length (x from the centre), for the standard length
-MON_X = -1.0                                         # monitor centre: just left of centre (chosen)
-LAP_X1 = MON_X - MONITOR[0] / 2 - 2                  # laptop's right edge
-LAP_X0 = LAP_X1 - LAPTOP[0]
+LAP_X0 = (D.ORG_XL[0] + D.ORG_XL[1]) / 2 - LAPTOP[0] / 2   # the laptop stands on the left unit
+LAP_X1 = LAP_X0 + LAPTOP[0]
+LAP_Y0 = ORG_Y0 + (ORG_D - LAPTOP[1]) / 2
 KEY_X0, KEY_X1 = MON_X - KEYB[0] / 2, MON_X + KEYB[0] / 2
 MOUSE_X0 = KEY_X1 + 2
 MIC = (MON_X, KEY_Y1 - 1.0)                          # where the microphone ends up: over the keyboard's back edge
@@ -239,6 +327,16 @@ assert STAND_Y1 <= TOP_W - 1, f"monitor stand runs off the back: {STAND_Y1:.1f}"
 assert STAND_Y0 - KEY_Y1 >= 6, "no room between keyboard and monitor stand"
 assert KNEE_H >= KNEE_MIN_H, f"knee height {KNEE_H:.2f}"
 assert CLAMP_FLAT >= CLAMP_REACH + 0.25, "clamp zone too shallow"
+assert ORG_STRIP >= CLAMP_JAW + 0.25, "organizer units sit where a clamp's top jaw goes"
+assert ORG_Y0 - KEY_Y1 >= 6 and ORG_Y0 - (KEY_IN - 1 + MOUSE[1]) >= 3, "organizer crowds the keyboard or the mouse"
+assert ORG_Y0 <= STAND_Y0 and ORG_Y1 >= STAND_Y1 - 0.01, "organizer and monitor stand are not in one row"
+assert MON_STAND_W / 2 + 1 <= MONITOR[0] / 2 + ORG_GAP, "monitor stand does not fit between the units"
+assert LAPTOP[1] <= ORG_D - 0.5, "laptop deeper than the organizer's top"
+assert ORG_SLOT_H >= 1.25, "open slot too low for a notebook"
+assert DRW_IN_H >= 1.75 and DRW_IN_L >= 7.5, "organizer drawers too small for pens and chargers"
+assert LAPTOP_TOP <= EYE_UP, "laptop screen on the organizer stands above her eye line"
+assert VIEW <= math.hypot(LAP_Y0 + LAPTOP[1] + EYE_BACK, abs((LAP_X0 + LAP_X1) / 2 - MON_X)) <= 40, "laptop screen too near or too far"
+assert min(abs(nx) for nx in D.NOTCH_X) - NOTCH_W / 2 >= 0, "cable notches cross the centre"
 assert CLAMP_MIN_T <= TOP_T <= CLAMP_MAX_T - PAD[0]
 assert BOOM_DIST <= BOOM_REACH - 1, f"boom does not reach the microphone position: {BOOM_DIST:.1f}"
 assert abs(BOOM_X) + PAD[1] / 2 <= D.XF - 1, "boom clamp lands on a back leg"
@@ -281,6 +379,10 @@ EXTRA = """
   .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
   .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
   .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+  .org{fill:#e3c08e;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .orgin{fill:#f3dfbf;stroke:#4a3320;stroke-width:1}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .cork{fill:#8a6a4a;stroke:#4a3320;stroke-width:.8}
 </style>
 """
 
@@ -315,14 +417,22 @@ def plan(out):
     # --- upper view: the kit ---
     top_outline(d)
     R(d, -a + BEV_W, Y(TOP_W - CLAMP_FLAT), a - BEV_W, Y(TOP_W), "zone")
-    d.text(d.x(-a + 2), d.y(Y(TOP_W - 1.4)), f"clamp zone: flat underside, {frac(CLAMP_FLAT)} deep, along the whole back edge", "ang", "start")
+    d.text(d.x(-a + 2), d.y(Y(TOP_W - 1.4)), f"clamp zone: flat underside {frac(CLAMP_FLAT)} deep; the back {frac(ORG_STRIP)} of the top stays bare", "ang", "start")
     # monitor: stand and screen line
     R(d, MON_X - MON_STAND_W / 2, Y(STAND_Y0), MON_X + MON_STAND_W / 2, Y(STAND_Y1), "kit")
     d.line(MON_X - MONITOR[0] / 2, Y(SCREEN_Y), MON_X + MONITOR[0] / 2, Y(SCREEN_Y), "kitline")
-    d.text(d.x(KEY_X0) + 34, d.y(Y(STAND_Y0)) + 14, f"27″ monitor on its stand, screen {frac(SCREEN_Y)} from the front edge", "k", "start")
-    # laptop
-    R(d, LAP_X0, Y(STAND_Y0 - 1), LAP_X1, Y(STAND_Y0 - 1 + LAPTOP[1]), "kit")
-    d.text(d.x((LAP_X0 + LAP_X1) / 2), d.y(Y(STAND_Y0 - 1 + LAPTOP[1] / 2)) + 4, "laptop", "k")
+    d.text(d.x(KEY_X0) + 40, d.y(Y(12.5)), f"27″ monitor on its stand, screen {frac(SCREEN_Y)} from the front edge", "k", "start")
+    # organizer units, one each side of the monitor
+    for x0, x1 in (D.ORG_XL, D.ORG_XR):
+        R(d, x0, Y(ORG_Y0), x1, Y(ORG_Y1), "org")
+        d.line((x0 + x1) / 2, Y(ORG_Y0), (x0 + x1) / 2, Y(ORG_Y0 + 0.6), "dim")
+    d.text(d.x((D.ORG_XR[0] + D.ORG_XR[1]) / 2), d.y(Y((ORG_Y0 + ORG_Y1) / 2)) - 2, "organizer unit", "k")
+    d.text(d.x((D.ORG_XR[0] + D.ORG_XR[1]) / 2), d.y(Y((ORG_Y0 + ORG_Y1) / 2)) + 12, f"{frac(D.ORG_L)} × {frac(ORG_D)}, loose", "k")
+    d.dim_v(Y(TOP_W), Y(ORG_Y1), d.x(D.ORG_XR[1] + 1.6), f"{frac(ORG_STRIP)}", left=False)
+    d.dim_h(D.ORG_XL[1], D.ORG_XR[0], d.y(Y(ORG_Y0 - 0.9)), f"{frac(D.ORG_XR[0] - D.ORG_XL[1])} monitor bay", below=True)
+    # laptop, on the left unit
+    R(d, LAP_X0, Y(LAP_Y0), LAP_X1, Y(LAP_Y0 + LAPTOP[1]), "kit")
+    d.text(d.x((LAP_X0 + LAP_X1) / 2), d.y(Y(LAP_Y0 + LAPTOP[1] / 2)) + 4, "laptop, on the unit", "k")
     # keyboard and mouse
     R(d, KEY_X0, Y(KEY_IN), KEY_X1, Y(KEY_Y1), "kit")
     d.text(d.x(MON_X), d.y(Y(KEY_IN + KEYB[1] / 2)) + 4, "keyboard", "k")
@@ -342,7 +452,7 @@ def plan(out):
     d.dim_h(-a, a, d.y(Y(TOP_W)) - 50, f"{frac(LENGTH)}", pyo=d.y(Y(TOP_W)))
     d.dim_v(Y(TOP_W), Y(0), d.x(-a) - 22, f"{frac(TOP_W)}", pxo=d.x(-a))
     d.dim_v(Y(KEY_IN), Y(0), d.x(KEY_X0) - 10, f"{frac(KEY_IN)}")
-    d.dim_v(Y(STAND_Y0), Y(KEY_Y1), d.x(KEY_X0) + 16, f"{frac(STAND_Y0 - KEY_Y1)} clear", left=False)
+    d.dim_v(Y(ORG_Y0), Y(KEY_Y1), d.x(KEY_X0) + 16, f"{frac(ORG_Y0 - KEY_Y1)} clear", left=False)
 
     # --- lower view: the base ---
     d2 = Drawing(W, Hh, W / 2, 110 + TOP_W * s + (TOP_W + 9) * s, s=s)
@@ -373,7 +483,7 @@ def plan(out):
     d2.dim_h(D.XF, a, d2.y(Y(TOP_W / 2)), f"{frac(OVER_END)}")
     d2.dim_v(Y(Y_FL), Y(0), d2.x(0), f"{frac(OVER_FRONT)}", left=False)
     d2.dim_v(Y(TOP_W), Y(Y_BL), d2.x(-6), f"{frac(OVER_BACK)}", left=False)
-    d.save(out, "Plan of the desk: the laptop, monitor, keyboard, mouse and boom microphone laid out on the top, and the leg frame, cross rails, cable notches and tray under it", EXTRA)
+    d.save(out, "Plan of the desk: the monitor between two loose organizer units at the back, the laptop on the left unit, keyboard, mouse and boom microphone, and the leg frame, cross rails, cable notches and tray under it", EXTRA)
 
 
 # ---- elevations ----------------------------------------------------------------------
@@ -386,7 +496,7 @@ def leg_elev(d, x_out, sign):
 def front(out):
     s = 12
     a = LENGTH / 2
-    d = Drawing(980, 520, 490, 440, s=s)
+    d = Drawing(980, 610, 490, 530, s=s)
     d.text(20, 26, f"Front elevation — 1 in = {s} px", "h", "start")
     d.text(20, 44, f"Top underbevelled on the front and ends to a {frac(EDGE_T)} edge. Behind the front apron: the deeper back apron and the cable tray.", "n", "start")
     d.line(-a - 2, 0, a + 2, 0, "floor")
@@ -399,7 +509,11 @@ def front(out):
     leg_elev(d, -D.XF, 1); leg_elev(d, D.XF, -1)
     zb, ze = -(H - TOP_T), -(H - EDGE_T)
     d.poly([(-a, -H), (a, -H), (a, ze), (a - BEV_W, zb), (-a + BEV_W, zb), (-a, ze)], "topsolid")
-    d.dim_h(-a, a, d.y(-H) - 18, f"{frac(LENGTH)} top", pyo=d.y(-H))
+    for x0, x1 in (D.ORG_XL, D.ORG_XR):
+        org_front(d, x0, -H - ORG_PAD, D.ORG, labels=False)
+    d.dim_h(-a, a, d.y(-H - ORG_TOTAL_H) - 18, f"{frac(LENGTH)} top", pyo=d.y(-H))
+    d.dim_v_text(-H - ORG_TOTAL_H, -H, d.x(D.ORG_XR[1]) + 14, f"{frac(ORG_TOTAL_H)} shelf", pxo=d.x(D.ORG_XR[1]))
+    d.text(d.x(MON_X), d.y(-H - ORG_TOTAL_H / 2) + 4, f"monitor bay, {frac(D.ORG_XR[0] - D.ORG_XL[1])}", "n")
     d.dim_v(-H, 0, d.x(-a) - 20, f"{frac(H)}", pxo=d.x(-D.XF))
     d.dim_h(-D.XF, D.XF, d.y(0) + 26, f"{frac(D.FRAME_L)} outside the legs", pyo=d.y(0), below=True)
     d.dim_h(-D.LONG_SH / 2, D.LONG_SH / 2, d.y(-12), f"{frac(D.LONG_SH)} clear between the legs")
@@ -410,12 +524,12 @@ def front(out):
              f"front apron {frac(FA_T)} × {frac(FA_H)}, set back {frac(SETBACK)}, {frac(REVEAL)} shadow line above", "middle")
     d.leader(d.x(-D.TRAY_L / 2 + 3), d.y(-TRAY_LOW) - 4, d.x(-D.TRAY_L / 2 + 3), d.y(-TRAY_LOW) + 40,
              f"cable tray, lowest point {frac(TRAY_LOW)} off the floor", "middle")
-    d.save(out, "Front elevation of the desk: underbevelled top on four tapered legs, a shallow front apron for knee room and a deeper back apron with the cable tray", EXTRA)
+    d.save(out, "Front elevation of the desk: underbevelled top on four tapered legs, a shallow front apron for knee room, a deeper back apron with the cable tray, and the two organizer units on the top either side of the monitor bay", EXTRA)
 
 
 def end(out):
     s = 18
-    d = Drawing(820, 690, 150, 610, s=s)       # x = y from the front edge
+    d = Drawing(820, 800, 150, 720, s=s)       # x = y from the front edge
     d.text(20, 26, f"End elevation — 1 in = {s} px", "h", "start")
     d.text(20, 44, "Front at the left. The back edge is square and flat underneath for clamps; the desk stands off the wall.", "n", "start")
     d.line(-3, 0, TOP_W + WALL_GAP + 0.3, 0, "floor")
@@ -432,12 +546,17 @@ def end(out):
     zb, ze = -(H - TOP_T), -(H - EDGE_T)
     d.poly([(0, -H), (TOP_W, -H), (TOP_W, zb), (BEV_W, zb), (0, ze)], "topsolid")
     R(d, Y_BL, zb, TOP_W, zb + 0.25, "zone")
-    d.dim_h(0, TOP_W, d.y(-H) - 18, f"{frac(TOP_W)} top", pyo=d.y(-H))
+    org_side(d, ORG_Y0, -H - ORG_PAD, labels=False)
+    d.dim_h(0, TOP_W, d.y(-H - ORG_TOTAL_H) - 22, f"{frac(TOP_W)} top", pyo=d.y(-H))
+    d.dim_h(0, ORG_Y0, d.y(-H) - 30, f"{frac(ORG_Y0)} to the organizer", pyo=d.y(-H))
+    d.dim_h(ORG_Y1, TOP_W, d.y(-H) - 56, f"{frac(ORG_STRIP)} bare", pyo=d.y(-H))
+    d.dim_v_text(-H - ORG_TOTAL_H, -H, d.x(ORG_Y0) - 14, f"{frac(ORG_TOTAL_H)}", side="left")
     d.dim_v(-H, 0, d.x(0) - 26, f"{frac(H)}", pxo=d.x(Y_FL))
     d.dim_h(Y_FL, Y_BL, d.y(0) + 26, f"{frac(FRAME_W)} outside the legs", pyo=d.y(0), below=True)
     d.dim_h(0, Y_FL, d.y(-LEG_LEN) + 40, f"{frac(OVER_FRONT)}")
     d.dim_h(Y_BL, TOP_W, d.y(-LEG_LEN) + 40, f"{frac(OVER_BACK)} flat")
     d.dim_h(TOP_W, TOP_W + WALL_GAP, d.y(-H) - 18, f"{frac(WALL_GAP)}")
+    d.text(d.x((ORG_Y0 + ORG_Y1) / 2), d.y(-H - ORG_TOTAL_H) - 6, "organizer unit (loose)", "n")
     d.dim_v(-EA_BOTTOM, 0, d.x(11), f"{frac(EA_BOTTOM)} under end apron")
     d.dim_h(0, TRAY_FRONT, d.y(-TRAY_LOW) + 90, f"{frac(TRAY_FRONT)} from the front edge to the tray", pyo=d.y(-TRAY_LOW), below=True)
     d.text(d.x(Y_FL + LEG) + 8, d.y(-EA_BOTTOM) + 18, f"end apron {frac(EA_T)} × {frac(EA_H)}", "n", "start")
@@ -583,6 +702,71 @@ def edge(out):
     d.save(out, "Sections of the desk's edges: the underbevelled front edge with the shadow line, and the square back edge with a clamp on a wear pad, the cable notch in the back apron and the cable tray", EXTRA)
 
 
+# ---- organizer -------------------------------------------------------------------------
+def org_front(d, x0, zb, u, labels=True):
+    """Front of one unit; x0 = its left end, zb = drawing y of the case's underside (pads below)."""
+    L = u.L
+    zt = zb - ORG_H
+    R(d, x0, zt, x0 + L, zb, "org")
+    R(d, x0 + ORG_T, zt + ORG_T, x0 + L - ORG_T, zt + ORG_T + ORG_SLOT_H, "void")          # open slot
+    zd = zb - ORG_T - ORG_OPEN_H                                                            # top of the drawer openings
+    for i in range(2):
+        ox = x0 + ORG_T + i * (u.OPEN_W + ORG_T)
+        g = DRW_GAP / 2
+        fx0, fx1, fz0, fz1 = ox + g, ox + u.OPEN_W - g, zd + DRW_GAP, zb - ORG_T
+        cx = (fx0 + fx1) / 2
+        nw, nd = DRW_NOTCH
+        d.poly([(fx0, fz0), (cx - nw / 2, fz0), (cx - nw / 2 + 0.2, fz0 + nd), (cx + nw / 2 - 0.2, fz0 + nd),
+                (cx + nw / 2, fz0), (fx1, fz0), (fx1, fz1), (fx0, fz1)], "orgin")
+    for px in (x0 + 0.75, x0 + L - 1.75):
+        R(d, px, zb, px + 1.0, zb + ORG_PAD, "cork")
+
+
+def org_side(d, y0, zb, labels=True):
+    """Section through a drawer; y0 = the unit's front face, zb = drawing y of the case's underside."""
+    zt = zb - ORG_H
+    R(d, y0, zt, y0 + ORG_D, zt + ORG_T, "org")                                             # top
+    R(d, y0, zb - ORG_T, y0 + ORG_D, zb, "org")                                             # bottom
+    R(d, y0, zb - ORG_T - ORG_OPEN_H - ORG_T, y0 + ORG_D - ORG_BACK_T, zb - ORG_T - ORG_OPEN_H, "org")   # mid shelf
+    R(d, y0 + ORG_D - ORG_BACK_T, zt + ORG_T - ORG_RAB, y0 + ORG_D, zb - ORG_T + ORG_RAB, "face")        # back
+    dz0, dz1 = zb - ORG_T - DRW_H, zb - ORG_T
+    R(d, y0, dz0, y0 + DRW_FRONT_T, dz1, "orgin")                                           # drawer front
+    R(d, y0 + DRW_FRONT_T, dz0, y0 + DRW_L, dz1, "void")
+    R(d, y0 + DRW_L - DRW_SIDE_T, dz0, y0 + DRW_L, dz1 - DRW_BOT_T, "orgin")                # drawer back
+    R(d, y0 + DRW_FRONT_T - 0.2, dz1 - 2 * DRW_BOT_T, y0 + DRW_L, dz1 - DRW_BOT_T, "face")  # bottom, in its groove
+    for py in (y0 + 0.75, y0 + ORG_D - 1.75):
+        R(d, py, zb, py + 1.0, zb + ORG_PAD, "cork")
+
+
+def organizer(out):
+    s = 28
+    u = D.ORG
+    d = Drawing(1100, 440, 70, 270, s=s)
+    d.text(20, 26, f"Desktop organizer, one of two — 1 in = {s} px", "h", "start")
+    d.text(20, 44, f"Left: front. Right: section through a drawer, front at the left. {frac(ORG_T)} cherry case, {frac(ORG_BACK_T)} plywood back, cork pads; it stands loose on the top.", "n", "start")
+    org_front(d, 0, 0, u)
+    zt = -ORG_H
+    d.dim_h(0, u.L, d.y(zt) - 30, f"{frac(u.L)}", pyo=d.y(zt))
+    d.dim_v(zt, ORG_PAD, d.x(0) - 22, f"{frac(ORG_TOTAL_H)} with pads", pxo=d.x(0))
+    d.dim_h(ORG_T, ORG_T + u.OPEN_W, d.y(ORG_PAD) + 26, f"{frac(u.OPEN_W)} opening", pyo=d.y(0), below=True)
+    d.dim_v_text(-ORG_T - ORG_OPEN_H, -ORG_T, d.x(u.L) + 14, f"{frac(ORG_OPEN_H)} drawer opening", pxo=d.x(u.L))
+    d.dim_v_text(zt + ORG_T, zt + ORG_T + ORG_SLOT_H, d.x(u.L) + 14, f"{frac(ORG_SLOT_H)} open slot, {frac(u.SLOT_W)} wide", pxo=d.x(u.L))
+    d.text(d.x(u.L / 2), d.y(zt + ORG_T + ORG_SLOT_H / 2) + 4, "notebooks, a tablet", "n")
+    d.text(d.x(u.L / 2), d.y(ORG_PAD) + 66, f"Drawers inside: {frac(u.DRW_IN_W)} wide × {frac(DRW_IN_L)} long × {frac(DRW_IN_H)} high. "
+           f"Finger notch {frac(DRW_NOTCH[0])} × {frac(DRW_NOTCH[1])} in each front.", "n")
+    d.text(d.x(u.L / 2), d.y(ORG_PAD) + 84, f"Corners: sides rabbeted {frac(ORG_RAB)}, glued and pinned. Mid shelf and divider in {frac(ORG_DADO)} dados.", "n")
+    y0 = u.L + 6.5
+    org_side(d, y0, 0)
+    d.dim_h(y0, y0 + ORG_D, d.y(zt) - 30, f"{frac(ORG_D)}", pyo=d.y(zt))
+    d.dim_h(y0, y0 + DRW_L, d.y(ORG_PAD) + 26, f"{frac(DRW_L)} drawer", pyo=d.y(0), below=True)
+    d.text(d.x(y0 + ORG_D / 2), d.y(zt) + 12, "top: the shelf", "n")
+    d.leader(d.x(y0 + ORG_D - ORG_BACK_T / 2), d.y(-ORG_H / 2), d.x(y0 + ORG_D) + 16, d.y(-ORG_H / 2) - 30, f"{frac(ORG_BACK_T)} back, rabbeted in")
+    d.leader(d.x(y0 + ORG_D - 1.25), d.y(ORG_PAD / 2), d.x(y0 + ORG_D) + 16, d.y(ORG_PAD) + 4, f"cork pads, {frac(ORG_PAD)}")
+    d.text(d.x(y0 + ORG_D / 2), d.y(ORG_PAD) + 66, f"Drawer: {frac(DRW_FRONT_T)} front rabbeted for {frac(DRW_SIDE_T)} sides,", "n")
+    d.text(d.x(y0 + ORG_D / 2), d.y(ORG_PAD) + 84, f"{frac(DRW_BOT_T)} plywood bottom in a groove; the back stops it.", "n")
+    d.save(out, "The desktop organizer unit: a front view with two small drawers under an open slot, and a section through a drawer showing the case, the plywood back and the cork pads", EXTRA)
+
+
 # ---- numbers -------------------------------------------------------------------------
 def main():
     os.makedirs(OUT, exist_ok=True)
@@ -592,6 +776,7 @@ def main():
     leg(os.path.join(OUT, "mcm-desk-leg.svg"))
     joinery(os.path.join(OUT, "mcm-desk-joinery.svg"))
     edge(os.path.join(OUT, "mcm-desk-edge.svg"))
+    organizer(os.path.join(OUT, "mcm-desk-organizer.svg"))
 
     print(f"top {frac(LENGTH)} x {frac(TOP_W)} x {frac(TOP_T)}, {frac(H)} high")
     print(f"underbevel (front and ends) {frac(BEV_W)} wide x {frac(BEV_RISE)} rise ({BEV_ANGLE:.1f} deg), edge {frac(EDGE_T)}; back edge square")
@@ -617,13 +802,32 @@ def main():
     print(f"clamp zone {frac(CLAMP_FLAT)} deep, top {frac(TOP_T)} thick; pad {frac(PAD[0])} x {frac(PAD[1])} x {frac(PAD[2])}")
     print(f"cable notches {frac(NOTCH_W)} x {frac(NOTCH_D)} at x = " + ", ".join(f"{x:+.2f}" for x in D.NOTCH_X)
           + f"; tray {frac(D.TRAY_L)} x {frac(TRAY_W)} inside, lip {frac(TRAY_LIP)}, front {frac(TRAY_FRONT)} from the front edge, low point {frac(TRAY_LOW)}")
+    u = D.ORG
+    print(f"organizer: 2 units, each {frac(u.L)} x {frac(ORG_D)} x {frac(ORG_H)} ({frac(ORG_TOTAL_H)} on its pads), {u.W:.1f} lb empty; "
+          f"front {frac(ORG_Y0)} and back {frac(ORG_Y1)} from the desk's front edge; bare strip behind {frac(ORG_STRIP)} (clamp jaw {CLAMP_JAW:g}, est.)")
+    print(f"  left unit x {D.ORG_XL[0]:.1f}..{D.ORG_XL[1]:.1f}, right {D.ORG_XR[0]:.1f}..{D.ORG_XR[1]:.1f}; monitor bay {frac(D.ORG_XR[0] - D.ORG_XL[1])}; "
+          f"keyboard to units {frac(ORG_Y0 - KEY_Y1)}, mouse area to units {frac(ORG_Y0 - (KEY_IN - 1 + MOUSE[1]))}")
+    print(f"  drawer openings {frac(u.OPEN_W)} x {frac(ORG_OPEN_H)}; drawer {frac(u.DRW_W)} x {frac(DRW_H)} x {frac(DRW_L)}; "
+          f"inside {frac(u.DRW_IN_W)} x {frac(DRW_IN_L)} x {frac(DRW_IN_H)}; slot {frac(u.SLOT_W)} x {frac(ORG_SLOT_H)} x {frac(ORG_D - ORG_BACK_T)}")
+    print(f"  sight lines above the top (est.): eyes {EYE_UP:g}; laptop screen top on a unit {LAPTOP_TOP:.1f}; monitor top on the desk {MON_TOP_DESK:.1f}, "
+          f"on a unit {MON_TOP_SHELF:.1f}; laptop screen about {math.hypot(LAP_Y0 + LAPTOP[1] + EYE_BACK, abs((LAP_X0 + LAP_X1) / 2 - MON_X)):.0f} from her eyes")
+    print(f"  kit at the back {D.W_KIT:.0f} lb (units, {ORG_LOAD:g} lb in each, laptop, monitor): tip front {D.TIP_FRONT_KIT:.0f}, back {D.TIP_BACK_KIT:.0f} lb; "
+          f"a loaded unit mid-bay sags the top {D.SAG_ORG:.4f}")
+    print(f"  movement across a unit's {frac(ORG_D)} depth: {ORG_D * C_TAN * MC_SWING:.3f} (all case parts move together)")
+    print("  organizer cut list, both units:")
+    for name, n, t, w, l in u.PARTS:
+        print(f"    {name:22s} {2 * n} x {frac(t)} x {frac(w)} x {frac(l)}")
+    for name, n, t, w, l in u.PLY:
+        print(f"    {name:22s} {2 * n} x {frac(t)} ply x {frac(w)} x {frac(l)}")
+    print(f"    4/4 cherry for both units: {D.ORG_BF:.1f} bd ft rough (buy {D.ORG_BF * 1.3:.1f}); 1/4 in plywood {D.ORG_PLY:.1f} sq ft")
     print("variants (est. where marked on the page):")
     for L, v in ALL.items():
         print(f"  {L:g}: frame {frac(v.FRAME_L)}, long aprons {frac(v.LONG_SH)}, rails at +/-{frac(v.RAIL_X[-1])}, bay {frac(v.BAY)}, "
               f"sag under {LEAN:g} lb at the front edge {v.SAG_FRONT:.3f} ({frac(v.SAG_FRONT)}), in a bay {v.SAG_BAY:.3f}; "
               f"weight {v.W:.0f} lb (top {v.W_TOP:.0f}); tip front {v.TIP_FRONT:.0f}, back {v.TIP_BACK:.0f}, end {v.TIP_END:.0f} lb; "
               f"tray {frac(v.TRAY_L)}; notches +/-{frac(v.NOTCH_X[1])}; bd ft "
-              + ", ".join(f"{k} {b:.1f}" for k, b in v.BF.items()))
+              + ", ".join(f"{k} {b:.1f}" for k, b in v.BF.items())
+              + f"; organizer units {frac(v.ORG_L)} long, drawers {frac(v.ORG.DRW_IN_W)} inside, {v.ORG_BF:.1f} bd ft")
     print("cut list (Domino version; finished sizes):")
     for name, n, t, w, l, st, rough in D.CUTS:
         print(f"  {name:14s} {n} x {frac(t)} x {frac(w)} x {frac(l)}  ({st})")

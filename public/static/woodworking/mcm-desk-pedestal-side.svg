@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" width="1000" height="840" role="img" aria-label="Side section of the rolling pedestal under the desk, with the file drawer fully open on its slides and the fifth caster under its front">
+<title>Side section of the rolling pedestal under the desk, with the file drawer fully open on its slides and the fifth caster under its front</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .zone{fill:#b0452b;fill-opacity:.13;stroke:#b0452b;stroke-width:.8;stroke-dasharray:4 3}
+  .kit{fill:#dfe6ee;fill-opacity:.85;stroke:#3d5a7a;stroke-width:1.1}
+  .kitline{fill:none;stroke:#3d5a7a;stroke-width:2.2}
+  .arc{fill:none;stroke:#b0452b;stroke-width:1;stroke-dasharray:6 4}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .steel{fill:#9aa3ad;stroke:#3a4048;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+  .org{fill:#e3c08e;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .orgin{fill:#f3dfbf;stroke:#4a3320;stroke-width:1}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .cork{fill:#8a6a4a;stroke:#4a3320;stroke-width:.8}
+</style>
+
+<style>
+  .ply{fill:#e8cfa6;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .box{fill:#f1e6cc;stroke:#6b5b4b;stroke-width:1}
+  .wheel{fill:#55595f;stroke:#22252a;stroke-width:1}
+  .desk{fill:#ecd2ac;fill-opacity:.35;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:6 3}
+</style>
+<rect class="bg" width="1000" height="840"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Side section — 1 in = 22 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Front at the left. The file drawer is drawn fully open on its slides, with the fifth caster under its front. Dashed: the desk.</text>
+<line class="floor" x1="48.0" y1="770.0" x2="928.0" y2="770.0"/>
+<rect class="desk" x="350.50" y="132.00" width="638.00" height="19.25"/>
+<rect class="desk" x="398.62" y="156.75" width="22.00" height="60.50"/>
+<rect class="desk" x="758.88" y="222.75" width="137.50" height="44.00"/>
+<text class="n" x="762.9" y="280.8" text-anchor="start">desk's cable tray</text>
+<rect class="ply" x="400.00" y="231.00" width="352.00" height="16.50"/>
+<rect class="ply" x="400.00" y="709.50" width="352.00" height="16.50"/>
+<rect class="ply" x="488.00" y="709.50" width="264.00" height="16.50"/>
+<rect class="hid" x="400.00" y="709.50" width="88.00" height="16.50"/>
+<rect class="face" x="746.50" y="239.25" width="5.50" height="478.50"/>
+<rect class="steel" x="405.50" y="726.00" width="33.00" height="2.64"/>
+<circle class="wheel" cx="422.0" cy="753.5" r="16.5"/>
+<rect class="steel" x="419.36" y="728.64" width="5.28" height="21.56"/>
+<rect class="steel" x="713.50" y="726.00" width="33.00" height="2.64"/>
+<circle class="wheel" cx="730.0" cy="753.5" r="16.5"/>
+<rect class="steel" x="727.36" y="728.64" width="5.28" height="21.56"/>
+<rect class="orgin" x="400.00" y="360.25" width="16.50" height="107.25"/>
+<rect class="box" x="416.50" y="371.25" width="308.00" height="88.00"/>
+<rect class="face" x="427.50" y="448.25" width="286.00" height="5.50"/>
+<rect class="orgin" x="400.00" y="250.25" width="16.50" height="107.25"/>
+<rect class="box" x="416.50" y="261.25" width="308.00" height="88.00"/>
+<rect class="face" x="427.50" y="338.25" width="286.00" height="5.50"/>
+<rect class="orgin" x="92.00" y="470.25" width="16.50" height="236.50"/>
+<rect class="box" x="108.50" y="484.00" width="308.00" height="214.50"/>
+<rect class="face" x="119.50" y="687.50" width="286.00" height="5.50"/>
+<rect class="steel" x="119.50" y="478.50" width="286.00" height="16.50"/>
+<rect class="kit" x="145.90" y="478.50" width="3.30" height="206.25"/>
+<rect class="kit" x="198.70" y="478.50" width="3.30" height="206.25"/>
+<rect class="kit" x="251.50" y="478.50" width="3.30" height="206.25"/>
+<rect class="kit" x="304.30" y="478.50" width="3.30" height="206.25"/>
+<rect class="kit" x="357.10" y="478.50" width="3.30" height="206.25"/>
+<rect class="orgin" x="114.00" y="698.50" width="55.00" height="24.75"/>
+<rect class="steel" x="125.00" y="723.25" width="33.00" height="2.64"/>
+<circle class="wheel" cx="141.5" cy="750.8" r="16.5"/>
+<rect class="steel" x="138.86" y="725.89" width="5.28" height="21.56"/>
+<rect class="hid" x="394.50" y="571.45" width="330.00" height="39.60"/>
+<text class="n" x="576.0" y="595.2" text-anchor="middle">slide, fully out</text>
+<line class="ext" x1="400.0" y1="110.0" x2="400.0" y2="231.0"/>
+<line class="ext" x1="752.0" y1="110.0" x2="752.0" y2="231.0"/>
+<line class="dim" x1="400.0" y1="110.0" x2="752.0" y2="110.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="576.0" y="105.0" text-anchor="middle">16″ case</text>
+<line class="dim" x1="92.0" y1="110.0" x2="400.0" y2="110.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="246.0" y="105.0" text-anchor="middle">14″ travel</text>
+<line class="ext" x1="796.0" y1="231.0" x2="752.0" y2="231.0"/>
+<line class="ext" x1="796.0" y1="770.0" x2="752.0" y2="770.0"/>
+<line class="dim" x1="796.0" y1="231.0" x2="796.0" y2="770.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(810.0,500.5) rotate(-90)" text-anchor="middle">24½″</text>
+<line class="ext" x1="752.0" y1="302.8" x2="752.0" y2="266.8"/>
+<line class="ext" x1="758.9" y1="302.8" x2="758.9" y2="266.8"/>
+<line class="dim" x1="738.0" y1="302.8" x2="752.0" y2="302.8" marker-end="url(#a)"/>
+<line class="dim" x1="772.9" y1="302.8" x2="758.9" y2="302.8" marker-end="url(#a)"/>
+<text class="t" x="776.9" y="306.8" text-anchor="start">5/16″ to the tray</text>
+<line class="ext" x1="141.5" y1="758.5" x2="131.5" y2="798.0"/>
+<text class="n" x="131.5" y="802.0" text-anchor="middle">fifth caster on a 1⅛″ block, ⅛″ off the floor</text>
+<line class="ext" x1="444.0" y1="717.8" x2="488.0" y2="822.0"/>
+<text class="n" x="491.0" y="826.0" text-anchor="start">dashed: 5″ × 4″ notch in the bottom for the fifth caster</text>
+<line class="ext" x1="224.0" y1="478.5" x2="136.0" y2="410.2"/>
+<text class="n" x="139.0" y="414.2" text-anchor="start">file rails; folders hang 9⅜″ (est.)</text>
+<text class="n" x="394.5" y="162.0" text-anchor="start">desk top</text>
+</svg>
