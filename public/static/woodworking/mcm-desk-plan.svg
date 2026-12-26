@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 1010" width="980" height="1010" role="img" aria-label="Plan of the desk: the laptop, monitor, keyboard, mouse and boom microphone laid out on the top, and the leg frame, cross rails, cable notches and tray under it">
+<title>Plan of the desk: the laptop, monitor, keyboard, mouse and boom microphone laid out on the top, and the leg frame, cross rails, cable notches and tray under it</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .zone{fill:#b0452b;fill-opacity:.13;stroke:#b0452b;stroke-width:.8;stroke-dasharray:4 3}
+  .kit{fill:#dfe6ee;fill-opacity:.85;stroke:#3d5a7a;stroke-width:1.1}
+  .kitline{fill:none;stroke:#3d5a7a;stroke-width:2.2}
+  .arc{fill:none;stroke:#b0452b;stroke-width:1;stroke-dasharray:6 4}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .steel{fill:#9aa3ad;stroke:#3a4048;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+</style>
+<rect class="bg" width="980" height="1010"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Plan — what goes on the top, and the base under it, 1 in = 12 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Front edge at the bottom of each view. Kit sizes are typical figures (est.); measure hers.</text>
+<rect class="top" x="94.00" y="110.00" width="792.00" height="348.00"/>
+<path class="bev" d="M109.0,110.0 L109.0,443.0 L871.0,443.0 L871.0,110.0"/>
+<rect class="zone" x="109.00" y="110.00" width="762.00" height="48.00"/>
+<text class="ang" x="118.0" y="126.8" text-anchor="start">clamp zone: flat underside, 4″ deep, along the whole back edge</text>
+<rect class="kit" x="418.00" y="146.00" width="120.00" height="96.00"/>
+<line class="kitline" x1="332.8" y1="206.0" x2="623.2" y2="206.0"/>
+<text class="k" x="407.0" y="256.0" text-anchor="start">27″ monitor on its stand, screen 21″ from the front edge</text>
+<rect class="kit" x="161.20" y="149.60" width="147.60" height="104.40"/>
+<text class="k" x="235.0" y="205.8" text-anchor="middle">laptop</text>
+<rect class="kit" x="373.00" y="344.00" width="210.00" height="66.00"/>
+<text class="k" x="478.0" y="381.0" text-anchor="middle">keyboard</text>
+<rect class="kit" x="607.00" y="314.00" width="120.00" height="108.00"/>
+<text class="k" x="667.0" y="372.0" text-anchor="middle">mouse</text>
+<circle class="steel" cx="694.0" cy="122.0" r="10.8"/>
+<path class="arc" d="M334.0,122.0 A360.0,360.0 0 0 0 881.2,429.4"/>
+<line class="arc" x1="694.0" y1="122.0" x2="478.0" y2="356.0"/>
+<circle class="steel" cx="478.0" cy="356.0" r="7.2"/>
+<line class="ext" x1="694.0" y1="122.0" x2="886.0" y2="84.0"/>
+<text class="n" x="883.0" y="88.0" text-anchor="end">boom clamp, 17″ right of centre; 27″ to the mic; arc = 30″ reach (est.)</text>
+<circle class="steel" cx="478.0" cy="494.0" r="6.0"/>
+<text class="k" x="490.0" y="498.0" text-anchor="start">eyes, 24″ from the screen</text>
+<line class="ext" x1="94.0" y1="60.0" x2="94.0" y2="110.0"/>
+<line class="ext" x1="886.0" y1="60.0" x2="886.0" y2="110.0"/>
+<line class="dim" x1="94.0" y1="60.0" x2="886.0" y2="60.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="490.0" y="55.0" text-anchor="middle">66″</text>
+<line class="ext" x1="72.0" y1="110.0" x2="94.0" y2="110.0"/>
+<line class="ext" x1="72.0" y1="458.0" x2="94.0" y2="458.0"/>
+<line class="dim" x1="72.0" y1="110.0" x2="72.0" y2="458.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(66.0,284.0) rotate(-90)" text-anchor="middle">29″</text>
+<line class="dim" x1="363.0" y1="410.0" x2="363.0" y2="458.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(357.0,434.0) rotate(-90)" text-anchor="middle">4″</text>
+<line class="dim" x1="389.0" y1="242.0" x2="389.0" y2="344.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(403.0,293.0) rotate(-90)" text-anchor="middle">8½″ clear</text>
+<rect class="top" x="94.00" y="566.00" width="792.00" height="348.00"/>
+<path class="bev" d="M109.0,566.0 L109.0,899.0 L871.0,899.0 L871.0,566.0"/>
+<text class="h" x="490.0" y="532.0" text-anchor="middle">Base under the top (dashed), with the cross rails, cable notches and tray</text>
+<rect class="hid" x="142.00" y="869.00" width="21.00" height="21.00"/>
+<rect class="hid" x="142.00" y="614.00" width="21.00" height="21.00"/>
+<rect class="hid" x="144.25" y="635.00" width="9.00" height="234.00"/>
+<rect class="hid" x="817.00" y="869.00" width="21.00" height="21.00"/>
+<rect class="hid" x="817.00" y="614.00" width="21.00" height="21.00"/>
+<rect class="hid" x="826.75" y="635.00" width="9.00" height="234.00"/>
+<rect class="hid" x="163.00" y="875.75" width="654.00" height="12.00"/>
+<rect class="hid" x="163.00" y="616.25" width="654.00" height="9.00"/>
+<rect class="hid" x="376.50" y="625.25" width="9.00" height="250.50"/>
+<circle class="steel" cx="381.0" cy="857.8" r="2.6"/>
+<circle class="steel" cx="381.0" cy="750.5" r="2.6"/>
+<circle class="steel" cx="381.0" cy="643.2" r="2.6"/>
+<rect class="hid" x="594.50" y="625.25" width="9.00" height="250.50"/>
+<circle class="steel" cx="599.0" cy="857.8" r="2.6"/>
+<circle class="steel" cx="599.0" cy="750.5" r="2.6"/>
+<circle class="steel" cx="599.0" cy="643.2" r="2.6"/>
+<rect class="zone" x="309.00" y="616.25" width="36.00" height="9.00"/>
+<rect class="zone" x="635.00" y="616.25" width="36.00" height="9.00"/>
+<rect class="zone" x="250.00" y="625.25" width="480.00" height="66.00"/>
+<text class="ang" x="490.0" y="659.2" text-anchor="middle">cable tray 40″ × 5″, 18 9/16″ back from the front edge</text>
+<line class="ext" x1="653.0" y1="620.5" x2="683.0" y2="554.0"/>
+<text class="n" x="686.0" y="558.0" text-anchor="start">cable notch 3″ × 1″ in the back apron</text>
+<line class="ext" x1="381.0" y1="750.5" x2="351.0" y2="774.5"/>
+<text class="n" x="348.0" y="778.5" text-anchor="end">cross rail; front screw fixed, two slotted</text>
+<line class="ext" x1="142.0" y1="938.0" x2="142.0" y2="890.0"/>
+<line class="ext" x1="838.0" y1="938.0" x2="838.0" y2="890.0"/>
+<line class="dim" x1="142.0" y1="938.0" x2="838.0" y2="938.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="490.0" y="953.0" text-anchor="middle">58″ outside the legs</text>
+<line class="dim" x1="163.0" y1="966.0" x2="817.0" y2="966.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="490.0" y="981.0" text-anchor="middle">54½″ between the legs (knee width)</text>
+<line class="ext" x1="908.0" y1="614.0" x2="838.0" y2="614.0"/>
+<line class="ext" x1="908.0" y1="890.0" x2="838.0" y2="890.0"/>
+<line class="dim" x1="908.0" y1="614.0" x2="908.0" y2="890.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(922.0,752.0) rotate(-90)" text-anchor="middle">23″ frame</text>
+<line class="dim" x1="838.0" y1="740.0" x2="886.0" y2="740.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="862.0" y="735.0" text-anchor="middle">4″</text>
+<line class="dim" x1="490.0" y1="890.0" x2="490.0" y2="914.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(504.0,902.0) rotate(-90)" text-anchor="middle">2″</text>
+<line class="dim" x1="418.0" y1="566.0" x2="418.0" y2="614.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(432.0,590.0) rotate(-90)" text-anchor="middle">4″</text>
+</svg>
