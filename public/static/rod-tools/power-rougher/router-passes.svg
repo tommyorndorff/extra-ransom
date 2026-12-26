@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Two-pass beveling in a 60 degree groove">
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .gone{fill:#fbf3d0;stroke:#b3541e;stroke-width:1;stroke-dasharray:4 3}
+  .enamel{stroke:#2f7d4f;stroke-width:4;fill:none}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2}
+  .guard{fill:#9fd0e8;fill-opacity:.18;stroke:#2a6f94;stroke-width:1.2}
+  .wheel{fill:#bfe0cd;stroke:#245b41;stroke-width:1.2}
+  .cut{stroke:#c0392b;stroke-width:1.6;fill:none;stroke-dasharray:7 4}
+</style><rect class="bg" width="1200" height="540"/><text class="h" x="600.0" y="26.0" text-anchor="middle">Two passes: a sawn 0.3″ × 0.27″ strip to a 0.23″ triangle</text><text class="n" x="600.0" y="46.0" text-anchor="middle">bed cross-section, looking along the strip; green = enamel; pale = what the bit removes</text><polygon class="wood" points="23.6,487.5 23.6,172.5 109.1,172.5 200.0,330.0 290.9,172.5 376.4,172.5 376.4,487.5"/><polygon class="gone" points="167.3,273.3 104.3,164.2 202.5,107.5 265.5,216.6"/><polygon class="strip" points="167.3,273.3 109.1,172.5 240.0,172.5 265.5,216.6"/><line class="enamel" x1="167.3" y1="273.3" x2="109.1" y2="172.5"/><line class="cut" x1="32.0" y1="172.5" x2="368.0" y2="172.5"/><text class="t" x="200.0" y="511.5" text-anchor="middle">Pass 1: enamel on the left wall, stop at 0.375″</text><polygon class="wood" points="423.6,487.5 423.6,172.5 509.1,172.5 600.0,330.0 690.9,172.5 776.4,172.5 776.4,487.5"/><polygon class="gone" points="658.2,229.2 600.0,330.0 534.5,216.6 560.0,172.5"/><polygon class="strip" points="655.8,233.4 600.0,330.0 544.2,233.4"/><line class="enamel" x1="600.0" y1="330.0" x2="655.8" y2="233.4"/><line class="cut" x1="432.0" y1="233.4" x2="768.0" y2="233.4"/><text class="t" x="600.0" y="511.5" text-anchor="middle">Pass 2: roll the strip, enamel on the right, stop at 0.23″</text><polygon class="wood" points="823.6,487.5 823.6,172.5 921.2,172.5 921.2,330.0 1078.8,330.0 1078.8,172.5 1176.4,172.5 1176.4,487.5"/><rect class="gone" x="935.95" y="191.40" width="128.10" height="138.60"/><rect class="strip" x="935.95" y="237.60" width="128.10" height="92.40"/><line class="enamel" x1="936.0" y1="330.0" x2="1064.0" y2="330.0"/><line class="cut" x1="832.0" y1="237.6" x2="1168.0" y2="237.6"/><text class="t" x="1000.0" y="511.5" text-anchor="middle">Squaring bed (drop-in)</text><text class="n" x="600.0" y="525.0" text-anchor="middle">Red line: the underside of the bit. The bit notches the bed walls above this line; below it the walls still carry the strip.</text></svg>
