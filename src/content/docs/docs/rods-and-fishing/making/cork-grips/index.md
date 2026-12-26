@@ -9,7 +9,7 @@ Templates, published measurements, a gluing jig and a lathe set-up for shaping c
 
 - [Grip templates](/docs/rods-and-fishing/making/cork-grips/templates/): full-size Ritz, full wells, snub-nose half wells (Sage style) and Western patterns, with station tables
 - [Published grip measurements](/docs/rods-and-fishing/making/cork-grips/measurements/): everything else found, with sources
-- [Gluing jig](/docs/rods-and-fishing/making/cork-grips/gluing-jig/): rings on a smooth mandrel with spring take-up
+- [Gluing jig](/docs/rods-and-fishing/making/cork-grips/gluing-jig/): rings on ¼-20 threaded rod with spring take-up
 - [Turning on a Sherline lathe](/docs/rods-and-fishing/making/cork-grips/sherline-turning/): set-up for the 4400 (17″ between centres)
 
 [![The four grip shapes at the same scale](/static/rod-tools/cork-grips/grip-shapes.svg)](/static/rod-tools/cork-grips/grip-shapes.svg)

@@ -57,9 +57,9 @@ The bulk cord spool rides an M8 axle that drops into open cradle slots in the tw
 
 **For:** gluing up a grip from cork rings.
 
-Two Ø60 pressure discs and two six-lobed knobs with captive M8 nuts. Stack glued cork rings on a length of M8 threaded rod between the discs, spin the knobs down, and leave it to cure. Press the grip off-rod, then ream to the blank and glue it on.
+Two Ø60 pressure discs and two six-lobed knobs with captive ¼-20 nuts. Stack glued cork rings on a length of ¼-20 threaded rod between the discs, spin the knobs down, and leave it to cure. Press the grip off-rod, then ream to the blank and glue it on.
 
-[`cork_press_disc.stl`](/static/rod-tools-3d/cork_press_disc.stl) ×2 · [`cork_press_knob.stl`](/static/rod-tools-3d/cork_press_knob.stl) ×2 · hardware: M8 threaded rod ~300 mm
+[`cork_press_disc.stl`](/static/rod-tools-3d/cork_press_disc.stl) ×2 · [`cork_press_knob.stl`](/static/rod-tools-3d/cork_press_knob.stl) ×2 · hardware: ¼-20 threaded rod ~300 mm (12″) and two ¼-20 hex nuts
 
 ## Finishing V-stands
 

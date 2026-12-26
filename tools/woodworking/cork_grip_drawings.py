@@ -43,7 +43,7 @@ SHAPES = {
 }
 
 # gluing / turning hardware (chosen)
-ROD_D, ROD_L, ROD_THREAD = 0.25, 12.0, 1.75
+ROD_D, ROD_L, ROD_THREAD = 0.25, 12.0, 12.0   # 1/4-20 threaded rod, threaded its whole length
 PLATEN_D, PLATEN_T = 1.75, 0.5
 SPRING_L = 1.5
 NUT_T, WASHER_T = 0.22, 0.065
@@ -150,7 +150,7 @@ def glue_jig():
     s = 72
     L = 7.0
     d = Drawing(int(13 * s), int(4.6 * s), 0.5 * s, 2.0 * s, s=s)
-    d.text(d.w / 2, 24, "Gluing jig: smooth rod, two platens, spring take-up", "h")
+    d.text(d.w / 2, 24, "Gluing jig: ¼-20 threaded rod, two platens, spring take-up", "h")
     d.rect(0, -ROD_D / 2, ROD_L, ROD_D / 2, "spacer")
     x0 = 1.0
     d.rect(x0 - NUT_T, -0.22, x0, 0.22, "pull")
@@ -167,7 +167,7 @@ def glue_jig():
     d.rect(sp1 + WASHER_T, -0.22, sp1 + WASHER_T + NUT_T, 0.22, "pull")
     assert sp1 + WASHER_T + NUT_T <= ROD_L, "stack does not fit on the rod"
     assert sp1 + WASHER_T >= ROD_L - ROD_THREAD, "nut is not fully on the thread"
-    d.dim_h(0, ROD_L, d.y(1.7), f"rod {frac(ROD_L)}, ¼″ smooth, ends threaded {frac(ROD_THREAD)}", d.y(0.2), below=True)
+    d.dim_h(0, ROD_L, d.y(1.7), f"rod {frac(ROD_L)}, ¼-20 threaded rod", d.y(0.2), below=True)
     d.dim_h(c0, c1, d.y(-1.25), f"cork {frac(L)} = 14 rings", d.y(-0.65))
     d.text(d.x(x0 + PLATEN_T / 2), d.y(1.15), "platen", "n")
     d.text(d.x((sp0 + sp1) / 2), d.y(1.15), "spring", "n")

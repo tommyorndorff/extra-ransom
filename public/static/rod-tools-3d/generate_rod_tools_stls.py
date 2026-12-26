@@ -21,10 +21,11 @@ SEG_SM = 64
 
 # ── shared hardware sizes ────────────────────────────────────────────────
 HOLE_M4 = 4.5
-HOLE_M8 = 8.4
+HOLE_QTR20 = 6.9            # 1/4-20 threaded rod (6.35 mm major diameter) + clearance
 CB_M4 = 8.8
 HEX_M4_AF = 7.3
-HEX_M8_AF = 13.4
+HEX_QTR20_AF = 11.4         # 1/4-20 hex nut: 7/16" (11.11 mm) across flats + clearance
+NUT_QTR20_T = 6.0           # 1/4-20 hex nut is 7/32" (5.6 mm) thick
 INDICATOR_STEM_D = 9.6      # 3/8" dial indicator stem
 FERRULE_BORE = 7.0          # example ferrule OD - regenerate for yours
 PVC_OD = 48.6               # 1.5" sch40 dip tube + clearance
@@ -112,12 +113,12 @@ def part_spool_caddy():
 
 # ──────────────────────────────────────────────────────────────────────────
 # 4. Cork press: pressure discs + wing knobs for gluing a grip's cork
-# rings on M8 threaded rod (press the grip off-rod, then ream and glue).
+# rings on 1/4-20 threaded rod (press the grip off-rod, then ream and glue).
 # ──────────────────────────────────────────────────────────────────────────
 
 def part_cork_press_disc():
     m = cyl_z(8.0, 60.0, SEG)
-    m -= cyl_z(10, HOLE_M8).translate((0, 0, -1))
+    m -= cyl_z(10, HOLE_QTR20).translate((0, 0, -1))
     return m
 
 def part_cork_press_knob():
@@ -126,8 +127,8 @@ def part_cork_press_knob():
         a = math.radians(60 * i)
         m -= cyl_z(17, 11.0, SEG_SM) \
             .translate((23 * math.cos(a), 23 * math.sin(a), -1))
-    m -= cyl_z(17, HOLE_M8).translate((0, 0, -1))
-    m -= hexagon_z(7.0, HEX_M8_AF).translate((0, 0, 15.0 - 7.0))
+    m -= cyl_z(17, HOLE_QTR20).translate((0, 0, -1))
+    m -= hexagon_z(NUT_QTR20_T + 0.5, HEX_QTR20_AF).translate((0, 0, 15.0 - NUT_QTR20_T - 0.5))
     return m
 
 
