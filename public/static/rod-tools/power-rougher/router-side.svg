@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Side section of the trim router rougher">
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .gone{fill:#fbf3d0;stroke:#b3541e;stroke-width:1;stroke-dasharray:4 3}
+  .enamel{stroke:#2f7d4f;stroke-width:4;fill:none}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2}
+  .guard{fill:#9fd0e8;fill-opacity:.18;stroke:#2a6f94;stroke-width:1.2}
+  .wheel{fill:#bfe0cd;stroke:#245b41;stroke-width:1.2}
+  .cut{stroke:#c0392b;stroke-width:1.6;fill:none;stroke-dasharray:7 4}
+</style><rect class="bg" width="1000" height="700"/><text class="h" x="500.0" y="26.0" text-anchor="middle">Side section through the bit</text><text class="n" x="500.0" y="46.0" text-anchor="middle">router lies on its side behind the plate; the side of the bit does the cutting</text><rect class="wood" x="66.50" y="606.00" width="709.90" height="31.00"/><rect class="wood" x="66.50" y="172.00" width="31.00" height="434.00"/><rect class="steel" x="624.50" y="110.00" width="15.50" height="496.00"/><rect class="shelf" x="190.50" y="303.29" width="434.00" height="173.60"/><rect class="spacer" x="615.20" y="371.49" width="34.10" height="37.20"/><rect class="steel" x="640.00" y="382.33" width="15.50" height="15.50"/><rect class="steel" x="655.50" y="370.71" width="62.00" height="38.75"/><rect class="wood" x="640.00" y="396.75" width="93.00" height="93.00"/><rect class="bg" x="655.50" y="396.75" width="62.00" height="12.71"/><rect class="steel" x="655.50" y="370.71" width="62.00" height="38.75"/><rect class="strip" x="680.41" y="409.46" width="12.17" height="10.54"/><rect class="guard" x="733.00" y="215.40" width="15.50" height="266.60"/><rect class="leg" x="705.10" y="310.26" width="15.50" height="71.30"/><rect class="hid" x="675.65" y="347.46" width="21.70" height="62.00"/><polygon class="spacer" points="640.0,358.3 692.7,358.3 702.0,196.8 640.0,196.8"/><line class="ext" x1="392.0" y1="328.1" x2="330.0" y2="215.4"/><text class="n" x="330.0" y="219.4" text-anchor="middle">trim router in its own base, screwed to the plate</text><line class="ext" x1="627.6" y1="141.0" x2="528.4" y2="122.4"/><text class="n" x="525.4" y="126.4" text-anchor="end">¼″ aluminum plate</text><line class="ext" x1="671.0" y1="209.2" x2="757.8" y2="134.8"/><text class="n" x="760.8" y="138.8" text-anchor="start">dust nozzle</text><line class="ext" x1="740.4" y1="258.8" x2="801.2" y2="221.6"/><text class="n" x="804.2" y="225.6" text-anchor="start">polycarbonate</text><line class="ext" x1="720.6" y1="333.2" x2="801.2" y2="283.6"/><text class="n" x="804.2" y="287.6" text-anchor="start">hold-down arm</text><line class="ext" x1="702.0" y1="390.1" x2="801.2" y2="358.0"/><text class="n" x="804.2" y="362.0" text-anchor="start">bit: ⅝″ dia, 1″ cut</text><line class="ext" x1="658.6" y1="469.6" x2="801.2" y2="475.8"/><text class="n" x="804.2" y="479.8" text-anchor="start">bed, against the plate</text><line class="ext" x1="640.0" y1="544.0" x2="640.0" y2="489.8"/><line class="ext" x1="733.0" y1="544.0" x2="733.0" y2="489.8"/><line class="dim" x1="640.0" y1="544.0" x2="733.0" y2="544.0" marker-start="url(#a)" marker-end="url(#a)"/><text class="t" x="686.5" y="559.0" text-anchor="middle">1½″</text><line class="ext" x1="66.5" y1="661.8" x2="66.5" y2="637.0"/><line class="ext" x1="624.5" y1="661.8" x2="624.5" y2="637.0"/><line class="dim" x1="66.5" y1="661.8" x2="624.5" y2="661.8" marker-start="url(#a)" marker-end="url(#a)"/><text class="t" x="345.5" y="676.8" text-anchor="middle">box about 9″ deep: check your router</text></svg>

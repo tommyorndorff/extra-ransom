@@ -1,11 +1,11 @@
 ---
 title: Power roughers surveyed
 sidebar:
-  order: 1
+  order: 2
   label: Machines surveyed
 ---
 
-What was found on commercial and homemade power roughers (also called rough bevelers), looked up in December 2026 before drawing [our own](/docs/rods-and-fishing/making/power-rougher/). A few pages have no Wayback snapshot, so they are linked unpaired. Prices and availability may be long out of date; much of this comes from old forum and tips pages. "Summary only" means it was seen in a search result and the page itself was not read.
+What was found on commercial and homemade power roughers (also called rough bevelers), looked up in December 2026 before drawing [our own](/docs/rods-and-fishing/making/power-rougher/) and its [upgrade](/docs/rods-and-fishing/making/power-rougher/upgrade/). A few pages have no Wayback snapshot, so they are linked unpaired. Prices and availability may be long out of date; much of this comes from old forum and tips pages. "Summary only" means it was seen in a search result and the page itself was not read.
 
 ## Sold as machines
 
@@ -31,12 +31,43 @@ No machine found was confirmed to power-feed the strip.
 - **Conical sanding wheels** (Baginski): quiet and low risk, very dusty: [notes](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Baginski.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Baginski.html)).
 - **Comparisons** across types: [tips page](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Comparisons.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Comparisons.html)).
 
-## What carried into our design
+## The Medved beveler
+
+[Al Medved's plans](http://www.canerod.com/tools/Docs/MedvedBeveler.pdf) ([archive](https://web.archive.org/web/2024/http://www.canerod.com/tools/Docs/MedvedBeveler.pdf)) are four pages and the root of the trim router design. They show:
+
+- A router behind a ¼″ aluminum plate, 10″ square, with a ¾″ hole and a ⅝″ bit whose side does the cutting.
+- An oak or maple bed 1½″ square and 12″ long on a ¼″ pivot, 2½″ from one end, with a 60° groove ⅜″ deep; a second bed has a square groove for squaring.
+- Two brass hold-down levers with springs on a ¼″ acrylic sheet screwed to the bed.
+
+What builders added: use polycarbonate rather than acrylic, which cracks; put rollers on the hold-downs and give them more spring; keep them close to the bit; mount them on the bed, not the plate; adjust with one screw and set the size with a second as a dead stop. One reported a cost of about $100 including a new router. See [construction](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Construction.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Construction.html)), [adjusting](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Adjusting.html), [hold-downs](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Holddowns.html) and [use](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Medved-files/Usage.html).
+
+## The JW Beveler
+
+From owners' posts on the [Jerry Wall page](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Jerry_Wall.html): a Medved-style router machine with a carbide bit, sturdy and repeatable, with a squaring bed that one owner rates its best feature. It climb cuts; owners turned the height knob one turn after each pass and half a turn before the last, and warn that a heavy cut makes a strip into a spear. Router model, bit size and hold-down design were not stated.
+
+## Feed direction
+
+Opinions on the [feed direction page](https://www.bamboorodmaking.com/Tips-files/Machines-files/Bevelers-files/Feed_Direction.html) split. Some say a climb cut leaves a smoother face; others that it pulls the strip out of the groove and that nobody should hand-feed it. We feed against the bit.
+
+## Builders' photos
+
+From the [bevelers gallery](https://www.bamboorodmaking.com/Contraptions-files/Bevelers.html), looked at as photos and drawings:
+
+| Builder | Idea worth having |
+|---|---|
+| Brian Smith | A small motor in a plywood box, a grooved bed on a pivot with screw and spring, a roller arm each side of the cutter, clear guard, PVC dust port |
+| Adam Vigil | Plans for a router table turned on its side: oak V form, drawer rollers as hold-downs ½–1″ from the bit, hardware-store parts |
+| Denny Dennis | A dial indicator reading bed height |
+| Chad Wigham | Table saw anti-kickback rollers as ready-made hold-downs |
+| Don Schneider | Two bolted bars as a V form under a hand power planer |
+| Gordon Koppin | A 3″ milling cutter straight on a washing-machine motor; about $60 |
+
+## What carried into our designs
 
 1. Hold-downs matter most: firm, close to the cutter on both sides, and able to follow a shrinking strip.
 2. Support the strip right under the cutter.
 3. Feed against the cutter; take light cuts.
-4. Give a big cutter its own bearings and a belt, not a router collet.
+4. A trim router suits a small flat bit and a grooved bed. A big cutter wants its own bearings and a belt.
 5. Stopping mid-strip and uneven hand feed leave burns and divots.
 6. Flatten nodes and point the leading end whatever the machine.
 

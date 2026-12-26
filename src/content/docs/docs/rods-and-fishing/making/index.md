@@ -30,7 +30,7 @@ Everything about building split-cane bamboo fly rods: the process, the tools, th
 
 ## Power rougher
 
-- [Bamboo Strip Power Rougher](/docs/rods-and-fishing/making/power-rougher/) — designed, not built: a one-pass rougher with twin 60° cutters and powered feed, plus a survey of commercial and homemade machines
+- [Bamboo Strip Power Rougher](/docs/rods-and-fishing/making/power-rougher/) — designed, not built: a two-pass rough beveler round a trim router, a twin-cutter upgrade, and a survey of commercial and homemade machines
 
 ## Binders
 
