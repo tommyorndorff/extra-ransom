@@ -21,6 +21,7 @@ Smaller builds for the house and yard: plant hangers, water-filter stands, a pic
 
 ## Around the house
 
+- [Garage Wall Rack for Fly-Rod Tubes](/docs/woodworking/household/rod-tube-wall-rack/) — two slotted plywood rails on a French cleat hold 18 rod tubes lying flat, two deep, in a 48″-wide zone under the garage-door track: 12° slots that fall toward the wall, a plywood-and-hardwood cut list and hardware list, cleat and stud numbers; the wall measurements are read off a photo — designed, not yet built
 - [Mitered Picture Frame, 1¼″ × ⅞″ Profile](/docs/woodworking/household/picture-frame/) — rabbeted, mitered frame for an 11½″ × 15⅝″ picture, with a one-line formula for any other size — designed, not yet built
 - [Tilting Jigsaw Puzzle Easel (Cherry)](/docs/woodworking/household/puzzle-easel/) — a gift easel for puzzles up to 21″ × 29″: a mitred 1″-wide cherry frame around a ½″ birch panel with a felt face (felt options and gluing notes), hinged to a shallow cherry base with a prop that rests in notches at 15°, 22½° and 30°; drawings attached — designed, not yet built
 - [Palo Santo, Tea Light and Incense Stand](/docs/woodworking/household/palo-santo-incense-stand/) — an 11″ cherry base with an ash dish, a tea-light pocket and a turned brass incense holder, plus a bent ⅛″ brass-rod cradle that holds a palo santo stick over the flame; a printed bending jig makes the cradle's five bends square and symmetrical — designed, not yet built
