@@ -51,6 +51,8 @@ export default defineConfig({
               sub('Accessories', 'rods-and-fishing/making/accessories'),
               sub('Binders', 'rods-and-fishing/making/binders'),
               sub('Builds', 'rods-and-fishing/making/builds'),
+              sub('Cork grips', 'rods-and-fishing/making/cork-grips'),
+              sub('Power rougher', 'rods-and-fishing/making/power-rougher'),
             ]),
             section('Trips', 'rods-and-fishing/trips'),
           ],

@@ -24,6 +24,14 @@ Everything about building split-cane bamboo fly rods: the process, the tools, th
 
 - [Rod Accessories](/docs/rods-and-fishing/making/accessories/) — landing nets (steam-bent oak and laminated cane hoops) and a coopered rod tube
 
+## Cork grips
+
+- [Cork Grips](/docs/rods-and-fishing/making/cork-grips/) — full-size Ritz, full wells, snub-nose half wells and Western templates, published measurements, a gluing jig and a Sherline turning set-up
+
+## Power rougher
+
+- [Bamboo Strip Power Rougher](/docs/rods-and-fishing/making/power-rougher/) — designed, not built: a one-pass rougher with twin 60° cutters and powered feed, plus a survey of commercial and homemade machines
+
 ## Binders
 
 - [Rod Binders](/docs/rods-and-fishing/making/binders/) — Garrison and Smithwick references, the 3D-printed build, and a design study

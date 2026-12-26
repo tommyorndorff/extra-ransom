@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 650" width="1020" height="650" role="img" aria-label="Power rougher plan view">
+<title>Power rougher plan view</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .beyond{fill:#f8f3ea;stroke:#9a8a7a;stroke-width:1}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2;stroke-linejoin:round}
+  .hub{fill:#aab1bc;stroke:#2f3742;stroke-width:1.2}
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .raw{fill:none;stroke:#b3541e;stroke-width:1.1;stroke-dasharray:4 3}
+  .acetal{fill:#f4f1e6;stroke:#4a4433;stroke-width:1.2}
+  .rubber{fill:#59616b;stroke:#20242a;stroke-width:1.2}
+  .printed{fill:#bfe0cc;stroke:#1f5c3c;stroke-width:1.2}
+  .axis{stroke:#888;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+</style>
+<rect class="bg" width="1020" height="650"/>
+<text class="h" x="510.0" y="26.0" text-anchor="middle">Plan view (guards, hood and roller arms left off)</text>
+<rect class="wood" x="68.00" y="98.00" width="884.00" height="442.00"/>
+<rect class="face" x="102.00" y="319.00" width="816.00" height="102.00"/>
+<rect class="acetal" x="442.00" y="319.00" width="136.00" height="102.00"/>
+<rect class="printed" x="347.12" y="329.20" width="40.16" height="81.60"/>
+<rect class="strip" x="74.80" y="366.60" width="870.40" height="6.80"/>
+<rect class="leg" x="391.00" y="438.00" width="238.00" height="25.50"/>
+<rect class="hub" x="463.25" y="463.50" width="93.50" height="17.00"/>
+<rect class="leg" x="391.00" y="276.50" width="238.00" height="25.50"/>
+<rect class="hub" x="463.25" y="259.50" width="93.50" height="17.00"/>
+<rect class="hub" x="493.00" y="147.30" width="34.00" height="340.00"/>
+<rect class="steel" x="482.38" y="387.00" width="55.25" height="51.00"/>
+<rect class="steel" x="463.25" y="370.00" width="93.50" height="17.00"/>
+<rect class="steel" x="482.38" y="302.00" width="55.25" height="51.00"/>
+<rect class="steel" x="463.25" y="353.00" width="93.50" height="17.00"/>
+<rect class="rubber" x="459.00" y="154.10" width="102.00" height="23.80"/>
+<rect class="hid" x="408.00" y="184.70" width="204.00" height="268.60"/>
+<text class="n" x="707.2" y="130.3" text-anchor="middle">¾ hp 3450 rpm motor hinged under the base (dashed),</text>
+<text class="n" x="707.2" y="150.7" text-anchor="middle">4″ sheave, belt down through a slot</text>
+<line class="ext" x1="459.0" y1="166.0" x2="340.0" y2="166.0"/>
+<text class="n" x="337.0" y="170.0" text-anchor="end">3″ spindle sheave</text>
+<line class="ext" x1="527.0" y1="477.1" x2="680.0" y2="507.7"/>
+<text class="n" x="683.0" y="511.7" text-anchor="start">1″ arbor, 10″ long</text>
+<line class="ext" x1="306.0" y1="370.0" x2="255.0" y2="478.8"/>
+<text class="n" x="252.0" y="482.8" text-anchor="end">strip</text>
+<circle class="printed" cx="867.0" cy="295.2" r="30.6"/>
+<line class="ext" x1="867.0" y1="264.6" x2="867.0" y2="217.0"/>
+<text class="n" x="867.0" y="221.0" text-anchor="middle">dial on a side ear</text>
+<line class="ext" x1="68.0" y1="574.0" x2="68.0" y2="540.0"/>
+<line class="ext" x1="952.0" y1="574.0" x2="952.0" y2="540.0"/>
+<line class="dim" x1="68.0" y1="574.0" x2="952.0" y2="574.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="510.0" y="589.0" text-anchor="middle">26″ base</text>
+<line class="ext" x1="37.4" y1="540.0" x2="68.0" y2="540.0"/>
+<line class="ext" x1="37.4" y1="98.0" x2="68.0" y2="98.0"/>
+<line class="dim" x1="37.4" y1="540.0" x2="37.4" y2="98.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(31.4,319.0) rotate(-90)" text-anchor="middle">13″</text>
+</svg>

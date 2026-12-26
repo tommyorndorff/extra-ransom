@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560" role="img" aria-label="Power rougher side view">
+<title>Power rougher side view</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .beyond{fill:#f8f3ea;stroke:#9a8a7a;stroke-width:1}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2;stroke-linejoin:round}
+  .hub{fill:#aab1bc;stroke:#2f3742;stroke-width:1.2}
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .raw{fill:none;stroke:#b3541e;stroke-width:1.1;stroke-dasharray:4 3}
+  .acetal{fill:#f4f1e6;stroke:#4a4433;stroke-width:1.2}
+  .rubber{fill:#59616b;stroke:#20242a;stroke-width:1.2}
+  .printed{fill:#bfe0cc;stroke:#1f5c3c;stroke-width:1.2}
+  .axis{stroke:#888;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+</style>
+<rect class="bg" width="1160" height="560"/>
+<text class="h" x="580.0" y="26.0" text-anchor="middle">Side view, near cheek removed</text>
+<text class="n" x="580.0" y="46.0" text-anchor="middle">strip feeds left to right; cutter teeth at the bottom run right to left (against the feed)</text>
+<rect class="wood" x="8.00" y="402.00" width="1144.00" height="33.00"/>
+<rect class="beyond" x="426.00" y="98.40" width="308.00" height="303.60"/>
+<rect class="face" x="52.00" y="270.00" width="1056.00" height="66.00"/>
+<rect class="acetal" x="492.00" y="270.00" width="176.00" height="22.00"/>
+<rect class="printed" x="369.22" y="270.00" width="51.97" height="16.50"/>
+<rect class="printed" x="382.00" y="260.32" width="26.40" height="9.68"/>
+<rect class="leg" x="78.40" y="309.60" width="35.20" height="92.40"/>
+<circle class="steel" cx="96.0" cy="309.6" r="8.4"/>
+<rect class="steel" x="1036.50" y="250.20" width="11.00" height="151.80"/>
+<rect class="printed" x="1002.40" y="234.80" width="79.20" height="15.40"/>
+<line class="dim" x1="971.6" y1="336.0" x2="971.6" y2="402.0"/>
+<polyline fill="none" stroke="#2f3742" stroke-width="1.2" points="963.7,336.0 979.5,342.6 963.7,349.2 979.5,355.8 963.7,362.4 979.5,369.0 963.7,375.6 979.5,382.2 963.7,388.8 979.5,395.4 963.7,402.0"/>
+<circle class="steel" cx="580.0" cy="221.1" r="60.5"/>
+<circle class="hid" cx="580.0" cy="221.1" r="41.4"/>
+<circle class="hub" cx="580.0" cy="221.1" r="22.0"/>
+<line stroke="#4a3320" stroke-width="7" x1="494.2" y1="240.5" x2="443.6" y2="195.2"/>
+<circle class="rubber" cx="494.2" cy="240.5" r="22.0"/>
+<circle class="steel" cx="494.2" cy="240.5" r="5.5"/>
+<circle class="steel" cx="443.6" cy="195.2" r="5.5"/>
+<line stroke="#4a3320" stroke-width="7" x1="665.8" y1="240.5" x2="716.4" y2="195.2"/>
+<circle class="rubber" cx="665.8" cy="240.5" r="22.0"/>
+<circle class="steel" cx="665.8" cy="240.5" r="5.5"/>
+<circle class="steel" cx="716.4" cy="195.2" r="5.5"/>
+<rect class="strip" x="8.00" y="262.52" width="1144.00" height="7.48"/>
+<line class="ext" x1="494.2" y1="83.0" x2="494.2" y2="218.5"/>
+<line class="ext" x1="665.8" y1="83.0" x2="665.8" y2="218.5"/>
+<line class="dim" x1="494.2" y1="83.0" x2="665.8" y2="83.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="580.0" y="78.0" text-anchor="middle">rollers 3.9″ apart</text>
+<line class="ext" x1="52.0" y1="454.8" x2="52.0" y2="336.0"/>
+<line class="ext" x1="1108.0" y1="454.8" x2="1108.0" y2="336.0"/>
+<line class="dim" x1="52.0" y1="454.8" x2="1108.0" y2="454.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="580.0" y="469.8" text-anchor="middle">24″ bed</text>
+<line class="ext" x1="96.0" y1="358.0" x2="96.0" y2="309.6"/>
+<line class="ext" x1="580.0" y1="358.0" x2="580.0" y2="309.6"/>
+<line class="dim" x1="96.0" y1="358.0" x2="580.0" y2="358.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="338.0" y="353.0" text-anchor="middle">11″ pivot to cutter</text>
+<line class="ext" x1="580.0" y1="358.0" x2="580.0" y2="336.0"/>
+<line class="ext" x1="1042.0" y1="358.0" x2="1042.0" y2="336.0"/>
+<line class="dim" x1="580.0" y1="358.0" x2="1042.0" y2="358.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="811.0" y="353.0" text-anchor="middle">10.5″ cutter to screw</text>
+<line class="ext" x1="395.2" y1="260.3" x2="298.4" y2="168.8"/>
+<text class="n" x="295.4" y="172.8" text-anchor="end">self-centering guide</text>
+<line class="ext" x1="494.2" y1="218.5" x2="360.0" y2="124.8"/>
+<text class="n" x="357.0" y="128.8" text-anchor="end">infeed roller (driven)</text>
+<line class="ext" x1="665.8" y1="218.5" x2="800.0" y2="124.8"/>
+<text class="n" x="803.0" y="128.8" text-anchor="start">outfeed roller (driven), 60° groove</text>
+<line class="ext" x1="606.4" y1="168.3" x2="782.4" y2="164.4"/>
+<text class="n" x="785.4" y="168.4" text-anchor="start">cutter pair</text>
+<line class="ext" x1="646.0" y1="283.2" x2="747.2" y2="311.8"/>
+<text class="n" x="750.2" y="315.8" text-anchor="start">4″ zero-clearance insert</text>
+<line class="ext" x1="1042.0" y1="234.8" x2="980.4" y2="182.0"/>
+<text class="n" x="977.4" y="186.0" text-anchor="end">height screw and dial</text>
+<line class="ext" x1="96.0" y1="309.6" x2="122.4" y2="217.2"/>
+<text class="n" x="125.4" y="221.2" text-anchor="start">bed pivot</text>
+</svg>
