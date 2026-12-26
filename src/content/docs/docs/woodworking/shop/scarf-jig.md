@@ -11,6 +11,8 @@ bamboo sections, and also scarfed trim, bow and paddle laminations, and
 anything else that needs a feathered lap joint. It's a permanent tool, not
 a one-off. One knob sets any ratio from **1:8 to 1:40**, and the setting
 doesn't depend on the stock's thickness.
+For a fixed 24:1 bevel planed by hand in a V-groove, see the
+[splice jig](/docs/woodworking/shop/splice-jig/) prototype.
 
 > **How it works.** Two hard-maple rails form a flat reference plane. A
 > sanding beam rides on them and can't cut below that plane. Between the
