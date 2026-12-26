@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" role="img" aria-label="Front elevation of the rolling pedestal: three inset drawer fronts with scooped finger pulls in a plywood case on casters, under the desk's front apron">
+<title>Front elevation of the rolling pedestal: three inset drawer fronts with scooped finger pulls in a plywood case on casters, under the desk's front apron</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .zone{fill:#b0452b;fill-opacity:.13;stroke:#b0452b;stroke-width:.8;stroke-dasharray:4 3}
+  .kit{fill:#dfe6ee;fill-opacity:.85;stroke:#3d5a7a;stroke-width:1.1}
+  .kitline{fill:none;stroke:#3d5a7a;stroke-width:2.2}
+  .arc{fill:none;stroke:#b0452b;stroke-width:1;stroke-dasharray:6 4}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .steel{fill:#9aa3ad;stroke:#3a4048;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+  .org{fill:#e3c08e;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .orgin{fill:#f3dfbf;stroke:#4a3320;stroke-width:1}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .cork{fill:#8a6a4a;stroke:#4a3320;stroke-width:.8}
+</style>
+
+<style>
+  .ply{fill:#e8cfa6;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .box{fill:#f1e6cc;stroke:#6b5b4b;stroke-width:1}
+  .wheel{fill:#55595f;stroke:#22252a;stroke-width:1}
+  .desk{fill:#ecd2ac;fill-opacity:.35;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:6 3}
+</style>
+<rect class="bg" width="820" height="760"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Front elevation — 1 in = 22 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Dashed above: the desk's front apron. Inset solid cherry fronts in a cherry plywood case; the scoops are the pulls.</text>
+<line class="floor" x1="140.0" y1="690.0" x2="800.0" y2="690.0"/>
+<rect class="ply" x="250.00" y="151.00" width="352.00" height="495.00"/>
+<rect class="void" x="266.50" y="167.50" width="319.00" height="462.00"/>
+<polygon class="orgin" points="269.2,390.2 382.0,390.2 389.3,394.5 396.7,397.9 404.0,400.6 411.3,402.5 418.7,403.6 426.0,404.0 433.3,403.6 440.7,402.5 448.0,400.6 455.3,397.9 462.7,394.5 470.0,390.2 582.8,390.2 582.8,626.8 269.2,626.8"/>
+<polygon class="orgin" points="269.2,280.2 382.0,280.2 389.3,284.5 396.7,287.9 404.0,290.6 411.3,292.5 418.7,293.6 426.0,294.0 433.3,293.6 440.7,292.5 448.0,290.6 455.3,287.9 462.7,284.5 470.0,280.2 582.8,280.2 582.8,387.5 269.2,387.5"/>
+<polygon class="orgin" points="269.2,170.2 382.0,170.2 389.3,174.5 396.7,177.9 404.0,180.6 411.3,182.5 418.7,183.6 426.0,184.0 433.3,183.6 440.7,182.5 448.0,180.6 455.3,177.9 462.7,174.5 470.0,170.2 582.8,170.2 582.8,277.5 269.2,277.5"/>
+<rect class="steel" x="255.50" y="646.00" width="33.00" height="2.64"/>
+<circle class="wheel" cx="272.0" cy="673.5" r="16.5"/>
+<rect class="steel" x="269.36" y="648.64" width="5.28" height="21.56"/>
+<rect class="steel" x="563.50" y="646.00" width="33.00" height="2.64"/>
+<circle class="wheel" cx="580.0" cy="673.5" r="16.5"/>
+<rect class="steel" x="577.36" y="648.64" width="5.28" height="21.56"/>
+<rect class="steel" x="409.50" y="643.25" width="33.00" height="2.64"/>
+<circle class="wheel" cx="426.0" cy="670.8" r="16.5"/>
+<rect class="steel" x="423.36" y="645.89" width="5.28" height="21.56"/>
+<rect class="desk" x="162.00" y="76.75" width="572.00" height="60.50"/>
+<text class="n" x="730.0" y="111.0" text-anchor="end">desk front apron</text>
+<line class="ext" x1="250.0" y1="64.8" x2="250.0" y2="151.0"/>
+<line class="ext" x1="602.0" y1="64.8" x2="602.0" y2="151.0"/>
+<line class="dim" x1="250.0" y1="64.8" x2="602.0" y2="64.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="426.0" y="59.8" text-anchor="middle">16″</text>
+<line class="ext" x1="224.0" y1="151.0" x2="250.0" y2="151.0"/>
+<line class="ext" x1="224.0" y1="690.0" x2="250.0" y2="690.0"/>
+<line class="dim" x1="224.0" y1="151.0" x2="224.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(218.0,420.5) rotate(-90)" text-anchor="middle">24½″ overall</text>
+<line class="ext" x1="192.0" y1="151.0" x2="250.0" y2="151.0"/>
+<line class="ext" x1="192.0" y1="646.0" x2="250.0" y2="646.0"/>
+<line class="dim" x1="192.0" y1="151.0" x2="192.0" y2="646.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(186.0,398.5) rotate(-90)" text-anchor="middle">22½″ case</text>
+<line class="ext" x1="616.0" y1="137.2" x2="602.0" y2="137.2"/>
+<line class="ext" x1="616.0" y1="151.0" x2="602.0" y2="151.0"/>
+<line class="dim" x1="616.0" y1="137.2" x2="616.0" y2="151.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="621.0" y="148.1" text-anchor="start">⅝″ under the apron</text>
+<line class="ext" x1="616.0" y1="390.2" x2="585.5" y2="390.2"/>
+<line class="ext" x1="616.0" y1="626.8" x2="585.5" y2="626.8"/>
+<line class="dim" x1="616.0" y1="390.2" x2="616.0" y2="626.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="621.0" y="512.5" text-anchor="start">10¾″ front</text>
+<line class="ext" x1="616.0" y1="280.2" x2="585.5" y2="280.2"/>
+<line class="ext" x1="616.0" y1="387.5" x2="585.5" y2="387.5"/>
+<line class="dim" x1="616.0" y1="280.2" x2="616.0" y2="387.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="621.0" y="337.9" text-anchor="start">4⅞″ front</text>
+<line class="ext" x1="616.0" y1="170.2" x2="585.5" y2="170.2"/>
+<line class="ext" x1="616.0" y1="277.5" x2="585.5" y2="277.5"/>
+<line class="dim" x1="616.0" y1="170.2" x2="616.0" y2="277.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="621.0" y="227.9" text-anchor="start">4⅞″ front</text>
+<line class="ext" x1="616.0" y1="646.0" x2="602.0" y2="646.0"/>
+<line class="ext" x1="616.0" y1="690.0" x2="602.0" y2="690.0"/>
+<line class="dim" x1="616.0" y1="646.0" x2="616.0" y2="690.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="621.0" y="672.0" text-anchor="start">2″ casters (est.)</text>
+<line class="ext" x1="269.2" y1="716.0" x2="269.2" y2="646.0"/>
+<line class="ext" x1="582.8" y1="716.0" x2="582.8" y2="646.0"/>
+<line class="dim" x1="269.2" y1="716.0" x2="582.8" y2="716.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="426.0" y="731.0" text-anchor="middle">14¼″ fronts, ⅛″ reveals</text>
+<line class="ext" x1="426.0" y1="671.9" x2="406.0" y2="750.0"/>
+<text class="n" x="406.0" y="754.0" text-anchor="middle">fifth caster, under the file drawer</text>
+</svg>
