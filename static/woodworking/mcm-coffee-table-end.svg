@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-label="End elevation of the coffee table: underbevelled top on four tapered legs, aprons set back with a shadow line, optional slatted shelf">
+<title>End elevation of the coffee table: underbevelled top on four tapered legs, aprons set back with a shadow line, optional slatted shelf</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .top{fill:#ecd2ac;fill-opacity:.55;stroke:#4a3320;stroke-width:1.5;stroke-linejoin:round}
+  .topsolid{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .bev{fill:none;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:2 3}
+  .slat{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.1}
+  .dom{fill:#b8683f;fill-opacity:.75;stroke:#4a2a18;stroke-width:1}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+  .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
+  .cut{fill:none;stroke:#111;stroke-width:1.6}
+  .tick{stroke:#b0452b;stroke-width:1}
+</style>
+<rect class="bg" width="760" height="600"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">End elevation — 1 in = 22 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Shown with the optional slatted shelf. Top underbevelled 1″ wide to a ⅜″ edge.</text>
+<line class="floor" x1="94.0" y1="500.0" x2="666.0" y2="500.0"/>
+<rect class="wood" x="253.50" y="150.75" width="253.00" height="66.00"/>
+<polygon class="shelf" points="245.0,368.0 515.0,368.0 516.7,395.5 243.3,395.5"/>
+<rect class="slat" x="254.88" y="351.50" width="41.25" height="16.50"/>
+<rect class="slat" x="307.12" y="351.50" width="41.25" height="16.50"/>
+<rect class="slat" x="359.38" y="351.50" width="41.25" height="16.50"/>
+<rect class="slat" x="411.62" y="351.50" width="41.25" height="16.50"/>
+<rect class="slat" x="463.88" y="351.50" width="41.25" height="16.50"/>
+<polygon class="leg" points="215.0,145.2 253.5,145.2 253.5,227.8 237.0,500.0 215.0,500.0"/>
+<polygon class="leg" points="545.0,145.2 506.5,145.2 506.5,227.8 523.0,500.0 545.0,500.0"/>
+<polygon class="topsolid" points="138.0,126.0 622.0,126.0 622.0,134.2 600.0,145.2 160.0,145.2 138.0,134.2"/>
+<line class="ext" x1="120.0" y1="126.0" x2="215.0" y2="126.0"/>
+<line class="ext" x1="120.0" y1="500.0" x2="215.0" y2="500.0"/>
+<line class="dim" x1="120.0" y1="126.0" x2="120.0" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(114.0,313.0) rotate(-90)" text-anchor="middle">17″</text>
+<line class="ext" x1="138.0" y1="108.0" x2="138.0" y2="126.0"/>
+<line class="ext" x1="622.0" y1="108.0" x2="622.0" y2="126.0"/>
+<line class="dim" x1="138.0" y1="108.0" x2="622.0" y2="108.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="380.0" y="103.0" text-anchor="middle">22″ top</text>
+<line class="ext" x1="215.0" y1="526.0" x2="215.0" y2="500.0"/>
+<line class="ext" x1="545.0" y1="526.0" x2="545.0" y2="500.0"/>
+<line class="dim" x1="215.0" y1="526.0" x2="545.0" y2="526.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="380.0" y="541.0" text-anchor="middle">15″ outside the legs</text>
+<line class="ext" x1="636.0" y1="216.8" x2="506.5" y2="216.8"/>
+<line class="ext" x1="636.0" y1="500.0" x2="506.5" y2="500.0"/>
+<line class="dim" x1="636.0" y1="216.8" x2="636.0" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(650.0,358.4) rotate(-90)" text-anchor="middle">12⅞″ under apron</text>
+<line class="ext" x1="668.0" y1="351.5" x2="501.0" y2="351.5"/>
+<line class="ext" x1="668.0" y1="500.0" x2="501.0" y2="500.0"/>
+<line class="dim" x1="668.0" y1="351.5" x2="668.0" y2="500.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(682.0,425.8) rotate(-90)" text-anchor="middle">6¾″ shelf</text>
+<line class="ext" x1="380.0" y1="149.8" x2="380.0" y2="246.8"/>
+<text class="n" x="380.0" y="250.8" text-anchor="middle">¼″ shadow line: aprons stop below the leg tops</text>
+<text class="n" x="132.0" y="152.2" text-anchor="end">⅜″ edge</text>
+<line class="dim" x1="545.0" y1="179.2" x2="622.0" y2="179.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="583.5" y="174.2" text-anchor="middle">3½″</text>
+</svg>

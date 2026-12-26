@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Cherry hallway console, plan view">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" role="img" aria-label="Cherry hallway console, plan view">
 <title>Cherry hallway console, plan view</title>
 <style>
   .bg{fill:#fff}
@@ -22,55 +22,67 @@
     <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
   </marker>
 </defs>
-<rect class="bg" width="760" height="400"/>
+<rect class="bg" width="780" height="430"/>
 <text class="h" x="20.0" y="24.0" text-anchor="start">Plan view, top removed — 1 in = 12 px</text>
 <rect class="hid" x="95.0" y="100.0" width="504" height="168"/>
-<polygon class="shelf" points="125.0,256.0 569.0,256.0 569.0,238.0 587.0,238.0 587.0,130.0 569.0,130.0 569.0,112.0 125.0,112.0 125.0,130.0 107.0,130.0 107.0,238.0 125.0,238.0"/>
-<text class="n" x="347.0" y="188.0" text-anchor="middle">shelf ¾″ × 12″ × 40″ (corners notched 1½″ × 1½″)</text>
-<rect class="wood" x="125.00" y="247.00" width="444.00" height="9.00"/>
-<rect class="wood" x="125.00" y="112.00" width="444.00" height="9.00"/>
-<rect class="wood" x="107.00" y="130.00" width="9.00" height="108.00"/>
-<rect class="wood" x="578.00" y="130.00" width="9.00" height="108.00"/>
-<rect class="leg" x="107.00" y="238.00" width="18.00" height="18.00"/>
-<rect class="leg" x="107.00" y="112.00" width="18.00" height="18.00"/>
-<rect class="leg" x="569.00" y="238.00" width="18.00" height="18.00"/>
-<rect class="leg" x="569.00" y="112.00" width="18.00" height="18.00"/>
+<polygon class="shelf" points="148.6,253.8 545.4,253.8 545.4,236.5 551.4,236.5 551.4,131.5 545.4,131.5 545.4,114.2 148.6,114.2 148.6,131.5 142.6,131.5 142.6,236.5 148.6,236.5"/>
+<text class="n" x="347.0" y="188.0" text-anchor="middle">shelf ¾″ × 11⅝″ × 34 1/16″; ends narrowed to 8¾″ between the legs</text>
+<text class="n" x="347.0" y="204.0" text-anchor="middle">(½″ × 1 7/16″ notches), housed ¼″ in the stretchers</text>
+<rect class="face" x="133.25" y="127.91" width="12.00" height="112.17"/>
+<rect class="face" x="548.75" y="127.91" width="12.00" height="112.17"/>
+<rect class="wood" x="152.00" y="244.75" width="390.00" height="9.00"/>
+<rect class="wood" x="152.00" y="114.25" width="390.00" height="9.00"/>
+<rect class="wood" x="133.25" y="133.00" width="9.00" height="102.00"/>
+<rect class="wood" x="551.75" y="133.00" width="9.00" height="102.00"/>
+<rect class="leg" x="131.00" y="235.00" width="21.00" height="21.00"/>
+<rect class="leg" x="131.00" y="112.00" width="21.00" height="21.00"/>
+<rect class="leg" x="542.00" y="235.00" width="21.00" height="21.00"/>
+<rect class="leg" x="542.00" y="112.00" width="21.00" height="21.00"/>
+<rect class="spacer" x="209.50" y="232.75" width="15.00" height="12.00"/>
+<rect class="spacer" x="209.50" y="123.25" width="15.00" height="12.00"/>
+<rect class="spacer" x="339.50" y="232.75" width="15.00" height="12.00"/>
+<rect class="spacer" x="339.50" y="123.25" width="15.00" height="12.00"/>
+<rect class="spacer" x="469.50" y="232.75" width="15.00" height="12.00"/>
+<rect class="spacer" x="469.50" y="123.25" width="15.00" height="12.00"/>
+<rect class="spacer" x="142.25" y="176.50" width="12.00" height="15.00"/>
+<rect class="spacer" x="539.75" y="176.50" width="12.00" height="15.00"/>
 <text class="n" x="347.0" y="284.0" text-anchor="middle">FRONT</text>
 <line class="ext" x1="95.0" y1="42.0" x2="95.0" y2="100.0"/>
 <line class="ext" x1="599.0" y1="42.0" x2="599.0" y2="100.0"/>
 <line class="dim" x1="95.0" y1="42.0" x2="599.0" y2="42.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="347.0" y="37.0" text-anchor="middle">42″ overall</text>
 <line class="ext" x1="95.0" y1="68.0" x2="95.0" y2="100.0"/>
-<line class="ext" x1="107.0" y1="68.0" x2="107.0" y2="100.0"/>
-<line class="dim" x1="95.0" y1="68.0" x2="107.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="101.0" y="63.0" text-anchor="middle"></text>
-<line class="ext" x1="107.0" y1="68.0" x2="107.0" y2="112.0"/>
-<line class="ext" x1="587.0" y1="68.0" x2="587.0" y2="112.0"/>
-<line class="dim" x1="107.0" y1="68.0" x2="587.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="347.0" y="63.0" text-anchor="middle">40″ leg frame</text>
-<line class="ext" x1="587.0" y1="68.0" x2="587.0" y2="100.0"/>
+<line class="ext" x1="131.0" y1="68.0" x2="131.0" y2="100.0"/>
+<line class="dim" x1="95.0" y1="68.0" x2="131.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="113.0" y="63.0" text-anchor="middle"></text>
+<line class="ext" x1="131.0" y1="68.0" x2="131.0" y2="112.0"/>
+<line class="ext" x1="563.0" y1="68.0" x2="563.0" y2="112.0"/>
+<line class="dim" x1="131.0" y1="68.0" x2="563.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="347.0" y="63.0" text-anchor="middle">36″ leg frame</text>
+<line class="ext" x1="563.0" y1="68.0" x2="563.0" y2="100.0"/>
 <line class="ext" x1="599.0" y1="68.0" x2="599.0" y2="100.0"/>
-<line class="dim" x1="587.0" y1="68.0" x2="599.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="593.0" y="63.0" text-anchor="middle"></text>
-<text class="t" x="90.0" y="72.0" text-anchor="end">1″</text>
-<text class="t" x="604.0" y="72.0" text-anchor="start">1″</text>
-<line class="ext" x1="125.0" y1="302.0" x2="125.0" y2="256.0"/>
-<line class="ext" x1="569.0" y1="302.0" x2="569.0" y2="256.0"/>
-<line class="dim" x1="125.0" y1="302.0" x2="569.0" y2="302.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="347.0" y="317.0" text-anchor="middle">37″ shoulder to shoulder</text>
-<line class="ext" x1="623.0" y1="256.0" x2="587.0" y2="256.0"/>
-<line class="ext" x1="623.0" y1="112.0" x2="587.0" y2="112.0"/>
+<line class="dim" x1="563.0" y1="68.0" x2="599.0" y2="68.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="581.0" y="63.0" text-anchor="middle"></text>
+<text class="t" x="90.0" y="72.0" text-anchor="end">3″</text>
+<text class="t" x="604.0" y="72.0" text-anchor="start">3″</text>
+<line class="ext" x1="152.0" y1="302.0" x2="152.0" y2="256.0"/>
+<line class="ext" x1="542.0" y1="302.0" x2="542.0" y2="256.0"/>
+<line class="dim" x1="152.0" y1="302.0" x2="542.0" y2="302.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="347.0" y="317.0" text-anchor="middle">32½″ shoulder to shoulder</text>
+<line class="ext" x1="623.0" y1="256.0" x2="563.0" y2="256.0"/>
+<line class="ext" x1="623.0" y1="112.0" x2="563.0" y2="112.0"/>
 <line class="dim" x1="623" y1="256.0" x2="623" y2="112.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" transform="translate(637,184.0) rotate(-90)" text-anchor="middle">12″ leg frame</text>
 <line class="ext" x1="653.0" y1="268.0" x2="599.0" y2="268.0"/>
 <line class="ext" x1="653.0" y1="100.0" x2="599.0" y2="100.0"/>
 <line class="dim" x1="653" y1="268.0" x2="653" y2="100.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" transform="translate(667,184.0) rotate(-90)" text-anchor="middle">14″ overall</text>
-<line class="ext" x1="71.0" y1="238.0" x2="107.0" y2="238.0"/>
-<line class="ext" x1="71.0" y1="130.0" x2="107.0" y2="130.0"/>
-<line class="dim" x1="71" y1="238.0" x2="71" y2="130.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(85,184.0) rotate(-90)" text-anchor="middle">9″ shoulders</text>
-<text class="n" x="95.0" y="338.0" text-anchor="start">Dashed outline = top, 42″ × 14″ × ¾″, floating on buttons or figure-8s.</text>
-<text class="n" x="95.0" y="354.0" text-anchor="start">Aprons and lower rails are ¾″ thick, flush to the leg outer faces; the lower rails lie directly under</text>
-<text class="n" x="95.0" y="370.0" text-anchor="start">the shelf edges. Tenons (1″ long, 5/16″ thick, tips mitred) are not shown — see the leg layout.</text>
+<line class="ext" x1="71.0" y1="235.0" x2="131.0" y2="235.0"/>
+<line class="ext" x1="71.0" y1="133.0" x2="131.0" y2="133.0"/>
+<line class="dim" x1="71" y1="235.0" x2="71" y2="133.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(85,184.0) rotate(-90)" text-anchor="middle">8½″ shoulders</text>
+<text class="n" x="95.0" y="340.0" text-anchor="start">Dashed outline = top, 42″ × 14″ × ¾″, underbevelled to a ⅜″ edge; grey = the eight buttons</text>
+<text class="n" x="95.0" y="356.0" text-anchor="start">(centre button on each end apron snug, the six on the long aprons with a ⅛″ gap). Aprons ¾″ thick, set back</text>
+<text class="n" x="95.0" y="372.0" text-anchor="start">3/16″. Legs drawn at the top (1¾″); at shelf height they are 1 5/16″ wide, so the shelf clears them by</text>
+<text class="n" x="95.0" y="388.0" text-anchor="start">5/16″ across the grain against 1/16″ of movement each side. Tenons are not shown: see the leg layout.</text>
 </svg>
