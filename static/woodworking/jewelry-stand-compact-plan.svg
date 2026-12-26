@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-label="Plan of the jewelry stand's pointed-oval walnut base with the mast, the bow, the two ring spires and the ballast pockets">
+<title>Plan of the jewelry stand's pointed-oval walnut base with the mast, the bow, the two ring spires and the ballast pockets</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .wal{fill:#7a573c;stroke:#2e1d12;stroke-width:1.3;stroke-linejoin:round}
+  .wal2{fill:#8d6748;stroke:#2e1d12;stroke-width:1.1;stroke-linejoin:round}
+  .prt{fill:#2e2e33;stroke:#0d0d10;stroke-width:1.1;stroke-linejoin:round}
+  .prt2{fill:none;stroke:#62626b;stroke-width:.8}
+  .brass{fill:#c9a24b;stroke:#6b5215;stroke-width:.9}
+  .chain{fill:none;stroke:#9aa0a8;stroke-width:1.4}
+  .ring{fill:none;stroke:#c9a24b;stroke-width:2.6}
+  .gem{fill:#5f7f8f;stroke:#2c3c46;stroke-width:.8}
+  .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+</style>
+<rect class="bg" width="900" height="580"/>
+<text class="h" x="20.0" y="26.0" text-anchor="start">Plan — 1 in = 56 px</text>
+<text class="n" x="20.0" y="44.0" text-anchor="start">Dashed circles: ballast pockets in the underside. The bow is drawn over the base; crosses mark where the chains hang. Front edge at the bottom.</text>
+<polygon class="wal" points="296.0,280.0 299.9,264.9 303.7,253.8 307.5,244.8 311.4,237.1 315.2,230.3 319.1,224.2 323.0,218.7 326.8,213.6 330.6,208.9 334.5,204.6 338.4,200.6 342.2,196.8 346.1,193.3 349.9,190.0 353.8,186.9 357.6,184.0 361.4,181.3 365.3,178.8 369.1,176.4 373.0,174.2 376.9,172.1 380.7,170.1 384.6,168.3 388.4,166.6 392.2,165.0 396.1,163.5 399.9,162.2 403.8,160.9 407.6,159.8 411.5,158.8 415.4,157.9 419.2,157.0 423.1,156.3 426.9,155.7 430.8,155.2 434.6,154.8 438.4,154.4 442.3,154.2 446.1,154.0 450.0,154.0 453.9,154.0 457.7,154.2 461.6,154.4 465.4,154.8 469.2,155.2 473.1,155.7 476.9,156.3 480.8,157.0 484.6,157.9 488.5,158.8 492.4,159.8 496.2,160.9 500.1,162.2 503.9,163.5 507.8,165.0 511.6,166.6 515.5,168.3 519.3,170.1 523.1,172.1 527.0,174.2 530.9,176.4 534.7,178.8 538.5,181.3 542.4,184.0 546.2,186.9 550.1,190.0 554.0,193.3 557.8,196.8 561.6,200.6 565.5,204.6 569.4,208.9 573.2,213.6 577.0,218.7 580.9,224.2 584.8,230.3 588.6,237.1 592.5,244.8 596.3,253.8 600.2,264.9 604.0,280.0 604.0,280.0 600.2,295.1 596.3,306.2 592.5,315.2 588.6,322.9 584.8,329.7 580.9,335.8 577.0,341.3 573.2,346.4 569.4,351.1 565.5,355.4 561.6,359.4 557.8,363.2 554.0,366.7 550.1,370.0 546.2,373.1 542.4,376.0 538.5,378.7 534.7,381.2 530.9,383.6 527.0,385.8 523.1,387.9 519.3,389.9 515.5,391.7 511.6,393.4 507.8,395.0 503.9,396.5 500.1,397.8 496.2,399.1 492.4,400.2 488.5,401.2 484.6,402.1 480.8,403.0 476.9,403.7 473.1,404.3 469.2,404.8 465.4,405.2 461.6,405.6 457.7,405.8 453.9,406.0 450.0,406.0 446.1,406.0 442.3,405.8 438.4,405.6 434.6,405.2 430.8,404.8 426.9,404.3 423.1,403.7 419.2,403.0 415.4,402.1 411.5,401.2 407.6,400.2 403.8,399.1 399.9,397.8 396.1,396.5 392.2,395.0 388.4,393.4 384.6,391.7 380.7,389.9 376.9,387.9 373.0,385.8 369.1,383.6 365.3,381.2 361.4,378.7 357.6,376.0 353.8,373.1 349.9,370.0 346.1,366.7 342.2,363.2 338.4,359.4 334.5,355.4 330.6,351.1 326.8,346.4 323.0,341.3 319.1,335.8 315.2,329.7 311.4,322.9 307.5,315.2 303.7,306.2 299.9,295.1 296.0,280.0"/>
+<line class="axis" x1="273.6" y1="280.0" x2="626.4" y2="280.0"/>
+<circle class="hid" cx="368.8" cy="266.0" r="42.0"/>
+<circle class="hid" cx="531.2" cy="266.0" r="42.0"/>
+<circle class="hid" cx="450.0" cy="218.4" r="42.0"/>
+<polygon class="wal2" points="418.5,280.0 443.0,262.5 457.0,262.5 481.5,280.0 457.0,297.5 443.0,297.5"/>
+<rect class="prt" x="317.72" y="273.39" width="264.57" height="13.23"/>
+<path class="dim" d="M342.7,273.0 L356.7,287.0 M342.7,287.0 L356.7,273.0"/>
+<path class="dim" d="M543.3,273.0 L557.3,287.0 M543.3,287.0 L557.3,273.0"/>
+<polygon class="prt" points="429.6,354.5 415.3,368.8 395.1,368.8 380.8,354.5 380.8,334.3 395.1,320.0 415.3,320.0 429.6,334.3"/>
+<circle class="brass" cx="405.2" cy="344.4" r="7.0"/>
+<polygon class="prt" points="519.2,354.5 504.9,368.8 484.7,368.8 470.4,354.5 470.4,334.3 484.7,320.0 504.9,320.0 519.2,334.3"/>
+<circle class="brass" cx="494.8" cy="344.4" r="7.0"/>
+<line class="ext" x1="296.0" y1="128.0" x2="296.0" y2="280.0"/>
+<line class="ext" x1="604.0" y1="128.0" x2="604.0" y2="280.0"/>
+<line class="dim" x1="296.0" y1="128.0" x2="604.0" y2="128.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.0" y="123.0" text-anchor="middle">5½″</text>
+<line class="ext" x1="266.0" y1="154.0" x2="450.0" y2="154.0"/>
+<line class="ext" x1="266.0" y1="406.0" x2="450.0" y2="406.0"/>
+<line class="dim" x1="266.0" y1="154.0" x2="266.0" y2="406.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(260.0,280.0) rotate(-90)" text-anchor="middle">4½″</text>
+<line class="ext" x1="405.2" y1="436.0" x2="405.2" y2="344.4"/>
+<line class="ext" x1="494.8" y1="436.0" x2="494.8" y2="344.4"/>
+<line class="dim" x1="405.2" y1="436.0" x2="494.8" y2="436.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="450.0" y="451.0" text-anchor="middle">spires 1⅝″ apart</text>
+<line class="ext" x1="628.0" y1="280.0" x2="494.8" y2="280.0"/>
+<line class="ext" x1="628.0" y1="344.4" x2="494.8" y2="344.4"/>
+<line class="dim" x1="628.0" y1="280.0" x2="628.0" y2="344.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="633.0" y="316.2" text-anchor="start">1⅛″ in front of the mast</text>
+<text class="n" x="450.0" y="480.0" text-anchor="middle">Each edge is one arc of 2 13/16″ radius, struck from a centre 9/16″ beyond the middle of the opposite edge.</text>
+</svg>

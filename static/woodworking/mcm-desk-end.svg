@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 690" width="820" height="690" role="img" aria-label="End elevation of the desk: bevelled front edge, square back edge with a flat clamp zone, end apron between tapered legs, cable tray hidden behind the back apron">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 800" width="820" height="800" role="img" aria-label="End elevation of the desk: bevelled front edge, square back edge with a flat clamp zone, end apron between tapered legs, cable tray hidden behind the back apron">
 <title>End elevation of the desk: bevelled front edge, square back edge with a flat clamp zone, end apron between tapered legs, cable tray hidden behind the back apron</title>
 <style>
   .bg{fill:#fff}
@@ -36,47 +36,72 @@
   .axis{stroke:#7a5c3a;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
   .ang{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b0452b}
   .k{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#27405c}
+  .org{fill:#e3c08e;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .orgin{fill:#f3dfbf;stroke:#4a3320;stroke-width:1}
+  .void{fill:#fff;stroke:#4a3320;stroke-width:1}
+  .cork{fill:#8a6a4a;stroke:#4a3320;stroke-width:.8}
 </style>
-<rect class="bg" width="820" height="690"/>
+<rect class="bg" width="820" height="800"/>
 <text class="h" x="20.0" y="26.0" text-anchor="start">End elevation — 1 in = 18 px</text>
 <text class="n" x="20.0" y="44.0" text-anchor="start">Front at the left. The back edge is square and flat underneath for clamps; the desk stands off the wall.</text>
-<line class="floor" x1="96.0" y1="610.0" x2="713.4" y2="610.0"/>
-<line class="floor" x1="708.0" y1="34.0" x2="708.0" y2="610.0"/>
-<rect class="wood" x="217.50" y="108.25" width="351.00" height="63.00"/>
-<rect class="hid" x="484.12" y="162.25" width="9.00" height="36.00"/>
-<rect class="hid" x="484.12" y="189.25" width="112.50" height="9.00"/>
-<rect class="hid" x="207.38" y="103.75" width="375.75" height="36.00"/>
-<rect class="hid" x="189.38" y="108.25" width="18.00" height="49.50"/>
-<rect class="hid" x="583.12" y="108.25" width="13.50" height="81.00"/>
-<polygon class="leg" points="186.0,103.8 217.5,103.8 217.5,198.2 206.2,610.0 186.0,610.0"/>
-<polygon class="leg" points="600.0,103.8 568.5,103.8 568.5,198.2 579.8,610.0 600.0,610.0"/>
-<polygon class="topsolid" points="150.0,88.0 672.0,88.0 672.0,103.8 172.5,103.8 150.0,97.0"/>
-<rect class="zone" x="600.00" y="103.75" width="72.00" height="4.50"/>
-<line class="ext" x1="150.0" y1="70.0" x2="150.0" y2="88.0"/>
-<line class="ext" x1="672.0" y1="70.0" x2="672.0" y2="88.0"/>
-<line class="dim" x1="150.0" y1="70.0" x2="672.0" y2="70.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="411.0" y="65.0" text-anchor="middle">29″ top</text>
-<line class="ext" x1="124.0" y1="88.0" x2="186.0" y2="88.0"/>
-<line class="ext" x1="124.0" y1="610.0" x2="186.0" y2="610.0"/>
-<line class="dim" x1="124.0" y1="88.0" x2="124.0" y2="610.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(118.0,349.0) rotate(-90)" text-anchor="middle">29″</text>
-<line class="ext" x1="186.0" y1="636.0" x2="186.0" y2="610.0"/>
-<line class="ext" x1="600.0" y1="636.0" x2="600.0" y2="610.0"/>
-<line class="dim" x1="186.0" y1="636.0" x2="600.0" y2="636.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="393.0" y="651.0" text-anchor="middle">23″ outside the legs</text>
-<line class="dim" x1="150.0" y1="143.8" x2="186.0" y2="143.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="168.0" y="138.8" text-anchor="middle">2″</text>
-<line class="dim" x1="600.0" y1="143.8" x2="672.0" y2="143.8" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="636.0" y="138.8" text-anchor="middle">4″ flat</text>
-<line class="dim" x1="672.0" y1="70.0" x2="708.0" y2="70.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="690.0" y="65.0" text-anchor="middle">2″</text>
-<line class="dim" x1="348.0" y1="171.2" x2="348.0" y2="610.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" transform="translate(342.0,390.6) rotate(-90)" text-anchor="middle">24⅜″ under end apron</text>
-<line class="ext" x1="150.0" y1="288.2" x2="150.0" y2="198.2"/>
-<line class="ext" x1="484.1" y1="288.2" x2="484.1" y2="198.2"/>
-<line class="dim" x1="150.0" y1="288.2" x2="484.1" y2="288.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="317.1" y="303.2" text-anchor="middle">18 9/16″ from the front edge to the tray</text>
-<text class="n" x="225.5" y="189.2" text-anchor="start">end apron ¾″ × 3½″</text>
-<text class="n" x="225.5" y="205.2" text-anchor="start">dashed: front apron, cross rail, back apron, tray</text>
-<text class="n" x="714.0" y="349.0" text-anchor="start">wall</text>
+<line class="floor" x1="96.0" y1="720.0" x2="713.4" y2="720.0"/>
+<line class="floor" x1="708.0" y1="144.0" x2="708.0" y2="720.0"/>
+<rect class="wood" x="217.50" y="218.25" width="351.00" height="63.00"/>
+<rect class="hid" x="484.12" y="272.25" width="9.00" height="36.00"/>
+<rect class="hid" x="484.12" y="299.25" width="112.50" height="9.00"/>
+<rect class="hid" x="207.38" y="213.75" width="375.75" height="36.00"/>
+<rect class="hid" x="189.38" y="218.25" width="18.00" height="49.50"/>
+<rect class="hid" x="583.12" y="218.25" width="13.50" height="81.00"/>
+<polygon class="leg" points="186.0,213.8 217.5,213.8 217.5,308.2 206.2,720.0 186.0,720.0"/>
+<polygon class="leg" points="600.0,213.8 568.5,213.8 568.5,308.2 579.8,720.0 600.0,720.0"/>
+<polygon class="topsolid" points="150.0,198.0 672.0,198.0 672.0,213.8 172.5,213.8 150.0,207.0"/>
+<rect class="zone" x="600.00" y="213.75" width="72.00" height="4.50"/>
+<rect class="org" x="447.00" y="96.75" width="171.00" height="9.00"/>
+<rect class="org" x="447.00" y="186.75" width="171.00" height="9.00"/>
+<rect class="org" x="447.00" y="132.75" width="166.50" height="9.00"/>
+<rect class="face" x="613.50" y="101.25" width="4.50" height="90.00"/>
+<rect class="orgin" x="447.00" y="142.88" width="9.00" height="43.88"/>
+<rect class="void" x="456.00" y="142.88" width="156.38" height="43.88"/>
+<rect class="orgin" x="605.62" y="142.88" width="6.75" height="39.38"/>
+<rect class="face" x="452.40" y="177.75" width="159.97" height="4.50"/>
+<rect class="cork" x="460.50" y="195.75" width="18.00" height="2.25"/>
+<rect class="cork" x="586.50" y="195.75" width="18.00" height="2.25"/>
+<line class="ext" x1="150.0" y1="74.8" x2="150.0" y2="198.0"/>
+<line class="ext" x1="672.0" y1="74.8" x2="672.0" y2="198.0"/>
+<line class="dim" x1="150.0" y1="74.8" x2="672.0" y2="74.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="411.0" y="69.8" text-anchor="middle">29″ top</text>
+<line class="ext" x1="150.0" y1="168.0" x2="150.0" y2="198.0"/>
+<line class="ext" x1="447.0" y1="168.0" x2="447.0" y2="198.0"/>
+<line class="dim" x1="150.0" y1="168.0" x2="447.0" y2="168.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="298.5" y="163.0" text-anchor="middle">16½″ to the organizer</text>
+<line class="ext" x1="618.0" y1="142.0" x2="618.0" y2="198.0"/>
+<line class="ext" x1="672.0" y1="142.0" x2="672.0" y2="198.0"/>
+<line class="dim" x1="618.0" y1="142.0" x2="672.0" y2="142.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="645.0" y="137.0" text-anchor="middle">3″ bare</text>
+<line class="dim" x1="433.0" y1="96.8" x2="433.0" y2="198.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="428.0" y="151.4" text-anchor="end">5⅝″</text>
+<line class="ext" x1="124.0" y1="198.0" x2="186.0" y2="198.0"/>
+<line class="ext" x1="124.0" y1="720.0" x2="186.0" y2="720.0"/>
+<line class="dim" x1="124.0" y1="198.0" x2="124.0" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(118.0,459.0) rotate(-90)" text-anchor="middle">29″</text>
+<line class="ext" x1="186.0" y1="746.0" x2="186.0" y2="720.0"/>
+<line class="ext" x1="600.0" y1="746.0" x2="600.0" y2="720.0"/>
+<line class="dim" x1="186.0" y1="746.0" x2="600.0" y2="746.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="393.0" y="761.0" text-anchor="middle">23″ outside the legs</text>
+<line class="dim" x1="150.0" y1="253.8" x2="186.0" y2="253.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="168.0" y="248.8" text-anchor="middle">2″</text>
+<line class="dim" x1="600.0" y1="253.8" x2="672.0" y2="253.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="636.0" y="248.8" text-anchor="middle">4″ flat</text>
+<line class="dim" x1="672.0" y1="180.0" x2="708.0" y2="180.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="690.0" y="175.0" text-anchor="middle">2″</text>
+<text class="n" x="532.5" y="90.8" text-anchor="middle">organizer unit (loose)</text>
+<line class="dim" x1="348.0" y1="281.2" x2="348.0" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(342.0,500.6) rotate(-90)" text-anchor="middle">24⅜″ under end apron</text>
+<line class="ext" x1="150.0" y1="398.2" x2="150.0" y2="308.2"/>
+<line class="ext" x1="484.1" y1="398.2" x2="484.1" y2="308.2"/>
+<line class="dim" x1="150.0" y1="398.2" x2="484.1" y2="398.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="317.1" y="413.2" text-anchor="middle">18 9/16″ from the front edge to the tray</text>
+<text class="n" x="225.5" y="299.2" text-anchor="start">end apron ¾″ × 3½″</text>
+<text class="n" x="225.5" y="315.2" text-anchor="start">dashed: front apron, cross rail, back apron, tray</text>
+<text class="n" x="714.0" y="459.0" text-anchor="start">wall</text>
 </svg>
