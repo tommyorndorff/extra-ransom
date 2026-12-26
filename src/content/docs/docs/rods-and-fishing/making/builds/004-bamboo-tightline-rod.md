@@ -103,6 +103,7 @@ strip: at 50–70″ the wall must stay under about 0.029–0.038″, and at
 | Tip-top | Too small; use 4.5/64″ (above) |
 | "Vertical groove" column | The prototype's section tables give a groove depth of 0.866 × strip height. A 60° form groove takes the strip's full height, so **set the form to F2F ÷ 2**. At 0.866 × that, the strips would plane 13% thin |
 | Hollow walls | Leave no cavity as written (above) |
+| Blunt tip | The [splice jig](/docs/woodworking/shop/splice-jig/) leaves a 0.030″ tip, which makes each bevel 0.72″ shorter than 24 × F2F. Decide whether the cut lengths grow or the ratio steepens **(derived)** |
 
 ## Next steps
 
