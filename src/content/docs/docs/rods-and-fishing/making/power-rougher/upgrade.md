@@ -21,7 +21,7 @@ The [machines surveyed](/docs/rods-and-fishing/making/power-rougher/machines-sur
 
 | Choice | Why | What was passed over |
 |---|---|---|
-| Two 60° double-angle cutters, touching | The space between their rims is a 60° valley, so one pass makes both faces and the apex | Router with one bit and several passes: simpler, but every strip is handled four to six times |
+| Two 60° double-angle cutters, touching | The space between their rims is a 60° valley, so one pass makes both faces and the apex | Router with one bit and several passes: simpler, but every strip is handled six to eight times (3 + 3 for tips and mids, 4 + 4 for butts: see the trips table on the main page) |
 | Flat bed, enamel down | The enamel is the reference for every strip size, with no grooved bed per size | V bed with the strip apex down |
 | Belt-driven arbor with a bearing each side of the cutters | DIY builders report vibration and runout from big cutters on router collets and long arbors | Router chamfer-bit stacks, which are also reported to be off 60° |
 | Zero-clearance insert | Supports the whole finished face right at the cut | A bed relieved under the cutter, reported to let the strip chatter |
