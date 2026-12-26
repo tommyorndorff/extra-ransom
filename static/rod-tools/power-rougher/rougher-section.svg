@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 850" width="1120" height="850" role="img" aria-label="Power rougher cross section">
+<title>Power rougher cross section</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .beyond{fill:#f8f3ea;stroke:#9a8a7a;stroke-width:1}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2;stroke-linejoin:round}
+  .hub{fill:#aab1bc;stroke:#2f3742;stroke-width:1.2}
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .raw{fill:none;stroke:#b3541e;stroke-width:1.1;stroke-dasharray:4 3}
+  .acetal{fill:#f4f1e6;stroke:#4a4433;stroke-width:1.2}
+  .rubber{fill:#59616b;stroke:#20242a;stroke-width:1.2}
+  .printed{fill:#bfe0cc;stroke:#1f5c3c;stroke-width:1.2}
+  .axis{stroke:#888;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+</style>
+<rect class="bg" width="1120" height="850"/>
+<text class="h" x="560.0" y="26.0" text-anchor="middle">Section across the bed, through the spindle axis</text>
+<text class="n" x="560.0" y="46.0" text-anchor="middle">set for h = 0.23″ (butt). The two cutter rims form the 60° valley; the strip lies enamel-down.</text>
+<rect class="wood" x="92.50" y="175.50" width="127.50" height="595.00"/>
+<rect class="hub" x="7.50" y="214.26" width="85.00" height="323.00"/>
+<rect class="wood" x="900.00" y="175.50" width="127.50" height="595.00"/>
+<rect class="hub" x="1027.50" y="214.26" width="85.00" height="323.00"/>
+<rect class="hub" x="7.50" y="290.76" width="1105.00" height="170.00"/>
+<rect class="steel" x="220.00" y="237.64" width="255.00" height="276.25"/>
+<rect class="steel" x="645.00" y="237.64" width="255.00" height="276.25"/>
+<line class="axis" x1="-1.0" y1="375.8" x2="1121.0" y2="375.8"/>
+<rect class="face" x="305.00" y="668.50" width="510.00" height="76.50"/>
+<polygon class="acetal" points="305.0,575.0 497.6,575.0 517.5,609.5 537.4,575.0 582.6,575.0 602.5,609.5 622.4,575.0 815.0,575.0 815.0,660.0 305.0,660.0"/>
+<polygon class="steel" points="560.0,535.9 517.5,609.5 475.0,535.9 475.0,375.8 560.0,375.8"/>
+<polygon class="steel" points="560.0,535.9 602.5,609.5 645.0,535.9 645.0,375.8 560.0,375.8"/>
+<polygon class="strip" points="537.4,575.0 560.0,535.9 582.6,575.0"/>
+<line class="ext" x1="220.0" y1="141.5" x2="220.0" y2="175.5"/>
+<line class="ext" x1="900.0" y1="141.5" x2="900.0" y2="175.5"/>
+<line class="dim" x1="220.0" y1="141.5" x2="900.0" y2="141.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="560.0" y="136.5" text-anchor="middle">4″ between cheeks</text>
+<line class="ext" x1="305.0" y1="796.0" x2="305.0" y2="745.0"/>
+<line class="ext" x1="815.0" y1="796.0" x2="815.0" y2="745.0"/>
+<line class="dim" x1="305.0" y1="796.0" x2="815.0" y2="796.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="560.0" y="811.0" text-anchor="middle">3″ bed</text>
+<line class="ext" x1="475.0" y1="205.8" x2="475.0" y2="288.6"/>
+<line class="ext" x1="645.0" y1="205.8" x2="645.0" y2="288.6"/>
+<line class="dim" x1="475.0" y1="205.8" x2="645.0" y2="205.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="560.0" y="200.8" text-anchor="middle">two ½″ cutters</text>
+<line class="ext" x1="566.8" y1="553.5" x2="789.5" y2="631.1"/>
+<text class="n" x="792.5" y="635.1" text-anchor="start">strip, apex up</text>
+<line class="ext" x1="509.0" y1="592.5" x2="330.5" y2="631.1"/>
+<text class="n" x="327.5" y="635.1" text-anchor="end">tips run in slots in the insert</text>
+<line class="ext" x1="624.6" y1="537.3" x2="806.5" y2="129.3"/>
+<text class="n" x="809.5" y="133.3" text-anchor="start">Ø2.75″ 60° double-angle cutter</text>
+<line class="ext" x1="356.0" y1="237.6" x2="305.0" y2="129.3"/>
+<text class="n" x="302.0" y="133.3" text-anchor="end">Ø1.625″ spacer</text>
+<line class="ext" x1="67.0" y1="214.3" x2="67.0" y2="129.3"/>
+<text class="n" x="67.0" y="133.3" text-anchor="middle">flange bearing</text>
+<text class="n" x="560.0" y="835.0" text-anchor="middle">Axis height over the bed = 0.942″ + h. Cheeks and bed cut short here; see the side view.</text>
+</svg>

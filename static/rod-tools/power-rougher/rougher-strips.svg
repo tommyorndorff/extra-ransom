@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 610" width="1140" height="610" role="img" aria-label="Power rougher cut at three strip sizes">
+<title>Power rougher cut at three strip sizes</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+
+<style>
+  .beyond{fill:#f8f3ea;stroke:#9a8a7a;stroke-width:1}
+  .steel{fill:#c9ced6;stroke:#2f3742;stroke-width:1.2;stroke-linejoin:round}
+  .hub{fill:#aab1bc;stroke:#2f3742;stroke-width:1.2}
+  .strip{fill:#e9d48a;stroke:#6d5410;stroke-width:1.3;stroke-linejoin:round}
+  .raw{fill:none;stroke:#b3541e;stroke-width:1.1;stroke-dasharray:4 3}
+  .acetal{fill:#f4f1e6;stroke:#4a4433;stroke-width:1.2}
+  .rubber{fill:#59616b;stroke:#20242a;stroke-width:1.2}
+  .printed{fill:#bfe0cc;stroke:#1f5c3c;stroke-width:1.2}
+  .axis{stroke:#888;stroke-width:.8;stroke-dasharray:9 3 2 3;fill:none}
+</style>
+<rect class="bg" width="1140" height="610"/>
+<text class="h" x="570.0" y="26.0" text-anchor="middle">The cut at each insert size</text>
+<text class="n" x="570.0" y="46.0" text-anchor="middle">dashed: incoming strip (0.30″ × 0.28″, assumed). Everything outside the yellow triangle is chips.</text>
+<clipPath id="c0"><rect x="25" y="100" width="350" height="430"/></clipPath><g clip-path="url(#c0)">
+<polygon class="acetal" points="-172.0,300.0 -70.6,300.0 45.0,500.3 160.6,300.0 239.4,300.0 355.0,500.3 470.6,300.0 572.0,300.0 572.0,579.0 -172.0,579.0"/>
+<polygon class="steel" points="200.0,231.8 45.0,500.3 -110.0,231.8 -110.0,39.6 200.0,39.6"/>
+<polygon class="steel" points="200.0,231.8 355.0,500.3 510.0,231.8 510.0,39.6 200.0,39.6"/>
+<polygon class="strip" points="160.6,300.0 200.0,231.8 239.4,300.0"/>
+<rect class="raw" x="107.00" y="126.40" width="186.00" height="173.60"/>
+</g>
+<text class="h" x="200.0" y="82.0" text-anchor="middle">tip: h = 0.11″</text>
+<line class="ext" x1="160.6" y1="548.0" x2="160.6" y2="300.0"/>
+<line class="ext" x1="239.4" y1="548.0" x2="239.4" y2="300.0"/>
+<line class="dim" x1="160.6" y1="548.0" x2="239.4" y2="548.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="200.0" y="563.0" text-anchor="middle">face 0.127″</text>
+<line class="ext" x1="51.2" y1="300.0" x2="200.0" y2="300.0"/>
+<line class="ext" x1="51.2" y1="231.8" x2="200.0" y2="231.8"/>
+<line class="dim" x1="51.2" y1="300.0" x2="51.2" y2="231.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(45.2,265.9) rotate(-90)" text-anchor="middle">0.11″</text>
+<clipPath id="c1"><rect x="395" y="100" width="350" height="430"/></clipPath><g clip-path="url(#c1)">
+<polygon class="acetal" points="198.0,300.0 320.9,300.0 415.0,463.1 509.1,300.0 630.9,300.0 725.0,463.1 819.1,300.0 942.0,300.0 942.0,579.0 198.0,579.0"/>
+<polygon class="steel" points="570.0,194.6 415.0,463.1 260.0,194.6 260.0,39.6 570.0,39.6"/>
+<polygon class="steel" points="570.0,194.6 725.0,463.1 880.0,194.6 880.0,39.6 570.0,39.6"/>
+<polygon class="strip" points="509.1,300.0 570.0,194.6 630.9,300.0"/>
+<rect class="raw" x="477.00" y="126.40" width="186.00" height="173.60"/>
+</g>
+<text class="h" x="570.0" y="82.0" text-anchor="middle">mid: h = 0.17″</text>
+<line class="ext" x1="509.1" y1="548.0" x2="509.1" y2="300.0"/>
+<line class="ext" x1="630.9" y1="548.0" x2="630.9" y2="300.0"/>
+<line class="dim" x1="509.1" y1="548.0" x2="630.9" y2="548.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="570.0" y="563.0" text-anchor="middle">face 0.196″</text>
+<line class="ext" x1="421.2" y1="300.0" x2="570.0" y2="300.0"/>
+<line class="ext" x1="421.2" y1="194.6" x2="570.0" y2="194.6"/>
+<line class="dim" x1="421.2" y1="300.0" x2="421.2" y2="194.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(415.2,247.3) rotate(-90)" text-anchor="middle">0.17″</text>
+<clipPath id="c2"><rect x="765" y="100" width="350" height="430"/></clipPath><g clip-path="url(#c2)">
+<polygon class="acetal" points="568.0,300.0 712.3,300.0 785.0,425.9 857.7,300.0 1022.3,300.0 1095.0,425.9 1167.7,300.0 1312.0,300.0 1312.0,579.0 568.0,579.0"/>
+<polygon class="steel" points="940.0,157.4 785.0,425.9 630.0,157.4 630.0,39.6 940.0,39.6"/>
+<polygon class="steel" points="940.0,157.4 1095.0,425.9 1250.0,157.4 1250.0,39.6 940.0,39.6"/>
+<polygon class="strip" points="857.7,300.0 940.0,157.4 1022.3,300.0"/>
+<rect class="raw" x="847.00" y="126.40" width="186.00" height="173.60"/>
+</g>
+<text class="h" x="940.0" y="82.0" text-anchor="middle">butt: h = 0.23″</text>
+<line class="ext" x1="857.7" y1="548.0" x2="857.7" y2="300.0"/>
+<line class="ext" x1="1022.3" y1="548.0" x2="1022.3" y2="300.0"/>
+<line class="dim" x1="857.7" y1="548.0" x2="1022.3" y2="548.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="940.0" y="563.0" text-anchor="middle">face 0.266″</text>
+<line class="ext" x1="791.2" y1="300.0" x2="940.0" y2="300.0"/>
+<line class="ext" x1="791.2" y1="157.4" x2="940.0" y2="157.4"/>
+<line class="dim" x1="791.2" y1="300.0" x2="791.2" y2="157.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(785.2,228.7) rotate(-90)" text-anchor="middle">0.23″</text>
+<text class="n" x="570.0" y="595.0" text-anchor="middle">The insert carries the whole finished face right up to the cutting edges. Each size needs its own insert, plunged at its own setting.</text>
+</svg>
