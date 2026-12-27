@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 924" width="968" height="924" role="img" aria-label="Plan of the closet alcove cabinet with door swings">
+<title>Plan of the closet alcove cabinet with door swings</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .grey{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .ply{fill:#efd9b6;stroke:#4a3320;stroke-width:1.2}
+  .fill{fill:#e1bf8c;stroke:#4a3320;stroke-width:1.2}
+  .door{fill:#f6f0e2;stroke:#4a3320;stroke-width:1.4}
+  .doorg{fill:none;stroke:#8a6a3a;stroke-width:1.2;stroke-dasharray:5 3}
+  .sw{fill:#b03a2e;stroke:#6e1f17;stroke-width:1}
+  .case{fill:#ffffff;stroke:#4a3320;stroke-width:1.2}
+  .white{fill:#f4f4f4;stroke:#888;stroke-width:1.2}
+  .arc{fill:none;stroke:#1f5fa8;stroke-width:1.2;stroke-dasharray:6 3}
+  .bin{fill:#cfe0f0;stroke:#1f5fa8;stroke-width:1.1}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+  .ok{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#2e7d32}
+</style><rect class="bg" width="968" height="924"/>
+<text class="h" x="484.0" y="26.0" text-anchor="middle">Plan: the cabinet, its doors and what they swing past (seen from above)</text>
+<text class="n" x="484.0" y="46.0" text-anchor="middle">back wall at the top, the room below; doors solid when closed, dashed when open</text>
+<rect class="grey" x="18.00" y="58.00" width="924.00" height="22.00"/>
+<rect class="grey" x="18.00" y="80.00" width="22.00" height="660.00"/>
+<text class="n" x="37.0" y="758.0" text-anchor="start">left wall</text>
+<rect class="wood" x="40.00" y="80.00" width="16.50" height="660.00"/>
+<rect class="wood" x="40.00" y="80.00" width="902.00" height="16.50"/>
+<rect class="sw" x="40.00" y="357.75" width="9.90" height="60.50"/>
+<rect class="wood" x="40.00" y="608.00" width="16.50" height="132.00"/>
+<text class="n" x="57.9" y="392.0" text-anchor="start">switch plate, 14″ out (centre)</text>
+<text class="n" x="64.5" y="634.4" text-anchor="start">casing from 24″ out</text>
+<rect class="white" x="656.00" y="80.00" width="176.00" height="220.00"/>
+<text class="n" x="744.0" y="190.0" text-anchor="middle">white unit</text>
+<text class="n" x="744.0" y="204.0" text-anchor="middle">panel front 10″ out</text>
+<rect class="ply" x="73.00" y="80.00" width="15.62" height="244.75"/>
+<rect class="ply" x="637.63" y="80.00" width="15.62" height="244.75"/>
+<rect class="ply" x="88.62" y="80.00" width="549.01" height="5.50"/>
+<rect class="fill" x="40.00" y="309.13" width="33.00" height="15.62"/>
+<text class="n" x="110.6" y="146.0" text-anchor="start">case interior (shelves)</text>
+<text class="n" x="48.4" y="303.1" text-anchor="start">filler</text>
+<rect class="door" x="74.76" y="326.12" width="286.99" height="16.50"/>
+<rect class="door" x="364.50" y="326.12" width="286.99" height="16.50"/>
+<polygon class="doorg" points="74.8,326.1 277.7,529.1 266.0,540.7 63.1,337.8"/>
+<polygon class="doorg" points="74.8,326.1 73.3,613.1 56.8,613.0 58.3,326.0"/>
+<polygon class="doorg" points="651.5,326.1 448.6,529.1 460.2,540.7 663.2,337.8"/>
+<polygon class="doorg" points="651.5,326.1 651.5,613.1 668.0,613.1 668.0,326.1"/>
+<polygon class="doorg" points="651.5,326.1 749.6,595.8 765.1,590.2 667.0,320.5"/>
+<path class="arc" d="M361.8,326.1 A287.0,287.0 0 0 1 73.3,613.1"/>
+<path class="arc" d="M364.5,326.1 A287.0,287.0 0 0 0 749.6,595.8"/>
+<text class="warn" x="206.8" y="669.3" text-anchor="start">left door stops at 90° (casing and wall), not 110°</text>
+<text class="ok" x="629.5" y="695.7" text-anchor="end">right door: full 110°, clear of the panel</text>
+<line class="ext" x1="74.8" y1="408.6" x2="74.8" y2="342.6"/>
+<line class="ext" x1="651.5" y1="408.6" x2="651.5" y2="342.6"/>
+<line class="dim" x1="74.8" y1="408.6" x2="651.5" y2="408.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="363.1" y="423.6" text-anchor="middle">two doors 13 1/16″ each, ⅛″ between</text>
+<line class="ext" x1="871.6" y1="80.0" x2="810.0" y2="80.0"/>
+<line class="ext" x1="871.6" y1="342.6" x2="810.0" y2="342.6"/>
+<line class="dim" x1="871.6" y1="80.0" x2="871.6" y2="342.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(865.6,211.3) rotate(-90)" text-anchor="middle">11.9375″ to the door fronts (limit 12″)</text>
+<line class="ext" x1="40.0" y1="806.0" x2="40.0" y2="740.0"/>
+<line class="ext" x1="656.0" y1="806.0" x2="656.0" y2="740.0"/>
+<line class="dim" x1="40.0" y1="806.0" x2="656.0" y2="806.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="348.0" y="801.0" text-anchor="middle">gap 28″ at the back: filler 1 ½″ + case 26 ⅜″ + ⅛″</text>
+<text class="n" x="484.0" y="880.0" text-anchor="middle">Switch clearance to the door front: 0.69″ if the plate is centred on 14″, 2.06″ if 14″ is its near edge.</text>
+<text class="n" x="484.0" y="898.0" text-anchor="middle">At 90° the left door's slab is 0.83″ off the wall; the right door at 110° clears the panel by 0.93″. Pivot points are (est.).</text>
+</svg>
