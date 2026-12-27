@@ -17,6 +17,7 @@ Things for the house, the yard and the porch: the barrel sauna, water filtration
 - [Water Filtration: Brevard and Black Mountain, NC](/docs/home-and-outdoors/water-filtration-brevard-black-mountain/) — what the two towns' water reports say and a whole-house plus kitchen-sink filter plan for two homes, with current prices
 - [Sonos Beam (Gen 2) Under-TV Hanger for an LG B6E](/docs/home-and-outdoors/sonos-beam-under-tv-mount/) — two printed straps that hang a Beam from the TV's bottom VESA screws, screwed into the Beam's back; STLs and generator
 - [Barn Lamp Shade: 3D-Printed, 12″ for a UNO Fitter](/docs/home-and-outdoors/barn-lamp-shade/) — parametric outdoor barn shade for a UNO-fitter socket, split into 9 pieces for a P1S; ASA recommended; STLs and generator script
+- [Skadis Organizers: 3D-Printed Hook-On Shelves](/docs/home-and-outdoors/skadis-organizers/) — a running list of printed organizers that hang on a Skadis pegboard by their own hooks, a 105 mm round shelf and a lid holder so far; STLs, sizes and open questions
 
 ## Pickleball
 
