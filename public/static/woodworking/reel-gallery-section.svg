@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 427" width="578" height="427" role="img" aria-label="Section through the fly reel gallery">
+<title>Section through the fly reel gallery</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .fk{fill:#2e9e6b;stroke:#14543a;stroke-width:1.2}
+  .fk2{fill:#9ad6b9;stroke:#14543a;stroke-width:1.1}
+  .reel{fill:#dfe3e8;stroke:#5a6470;stroke-width:1.3}
+  .frame{fill:#cfd4da;stroke:#5a6470;stroke-width:1.3}
+  .knob{fill:#aab2bb;stroke:#4b5560;stroke-width:1.2}
+  .spool{fill:#e3e7ec;stroke:#5a6470;stroke-width:1.1}
+  .felt{fill:#c9a9a0;stroke:#8a6a60;stroke-width:1}
+  .lab{fill:#f4f0e6;stroke:#6a5a4a;stroke-width:1}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
+  .wall{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .cl1{fill:#8a5a36;stroke:#4a3320;stroke-width:1.1}
+  .cl2{fill:#c9a066;stroke:#4a3320;stroke-width:1.1}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+</style><rect class="bg" width="578" height="427"/>
+<text class="h" x="289.0" y="24.0" text-anchor="middle">Side section (wall at the left) and the fork's pocket enlarged</text>
+<rect class="wall" x="36.00" y="57.60" width="12.00" height="319.92"/>
+<rect class="wood" x="57.00" y="69.60" width="5.64" height="295.92"/>
+<rect class="wood" x="62.64" y="69.60" width="42.00" height="5.64"/>
+<rect class="wood" x="62.64" y="359.88" width="42.00" height="5.64"/>
+<rect class="wood" x="62.64" y="291.24" width="42.00" height="5.64"/>
+<polygon class="cl1" points="48.0,90.6 57.0,99.6 57.0,111.6 48.0,111.6"/>
+<polygon class="cl2" points="48.0,90.6 57.0,99.6 57.0,78.6 48.0,78.6"/>
+<rect class="cl2" x="48.00" y="344.52" width="9.00" height="21.00"/>
+<polygon class="fk" points="65.6,83.6 90.2,83.6 90.2,78.4 87.8,78.4 87.8,80.6 75.8,80.6 75.8,78.4 65.6,78.4"/>
+<rect class="fk" x="62.64" y="78.39" width="3.00" height="17.25"/>
+<rect class="knob" x="78.24" y="78.84" width="7.20" height="1.80"/>
+<rect class="frame" x="79.44" y="80.64" width="4.80" height="6.00"/>
+<rect class="reel" x="72.84" y="86.64" width="18.00" height="52.50"/>
+<rect class="knob" x="66.84" y="108.27" width="6.00" height="9.24"/>
+<rect class="knob" x="90.84" y="109.29" width="9.00" height="7.20"/>
+<rect class="lab" x="62.64" y="140.22" width="3.00" height="6.00"/>
+<polygon class="fk" points="65.6,155.6 90.2,155.6 90.2,150.4 87.8,150.4 87.8,152.6 75.8,152.6 75.8,150.4 65.6,150.4"/>
+<rect class="fk" x="62.64" y="150.39" width="3.00" height="17.25"/>
+<rect class="knob" x="78.24" y="150.84" width="7.20" height="1.80"/>
+<rect class="frame" x="79.44" y="152.64" width="4.80" height="6.00"/>
+<rect class="reel" x="72.84" y="158.64" width="18.00" height="52.50"/>
+<rect class="knob" x="66.84" y="180.27" width="6.00" height="9.24"/>
+<rect class="knob" x="90.84" y="181.29" width="9.00" height="7.20"/>
+<rect class="lab" x="62.64" y="212.22" width="3.00" height="6.00"/>
+<polygon class="ghost" points="65.6,227.6 90.2,227.6 90.2,222.4 87.8,222.4 87.8,224.6 75.8,224.6 75.8,222.4 65.6,222.4"/>
+<rect class="ghost" x="62.64" y="222.39" width="3.00" height="17.25"/>
+<line class="ext" x1="48.0" y1="389.5" x2="48.0" y2="367.5"/>
+<line class="ext" x1="104.6" y1="389.5" x2="104.6" y2="367.5"/>
+<line class="dim" x1="48.0" y1="389.5" x2="104.6" y2="389.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="76.3" y="404.5" text-anchor="middle">4.72″ off the wall</text>
+<line class="ext" x1="62.6" y1="47.6" x2="62.6" y2="67.6"/>
+<line class="ext" x1="104.6" y1="47.6" x2="104.6" y2="67.6"/>
+<line class="dim" x1="62.6" y1="47.6" x2="104.6" y2="47.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="83.6" y="42.6" text-anchor="middle">clear depth 3 ½″</text>
+<line class="ext" x1="132.6" y1="75.2" x2="106.6" y2="75.2"/>
+<line class="ext" x1="132.6" y1="147.2" x2="106.6" y2="147.2"/>
+<line class="dim" x1="132.6" y1="75.2" x2="132.6" y2="147.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(146.6,111.2) rotate(-90)" text-anchor="middle">row pitch 6″</text>
+<text class="n" x="48.0" y="413.5" text-anchor="start">wall cleat dark, case cleat light; the pair sets the case 3/4″ off the wall</text>
+<rect class="frame" x="249.04" y="108.00" width="22.40" height="28.00"/>
+<polygon class="fk" points="184.6,122.0 299.4,122.0 299.4,97.5 288.2,97.5 288.2,108.0 232.2,108.0 232.2,97.5 184.6,97.5"/>
+<rect class="fk" x="170.64" y="97.50" width="14.00" height="80.50"/>
+<rect class="knob" x="243.44" y="99.60" width="33.60" height="8.40"/>
+<rect class="reel" x="218.24" y="136.00" width="84.00" height="56.00"/>
+<line class="ext" x1="232.2" y1="214.0" x2="232.2" y2="194.0"/>
+<line class="ext" x1="288.2" y1="214.0" x2="288.2" y2="194.0"/>
+<line class="dim" x1="232.2" y1="214.0" x2="288.2" y2="214.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="260.2" y="229.0" text-anchor="middle">pocket 1″</text>
+<line class="ext" x1="170.6" y1="200.0" x2="170.6" y2="180.0"/>
+<line class="ext" x1="184.6" y1="200.0" x2="184.6" y2="180.0"/>
+<line class="dim" x1="170.6" y1="200.0" x2="184.6" y2="200.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="177.6" y="215.0" text-anchor="middle">plate ¼″</text>
+<line class="ext" x1="327.4" y1="108.0" x2="301.4" y2="108.0"/>
+<line class="ext" x1="327.4" y1="122.0" x2="301.4" y2="122.0"/>
+<line class="dim" x1="327.4" y1="108.0" x2="327.4" y2="122.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(341.4,115.0) rotate(-90)" text-anchor="middle">arm ¼″</text>
+<line class="ext" x1="365.4" y1="97.5" x2="301.4" y2="97.5"/>
+<line class="ext" x1="365.4" y1="108.0" x2="301.4" y2="108.0"/>
+<line class="dim" x1="365.4" y1="97.5" x2="365.4" y2="108.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(379.4,102.8) rotate(-90)" text-anchor="middle">lip 3/16″</text>
+<text class="n" x="170.6" y="41.5" text-anchor="start">Enlarged: the foot (0.15″) rests in the pocket, the stem hangs between the arms.</text>
+<text class="n" x="170.6" y="57.5" text-anchor="start">To remove a reel, lift the foot ¼″ over the lip and pull it forward.</text>
+</svg>
