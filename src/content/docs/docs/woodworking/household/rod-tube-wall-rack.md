@@ -4,11 +4,11 @@ sidebar:
   order: 49
 ---
 
-A **proposed** wall rack for rod tubes lying flat, **two deep**: two upright plywood rails, each with nine slots cut into its front edge, hung on one French cleat screwed into the studs. It holds **18 tubes**, 9 levels of a front tube and a rear tube, in a 48″-wide garage-wall zone under the door track. **Designed, not built**, and the wall numbers are read off a photo, so measure before you cut.
+A **proposed** wall rack for rod tubes lying flat, **two deep**: two rails of **3D-printed modules** screwed to plywood backers, hung on one French cleat screwed into the studs. Each module is one sloped finger that forms the floor of one slot, so five slots take six modules. It holds **10 tubes** (5 levels of a front tube and a rear tube) in a 48″-wide garage-wall zone, and only the backers are cut from plywood. **Designed, not built**, and the wall numbers are read off a photo, so measure before you print.
 
-> **Garage warning.** The tubes keep dust off, not heat. Swings of heat and humidity in a garage are hard on cane rods and on ferrule cement, so treat this as storage for tubes that are used often, and keep a rod you care about indoors.
+> **Garage warning.** The tubes keep dust off, not heat. Swings of heat and humidity in a garage are hard on cane rods and on ferrule cement, so treat this as storage for tubes that are used often, and keep a rod you care about indoors. Heat is also why the modules are **ASA or PETG, never PLA**.
 
-Labels: **(stated)** from the owner, **(est.)** read off the owner's photo (scaled by an 80″ door) or assumed, **(chosen)** a design decision, **(derived)** worked out from those.
+Labels: **(stated)** from the owner, **(est.)** read off the owner's photo (scaled by an 80″ door) or assumed, **(chosen)** a design decision, **(derived)** worked out from those. Everything you buy, drill or measure is in inches and screw gauge numbers; only the printable file is in millimetres, because slicers read millimetres.
 
 ## The space
 
@@ -18,77 +18,144 @@ Labels: **(stated)** from the owner, **(est.)** read off the owner's photo (scal
 | Height of the zone | about **53″ to 96″** above the floor, 43″ **(est.)** |
 | Above the door trim | the wall runs on about 17″ further right, at about 83″ to 96″ **(est.)**; not needed here |
 | Garage-door track | along the top of the zone; its underside is about 96″ **(est.)**; **how far it sticks out is unknown, so measure it and its underside height 9¼″ out from the wall** |
+| Doorbell | a black button about 36″ from the tool wall, its top about 57″ up **(est.)**; the stack is hung from **58″**, above it |
 | Wall | painted drywall; studs assumed **16″ on centre** (not stated: find them) |
 
 ## The idea in a paragraph
 
-Each slot is a channel **3¼″ wide and 6½″ long** (the biggest cap is 3.00″, and two tubes end to end take 6.0″). The channel's floor **falls toward the wall at 12°**, so the mouth is the high end: a tube that goes in rolls back to the end of the slot and cannot roll out. Two tubes fit end to end, a rear tube against the end of the slot and a front tube against it. **The rear tube can only come out after the front one** (accepted). The rails stand 24″ apart, so a 45½″ tube overhangs each rail by 10¾″ and a 32″ tube by 4″.
+Each slot is a channel **3¼″ wide and 6½″ long** (the biggest cap is 3.00″, and two tubes end to end take 6.0″). The channel's floor **falls toward the wall at 12°**, so the mouth is the high end: a tube that goes in rolls back to the end of the slot and cannot roll out. Two tubes fit end to end, a rear tube against the end of the slot and a front tube against it. **The rear tube can only come out after the front one.** A printed **module** is a back strip with one finger; stacked, the strips butt and each finger is the floor of its own slot and the ceiling of the slot below. Five slots need six modules per rail, twelve in all, **all the same part**.
 
-[![The wall zone, with two rails, nine levels and tubes of both lengths](/static/woodworking/rod-tube-wall-rack-layout.svg)](/static/woodworking/rod-tube-wall-rack-layout.svg)
+[![The wall zone, with two rails, five levels and tubes of both lengths](/static/woodworking/rod-tube-wall-rack-layout.svg?v=20261226)](/static/woodworking/rod-tube-wall-rack-layout.svg?v=20261226)
 
-[![One rail in side view: nine angled slots with two tubes each, and a close-up of the top two](/static/woodworking/rod-tube-wall-rack-rail.svg)](/static/woodworking/rod-tube-wall-rack-rail.svg)
+[![One rail in side view: six printed modules in alternating colours on a plywood backer, with a close-up of the top two](/static/woodworking/rod-tube-wall-rack-rail.svg?v=20261226)](/static/woodworking/rod-tube-wall-rack-rail.svg?v=20261226)
 
-[![Plan view of the rails, cleat and tubes, with a section through the French cleat](/static/woodworking/rod-tube-wall-rack-plan.svg)](/static/woodworking/rod-tube-wall-rack-plan.svg)
+[![One printed module: the back strip, the sloped finger, the two pilot holes and the back face](/static/woodworking/rod-tube-wall-rack-module.svg?v=20261226)](/static/woodworking/rod-tube-wall-rack-module.svg?v=20261226)
 
-Regenerate with `python3 tools/woodworking/rod_tube_wall_rack_drawings.py`.
+[![The backer seen from the back, with every screw height, the cleat and the spacer](/static/woodworking/rod-tube-wall-rack-backer.svg?v=20261226)](/static/woodworking/rod-tube-wall-rack-backer.svg?v=20261226)
+
+[![Plan view of the rails, cleat and tubes, with a section through the French cleat](/static/woodworking/rod-tube-wall-rack-plan.svg?v=20261226)](/static/woodworking/rod-tube-wall-rack-plan.svg?v=20261226)
+
+Regenerate the drawings with `python3 tools/woodworking/rod_tube_wall_rack_drawings.py` and the part with `python3 public/static/woodworking-3d/generate_rod_tube_rack_module_stl.py`.
 
 ## Numbers
 
 | Item | Value |
 |---|---|
 | Tubes | 9′ 4-piece **31.98″** long with **3.00″** caps; 7′ 2-piece **45.48″** long with **2.75″** caps (from the [fiberglass tube page](/docs/rods-and-fishing/making/accessories/fiberglass-rod-tube/)) **(stated)** |
+| Tubes held | **10**, five levels two deep **(stated)** |
 | Slot | 3¼″ wide (largest cap + ¼″), 6½″ long, **12°** **(chosen)**; mouth opening 3⁵⁄₁₆″ measured straight up **(derived)** |
-| Wood between slots | ⅝″ measured square to the floor **(chosen)**; 3 15⁄16″ pitch up the rail **(derived)** |
-| Rail plate | ¾″ plywood (0.71″ **(est.)**, measure yours) × **7¾″** deep × **38¼″** tall, **9 slots** **(derived)** |
-| Backer | ¾″ plywood × 3½″ × 38¼″, with the rail plate standing on its face in a T **(chosen)** |
-| Depth of the rack | ¾″ cleat + ¹¹⁄₁₆″ backer + 7¾″ plate = **9³⁄₁₆″** from the wall **(derived)** |
-| Height | rails from 54″ to **92¼″** above the floor; **3¾″** under the track's estimated 96″ underside **(est.)**; the top tubes reach 90⅜″ **(derived)** |
-| Gap between tubes of neighbouring slots | **0.94″** for 3.00″ tubes; ⅜″ would do **(derived, asserted)** |
+| Finger (the wood between slots) | **¾″** square to the floor **(stated)**, ⁵⁄₈″ wide along the wall **(chosen)**; 25⁄32″ measured straight up at the front **(derived)** |
+| Pitch | **4³⁄₃₂″** up the rail, one module's height **(derived)** |
+| Module | ⁵⁄₈″ × **7¾″** deep × 4³⁄₃₂″ tall; strip 1″ deep **(chosen)**; **6 per rail, 12 in all** |
+| Stack of modules | **24⁹⁄₁₆″** tall, 58″ to 82⁹⁄₁₆″ above the floor **(est.)**; the lowest slot corner is 29⁄32″ above the stack's bottom edge |
+| Backer | ¾″ plywood (0.71″ **(est.)**, measure yours) or a 1 × 4 hardwood board, 3½″ × **27⁹⁄₁₆″**: the stack plus 3″ above it for the cleat **(chosen)** |
+| Depth of the rack | ¾″ cleat + ¹¹⁄₁₆″ backer + 7¾″ module = **9³⁄₁₆″** from the wall **(derived)** |
+| Height | backers from 58″ to **85⁹⁄₁₆″** above the floor; **10″** under the track's estimated 96″ underside **(est.)**; the top tubes reach 79³⁄₁₆″ **(derived)** |
+| Gap between tubes of neighbouring slots | **1.09″** for 3.00″ tubes; ⅜″ would do **(derived, asserted)** |
 | The rear tube's back | 2.8″ from the wall, so it clears the cleat **(derived)** |
 | Rail spacing | **24″** centre to centre **(chosen)** |
 | Spare in the zone | the 45½″ tube leaves **1¼″** at each end when centred **(derived)** |
-| Where the rails can sit | the cleat lets the pair slide; the left rail's centre can be anywhere from **4¾″ to 19¼″** off the tool wall (its left edge **3″ to 17½″**), keeping the long tube ½″ from each wall and its middle 4″ inside both rails. Centred is 10¼″ off the tool wall **(derived)** |
+| Where the rails can sit | the cleat lets the pair slide; the left rail's centre can be anywhere from **4¾″ to 19¼″** off the tool wall (its left edge **3″ to 17½″**), keeping the long tube ½″ from each wall and its middle 4″ inside both rails. Centred is 12″ off the tool wall, which puts the right backer over the doorbell's height: it clears it by 1″ because the stack starts at 58″ **(derived)** |
 
 ### Levels and tubes
 
-| Levels | Tubes | Rail height |
-|---|---|---|
-| 3 | 6 | 14½″ |
-| 4 | 8 | 18½″ |
-| 5 | 10 | 22½″ |
-| 6 | 12 | 26½″ |
-| 7 | 14 | 30¼″ |
-| 8 | 16 | 34¼″ |
-| **9** | **18** | **38¼″** (what fits under the track) |
+| Levels | Tubes | Modules per rail | Modules to print | Stack height |
+|---|---|---|---|---|
+| 3 | 6 | 4 | 8 | 16⅜″ |
+| 4 | 8 | 5 | 10 | 20⁷⁄₁₆″ |
+| **5** | **10** | **6** | **12** | **24⁹⁄₁₆″** (the build) |
+| 6 | 12 | 7 | 14 | 28⅝″ (the most that fits under the track from 58″) |
 
-If you need fewer tubes, cut the rails shorter and hang them lower, away from the track. Each rail's bottom slot starts 1″ above its bottom edge.
+**A ten-module version:** leave the top module off each rail. The top slot then has no ceiling, but a tube can't fall out of a slot whose floor slopes toward the wall, and it saves two prints (about 0.8 kg of filament in all instead of about 1.0 kg). The backer stays the same length.
 
 ### Slot positions
 
-Heights are measured up from the **bottom of the rail**. "Mouth" is at the plate's front edge; the slot's inner end is 1¹¹⁄₁₆″ in from the back edge at its lowest corner.
+Heights are measured up from the **bottom edge of the stack** (the backer's bottom edge). "Mouth" is at the module's front edge; the slot's lowest inner corner is 1¹¹⁄₁₆″ in from the module's back face.
 
 | Slot | Floor at the mouth | Ceiling at the mouth | Lowest point of the inner end |
 |---|---|---|---|
-| 1 | 2.29″ | 5.61″ | 1.00″ |
-| 2 | 6.23″ | 9.55″ | 4.94″ |
-| 3 | 10.16″ | 13.49″ | 8.87″ |
-| 4 | 14.10″ | 17.42″ | 12.81″ |
-| 5 | 18.04″ | 21.36″ | 16.74″ |
-| 6 | 21.97″ | 25.29″ | 20.68″ |
-| 7 | 25.91″ | 29.23″ | 24.62″ |
-| 8 | 29.84″ | 33.17″ | 28.55″ |
-| 9 | 33.78″ | 37.10″ | 32.49″ |
+| 1 | 2.20″ | 5.52″ | 0.91″ |
+| 2 | 6.29″ | 9.61″ | 5.00″ |
+| 3 | 10.38″ | 13.70″ | 9.09″ |
+| 4 | 14.47″ | 17.79″ | 13.18″ |
+| 5 | 18.56″ | 21.88″ | 17.27″ |
+
+## The module
+
+[`rod_tube_rack_module.stl`](/static/woodworking-3d/rod_tube_rack_module.stl) · print **12** (or 10) · [generator](/static/woodworking-3d/generate_rod_tube_rack_module_stl.py)
+
+![Side view of one module as modelled](/static/woodworking-3d/previews/rod_tube_rack_module.png)
+
+The STL is 7.75″ × 4.09″ × 0.625″ in millimetres (197 × 104 × 16 mm), so it fits any ordinary bed. The generator checks that it is **one watertight body**, that the strip is exactly one pitch tall with equal top and bottom widths (so modules butt), that the finger is ¾″ thick square to the floor, and that the two blind pilot holes are where the drilling table says.
+
+| Setting | Value |
+|---|---|
+| Material | **ASA or PETG.** Not PLA: it creeps and softens in a hot garage. |
+| Orientation | the plate flat on the bed, the 5/8″ dimension up; **no supports** |
+| Walls | **6**: the walls carry the finger's bending, so don't drop this |
+| Infill | about **40%** |
+| Layers | 0.2 mm |
+| Mass | about **80 g** each at those settings, 135 g solid in PETG (ASA is about 16% lighter) **(est.)**; **about 1.0 kg for 12** |
+| Time | about 3 to 5 hours each, so 40 to 60 hours for the set **(est.)** |
+
+**Print one first.** Screw it to a scrap of backer with two #8 screws (below), and hang **25 lb** from the finger's front tip. If it holds with no more than a hair of sag, print the other eleven. If the upper screw pulls out of the plastic, see *Screws*.
+
+## Is the finger strong enough?
+
+Each finger is a short cantilever, ⁵⁄₈″ wide and ¾″ high, carrying two tubes at about 1½″ and 4½″ along its floor. A 3-lb tube **(est.)** is shared by two rails, so one finger carries **1½ lb per tube**.
+
+| Item | Value |
+|---|---|
+| Bending moment at the root | 8.8 lb·in **(derived)** |
+| Section | six walls of 0.42 mm on a ⁵⁄₈″ × ¾″ finger leave a shell that carries **73%** of a solid finger's stiffness; the infill is ignored, so this is the conservative case **(derived)** |
+| Stress under the tubes | **about 206 psi** |
+| Strength used | printed PETG bent in the plane of its layers, **4,000 psi** **(est.)**: tensile is about 5,800 psi on a datasheet, derated for layer lines. Not looked up for your filament |
+| Margin | about **19×**; the script asserts at least 10× |
+| Sag at the finger tip | about **0.02″** with a modulus of about 1.5 GPa (2.2 × 10⁵ psi) **(est.)** |
+| Load at the tip that would break it | about **28 lb** **(est.)**; the script asserts at least 25 lb |
+
+Because the layers lie along the finger, the printed part is strongest in the direction it is loaded. **Print it the other way (standing on its strip) and the layers cross the finger, which is weak: don't.**
+
+The weak point is not the finger. **The upper screw is.** The tubes pull on it with about **5 lb** (the tubes put 12.9 lb·in on the joint, and the strip pivots about its bottom edge, 2.7″ below the upper screw), against a pull-out I guess at **40 lb** for a #8 screw 0.54″ into a 9/64″ pilot in PETG or ASA, an 8× margin **(est.; pull-test one)**. A hard yank at the finger's tip multiplies that by the lever: about **14 lb at the tip** would start to pull the upper screw out, well before the finger breaks. So the rule stays: **don't hang on the fingers, and don't use the rack as a hook.**
+
+## Screws
+
+**#8 × 1¼″ flat-head wood screws**, two per module, driven from the **back of the backer** through it and into a blind pilot printed in the module's strip. No other fastener is needed on the modules.
+
+| Item | Value |
+|---|---|
+| Screw | #8 × 1¼″ flat head (shank 0.164″, head 0.322″) |
+| Backer | ¾″ plywood is 0.71″ **(est.)** ⇒ **0.54″** of screw reaches the strip |
+| Pilot in the module | **9/64″**, blind, **⁵⁄₈″** deep (printed) |
+| Clearance in the backer | **11/64″**, countersunk for the flat head (drill 3/16″ if your marks are a hair off) |
+| Plastic left behind each pilot | 2.96″ (lower) and **0.67″** (upper, behind the slot's end wall); the script asserts at least 0.3″ |
+| Edge distance across the strip | 0.24″ each side of the pilot (⁵⁄₈″ strip) |
+
+**Why #8 and not #6.** A #6 has a 0.138″ shank against the #8's 0.164″, so for the same 0.54″ of engagement the #8 has about **18% more thread** in the plastic to grip (0.088 against 0.075 in², **(est.)**), its 9/64″ pilot still leaves 0.24″ each side in a ⁵⁄₈″ strip, and #8 × 1¼″ is as easy to buy. Use #6 only if you can't find #8.
+
+**Where they go** (two per module; heights are from the backer's bottom edge, on its centre line; the pilots are 9/16″ and 2 11/16″ up in each module):
+
+| Module | Lower screw | Upper screw |
+|---|---|---|
+| 1 | 0.550″ (9/16″) | 2.700″ (2 11/16″) |
+| 2 | 4.639″ (4 5/8″) | 6.789″ (6 25/32″) |
+| 3 | 8.729″ (8 23/32″) | 10.879″ (10 7/8″) |
+| 4 | 12.818″ (12 13/16″) | 14.968″ (14 31/32″) |
+| 5 | 16.907″ (16 29/32″) | 19.057″ (19 1/16″) |
+| 6 | 20.997″ (21″) | 23.147″ (23 5/32″) |
+
+Draw a **centre line** down the backer, mark the heights from its **bottom edge** with a tape, then drill 11/64″ from the back face and countersink. **Check:** each lower hole should be **4.089″** (a hair under 4 3/32″) above the one below it, and so should each upper hole. Assemble from the bottom: the first module goes flush with the backer's bottom edge, and each next module butts the one below it and is lined up flat against a straightedge before its screws go in. The 11/64″ holes allow almost no play, so if a hole is more than 1/32″ off, drill it out to 3/16″. If the upper screw pulls out in the load test, hand-drill a **third 9/64″ pilot at 3⅜″ up** in each module (about ½″ of plastic behind it) and add a screw there.
 
 ## Load and fixing
 
 | Item | Value |
 |---|---|
 | A loaded tube with its rod | about **3 lb** **(est.)** |
-| 18 tubes | 54 lb |
-| Two rails and the cleat | about 10 lb **(est.)** |
-| Total | about **64 lb** |
-| Pull-out at the cleat | about 10 lb **(est.)**: the load sits 5¾″ out from the wall on a lever about 35″ tall |
-| Cleat screws | **#10 × 3″ structural screws**, at least **4**, two into each stud; about 16 lb each at four screws, against a capacity of roughly 100 lb each **(est.)** |
+| 10 tubes | 30 lb |
+| Two rails (12 modules, 2 backers) and the cleat | about 8 lb **(est.)** |
+| Total | about **38 lb** |
+| Pull-out at the cleat | about 9 lb **(est.)**: the load sits 5¾″ out from the wall on a lever about 24″ tall |
+| Cleat screws | **#10 × 3″ structural screws**, at least **4**, two into each stud; about 9 lb each at four screws, against a capacity of roughly 100 lb each **(est.)** |
 
 Studs: a 44″ cleat crosses at least two studs at 16″ centres, usually three. **Find and mark them first.** A cleat on drywall alone would not carry this.
 
@@ -96,16 +163,15 @@ Studs: a 44″ cleat crosses at least two studs at 16″ centres, usually three.
 
 | Part | Qty | Size (T × W × L) | Material |
 |---|---|---|---|
-| Rail plate | 2 | 0.71″ × 7¾″ × 38¼″ | plywood; 9 slots cut in the front edge |
-| Backer | 2 | 0.71″ × 3½″ × 38¼″ | plywood |
+| Module | 12 | ⁵⁄₈″ × 7¾″ × 4³⁄₃₂″ | **printed**, ASA or PETG |
+| Backer | 2 | 0.71″ × 3½″ × 27⁹⁄₁₆″ | plywood, or a 1 × 4 board |
 | Wall cleat | 1 | ¾″ × 1¾″ × 44″ after a 45° rip | hardwood; the sloped face rises **away** from the wall |
-| Backer cleat | 2 | ¾″ × 1¾″ × 3½″ | hardwood; screwed to the back of each backer, 3⅜″ below its top |
-| Bottom spacer | 2 | ¾″ × 1¾″ × 3½″ | hardwood or plywood scrap |
-| Slot template | 1 | ¼″ MDF, about 6″ × 8½″ | MDF; one slot, with a stop block set to the pitch |
+| Backer cleat | 2 | ¾″ × 1¾″ × 3½″ | hardwood; bevel facing down and in |
+| Bottom spacer | 2 | ¾″ × 1¼″ × 3½″ | hardwood or plywood scrap |
 
-Rip a ¾″ × 3½″ × 44″ hardwood board down the middle at 45°: one half is the wall cleat, the other is cut into the two backer cleats and the two spacers. The rails and backers come from one 24″ × 48″ piece of plywood.
+Rip a ¾″ × 3½″ × 44″ hardwood board down the middle at 45°: one half is the wall cleat, the other is cut into the two backer cleats and the two spacers.
 
-**Dominos:** the rail plate's back edge joins the backer's face in a T. Use **4 × 20** Dominos, 7 per rail about 5½″ apart (14 in all), plus glue. A 5 × 30 would leave only 0.12″ of ply behind the mortise; the 4 × 20 leaves 0.32″. Screws from the back of the backer would also do.
+**Plywood is only the backer.** Any decent ¾″ hardwood plywood will do, or a 1 × 4 hardwood board: a 1 × 4 is 0.75″ thick, which leaves 0.50″ of screw in the plastic instead of 0.54″.
 
 ## Hardware and cost
 
@@ -113,35 +179,40 @@ Prices are **(est.)**, not checked.
 
 | Item | Qty | Cost |
 |---|---|---|
-| ¾″ plywood, 24″ × 48″ piece (Baltic birch or maple veneer) | 1 | $35.00 |
-| 1 × 4 × 48″ hardwood for the cleats, maple or oak (or from your stock) | 1 | $10.00 |
-| #10 × 3″ structural wood screws | 8 | $6.40 |
-| #8 × 1¼″ wood screws | 12 | $1.20 |
-| 4 × 20 Domino tenons | 14 | from your stock |
-| ¼″ MDF scrap for the slot template | 1 | from your stock |
-| Self-adhesive felt or cork sheet to line the slots | 1 | $6.00 |
-| Glue and finish | 1 | $8.00 |
-| **Total** | | **$66.60** |
+| ASA or PETG filament, one 1 kg spool (12 modules need about 1.0 kg at 40% infill; buy a second spool or print the ten-module version if your slicer's mass runs high) | 1 | $24.00 |
+| ¾″ hardwood plywood, 12″ × 30″ piece (two backers); or one 1 × 4 hardwood board, 5′ long | 1 | $14.00 |
+| Hardwood board for the cleats and spacers: 1 × 4 × 48″, maple or oak (or from your stock) | 1 | $10.00 |
+| #10 × 3″ structural wood screws (wall cleat into studs) | 8 | $6.40 |
+| #8 × 1¼″ flat-head wood screws (modules 24, cleat pieces and spacers 8) | 32 | $3.84 |
+| Self-adhesive felt or cork sheet to line the slot floors (optional) | 1 | $6.00 |
+| Finish for the backers (optional) | 1 | $4.00 |
+| **Total** | | **$68.24** |
+
+Tools beyond a drill: **9/64″ and 11/64″ drill bits** (a 3/16″ one for correcting a hole) and a countersink for #8 flat heads.
 
 ## Steps
 
-1. **Measure the wall.** Find and mark the studs; mark any outlet, doorbell or thermostat in the zone; measure how far the track sticks out and, **at 9¼″ out from the wall**, how high its underside is. The rails need that underside at least **95¼″** above the floor (their top, 92¼″, plus 3″), or lower them.
-2. **Cut the plywood** to the cut list, and rip the cleat board at 45°.
-3. **Make the slot template** from ¼″ MDF: the 3¼″ × 6½″ slot at 12°, open at the front edge, with a stop block that steps it 3 15⁄16″ up the rail. Rout each slot with a pattern bit (two or three depths), or cut them on the band saw along the floor and ceiling lines and square the end by hand. Lay out slot 1 from the table above.
-4. **Glue each rail plate to its backer** (centred on the backer's face) with the Dominos, and clamp it square.
-5. **Line the slots** with felt or cork, and finish the rails.
-6. **Screw the backer cleats** to the backs of the backers, 3⅜″ below the top, bevel facing down and in.
-7. **Hang the wall cleat** level on the studs, its upper edge 3⅜″ below where the rail tops will be, the bevel facing up and out. It is 44″ long, so the rails can slide on it.
-8. **Hang the rails**, slide them to the spacing you want (24″ apart), and screw a bottom spacer behind each backer so it stands plumb.
-9. **Load rear tubes first**, then fronts. Add a tube by laying it across both rails and letting it roll back.
+1. **Measure the wall.** Find and mark the studs; mark any outlet, doorbell or thermostat in the zone; measure how far the track sticks out and, **at 9¼″ out from the wall**, how high its underside is. The backers need that underside at least **88½″** above the floor (their top, 85⁹⁄₁₆″, plus 3″, so 88⁹⁄₁₆″); with the estimated 96″ you have plenty of room.
+2. **Print one module** and test it: two #8 screws into a scrap of backer, hang 25 lb from the finger tip. Pull-test a screw if you like (a spring scale on the finger's strip).
+3. **Print the other eleven** (or nine).
+4. **Cut the two backers** and the cleat pieces; rip the cleat board at 45°.
+5. **Mark and drill the backers** from the table above: centre line, heights from the bottom edge, 11/64″ holes from the back, countersunk.
+6. **Screw the modules to each backer, bottom to top,** from the back. Keep each strip flush and butted. Line the fingers' front edges up against a straightedge before the last screw of each module.
+7. **Line the slot floors** with felt or cork.
+8. **Screw the cleat pieces and spacers on from the front.** Each backer cleat goes on the back with its **top edge ¾″ below the backer's top** and its bevel facing down and in; each bottom spacer sits **27⁄32″ (about ⅞″)** above the backer's bottom edge so that it clears both module 1 screws. Use two #8 × 1¼″ screws each, driven through the backer **1⅛″ either side of the centre line** (clear of the strip, and of every module screw head), clearance-drilled 11/64″ in the backer and 9/64″ pilot in the hardwood.
+9. **Hang the wall cleat** level on the studs, its **bottom edge 82¹⁄₁₆″** above the floor (its upper outer edge then reaches 83¹³⁄₁₆″), the bevel facing up and out. It is 44″ long, so the rails can slide on it.
+10. **Hang the rails** on the cleat, slide them to the spacing you want (24″ apart), and check that the bottom of each stack clears the doorbell by an inch.
+11. **Load rear tubes first**, then fronts. Add a tube by laying it across both rails and letting it roll back.
 
 ## Safety
 
-- **Weight:** it carries about 64 lb. The cleat must be in studs, with at least four #10 × 3″ screws.
-- **Overhead work:** the top slot is at about 90″. Use a step stool, and lift tubes in with both hands.
+- **Weight:** it carries about 38 lb. The cleat must be in studs, with at least four #10 × 3″ screws.
+- **Don't hang on the fingers.** A strong yank at a finger tip could pull a screw out of its pilot (about 14 lb at the tip, **(est.)**). Lift a stuck tube out by its body, not by the rack.
+- **Overhead work:** the top slot is at about 79″. Use a step stool, and lift tubes in with both hands.
 - **Tubes overhang the rails** by up to 10¾″ at each end. Keep heads and doors clear of the ends.
 - **Don't use the rails as a shelf or a hook.** They are for tubes.
-- **Keep the track clearance:** never mount the rails higher than 3″ below the track.
+- **Heat:** keep modules away from a space heater or sun through glass; ASA tolerates more than PETG.
+- **Keep the track clearance:** never mount the backers higher than 3″ below the track.
 
 ## If the wall won't work
 
@@ -149,20 +220,26 @@ A freestanding, umbrella-style rack is the alternative: tubes stand in 3¼″ ho
 
 ## Open questions
 
-1. **Track projection and underside height** at 9¼″ out from the wall. Everything above assumes about 96″ **(est.)**.
-2. **Stud positions**, and whether anything (outlets, doorbell, door springs or cables near the right trim) is in the zone.
-3. **The wall numbers** came from a photo scaled by an 80″ door; the 53″ bottom, the 96″ top and the trim's 83″ height are **(est.)**.
-4. **Actual tube diameters.** The slots take up to 3.00″.
-5. **How many tubes you need.** Fewer tubes means shorter rails.
-6. **Plywood thickness** (0.71″ assumed) and whether the slots should be lined.
-7. **Where the long tubes go** if the rails slide to one side: the tube ends must stay clear of the tool wall and the trim.
+1. **The first printed module's load test.** Does a module held by two #8 screws take 25 lb at the finger tip? The strength figures are guesses for printed PETG; I did not test them.
+2. **Screw pull-out in your plastic.** The 40 lb figure is a guess; pull-test one screw, and use the third pilot if it is low.
+3. **Heat.** How hot your garage gets, and whether PETG or ASA is the right filament.
+4. **Track projection and underside height** at 9¼″ out from the wall. Everything above assumes about 96″ **(est.)**.
+5. **Stud positions**, and whether anything (outlets, the doorbell, door springs or cables near the right trim) is in the zone. The doorbell figures are read off a photo.
+6. **The wall numbers** came from a photo scaled by an 80″ door; the 53″ bottom, the 96″ top and the trim's 83″ height are **(est.)**.
+7. **Actual tube diameters.** The slots take up to 3.00″.
+8. **How many tubes you need.** Ten, today; the table above shows other counts.
+9. **Plywood thickness** (0.71″ assumed) and whether the slots should be lined.
+10. **Where the long tubes go** if the rails slide to one side: the tube ends must stay clear of the tool wall and the trim.
 
 <!--
 provenance:
   status: designed, not built (2026-12)
-  tags: "(stated) = from the owner; (est.) = read off the owner's photo, scaled by an 80 in door, or assumed; (chosen) = design decision; (derived) = worked out from those"
-  drawings: tools/woodworking/rod_tube_wall_rack_drawings.py -> public/static/woodworking/rod-tube-wall-rack-{layout,rail,plan}.svg
-  checks_in_script: slot width and length for two 3.00 in tubes; web >= 0.5; gap between tubes of neighbouring slots >= 0.4; rail top under the track by 3 in; top tube under the track by 2 in; rear tube clears the wall cleat; the 45.48 in tube fits the 48 in zone with 0.5 in to spare each end; cleat screws under the load
+  tags: "(stated) = from the owner; (est.) = read off the owner's photo, scaled by an 80 in door, assumed or a guess at a material property; (chosen) = design decision; (derived) = worked out from those"
+  drawings: tools/woodworking/rod_tube_wall_rack_drawings.py -> public/static/woodworking/rod-tube-wall-rack-{layout,rail,module,backer,plan}.svg
+  printed_part: public/static/woodworking-3d/generate_rod_tube_rack_module_stl.py -> rod_tube_rack_module.stl (mm; imports the drawing script)
+  checks_in_script: slot width and length for two 3.00 in tubes; module outline is one simple polygon and exactly one pitch tall with equal strip widths; finger 3/4 in square to the floor; pilot depth reaches the screw and leaves 0.3 in behind it; backer cleat and spacer clear every screw head; upper-screw pull-out margin 6x; finger stress under 1/10 of the assumed strength and tip break load at least 25 lb with 6 walls and the infill ignored; gap between tubes of neighbouring slots; backer top under the track by 3 in; top tube under the track by 2 in; rear tube clears the wall cleat; the 45.48 in tube fits the 48 in zone; cleat screws under the load
+  assumed_not_looked_up: printed PETG bending strength 4000 psi, modulus 2.2e5 psi, screw pull-out 40 lb, tube weight 3 lb, density 1.27 g/cm3
   sources: ../rods-and-fishing/making/accessories/fiberglass-rod-tube.md (tube lengths and cap diameters)
   slot_slope: the first brief said "up toward the wall"; the slots fall toward the wall instead, because the other way a tube rolls out
+  history: first drawn as slotted plywood plates (18 tubes); the owner asked for 10 tubes, a 3/4 in web, printed rails and plywood only for the backers, with no metric fasteners
 -->
