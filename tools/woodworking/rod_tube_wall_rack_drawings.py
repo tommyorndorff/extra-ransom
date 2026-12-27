@@ -10,7 +10,9 @@ backer hangs on a French cleat. A module is a comb tooth: a back strip plus one 
 module k is the floor of slot k and the ceiling of slot k-1, so N slots need N+1 modules. Slot floors FALL
 toward the wall (the mouth is the high end), so a tube settles back against the end of the slot and cannot
 roll out. A slot is a channel W_S wide and L_S long, long enough for two tubes end to end (front to back).
-Screws are driven from the BACK of the backer, through it, into blind pilot holes printed in each strip.
+Screws are driven from the FRONT, from inside the slot: along the slot's axis (12 degrees below horizontal, square
+to the slot's end wall), through a counterbored hole printed in the end wall, into the plywood backer. A module
+can be added or removed with the backer on the wall, by its own two screws.
 Tags: (stated) from the owner; (est.) measured off the owner's photo or assumed; (chosen); (derived).
 """
 import math
@@ -75,19 +77,26 @@ RAIL_SPACING = 24.0     # rail centre to rail centre
 CLEAT_L = 44.0          # wall cleat length (rails slide along it)
 GAP_TUBE = 0.4          # least gap between tubes in neighbouring slots
 EDGE_X = 0.5            # a tube end stays this far from the tool wall and the trim
-BACKER_EXT = 3.0        # backer above the top module: carries the backer cleat clear of every screw head
+BACKER_EXT = 3.0        # backer above the top module for the cleat (kept from the first version; with front screws you could cut it off)
 BC_DROP = 0.75          # backer top to the backer cleat's top edge
-SPACER_H, SPACER_Z = 1.25, 0.85   # bottom spacer height and its bottom above the backer's bottom (clears both pilot screws)
+SPACER_H, SPACER_Z = 1.25, 0.0    # bottom spacer height and its bottom above the backer's bottom (flush with the bottom edge)
 CLEAT_SCREW_X = 1.125   # cleat and spacer screws sit this far off the backer's centre line (the strip is 5/8 wide)
 # ---- fasteners: gauge numbers and inches only (nothing the owner must buy is metric) -------------
-SC_LEN = 1.25           # #8 x 1-1/4 flat-head wood screw
+SC_LEN = 1.5            # #8 x 1-1/2 pan-head Phillips wood screw: length under the head
 SC_SHANK = 0.164        # #8 shank diameter
-SC_HEAD = 0.322         # #8 flat-head diameter
-SC_PILOT = 9 / 64       # pilot printed blind in each module strip
-SC_CLEAR = 11 / 64      # clearance hole in the backer (3/16 if you want a little play)
-HOLES_Z = (0.55, 2.7)   # screw heights above each module's bottom: through the finger root, behind the end wall
-PILOT_DEPTH = 0.625     # pilot depth, from the strip's back face
-SHELL_MIN = 0.3         # least plastic behind a pilot's end
+SC_HEAD_H = 0.14        # #8 pan head height, 0.13 to 0.14 in (est.)
+SC_HEAD = 0.34          # #8 pan head, 0.31 to 0.34 in (est.: measure yours; washer heads are about 0.4 and do not fit)
+HOLE_D = 11 / 64        # printed through hole: clearance for the shank
+CB_D = 3 / 8            # printed counterbore for the head
+CB_MIN_RECESS = 0.05    # the TOP of the head sits at least this far below the slot's end wall
+RECESS_MAX = 0.65       # deepest counterbore a driver can still reach into
+PLY_PILOT = 7 / 64      # pilot drilled into the backer through the printed hole
+PLY_PILOT_DEPTH = 0.6   # along the screw, past the module
+HOLE_S = (0.775, 2.475) # holes along the end wall, from its lower corner: 0.85 in either side of the wall's middle
+ENGAGE_TARGET = 0.54    # thread in the backer, along the screw
+ENGAGE_MIN = 0.5        # least thread in the backer
+TIP_MIN = 0.15          # least plywood left beyond the tip
+PLY_RANGE = (0.69, 0.75)  # backer thickness the screw length must suit: 3/4 in plywood to a 1 x 4 board
 # ---- printing (est.) -----------------------------------------------------------------------
 WALLS, NOZZLE = 6, 0.42  # perimeters and their width in mm (a 0.4 mm nozzle prints about 0.42)
 INFILL = 0.40
@@ -95,7 +104,10 @@ SKIN_MM = 1.0            # top and bottom skins, mm
 DENSITY_G_CM3 = 1.27     # PETG; ASA is about 1.07
 E_PRINT_PSI = 2.2e5      # PETG-like, in the plane of the layers, about 1.5 GPa (est., not looked up)
 ULT_PRINT_PSI = 4000.0   # printed PETG in bending, in the plane of the layers: tensile about 5800 psi, derated (est.)
-PULLOUT_LB = 40.0        # a #8 wood screw, 0.54 in into a 9/64 pilot in PETG or ASA (est.; pull-test one)
+PULLOUT_PLY_LB = 50.0    # a #8 screw 0.54 in into the backer's plywood face, 12 deg off square (est.: from the Wood Handbook's
+                         # withdrawal formula as I remember it, derated; not looked up; pull-test one)
+COMP_PRINT_PSI = 5000.0  # printed PETG in compression along the layers, derated (est.)
+SCREW_SHEAR_LB = 150.0   # a #8 steel wood screw in shear (est.)
 
 # ---- derived -------------------------------------------------------------------------------
 AL = math.radians(ALPHA)
@@ -198,10 +210,20 @@ XS = MOD[1][0]                                  # strip depth
 FINGER_V = MOD[3][1] - MOD[2][1]                # finger height measured straight up at the front
 P1X = slot_poly(0)[0][0]                        # the finger's root: the slot's lower inner corner
 
+# ---- the two screw holes through each strip, driven FROM THE FRONT along the slot's axis ------------------------
+AXIS = (-COS, -SIN)                             # toward the wall: the slot's axis, square to its end wall
+ALONG_WALL = (-SIN, COS)                        # along the end wall, from its lower corner p1 to its upper corner p2
+T_FLOOR = SC_LEN - ENGAGE_TARGET                # counterbore floor to the backer's front face, along the screw
+HOLES = []
+for _s in HOLE_S:
+    _e = (MOD[4][0] + _s * ALONG_WALL[0], MOD[4][1] + _s * ALONG_WALL[1])     # the hole's centre on the end wall
+    _tw = _e[0] / COS                                                          # end wall to the back face, along the screw
+    HOLES.append({"s": _s, "E": _e, "t_w": _tw, "recess": _tw - T_FLOOR, "exit_z": _e[1] + AXIS[1] * _tw})
+
 # ---- weights and loads (est.) -----------------------------------------------------------------
 HW = 0.0208
 IN3_TO_CM3 = 16.387
-MOD_VOL_IN3 = (MOD_AREA - 0.0) * T_MOD - len(HOLES_Z) * math.pi * (SC_PILOT / 2) ** 2 * PILOT_DEPTH
+MOD_VOL_IN3 = MOD_AREA * T_MOD - sum(math.pi * (CB_D / 2) ** 2 * h["recess"] + math.pi * (HOLE_D / 2) ** 2 * T_FLOOR for h in HOLES)
 t_mm = T_MOD * 25.4
 area_mm2 = MOD_AREA * 25.4 ** 2
 perim_mm = poly_perimeter(MOD) * 25.4
@@ -247,30 +269,67 @@ mouth = slot_poly(0)[2][1] - slot_poly(0)[1][1]
 assert abs(mouth - W_S / COS) < 1e-9
 assert abs((PITCH_V - FINGER_V) - mouth) < 1e-9, "finger front + slot mouth must equal the pitch"
 
-# ---- checks: screws -------------------------------------------------------------------------------
-ENGAGE = SC_LEN - PLY                               # screw length that reaches into the strip
-assert PILOT_DEPTH >= ENGAGE + 0.04, "pilot too shallow for the screw tip"
-assert (T_MOD - SC_PILOT) / 2 >= 0.2, "pilot too close to a face of the strip"
-HOLE_SHELL = []
-for h in HOLES_Z:
-    sd = solid_depth(MOD, h)
-    HOLE_SHELL.append(sd - PILOT_DEPTH)
-    assert sd - PILOT_DEPTH >= SHELL_MIN, f"pilot at {h} leaves {sd - PILOT_DEPTH:.2f} in behind it"
-    assert SC_PILOT / 2 + 0.2 <= h <= PITCH_V - 0.2
-assert SC_CLEAR >= SC_SHANK and SC_PILOT < SC_SHANK
-# the backer cleat, its screws and the bottom spacer stay clear of every module screw head
-module_screw_z = [k * PITCH_V + h for k in range(N_MOD) for h in HOLES_Z]
-CLEAT_ZB, CLEAT_ZT = Z_CT - 1.75 - Z_BOT, Z_CT - Z_BOT
-assert all(z + SC_HEAD / 2 < CLEAT_ZB for z in module_screw_z), "backer cleat would cover a module screw"
-assert all(not (SPACER_Z - SC_HEAD / 2 <= z <= SPACER_Z + SPACER_H + SC_HEAD / 2) for z in module_screw_z), \
-    "bottom spacer would cover a module screw"
+# ---- checks: screws, driven from the front along the slot's axis ---------------------------------------------
+def inside(poly, x, z):
+    c = False
+    for i in range(len(poly)):
+        (x0, z0), (x1, z1) = poly[i], poly[(i + 1) % len(poly)]
+        if (z0 > z) != (z1 > z) and x < x0 + (z - z0) / (z1 - z0) * (x1 - x0):
+            c = not c
+    return c
+
+
+assert abs(AXIS[0] * ALONG_WALL[0] + AXIS[1] * ALONG_WALL[1]) < 1e-12, "screw axis is not square to the end wall"
+assert HOLE_D >= SC_SHANK + 0.005 and PLY_PILOT < SC_SHANK, "hole sizes"
+assert CB_D >= SC_HEAD + 0.02, "counterbore too tight for the head"
+assert (T_MOD - CB_D) / 2 >= 0.1, "counterbore leaves under 0.1 in of wall each side of the strip"
+# the counterbore floor is flat and square to the screw, and the head bears on an annulus of plastic
+for h in HOLES:
+    assert h["recess"] - SC_HEAD_H >= CB_MIN_RECESS, ("head not recessed below the wall", h["recess"] - SC_HEAD_H)
+    assert h["recess"] <= RECESS_MAX, ("counterbore too deep to reach", h["recess"])
+    assert CB_D / 2 + 0.25 <= h["s"] <= W_S - CB_D / 2 - 0.25, "counterbore too near a corner of the end wall"
+    assert min(h["s"], W_S - h["s"]) >= 0.6, "the driver has under 0.6 in beside the hole in the slot"
+    assert 0.3 <= h["exit_z"] <= PITCH_V - 0.3, "hole leaves the back face too near the strip's top or bottom"
+    # the bore and the counterbore stay inside the module along their whole length
+    for i in range(41):
+        u = 0.02 + (h["t_w"] - 0.05) * i / 40         # just inside the end wall to just short of the back face
+        rad = CB_D / 2 if u < h["recess"] else HOLE_D / 2
+        cx, cz = h["E"][0] + AXIS[0] * u, h["E"][1] + AXIS[1] * u
+        for sg in (-1, 1):
+            assert inside(MOD, cx + sg * rad * ALONG_WALL[0], cz + sg * rad * ALONG_WALL[1]), ("bore leaves the module", h["s"], u)
+    # the corridor from the slot's mouth to the hole is the slot itself: parallel to its floor and ceiling
+    u_front = (D_R - h["E"][0]) / COS
+    fx, fz = h["E"][0] - AXIS[0] * u_front, h["E"][1] - AXIS[1] * u_front
+    fl, ce = MOD[3][1], MOD[3][1] + mouth
+    assert fl + 0.5 <= fz <= ce - 0.5, "the corridor from the mouth is not clear"
+# the screw's thread in the backer fits every backer thickness from 3/4 plywood to a 1 x 4
+assert abs(T_FLOOR + ENGAGE_TARGET - SC_LEN) < 1e-12
+assert ENGAGE_TARGET >= ENGAGE_MIN
+for ply in PLY_RANGE:
+    assert ply - ENGAGE_TARGET * COS >= TIP_MIN, f"tip comes within {TIP_MIN} in of the back face for {ply} in stock"
+assert PLY_PILOT_DEPTH >= ENGAGE_TARGET + 0.04 and PLY_PILOT_DEPTH * COS <= min(PLY_RANGE) - 0.1
+# the cleat screws and spacer screws stay beside the strip
 assert CLEAT_SCREW_X > T_MOD / 2 + SC_HEAD / 2 + 0.1, "cleat screws collide with the strip"
-# tension on the upper screw from the tubes: the strip pivots about its bottom edge
+CLEAT_ZB, CLEAT_ZT = Z_CT - 1.75 - Z_BOT, Z_CT - Z_BOT
+# gap between a 3.00 in tube resting on the floor and the end wall, at each hole (it touches at 1.5 in from the floor)
+TUBE_GAP = [1.5 - math.sqrt(1.5 ** 2 - (h["s"] - 1.5) ** 2) for h in HOLES]
+# what loads the screws: the tubes pull the strip off the backer about its bottom edge; each screw's pull is
+# proportional to its height above that edge
+Z_H = [h["E"][1] for h in HOLES]
+SUMZ2 = sum(z * z for z in Z_H)
 M_JOINT = sum(TUBE_LB / 2 * tube_centre(0, 3.0, r)[0] for r in (True, False))
-T_UPPER = M_JOINT / HOLES_Z[1]
-PULL_MARGIN = PULLOUT_LB / T_UPPER
-assert PULL_MARGIN >= 6.0, ("upper screw margin", PULL_MARGIN)
-TIP_PULL_LB = PULLOUT_LB * HOLES_Z[1] / (D_R)       # tip load that pulls the upper screw out (est.)
+F_SUSTAINED = [M_JOINT * z / SUMZ2 for z in Z_H]
+T_UPPER = F_SUSTAINED[-1]
+PULL_MARGIN = PULLOUT_PLY_LB / T_UPPER
+assert PULL_MARGIN >= 8.0, ("upper screw margin", PULL_MARGIN)
+TIP_PULL_LB = PULLOUT_PLY_LB * SUMZ2 / (Z_H[-1] * D_R)     # tip load that pulls the upper screw out (est.)
+assert TIP_PULL_LB >= 25.0, ("upper screw pulls before a 25 lb tip hang", TIP_PULL_LB)
+HEAD_AREA = math.pi / 4 * (SC_HEAD ** 2 - HOLE_D ** 2)      # the head bears on this annulus of the counterbore floor
+F_UP_25 = 25.0 * D_R * Z_H[-1] / SUMZ2                      # the upper screw's pull at a 25 lb tip hang
+BEARING_PSI = F_UP_25 / HEAD_AREA
+assert BEARING_PSI <= COMP_PRINT_PSI / 4, ("head bearing on the plastic", BEARING_PSI)
+SHEAR_25_LB = 25.0 / 2                                      # each screw's share of a 25 lb hang, across the screw
+assert SHEAR_25_LB * 4 <= SCREW_SHEAR_LB
 
 # ---- checks: bending of one finger (printed, 6 walls; the infill is ignored, so this is conservative) --------
 FIN_B, FIN_H = T_MOD * 25.4, WEB * 25.4             # mm: finger width along the wall, height square to the floor
@@ -324,15 +383,15 @@ assert PER_SCREW_LB * 4 <= SCREW_CAP_LB, "cleat screws overloaded"
 
 # ---- hardware, cost, cut list ---------------------------------------------------------------------
 N_PRINT = 2 * N_MOD                                 # modules to print
-N_SCREW_MOD = N_PRINT * len(HOLES_Z)                # #8 x 1-1/4 for the modules
+N_SCREW_MOD = N_PRINT * len(HOLES)                  # #8 x 1-1/2 pan-head for the modules
 N_SCREW_CLEAT = 2 * 2 + 2 * 2                       # backer cleat pieces and bottom spacers: 2 screws each
 BOM = [
     ("ASA or PETG filament, one 1 kg spool (12 modules need about 1.0 kg at 40% infill)", 1, 24.00),
     ("3/4″ hardwood plywood, 12″ × 30″ piece (two backers); or one 1 × 4 hardwood board, 5′ long", 1, 14.00),
     ("Hardwood board for the cleats and spacers: 1 × 4 × 48″, maple or oak (or from your stock)", 1, 10.00),
     ("#10 × 3″ structural wood screws (wall cleat into studs)", 8, 0.80),
-    (f"#8 × 1¼″ flat-head wood screws (modules {N_SCREW_MOD}, cleat pieces and spacers {N_SCREW_CLEAT})",
-     N_SCREW_MOD + N_SCREW_CLEAT, 0.12),
+    (f"#8 × 1½″ pan-head Phillips wood screws (modules: two each, {N_SCREW_MOD})", N_SCREW_MOD, 0.14),
+    (f"#8 × 1¼″ flat-head wood screws (cleat pieces and spacers, {N_SCREW_CLEAT})", N_SCREW_CLEAT, 0.12),
     ("Self-adhesive felt or cork sheet to line the slot floors (optional)", 1, 6.00),
     ("Finish for the backers (optional)", 1, 4.00),
 ]
@@ -341,7 +400,7 @@ BACKER_H_LABEL = frac(H_BACKER)
 
 CUTS = [
     ("Module (printed)", N_PRINT, f"{T_MOD:g} × {D_R:g} × {PITCH_V:.3f}", "ASA or PETG, plate flat on the bed; one STL"),
-    ("Backer", 2, f"{PLY} × {BACKER_W:g} × {BACKER_H_LABEL}", "plywood or a 1 × 4 board; drill from the table"),
+    ("Backer", 2, f"{PLY} × {BACKER_W:g} × {BACKER_H_LABEL}", "plywood or a 1 × 4 board; no holes for the modules (draw a centre line)"),
     ("Wall cleat", 1, f"{CLEAT_T} × 1¾ (after the 45° rip) × {CLEAT_L:g}", "hardwood; bevel facing up and out"),
     ("Backer cleat", 2, f"{CLEAT_T} × 1¾ × {BACKER_W:g}", "hardwood; bevel facing down and in"),
     ("Bottom spacer", 2, f"{CLEAT_T} × {SPACER_H:g} × {BACKER_W:g}", "hardwood or ply scrap"),
@@ -437,9 +496,15 @@ def rail():
     for k in range(N_MOD):
         d.poly(module_poly_at(k, off, Vv), MODCLS[k % 2])
         d.text(d.x(off + 0.5) , d.y(Vv(Z_BOT + k * PITCH_V + PITCH_V / 2)) + 4, str(k + 1), "n")
-        for h in HOLES_Z:                    # screw: the shank through the backer into the pilot
-            zc = Z_BOT + k * PITCH_V + h
-            d.rect(CLEAT_T, Vv(zc) - SC_SHANK / 2, off + PILOT_DEPTH - 0.04, Vv(zc) + SC_SHANK / 2, "pull")
+        zb = Z_BOT + k * PITCH_V
+        for h in HOLES:                      # the screw: head on the counterbore floor, tip in the backer
+            fx, fz = h["E"][0] + AXIS[0] * h["recess"], h["E"][1] + AXIS[1] * h["recess"]
+            tx, tz = fx + AXIS[0] * SC_LEN, fz + AXIS[1] * SC_LEN
+            d.add(f'<line stroke="#3a1f10" stroke-width="2.6" x1="{d.x(off + fx):.1f}" y1="{d.y(Vv(zb + fz)):.1f}" '
+                  f'x2="{d.x(off + tx):.1f}" y2="{d.y(Vv(zb + tz)):.1f}"/>')
+            hx, hz = SC_HEAD / 2 * ALONG_WALL[0], SC_HEAD / 2 * ALONG_WALL[1]
+            d.add(f'<line stroke="#3a1f10" stroke-width="3.6" x1="{d.x(off + fx - hx):.1f}" y1="{d.y(Vv(zb + fz - hz)):.1f}" '
+                  f'x2="{d.x(off + fx + hx):.1f}" y2="{d.y(Vv(zb + fz + hz)):.1f}"/>')
     for k in range(N):
         for rear in (True, False):
             t = T4 if (k % 2 == 0) else T2
@@ -517,84 +582,100 @@ def plan():
 def module():
     s = 62
     Vh = lambda z: PITCH_V - z
-    d = Drawing(int((D_R + 9.0) * s), int((PITCH_V + 8.2) * s), 90, 100, s=s)
+    d = Drawing(int((D_R + 10.6) * s), int((PITCH_V + 9.6) * s), 100, 100, s=s)
     d.text(d.w / 2, 26, f"One printed module (print {N_PRINT} of the same part): a back strip and a sloped finger", "h")
+    d.rect(-PLY, Vh(PITCH_V), 0, Vh(0), "face")                       # the backer, for context
+    d.text(d.x(-PLY / 2), d.y(Vh(PITCH_V)) - 8, "backer", "n")
     d.poly([(x, Vh(z)) for x, z in MOD], "ma")
-    # the pilot holes, drawn as blind bores from the back face
-    for i, h in enumerate(HOLES_Z):
-        d.rect(0, Vh(h) - SC_PILOT / 2, PILOT_DEPTH, Vh(h) + SC_PILOT / 2, "hole")
+    n = ALONG_WALL
+
+    def pt(h, u, w):
+        return (h["E"][0] + AXIS[0] * u + n[0] * w, Vh(h["E"][1] + AXIS[1] * u + n[1] * w))
+
+    for i, h in enumerate(HOLES):
+        cb = [pt(h, 0, -CB_D / 2), pt(h, h["recess"], -CB_D / 2), pt(h, h["recess"], CB_D / 2), pt(h, 0, CB_D / 2)]
+        th = [pt(h, h["recess"], -HOLE_D / 2), pt(h, h["t_w"], -HOLE_D / 2), pt(h, h["t_w"], HOLE_D / 2), pt(h, h["recess"], HOLE_D / 2)]
+        d.poly(cb, "hole")
+        d.poly(th, "hole")
+        # the screw: head on the floor, shank through, tip in the backer
+        f = (h["E"][0] + AXIS[0] * h["recess"], h["E"][1] + AXIS[1] * h["recess"])
+        tip = (f[0] + AXIS[0] * SC_LEN, f[1] + AXIS[1] * SC_LEN)
+        d.add(f'<line stroke="#3a1f10" stroke-width="2.4" x1="{d.x(f[0]):.1f}" y1="{d.y(Vh(f[1])):.1f}" x2="{d.x(tip[0]):.1f}" y2="{d.y(Vh(tip[1])):.1f}"/>')
+        d.add(f'<line stroke="#3a1f10" stroke-width="3.4" x1="{d.x(f[0] - n[0] * SC_HEAD / 2):.1f}" y1="{d.y(Vh(f[1] - n[1] * SC_HEAD / 2)):.1f}" '
+              f'x2="{d.x(f[0] + n[0] * SC_HEAD / 2):.1f}" y2="{d.y(Vh(f[1] + n[1] * SC_HEAD / 2)):.1f}"/>')
+        # the driver's path: along the slot, from the mouth to the hole
+        u0 = (D_R - h["E"][0]) / COS
+        d.line(h["E"][0] - AXIS[0] * u0, Vh(h["E"][1] - AXIS[1] * u0), h["E"][0], Vh(h["E"][1]), "hid")
+        d.text(d.x(h["E"][0]) + 14, d.y(Vh(h["E"][1])) - 16 - 0, str(i + 1), "t", "start")
+    d.text(d.x(D_R) - 6, d.y(Vh(HOLES[1]["E"][1] - AXIS[1] * (D_R - HOLES[1]["E"][0]) / COS)) - 10, "driver path: along the slot", "n", "end")
     # outside dimensions
     d.dim_h(0, D_R, d.y(Vh(0)) + 34, f"{frac(D_R)} deep", d.y(Vh(0)))
-    d.dim_v(Vh(PITCH_V), Vh(0), d.x(-0.55), f"{frac32(PITCH_V)} band", d.x(0))
+    d.dim_v(Vh(PITCH_V), Vh(0), d.x(-PLY - 0.55), f"{frac32(PITCH_V)} band", d.x(-PLY))
     d.dim_h(0, XS, d.y(Vh(PITCH_V)) - 30, f"strip {frac(XS)}", d.y(Vh(PITCH_V)))
-    # finger thickness, square to the floor, at x = 5
+    # finger thickness, square to the floor
     xf = 5.0
     zf = MOD[4][1] + (xf - MOD[4][0]) * TAN
     x2, z2 = xf + WEB * SIN, zf - WEB * COS
     d.add(f'<line class="dim" x1="{d.x(xf):.1f}" y1="{d.y(Vh(zf)):.1f}" x2="{d.x(x2):.1f}" y2="{d.y(Vh(z2)):.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
     d.text(d.x(xf) + 8, d.y(Vh(zf)) - 10, f"{frac(WEB)} square to the floor", "t", "start")
-    d.text(d.x(D_R) - 4, d.y(Vh(MOD[3][1])) - 8, f"{ALPHA:g}° rise to the mouth", "n", "end")
-    d.text(d.x(P1X + 0.25), d.y(Vh(MOD[4][1] + 0.05)) - 16, "slot end wall", "n", "start")
-    # holes: numbered tags, explained in the legend below
-    for i, h in enumerate(HOLES_Z):
-        d.text(d.x(PILOT_DEPTH) + 14, d.y(Vh(h)) + 4, str(i + 1), "t", "start")
+    d.text(d.x(P1X + 0.15), d.y(Vh(MOD[4][1] - 0.05)) + 18, "slot end wall", "n", "start")
     base = d.y(Vh(0)) + 78
-    legend = [f"pilot {i + 1}: blind hole 9/64″ × {frac(PILOT_DEPTH)} deep, {frac32(h)} up from the band's bottom, "
-              f"{solid_depth(MOD, h) - PILOT_DEPTH:.2f}″ of plastic behind it" for i, h in enumerate(HOLES_Z)]
+    legend = []
+    for i, h in enumerate(HOLES):
+        legend.append(f"hole {i + 1}: {frac(CB_D)} counterbore, {frac32(h['recess'])} deep ({'deep' if i == 0 else 'shallow'}), then {HOLE_D * 64:.0f}/64″ through; "
+                      f"{h['s'] - 0:.3f}″ from the slot floor along the wall; leaves the back face {frac32(h['exit_z'])} up")
     for i, line in enumerate(legend):
-        d.text(d.x(0), base + i * 20, line, "n", "start")
+        d.text(d.x(-PLY), base + i * 20, line, "n", "start")
     base += 20 * len(legend) + 10
-    for i, line in enumerate((f"Print with the plate flat on the bed ({frac(T_MOD)} thick), {WALLS} walls, {INFILL * 100:.0f}% infill, no supports.",
-                              "ASA or PETG: not PLA, which creeps in a hot garage.",
-                              f"Mass about {MOD_G_INFILL:.0f} g each at that infill ({MOD_G_SOLID:.0f} g solid, PETG) (est.).",
-                              "Stacked, modules butt along the strip; the strip is exactly one pitch tall.",
+    for i, line in enumerate((f"Both holes run along the slot's axis ({ALPHA:g}° below horizontal), square to the end wall: the screw meets the backer {ALPHA:g}° off square.",
+                              f"#8 × 1½″ pan-head screws (head {SC_HEAD:g}″ at most). Different counterbore depths let one screw length serve both holes.",
+                              f"Print with the plate flat on the bed ({frac(T_MOD)} thick), {WALLS} walls, {INFILL * 100:.0f}% infill, no supports; ASA or PETG, not PLA.",
+                              f"Mass about {MOD_G_INFILL:.0f} g each at that infill ({MOD_G_SOLID:.0f} g solid, PETG) (est.). Modules just butt: no alignment bosses, so any one comes out by its own screws.",
                               "Print ONE, screw it to a scrap of backer, and hang 25 lb from the finger tip before printing the rest.")):
-        d.text(d.x(0), base + i * 20, line, "warn" if i == 4 else "n", "start")
-    # back face, to the right
-    bx0 = d.x(D_R) + 90
-    d.text(bx0, d.y(Vh(PITCH_V)) - 26, "back face (against the backer)", "n", "start")
-    d.add(f'<rect class="ma" x="{bx0:.1f}" y="{d.y(Vh(PITCH_V)):.1f}" width="{T_MOD * s:.1f}" height="{PITCH_V * s:.1f}"/>')
-    for h in HOLES_Z:
-        d.add(f'<circle class="hole" cx="{bx0 + T_MOD * s / 2:.1f}" cy="{d.y(Vh(h)):.1f}" r="{SC_PILOT / 2 * s:.1f}"/>')
-    d.add(f'<line class="dim" x1="{bx0:.1f}" y1="{d.y(Vh(0)) + 18:.1f}" x2="{bx0 + T_MOD * s:.1f}" y2="{d.y(Vh(0)) + 18:.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
-    d.text(bx0 + T_MOD * s / 2, d.y(Vh(0)) + 36, frac(T_MOD), "t")
+        d.text(d.x(-PLY), base + i * 20, line, "warn" if i == 4 else "n", "start")
+    # the end wall seen from the slot's mouth, and the back face, to the right
+    bx = d.x(D_R) + 110
+    d.text(bx, d.y(Vh(PITCH_V)) - 26, "end wall, seen along the slot", "n", "start")
+    d.add(f'<rect class="ma" x="{bx:.1f}" y="{d.y(Vh(PITCH_V)):.1f}" width="{T_MOD * s:.1f}" height="{W_S * s:.1f}"/>')
+    for i, h in enumerate(HOLES):
+        cy = d.y(Vh(PITCH_V)) + (W_S - h["s"]) * s
+        d.add(f'<circle class="hole" cx="{bx + T_MOD * s / 2:.1f}" cy="{cy:.1f}" r="{CB_D / 2 * s:.1f}"/>')
+        d.add(f'<circle class="hole" cx="{bx + T_MOD * s / 2:.1f}" cy="{cy:.1f}" r="{HOLE_D / 2 * s:.1f}"/>')
+        d.text(bx + T_MOD * s + 10, cy + 4, f"{h['s']:.3f}″ from the floor, {W_S - h['s']:.3f}″ from the ceiling" if i == 0 else f"{h['s']:.3f}″ from the floor, {W_S - h['s']:.3f}″ from the ceiling", "n", "start")
+    d.add(f'<line class="dim" x1="{bx:.1f}" y1="{d.y(Vh(PITCH_V)) + W_S * s + 18:.1f}" x2="{bx + T_MOD * s:.1f}" y2="{d.y(Vh(PITCH_V)) + W_S * s + 18:.1f}" marker-start="url(#a)" marker-end="url(#a)"/>')
+    d.text(bx + T_MOD * s / 2, d.y(Vh(PITCH_V)) + W_S * s + 36, frac(T_MOD), "t")
     d.save(os.path.join(OUT, "rod-tube-wall-rack-module.svg"), "One printed module", EXTRA)
-
-
-def drill_rows():
-    return [tuple(k * PITCH_V + h for h in HOLES_Z) for k in range(N_MOD)]
 
 
 def backer():
     s = 20
     Vb = lambda z: H_BACKER - z
-    d = Drawing(int((BACKER_W + 24) * s), int((H_BACKER + 5.5) * s), 60, 60, s=s)
-    d.text(d.w / 2, 24, f"Backer, seen from the BACK (the face against the wall): {frac(H_BACKER)} × {frac(BACKER_W)}", "h")
+    d = Drawing(int((BACKER_W + 42) * s), int((H_BACKER + 9.5) * s), 60, 60, s=s)
+    d.text(d.w / 2, 24, f"Backer, seen from the FRONT: {frac(H_BACKER)} × {frac(BACKER_W)}, with only a centre line to draw", "h")
     d.rect(0, Vb(H_BACKER), BACKER_W, Vb(0), "face")
     cx = BACKER_W / 2
     d.line(cx, Vb(H_BACKER) - 0.3, cx, Vb(0) + 0.3, "hid")
     d.text(d.x(cx), d.y(Vb(H_BACKER)) - 8, "centre line", "n")
-    for k in range(N_MOD + 1):                    # module bands
+    # module 1's footprint, to show how it sits; the others butt above it
+    d.rect(cx - T_MOD / 2, Vb(PITCH_V), cx + T_MOD / 2, Vb(0), "ma")
+    d.text(d.x(BACKER_W + 0.9), d.y(Vb(PITCH_V / 2)) + 4, "module 1: flush with the bottom edge, ⅝″ wide, on the line", "n", "start")
+    for k in range(1, N_MOD + 1):                 # where each module's top (and the next one's bottom) falls
         d.line(-0.4, Vb(k * PITCH_V), BACKER_W + 0.4, Vb(k * PITCH_V), "ghost")
-    for k, (z1, z2) in enumerate(drill_rows()):
-        d.text(d.x(BACKER_W + 0.9), d.y(Vb(k * PITCH_V + PITCH_V / 2)) + 4, f"module {k + 1}", "t", "start")
-        for z in (z1, z2):
-            d.add(f'<circle class="head" cx="{d.x(cx):.1f}" cy="{d.y(Vb(z)):.1f}" r="{SC_HEAD / 2 * s:.1f}"/>')
-            d.add(f'<circle class="hole" cx="{d.x(cx):.1f}" cy="{d.y(Vb(z)):.1f}" r="{SC_CLEAR / 2 * s:.1f}"/>')
-            d.add(f'<line class="ext" x1="{d.x(cx) + SC_HEAD / 2 * s:.1f}" y1="{d.y(Vb(z)):.1f}" x2="{d.x(BACKER_W + 0.9) + 112:.1f}" y2="{d.y(Vb(z)):.1f}"/>')
-            d.text(d.x(BACKER_W + 0.9) + 120, d.y(Vb(z)) + 4, f"{z:6.3f}″  ({frac32(z)})", "n", "start")
+        label = f"module {k + 1} starts {k * PITCH_V:.3f}″ ({frac32(k * PITCH_V)}) up" if k < N_MOD else f"top of module {N_MOD}: {k * PITCH_V:.3f}″ ({frac32(k * PITCH_V)})"
+        d.text(d.x(BACKER_W + 0.9), d.y(Vb(k * PITCH_V)) + 4, label, "n", "start")
     # cleat and spacer, on the back face (dashed), and their screws from the front
     d.rect(0, Vb(Z_CT - Z_BOT), BACKER_W, Vb(Z_CT - Z_BOT - 1.75), "ghost")
-    d.text(d.x(BACKER_W + 0.9), d.y(Vb(Z_CT - Z_BOT - 0.875)) + 4, "backer cleat (on the back, dashed)", "n", "start")
+    d.text(d.x(BACKER_W + 0.9), d.y(Vb(Z_CT - Z_BOT - 0.875)) + 4, f"backer cleat (on the back, dashed): top edge {frac32(Z_CT - Z_BOT)} up", "n", "start")
     d.rect(0, Vb(SPACER_Z + SPACER_H), BACKER_W, Vb(SPACER_Z), "ghost")
-    d.text(d.x(BACKER_W + 0.9) + 120, d.y(Vb(SPACER_Z + SPACER_H / 2)) + 4, "bottom spacer (on the back, dashed)", "n", "start")
+    d.text(d.x(BACKER_W + 0.9), d.y(Vb(SPACER_Z + SPACER_H / 2)) + 4, f"bottom spacer (on the back, dashed): {frac(SPACER_H)} tall, flush with the bottom", "n", "start")
     for sx in (cx - CLEAT_SCREW_X, cx + CLEAT_SCREW_X):
         for zz in (Z_CT - Z_BOT - 0.5, SPACER_Z + SPACER_H / 2):
-            d.add(f'<circle class="hole" cx="{d.x(sx):.1f}" cy="{d.y(Vb(zz)):.1f}" r="{SC_PILOT / 2 * s:.1f}"/>')
-    d.text(d.x(0), d.y(Vb(0)) + 24, f"small circles: cleat and spacer screws, driven from the FRONT, ±{frac(CLEAT_SCREW_X)} off the centre line", "n", "start")
-    d.text(d.x(0), d.y(Vb(0)) + 42, "large circles: #8 clearance 11/64″ with a countersink for the flat head, drilled from the back", "n", "start")
-    d.text(d.x(0), d.y(Vb(0)) + 60, f"heights are from the backer's bottom edge; the stack's bottom edge sits on that edge", "n", "start")
-    d.save(os.path.join(OUT, "rod-tube-wall-rack-backer.svg"), "Backer drilling sheet", EXTRA)
+            d.add(f'<circle class="hole" cx="{d.x(sx):.1f}" cy="{d.y(Vb(zz)):.1f}" r="{0.09 * s:.1f}"/>')
+    d.text(d.x(0), d.y(Vb(0)) + 26, f"small circles: cleat and spacer screws, #8 × 1¼″ flat head, driven from the front {frac(CLEAT_SCREW_X)} either side of the line", "n", "start")
+    d.text(d.x(0), d.y(Vb(0)) + 44, "(11/64″ clearance hole, 9/64″ pilot in the hardwood, countersunk)", "n", "start")
+    d.text(d.x(0), d.y(Vb(0)) + 64, "Dashed lines across the backer are optional pencil marks: butting each module on the one below makes them unnecessary.", "n", "start")
+    d.text(d.x(0), d.y(Vb(0)) + 88, "No holes in the backer for the modules: place a module, drill 7/64″ through its printed holes, drive the screws.", "warn", "start")
+    d.save(os.path.join(OUT, "rod-tube-wall-rack-backer.svg"), "Backer layout", EXTRA)
 
 
 def report():
@@ -611,12 +692,14 @@ def report():
           f" {PER_SCREW_LB:.0f} lb per screw with {SCREWS_MIN} screws")
     print(f"Finger bending ({WALLS} walls of {NOZZLE} mm, infill ignored): shell carries {SHELL_FRAC * 100:.0f}% of the solid I; S {S_EFF:.4f} in3; arms {ARMS[0]:.2f}, {ARMS[1]:.2f} in; M {M_F:.2f} lb-in")
     print(f"   stress under the tubes {FINGER_PSI:.0f} psi of an assumed {ULT_PRINT_PSI:.0f} (1 in {ULT_PRINT_PSI / FINGER_PSI:.0f}); tip sag {FINGER_SAG * 25.4:.2f} mm; tip load to break it {TIP_FAIL_LB:.0f} lb (est.)")
-    print(f"Screws: #8 x 1-1/4; engagement {ENGAGE:.2f} in; pilots at {HOLES_Z[0]} and {HOLES_Z[1]} in, {PILOT_DEPTH} deep; plastic behind: " + ", ".join(f"{x:.2f}" for x in HOLE_SHELL) + " in")
-    print(f"   joint moment {M_JOINT:.1f} lb-in -> {T_UPPER:.1f} lb on the upper screw; pull-out {PULLOUT_LB:.0f} lb (est.) = {PULL_MARGIN:.1f}x; a yank at the finger tip that pulls it out: {TIP_PULL_LB:.0f} lb (est.)")
-    print("Backer drilling (heights from the backer's bottom edge):")
-    for k, (z1, z2) in enumerate(drill_rows(), 1):
-        print(f"   module {k}: {z1:.3f} ({frac32(z1)})   {z2:.3f} ({frac32(z2)})")
-    print(f"   cleat top {Z_CT - Z_BOT:.3f} up the backer; cleat bottom {CLEAT_ZB:.3f}; stack top {H_STACK:.3f}; spacer {SPACER_Z}..{SPACER_Z + SPACER_H}")
+    print(f"Screws (from the front, along the slot axis {ALPHA:g} deg below horizontal): #8 x {SC_LEN} pan-head; counterbore {CB_D:.3f} in, through {HOLE_D:.4f} in; thread in the backer {ENGAGE_TARGET} in along the screw; floor to back face {T_FLOOR:.2f} in")
+    for i, h in enumerate(HOLES, 1):
+        print(f"   hole {i}: {h['s']:.3f} in up the end wall from the floor ({W_S - h['s']:.3f} from the ceiling); on the wall at depth {h['E'][0]:.3f}, height {h['E'][1]:.3f}; wall to back face {h['t_w']:.3f} along the screw; counterbore {h['recess']:.3f} deep ({frac32(h['recess'])}); leaves the back face {h['exit_z']:.3f} up; 3.00 tube gap to the wall there {TUBE_GAP[i - 1]:.2f} in")
+    print(f"   head tops sit " + ", ".join(f"{h['recess'] - SC_HEAD_H:.2f}" for h in HOLES) + " in below the end wall")
+    print(f"   tip stays {min(PLY_RANGE) - ENGAGE_TARGET * COS:.3f} in short of the back face of {min(PLY_RANGE)} in stock, {PLY - ENGAGE_TARGET * COS:.3f} in of {PLY} in ply; pilot {PLY_PILOT:.4f} in, {PLY_PILOT_DEPTH} in along the screw (drill flag {T_FLOOR + PLY_PILOT_DEPTH:.3f} in from the bit tip)")
+    print(f"   joint moment {M_JOINT:.1f} lb-in -> {F_SUSTAINED[0]:.1f} lb (lower), {T_UPPER:.1f} lb (upper) of pull; plywood pull-out {PULLOUT_PLY_LB:.0f} lb (est.) = {PULL_MARGIN:.1f}x; tip load that pulls the upper screw out {TIP_PULL_LB:.0f} lb (est.) against the finger's {TIP_FAIL_LB:.0f} lb")
+    print(f"   at a 25 lb tip hang: upper screw {F_UP_25:.0f} lb; head bearing {BEARING_PSI:.0f} psi on {HEAD_AREA:.3f} in2 (printed plastic along its layers, about {COMP_PRINT_PSI:.0f} psi); shear {SHEAR_25_LB:.1f} lb a screw of {SCREW_SHEAR_LB:.0f}")
+    print(f"   backer cleat bottom {CLEAT_ZB:.3f} up the backer, top {CLEAT_ZT:.3f}; stack top {H_STACK:.3f}; spacer {SPACER_Z}..{SPACER_Z + SPACER_H}")
     print("Levels and tubes, stack height needed:")
     for n in range(3, N_FIT + 1):
         print(f"   {n} levels = {2 * n} tubes, {n + 1} modules per rail, {2 * (n + 1)} to print, stack {(n + 1) * PITCH_V:.2f}\" tall")
