@@ -262,3 +262,23 @@ A round shelf with a **130 mm, 5 mm deep pocket** in its top that the organizer'
 | Mounting | Two countersunk 4.5 mm holes, 70 mm apart and 12 mm below the top, for #8 flat-head screws. They are high on purpose: the load in front of the wall makes the plate want to tip forward at the top, so the screws work in tension while the back of the shelf bears on the wall. Only one screw can land on a stud, so put the other in an anchor; a sanding-disc organizer is light enough for drywall anchors. Drive the screws before you set the organizer in |
 
 [`sanding_shelf.stl`](/static/woodworking-3d/sanding_shelf.stl) · print 1 · source [`generate_sanding_shelf_stls.py`](/static/woodworking-3d/generate_sanding_shelf_stls.py) (pocket size and depth, rim, floor, plate, gussets and screw positions are named parameters; it checks that the gussets and countersinks clear the pocket and that the mesh is watertight)
+
+## Drill bit holder
+
+<img src="/static/woodworking-3d/previews/bit_holder_2x.png" width="240" align="right">
+
+**For:** keeping two spare ¼″ hex bits on the drill, held by magnets.
+
+A small rounded block that screws to the drill where a belt clip would go. Two hex pockets take ¼″ hex-shank bits, and a magnet under each pocket holds the bit in. It was designed from scratch around the numbers on the DeWalt Magnetic Bit Holder model page (SyltetOy): a ø10 × 3 mm magnet, an M3 × 18 screw and a screw head of at most ø6 mm. The shape is new.
+
+| Feature | Value |
+|---|---|
+| Block | 32 × 13 × 25.9 mm. Every outer edge and corner has a 2.5 mm radius, and each pocket mouth a 0.8 mm lead-in, so there is nothing sharp to scratch you |
+| Pockets | Two hexes, 6.7 mm across flats (the 6.35 mm bit plus 0.35 mm for printed ASA), 20 mm deep, 16 mm apart |
+| Magnets | Measured ø10.0 × 2.94 mm, one under each pocket in a ø10.2 × 3.14 mm slot, with 2 mm of plastic below and a 0.8 mm roof above |
+| Screw | M3 clearance hole on the centre line between the pockets with a ø6.4 × 2 mm head counterbore on the front. The back is flat and sits on the drill. About 5 mm of an M3 × 18 screw reaches the drill, so check that against your drill |
+| Grooves | Nine 1.6 mm wide, 0.65 mm deep rounded grooves leaning 30° from vertical across the front, kept clear of the screw head |
+
+**Print:** upright with the pockets facing up, in **ASA**, 4+ perimeters, 100% infill. **Pause at Z = 5.14 mm**, drop both magnets in with the same pole up, and resume. A dab of glue on top of each magnet helps.
+
+[`bit_holder_2x.stl`](/static/woodworking-3d/bit_holder_2x.stl) · print 1 · 2 magnets ø10 × 2.94 mm, 1 M3 × 18 screw · source [`generate_bit_holder_stls.py`](/static/woodworking-3d/generate_bit_holder_stls.py) (pocket size, magnet size and clearance, groove angle and pitch are named parameters)
