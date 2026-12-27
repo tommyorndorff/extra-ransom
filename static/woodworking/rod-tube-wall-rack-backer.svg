@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 661" width="550" height="661" role="img" aria-label="Backer drilling sheet">
+<title>Backer drilling sheet</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .gray{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .trim{fill:#e9dfc9;stroke:#7a6a4a;stroke-width:1.2}
+  .t4{fill:#d3e6f6;stroke:#1f5fa8;stroke-width:1.2}
+  .t2{fill:#f6dfcb;stroke:#a85f1f;stroke-width:1.2}
+  .slot{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
+  .stud{stroke:#b0a080;stroke-width:1;stroke-dasharray:2 4}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+  .ma{fill:#bfe3d6;stroke:#1d6b55;stroke-width:1.4;stroke-linejoin:round}
+  .mb{fill:#c6d8f0;stroke:#2a5a99;stroke-width:1.4;stroke-linejoin:round}
+  .hole{fill:#fff;stroke:#222;stroke-width:1.2}
+  .head{fill:none;stroke:#b03a2e;stroke-width:1.1}
+</style><rect class="bg" width="550" height="661"/>
+<text class="h" x="275.0" y="24.0" text-anchor="middle">Backer, seen from the BACK (the face against the wall): 27 9/16″ × 3 ½″</text>
+<rect class="face" x="60.00" y="60.00" width="70.00" height="551.25"/>
+<line class="hid" x1="95.0" y1="54.0" x2="95.0" y2="617.2"/>
+<text class="n" x="95.0" y="52.0" text-anchor="middle">centre line</text>
+<line class="ghost" x1="52.0" y1="611.2" x2="138.0" y2="611.2"/>
+<line class="ghost" x1="52.0" y1="529.5" x2="138.0" y2="529.5"/>
+<line class="ghost" x1="52.0" y1="447.7" x2="138.0" y2="447.7"/>
+<line class="ghost" x1="52.0" y1="365.9" x2="138.0" y2="365.9"/>
+<line class="ghost" x1="52.0" y1="284.1" x2="138.0" y2="284.1"/>
+<line class="ghost" x1="52.0" y1="202.3" x2="138.0" y2="202.3"/>
+<line class="ghost" x1="52.0" y1="120.5" x2="138.0" y2="120.5"/>
+<text class="t" x="148.0" y="574.4" text-anchor="start">module 1</text>
+<circle class="head" cx="95.0" cy="600.2" r="3.2"/>
+<circle class="hole" cx="95.0" cy="600.2" r="1.7"/>
+<line class="ext" x1="98.2" y1="600.2" x2="260.0" y2="600.2"/>
+<text class="n" x="268.0" y="604.2" text-anchor="start"> 0.550″  (9/16″)</text>
+<circle class="head" cx="95.0" cy="557.2" r="3.2"/>
+<circle class="hole" cx="95.0" cy="557.2" r="1.7"/>
+<line class="ext" x1="98.2" y1="557.2" x2="260.0" y2="557.2"/>
+<text class="n" x="268.0" y="561.2" text-anchor="start"> 2.700″  (2 11/16″)</text>
+<text class="t" x="148.0" y="492.6" text-anchor="start">module 2</text>
+<circle class="head" cx="95.0" cy="518.5" r="3.2"/>
+<circle class="hole" cx="95.0" cy="518.5" r="1.7"/>
+<line class="ext" x1="98.2" y1="518.5" x2="260.0" y2="518.5"/>
+<text class="n" x="268.0" y="522.5" text-anchor="start"> 4.639″  (4 5/8″)</text>
+<circle class="head" cx="95.0" cy="475.5" r="3.2"/>
+<circle class="hole" cx="95.0" cy="475.5" r="1.7"/>
+<line class="ext" x1="98.2" y1="475.5" x2="260.0" y2="475.5"/>
+<text class="n" x="268.0" y="479.5" text-anchor="start"> 6.789″  (6 25/32″)</text>
+<text class="t" x="148.0" y="410.8" text-anchor="start">module 3</text>
+<circle class="head" cx="95.0" cy="436.7" r="3.2"/>
+<circle class="hole" cx="95.0" cy="436.7" r="1.7"/>
+<line class="ext" x1="98.2" y1="436.7" x2="260.0" y2="436.7"/>
+<text class="n" x="268.0" y="440.7" text-anchor="start"> 8.729″  (8 23/32″)</text>
+<circle class="head" cx="95.0" cy="393.7" r="3.2"/>
+<circle class="hole" cx="95.0" cy="393.7" r="1.7"/>
+<line class="ext" x1="98.2" y1="393.7" x2="260.0" y2="393.7"/>
+<text class="n" x="268.0" y="397.7" text-anchor="start">10.879″  (10 7/8″)</text>
+<text class="t" x="148.0" y="329.0" text-anchor="start">module 4</text>
+<circle class="head" cx="95.0" cy="354.9" r="3.2"/>
+<circle class="hole" cx="95.0" cy="354.9" r="1.7"/>
+<line class="ext" x1="98.2" y1="354.9" x2="260.0" y2="354.9"/>
+<text class="n" x="268.0" y="358.9" text-anchor="start">12.818″  (12 13/16″)</text>
+<circle class="head" cx="95.0" cy="311.9" r="3.2"/>
+<circle class="hole" cx="95.0" cy="311.9" r="1.7"/>
+<line class="ext" x1="98.2" y1="311.9" x2="260.0" y2="311.9"/>
+<text class="n" x="268.0" y="315.9" text-anchor="start">14.968″  (14 31/32″)</text>
+<text class="t" x="148.0" y="247.2" text-anchor="start">module 5</text>
+<circle class="head" cx="95.0" cy="273.1" r="3.2"/>
+<circle class="hole" cx="95.0" cy="273.1" r="1.7"/>
+<line class="ext" x1="98.2" y1="273.1" x2="260.0" y2="273.1"/>
+<text class="n" x="268.0" y="277.1" text-anchor="start">16.907″  (16 29/32″)</text>
+<circle class="head" cx="95.0" cy="230.1" r="3.2"/>
+<circle class="hole" cx="95.0" cy="230.1" r="1.7"/>
+<line class="ext" x1="98.2" y1="230.1" x2="260.0" y2="230.1"/>
+<text class="n" x="268.0" y="234.1" text-anchor="start">19.057″  (19 1/16″)</text>
+<text class="t" x="148.0" y="165.4" text-anchor="start">module 6</text>
+<circle class="head" cx="95.0" cy="191.3" r="3.2"/>
+<circle class="hole" cx="95.0" cy="191.3" r="1.7"/>
+<line class="ext" x1="98.2" y1="191.3" x2="260.0" y2="191.3"/>
+<text class="n" x="268.0" y="195.3" text-anchor="start">20.997″  (21″)</text>
+<circle class="head" cx="95.0" cy="148.3" r="3.2"/>
+<circle class="hole" cx="95.0" cy="148.3" r="1.7"/>
+<line class="ext" x1="98.2" y1="148.3" x2="260.0" y2="148.3"/>
+<text class="n" x="268.0" y="152.3" text-anchor="start">23.147″  (23 5/32″)</text>
+<rect class="ghost" x="60.00" y="75.00" width="70.00" height="35.00"/>
+<text class="n" x="148.0" y="96.5" text-anchor="start">backer cleat (on the back, dashed)</text>
+<rect class="ghost" x="60.00" y="569.25" width="70.00" height="25.00"/>
+<text class="n" x="268.0" y="585.8" text-anchor="start">bottom spacer (on the back, dashed)</text>
+<circle class="hole" cx="72.5" cy="85.0" r="1.4"/>
+<circle class="hole" cx="72.5" cy="581.8" r="1.4"/>
+<circle class="hole" cx="117.5" cy="85.0" r="1.4"/>
+<circle class="hole" cx="117.5" cy="581.8" r="1.4"/>
+<text class="n" x="60.0" y="635.2" text-anchor="start">small circles: cleat and spacer screws, driven from the FRONT, ±1 ⅛″ off the centre line</text>
+<text class="n" x="60.0" y="653.2" text-anchor="start">large circles: #8 clearance 11/64″ with a countersink for the flat head, drilled from the back</text>
+<text class="n" x="60.0" y="671.2" text-anchor="start">heights are from the backer's bottom edge; the stack's bottom edge sits on that edge</text>
+</svg>
