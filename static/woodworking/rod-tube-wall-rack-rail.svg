@@ -41,32 +41,44 @@
 <text class="n" x="31.8" y="45.0" text-anchor="middle">wall</text>
 <polygon class="shelf" points="40.0,89.5 48.2,81.2 48.2,100.5 40.0,100.5"/>
 <polygon class="pull" points="48.2,81.2 40.0,89.5 40.0,70.2 48.2,70.2"/>
-<rect class="shelf" x="40.00" y="342.09" width="8.25" height="13.75"/>
+<rect class="shelf" x="40.00" y="351.44" width="8.25" height="13.75"/>
 <rect class="face" x="48.25" y="62.00" width="7.81" height="303.19"/>
 <polygon class="ma" points="56.1,365.2 67.1,365.2 141.3,349.4 141.3,341.0 74.5,355.2 67.1,320.2 56.1,320.2"/>
 <text class="n" x="61.6" y="346.7" text-anchor="middle">1</text>
-<rect class="pull" x="48.25" y="358.24" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="334.59" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="348.2" x2="50.2" y2="351.6"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="350.0" x2="66.0" y2="346.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="329.1" x2="50.2" y2="332.5"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="330.9" x2="66.0" y2="327.2"/>
 <polygon class="mb" points="56.1,320.2 67.1,320.2 141.3,304.4 141.3,296.0 74.5,310.2 67.1,275.2 56.1,275.2"/>
 <text class="n" x="61.6" y="301.7" text-anchor="middle">2</text>
-<rect class="pull" x="48.25" y="313.25" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="289.60" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="303.2" x2="50.2" y2="306.6"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="305.0" x2="66.0" y2="301.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="284.1" x2="50.2" y2="287.5"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="285.9" x2="66.0" y2="282.3"/>
 <polygon class="ma" points="56.1,275.2 67.1,275.2 141.3,259.4 141.3,251.0 74.5,265.2 67.1,230.2 56.1,230.2"/>
 <text class="n" x="61.6" y="256.7" text-anchor="middle">3</text>
-<rect class="pull" x="48.25" y="268.27" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="244.62" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="258.2" x2="50.2" y2="261.6"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="260.0" x2="66.0" y2="256.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="239.1" x2="50.2" y2="242.5"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="240.9" x2="66.0" y2="237.3"/>
 <polygon class="mb" points="56.1,230.2 67.1,230.2 141.3,214.5 141.3,206.0 74.5,220.2 67.1,185.3 56.1,185.3"/>
 <text class="n" x="61.6" y="211.7" text-anchor="middle">4</text>
-<rect class="pull" x="48.25" y="223.29" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="199.64" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="213.2" x2="50.2" y2="216.7"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="215.1" x2="66.0" y2="211.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="194.1" x2="50.2" y2="197.5"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="195.9" x2="66.0" y2="192.3"/>
 <polygon class="ma" points="56.1,185.3 67.1,185.3 141.3,169.5 141.3,161.0 74.5,175.2 67.1,140.3 56.1,140.3"/>
 <text class="n" x="61.6" y="166.8" text-anchor="middle">5</text>
-<rect class="pull" x="48.25" y="178.30" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="154.65" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="168.2" x2="50.2" y2="171.7"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="170.1" x2="66.0" y2="166.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="149.1" x2="50.2" y2="152.6"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="151.0" x2="66.0" y2="147.3"/>
 <polygon class="mb" points="56.1,140.3 67.1,140.3 141.3,124.5 141.3,116.1 74.5,130.3 67.1,95.3 56.1,95.3"/>
 <text class="n" x="61.6" y="121.8" text-anchor="middle">6</text>
-<rect class="pull" x="48.25" y="133.32" width="14.24" height="1.80"/>
-<rect class="pull" x="48.25" y="109.67" width="14.24" height="1.80"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="123.3" x2="50.2" y2="126.7"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="125.1" x2="66.0" y2="121.4"/>
+<line stroke="#3a1f10" stroke-width="2.6" x1="66.4" y1="104.1" x2="50.2" y2="107.6"/>
+<line stroke="#3a1f10" stroke-width="3.6" x1="66.8" y1="106.0" x2="66.0" y2="102.3"/>
 <circle class="t4" cx="87.2" cy="335.6" r="16.5"/>
 <circle class="t4" cx="119.5" cy="328.7" r="16.5"/>
 <circle class="t2" cx="86.1" cy="292.3" r="15.1"/>
