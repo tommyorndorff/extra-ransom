@@ -268,7 +268,7 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="the-module">The module</h2><a class="sl-anchor-link" href="#the-module"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The module”</span></a></div>
 <p><a href="/static/woodworking-3d/rod_tube_rack_module.stl"><code dir="auto">rod_tube_rack_module.stl</code></a> · print <strong>12</strong> (or 10) · <a href="/static/woodworking-3d/generate_rod_tube_rack_module_stl.py">generator</a></p>
 <p><img src="/static/woodworking-3d/previews/rod_tube_rack_module.png" alt="Side view of one module as modelled, with its two stepped screw holes"></p>
-<p>The STL is 7.75″ × 4.09″ × 0.625″ in millimetres (197 × 104 × 16 mm), so it fits any ordinary bed. The generator checks that it is <strong>one watertight body</strong>, that the strip is exactly one pitch tall with equal top and bottom widths (so modules butt), that the finger is ¾″ thick square to the floor, and that the two <strong>stepped holes</strong> (a 3/8″ counterbore from the slot’s end wall, then an 11/64″ hole out of the back face) sit where the table below says, with the counterbore floors at the stated depths.</p>
+<p>The STL is 7.75″ × 4.09″ × 0.625″ in millimetres (197 × 104 × 16 mm), so it fits any ordinary bed. The generator checks that it is <strong>one watertight body</strong>, that the strip is exactly one pitch tall with equal top and bottom widths (so modules butt), that the finger is ¾″ thick square to the floor, that every outside corner and the edges of both faces are <strong>rounded</strong> (the rounding only removes material: the part sits inside the sharp outline and loses under 3% of its volume), and that the two <strong>stepped holes</strong> (a 3/8″ counterbore from the slot’s end wall, then an 11/64″ hole out of the back face) sit where the table below says, with the counterbore floors at the stated depths.</p>
 <p>There are no pins or bosses between modules: they just butt, so <strong>any module comes out by unscrewing its own two screws</strong>, not in order from the top.</p>
 <table>
 <thead>
@@ -285,6 +285,10 @@
 <tr>
 <td>Orientation</td>
 <td>the plate flat on the bed, the 5/8″ dimension up; <strong>no supports</strong>. The screw holes lie in the layer plane, so the head bears on the plastic along its layers.</td>
+</tr>
+<tr>
+<td>Edges</td>
+<td><strong>already rounded in the STL</strong>: 2 mm on every outline corner and on the top face’s edges, 1 mm on the bed-side edges (kept small so the first layers aren’t a steep overhang), and a 2 mm fillet in the slot’s inside corner. Nothing is sharp to the hand. The overall size, finger thickness, pitch and holes are unchanged, so modules still butt and every dimension here holds. The rounding takes under 1% off the volume, so the mass below still stands.</td>
 </tr>
 <tr>
 <td>Walls</td>
