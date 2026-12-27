@@ -87,7 +87,7 @@ Heights are measured up from the **bottom edge of the stack** (the backer's bott
 
 ![Side view of one module as modelled, with its two stepped screw holes](/static/woodworking-3d/previews/rod_tube_rack_module.png)
 
-The STL is 7.75″ × 4.09″ × 0.625″ in millimetres (197 × 104 × 16 mm), so it fits any ordinary bed. The generator checks that it is **one watertight body**, that the strip is exactly one pitch tall with equal top and bottom widths (so modules butt), that the finger is ¾″ thick square to the floor, and that the two **stepped holes** (a 3/8″ counterbore from the slot's end wall, then an 11/64″ hole out of the back face) sit where the table below says, with the counterbore floors at the stated depths.
+The STL is 7.75″ × 4.09″ × 0.625″ in millimetres (197 × 104 × 16 mm), so it fits any ordinary bed. The generator checks that it is **one watertight body**, that the strip is exactly one pitch tall with equal top and bottom widths (so modules butt), that the finger is ¾″ thick square to the floor, that every outside corner and the edges of both faces are **rounded** (the rounding only removes material: the part sits inside the sharp outline and loses under 3% of its volume), and that the two **stepped holes** (a 3/8″ counterbore from the slot's end wall, then an 11/64″ hole out of the back face) sit where the table below says, with the counterbore floors at the stated depths.
 
 There are no pins or bosses between modules: they just butt, so **any module comes out by unscrewing its own two screws**, not in order from the top.
 
@@ -95,6 +95,7 @@ There are no pins or bosses between modules: they just butt, so **any module com
 |---|---|
 | Material | **ASA or PETG.** Not PLA: it creeps and softens in a hot garage. |
 | Orientation | the plate flat on the bed, the 5/8″ dimension up; **no supports**. The screw holes lie in the layer plane, so the head bears on the plastic along its layers. |
+| Edges | **already rounded in the STL**: 2 mm on every outline corner and on the top face's edges, 1 mm on the bed-side edges (kept small so the first layers aren't a steep overhang), and a 2 mm fillet in the slot's inside corner. Nothing is sharp to the hand. The overall size, finger thickness, pitch and holes are unchanged, so modules still butt and every dimension here holds. The rounding takes under 1% off the volume, so the mass below still stands. |
 | Walls | **6**: the walls carry the finger's bending, so don't drop this |
 | Infill | about **40%** |
 | Layers | 0.2 mm |

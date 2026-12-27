@@ -13,6 +13,13 @@ below horizontal, square to the wall) through to the back face: you drive #8 x 1
 the slot, into the plywood backer, so a module can be added or removed with the backer on the wall. The two
 counterbores are different depths so one screw length serves both holes. Modules just butt: no alignment bosses.
 
+Every outside edge and corner is rounded so nothing is sharp to the hand: the outline's convex corners (the finger's
+two tip corners, the strip's corners) have a 2 mm radius in the side view, the concave corner where the finger meets the
+end wall is filleted (2 mm), and the edges of both 5/8 in faces are rounded 2 mm on top and 1 mm on the bed side (small
+so the first layers are not a steep overhang). Rounding only removes material at the edges: the outline's extents, the
+finger's 3/4 in thickness, the pitch, the strip widths and the screw holes are unchanged, so modules still butt and every
+dimension on the page holds.
+
 Print it with the plate FLAT on the bed (the modelled orientation: X is the depth, Y the height, Z the 5/8 in
 thickness), no supports, ASA or PETG, 6 walls, 40% infill, 0.2 mm layers. The layers then run along the finger,
 which is the strong direction for the bending it sees, and the screw holes lie in the layer plane too, so the head
@@ -27,7 +34,7 @@ import sys
 
 import numpy as np
 import trimesh
-from manifold3d import CrossSection, Manifold
+from manifold3d import CrossSection, JoinType, Manifold
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "tools", "woodworking"))
@@ -36,6 +43,10 @@ import rod_tube_wall_rack_drawings as R  # noqa: E402
 IN = 25.4
 BED_MM = 250.0           # largest printed dimension we accept (a 256 mm bed less a brim)
 SEG = 48
+R_CORNER = 2.0          # mm: radius of the outline's convex corners and the concave fillet (side view)
+R_TOP = 2.0             # mm: roundover on the upper 5/8 in face's edges
+R_BED = 1.0             # mm: roundover on the bed-side face's edges (small: it prints as a shallow overhang)
+STEPS = 8               # slabs per roundover (0.25 mm and 0.125 mm tall: finer than a 0.2 mm layer)
 
 
 def poly_mm():
@@ -60,13 +71,48 @@ def hole_cutters():
     return cutters
 
 
+def sharp_profile():
+    return CrossSection([poly_mm()])
+
+def outline():
+    """The side-view outline with every corner rounded (convex ones opened, concave ones closed), same extents."""
+    cs = sharp_profile()
+    cs = cs.offset(-R_CORNER, JoinType.Round, 2.0, 64).offset(R_CORNER, JoinType.Round, 2.0, 64)   # round convex corners
+    cs = cs.offset(R_CORNER, JoinType.Round, 2.0, 64).offset(-R_CORNER, JoinType.Round, 2.0, 64)   # fillet concave ones
+    return cs
+
+def inset_for(r, h):
+    """How far a quarter-round edge of radius r pulls the outline in at height h above its face."""
+    return r - math.sqrt(max(r * r - (r - h) ** 2, 0.0))
+
+def rounded_body(t):
+    """Extrude the rounded outline with its two faces' edges rounded, as a stack of thin slabs (X depth, Y height, Z up)."""
+    prof = outline()
+    parts = []
+    z0 = R_BED
+    z1 = t - R_TOP
+    for i in range(STEPS):                       # bed side: grows from small to full
+        a, b = R_BED * i / STEPS, R_BED * (i + 1) / STEPS
+        parts.append(prof.offset(-inset_for(R_BED, (a + b) / 2), JoinType.Round, 2.0, 64).extrude(b - a).translate((0, 0, a)))
+    parts.append(prof.extrude(z1 - z0).translate((0, 0, z0)))
+    for i in range(STEPS):                       # top: shrinks from full to small
+        a, b = R_TOP * i / STEPS, R_TOP * (i + 1) / STEPS
+        parts.append(prof.offset(-inset_for(R_TOP, R_TOP - (a + b) / 2), JoinType.Round, 2.0, 64).extrude(b - a).translate((0, 0, z1 + a)))
+    body = parts[0]
+    for q in parts[1:]:
+        body = body + q
+    return body, prof
+
 def build():
     t = R.T_MOD * IN
-    body = CrossSection([poly_mm()]).extrude(t)                 # X depth, Y height, Z thickness up from the bed
+    body, _ = rounded_body(t)
     for cb, th in hole_cutters():
         body = body - cb - th
     return body
 
+
+def v_xy(tm):
+    return tm.vertices[:, :2]
 
 def checks(m):
     t = R.T_MOD * IN
@@ -86,11 +132,22 @@ def checks(m):
     (x1, y1), (x2, y2), (x3, y3) = poly[1], poly[2], poly[3]
     dist = abs((x2 - x1) * (y1 - y3) - (x1 - x3) * (y2 - y1)) / math.hypot(x2 - x1, y2 - y1)
     assert abs(dist - R.WEB * IN) < 1e-6, (dist / IN, R.WEB)
-    # volume = outline area x thickness, less the two stepped bores (each cut square to its own end faces)
+    # volume = rounded outline area x thickness, less the two edge roundovers and the two stepped bores (each cut square
+    # to its own end faces). The roundover takes (1 - pi/4) r^2 of cross-section per unit of perimeter, per face.
+    prof = outline()
+    perim = sum(math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(poly, poly[1:] + poly[:1]))
     bore = sum(math.pi * (R.CB_D * IN / 2) ** 2 * h["recess"] * IN + math.pi * (R.HOLE_D * IN / 2) ** 2 * R.T_FLOOR * IN
                for h in R.HOLES)
-    want = R.MOD_AREA * IN * IN * t - bore
+    want = prof.area() * t - perim * (1 - math.pi / 4) * (R_TOP ** 2 + R_BED ** 2) - bore
     assert abs(m.volume() - want) / want < 8e-3, (m.volume(), want)
+    # rounding only removes material: the rounded part sits inside the sharp one and gives up under 3% of its volume
+    sharp = R.MOD_AREA * IN * IN * t - bore
+    assert m.volume() < sharp and m.volume() > 0.97 * sharp, (m.volume(), sharp)
+    assert prof.area() <= sharp_profile().area() + 1e-6
+    # the finger's two tip corners are really gone: no vertex of the part within 0.5 mm of the sharp corners (x = front, z = mid thickness)
+    for cx, cy in (poly[2], poly[3]):
+        near = np.hypot(v_xy(tm)[:, 0] - cx, v_xy(tm)[:, 1] - cy) < 0.5
+        assert not near.any(), "a sharp finger-tip corner is still there"
     # each bore: on the axis, counterbore from the end wall, floor at the stated recess, through hole out of the back face
     v = tm.vertices
     ax = np.array([R.AXIS[0], R.AXIS[1], 0.0])
@@ -119,7 +176,8 @@ def preview(path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(7.4, 3.9))
-    ax.add_patch(plt.Polygon(poly_mm(), fc="#3a9a62", ec="#1d5b38"))
+    for contour in outline().to_polygons():
+        ax.add_patch(plt.Polygon(contour, fc="#3a9a62", ec="#1d5b38"))
     n = R.ALONG_WALL
     for h in R.HOLES:
         ex, ez = h["E"][0] * IN, h["E"][1] * IN
@@ -133,7 +191,7 @@ def preview(path):
     ax.set_ylim(-8, R.PITCH_V * IN + 8)
     ax.set_aspect("equal")
     ax.axis("off")
-    ax.set_title("One module, side view (plate lies flat on the bed); screws go in along the slot axis", fontsize=9)
+    ax.set_title("One module, side view (plate lies flat on the bed); edges and corners rounded; screws go in along the slot axis", fontsize=9)
     fig.savefig(path, dpi=110, bbox_inches="tight")
 
 
