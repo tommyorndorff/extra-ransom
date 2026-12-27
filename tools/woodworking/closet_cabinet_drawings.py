@@ -258,15 +258,11 @@ CUTS = [
     ("Plinth rail", 2, "¾″ ply", PLINTH_H - 0.125, W_PL, "⅛″ short so it can be shimmed"),
     ("Plinth cross piece", 3, "¾″ ply", PLINTH_H - 0.125, PL_DEPTH - 2 * PLY, ""),
     ("Back", 1, "¼″ ply", BACK_W, BACK_H, "sits in the rabbets; flush with the sides' back edges"),
-    ("Bin bottom", 2, "¼″ ply", BIN["w"], BIN["d"], "from the same ¼″ sheet"),
-    ("Bin front/back", 4, "½″ poplar", BIN["w"], BIN["h"] - 0.25, "¼″ groove for the bottom"),
-    ("Bin side", 4, "½″ poplar", BIN["d"] - 1.0, BIN["h"] - 0.25, ""),
     ("Organizer rail", 4, "¼″ hardwood", ORG_RAIL_W, DOOR_W - 1.75, "two per door; ¼″ pegs glued in"),
 ]
 BOM = [
     ("¾″ maple-veneer plywood, 4 × 8 sheet", 2, 90.00),
-    ("¼″ plywood, 4 × 8 sheet (or two 2 × 4)", 1, 38.00),
-    ("½″ × 5½″ × 4 ft poplar (bins)", 2, 11.00),
+    ("¼″ plywood, 4 × 8 sheet (the back; the rest is spare, e.g. for bin bottoms)", 1, 38.00),
     ("¼″ hardwood dowel and strip for the organizer rails", 1, 10.00),
     ("¾″ iron-on edge banding, 100 ft roll (about 56 ft used)", 1, 22.00),
     ("¼″ shelf pins", 20, 0.35),
@@ -376,17 +372,19 @@ def front():
             for i, (a, b) in enumerate(SHELVES):
                 w0 = 0 if i == 0 else SHELF_W_CLR
                 d.rect(SIDE_L[1] + ox + w0, V(b), SIDE_R[0] + ox - w0, V(a), "ply")
-            names = ["bags / backpacks", "two lift-out bins", "folded clothes", "folded clothes", "folded clothes", "caps"]
+            names = ["bags / backpacks", "bin bay (bins added later)", "folded clothes", "folded clothes", "folded clothes", "caps"]
             z = PLINTH_H + PLY
             cx = (SIDE_L[1] + SIDE_R[0]) / 2 + ox
             for (nm, h), lab in zip(BAYS, names):
                 zl = z + h - 1.0 if nm == "bins" else z + h / 2 - (1.4 if nm.startswith("clothes") else 0)
                 d.text(d.x(cx), d.y(V(zl)) + 4, f"{lab}  ({frac(h)})", "n")
                 z += h + PLY
-            z0 = PLINTH_H + PLY + BAGS + PLY
+            z0 = PLINTH_H + PLY + BAGS + PLY       # the bins are not in the cut list: outlines only, to show the largest size that fits
             for j in range(2):
                 bx = SIDE_L[1] + 0.3 + j * (BIN["w"] + 0.6)
-                d.rect(bx + ox, V(z0 + BIN["h"]), bx + BIN["w"] + ox, V(z0), "bin")
+                x0, x1, zt = bx + ox, bx + BIN["w"] + ox, z0 + BIN["h"]
+                for (ax, az, bx2, bz) in ((x0, z0, x1, z0), (x1, z0, x1, zt), (x1, zt, x0, zt), (x0, zt, x0, z0)):
+                    d.line(ax, V(az), bx2, V(bz), "hid")
             for z in RAILS_Z:
                 d.line(ox + SIDE_L[1], V(z), ox + SIDE_R[0], V(z), "hid")
                 d.text(d.x(X_CASE_R + ox) + 6, d.y(V(z)) + 4, "◄ organizer rail", "n", "start")
@@ -496,8 +494,7 @@ def cuts():
             ("cross", D_C + SHELF_ADJ_D + 2 * k, SHELF_ADJ_W + PL_DEPTH - 2 * PLY + 2 * k, PLINTH_H - 0.125, PL_DEPTH - 2 * PLY),
             ("cross", D_C + SHELF_ADJ_D + 2 * k, SHELF_ADJ_W + 2 * (PL_DEPTH - 2 * PLY) + 3 * k, PLINTH_H - 0.125, PL_DEPTH - 2 * PLY)]),
         ("¼″ sheet", 2, [
-            ("back", 0.0, 0.0, BACK_W, BACK_H), ("bin bottom", BACK_W + k, 0.0, BIN["w"], BIN["d"]),
-            ("bin bottom", BACK_W + k, BIN["d"] + k, BIN["w"], BIN["d"])]),
+            ("back", 0.0, 0.0, BACK_W, BACK_H)]),
     ]
     for title, idx, pcs in sheets:
         ox = idx * 52

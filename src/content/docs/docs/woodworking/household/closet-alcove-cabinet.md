@@ -4,7 +4,7 @@ sidebar:
   order: 51
 ---
 
-A **proposed** painted plywood cabinet for a gap in a walk-in closet: **28″ wide, 72″ tall (up to the little shelf) and about 12″ deep**, beside a white modular closet unit. It is a plain frameless box on a separate plinth with **two full-overlay doors** on Blum CLIP top BLUMOTION 110° hinges, a 1½″ filler on the left that is scribed to the wall, and a layout inside for **folded clothes, caps, bags and two lift-out bins**, with a belt-and-tie rack on the inside of the doors. Hanging clothes don't fit 12″ deep, so there is no rod. **Designed, not built.** Most wall numbers are read off a photo, so measure before you cut.
+A **proposed** painted plywood cabinet for a gap in a walk-in closet: **28″ wide, 72″ tall (up to the little shelf) and about 12″ deep**, beside a white modular closet unit. It is a plain frameless box on a separate plinth with **two full-overlay doors** on Blum CLIP top BLUMOTION 110° hinges, a 1½″ filler on the left that is scribed to the wall, and a layout inside for **folded clothes, caps and bags, with a bay left for two lift-out bins**, with a belt-and-tie rack on the inside of the doors. Hanging clothes don't fit 12″ deep, so there is no rod. **Designed, not built.** Most wall numbers are read off a photo, so measure before you cut.
 
 Labels: **(stated)** from the owner, **(est.)** read off her photo, a retailer's listing, or assumed, **(chosen)** a design decision, **(derived)** worked out from those.
 
@@ -94,7 +94,7 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 | Bay | Clear height | Shelf top above the floor |
 |---|---:|---:|
 | Bags and backpacks | 14″ | fixed shelf, 20.92″ |
-| Two lift-out bins | 7½″ | 29.13″ |
+| Bin bay (bins not in the cut list) | 7½″ | 29.13″ |
 | Folded clothes 1 | 10¼″ | 40.09″ |
 | Folded clothes 2 | 10¼″ | 51.05″ |
 | Folded clothes 3 | 10¼″ | 62.01″ |
@@ -102,7 +102,7 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 
 - **Shelves:** the fixed shelf is full depth (10⅞″). The four adjustable shelves are **24.7″ × 9⅝″**; they pass through the doors' opening and drop onto the pins. At 35 lb a shelf sags about 0.02″ **(est.)**.
 - **Pin rows:** drill two rows of ¼″ holes in each side, 1¾″ in from the front and back edges, every 1½″ from 21″ up to 62″. A scrap strip with holes drilled at 1½″ is the template; no 32 mm system is needed.
-- **Bins:** two lift-out bins, each 11½″ × 9½″ × 5¾″, from ½″ poplar with a ¼″ plywood bottom in a groove. Together they are 23″ across, so both fit the 24.96″ interior.
+- **Bin bay:** the 7½″ bay is left open for two lift-out bins. **They are not in the cut list or the bill of materials**: build them later from scraps. Size them no bigger than 11½″ × 9½″ × 5¾″ each (together 23″ across, so both fit the 24.96″ interior). The dashed boxes on the front sheet show that size.
 - **Door organizer:** two rails on the inside of each door, one at about 45¼″ and one at 56¼″ above the floor, each a ¼″ × 1″ × 11¼″ hardwood strip with five ¼″ dowel pegs sticking out ¾″, for belts and ties. They stand **1″ proud**, which clears the shelf fronts by 5⁄16″. Screw each to the door with two #6 × ¾″ pan-head screws (a ¾″ door leaves plenty behind).
 - **Finger dish:** bore a 1⅜″ dish ⅜″ deep with the same Forstner at the seam of each door, centred ½″ in from the edge so it opens out through the edge. No pull sticks out to hit the wall.
 
@@ -139,8 +139,6 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 | Plinth rail | 2 | ¾″ ply | 5⅜″ × 26⅛″ | |
 | Plinth cross piece | 3 | ¾″ ply | 5⅜″ × 6¹³⁄₁₆″ | |
 | Back | 1 | ¼″ ply | 25¹¹⁄₁₆″ × 65¹³⁄₁₆″ | |
-| Bin bottom | 2 | ¼″ ply | 11½″ × 9½″ | |
-| Bin front/back, side | 4 + 4 | ½″ poplar | 5½″ tall; 11½″ and 8½″ long | |
 | Organizer rail | 4 | ¼″ hardwood | 1″ × 11¼″ | |
 
 [![Cut layout](/static/woodworking/closet-cabinet-cuts.svg)](/static/woodworking/closet-cabinet-cuts.svg)
@@ -155,7 +153,6 @@ Prices are **(est.)**, not checked. Hinges, plates and the Forstner bit are your
 |---|---:|---:|
 | ¾″ maple-veneer plywood, 4 × 8 sheet | 2 | $180.00 |
 | ¼″ plywood, 4 × 8 sheet (or two 2 × 4) | 1 | $38.00 |
-| ½″ × 5½″ × 4 ft poplar (bins) | 2 | $22.00 |
 | ¼″ hardwood dowel and strip for the organizer rails | 1 | $10.00 |
 | ¾″ iron-on edge banding, 100 ft roll (about 56 ft used) | 1 | $22.00 |
 | ¼″ shelf pins | 20 | $7.00 |
@@ -166,7 +163,7 @@ Prices are **(est.)**, not checked. Hinges, plates and the Forstner bit are your
 | Stain-blocking primer, quart | 1 | $17.00 |
 | White paint to match, quart | 1 | $28.00 |
 | Glue, sandpaper, rags | 1 | $14.00 |
-| **Total** | | **$355.16** |
+| **Total** | | **$333.16** |
 
 Drill bits in inches: a ¼″ bit for the shelf-pin holes, and 7⁄64″ and 11⁄64″ for screw pilots and clearance.
 
@@ -180,7 +177,7 @@ Drill bits in inches: a ¼″ bit for the shelf-pin holes, and 7⁄64″ and 11�
 6. **Take the doors off** and prime and paint everything, both faces equally, so the tall doors stay flat.
 7. **Build and level the plinth** on the carpet with shims, ⅞″ off the back wall.
 8. **Carry in** the carcass without doors, set it on the plinth, scribe and fit the filler, shim behind the case, check it is plumb and level, then screw through the nailers into studs.
-9. **Hang the doors again**, fit the felt bumpers (the left door stops at 90°), the shelves, bins and organizer rails.
+9. **Hang the doors again**, fit the felt bumpers (the left door stops at 90°), the shelves and organizer rails (and your bins, when you build them).
 
 ## Safety
 
