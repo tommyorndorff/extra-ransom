@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 874" width="500" height="874" role="img" aria-label="Side section of the closet alcove cabinet">
+<title>Side section of the closet alcove cabinet</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .grey{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .ply{fill:#efd9b6;stroke:#4a3320;stroke-width:1.2}
+  .fill{fill:#e1bf8c;stroke:#4a3320;stroke-width:1.2}
+  .door{fill:#f6f0e2;stroke:#4a3320;stroke-width:1.4}
+  .doorg{fill:none;stroke:#8a6a3a;stroke-width:1.2;stroke-dasharray:5 3}
+  .sw{fill:#b03a2e;stroke:#6e1f17;stroke-width:1}
+  .case{fill:#ffffff;stroke:#4a3320;stroke-width:1.2}
+  .white{fill:#f4f4f4;stroke:#888;stroke-width:1.2}
+  .arc{fill:none;stroke:#1f5fa8;stroke-width:1.2;stroke-dasharray:6 3}
+  .bin{fill:#cfe0f0;stroke:#1f5fa8;stroke-width:1.1}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+  .ok{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#2e7d32}
+</style><rect class="bg" width="500" height="874"/>
+<text class="h" x="250.0" y="24.0" text-anchor="middle">Side section (wall and back at the left)</text>
+<rect class="grey" x="51.00" y="110.50" width="19.00" height="703.00"/>
+<rect class="wood" x="70.00" y="754.12" width="7.12" height="49.88"/>
+<rect class="spacer" x="78.31" y="751.75" width="78.38" height="52.25"/>
+<text class="n" x="70.0" y="826.8" text-anchor="start">baseboard ¾″ × 5 ¼″ (est.); plinth 8 ¼″ deep, toe recess 2″</text>
+<rect class="ply" x="70.00" y="745.01" width="105.69" height="6.74"/>
+<rect class="ply" x="70.00" y="120.00" width="105.69" height="6.74"/>
+<rect class="case" x="70.00" y="126.74" width="2.38" height="618.26"/>
+<rect class="ply" x="72.38" y="605.26" width="103.31" height="6.75"/>
+<rect class="ply" x="72.38" y="527.26" width="91.44" height="6.75"/>
+<rect class="ply" x="72.38" y="423.14" width="91.44" height="6.75"/>
+<rect class="ply" x="72.38" y="319.02" width="91.44" height="6.75"/>
+<rect class="ply" x="72.38" y="214.90" width="91.44" height="6.75"/>
+<rect class="wood" x="72.38" y="155.24" width="6.74" height="-28.50"/>
+<rect class="wood" x="72.38" y="745.01" width="6.74" height="-28.50"/>
+<rect class="door" x="176.28" y="121.19" width="7.12" height="629.38"/>
+<rect class="wood" x="173.91" y="369.71" width="2.38" height="9.50"/>
+<rect class="pull" x="166.78" y="376.36" width="7.12" height="1.90"/>
+<rect class="pull" x="166.78" y="370.66" width="7.12" height="1.90"/>
+<rect class="wood" x="173.91" y="265.59" width="2.38" height="9.50"/>
+<rect class="pull" x="166.78" y="272.24" width="7.12" height="1.90"/>
+<rect class="pull" x="166.78" y="266.54" width="7.12" height="1.90"/>
+<rect class="pull" x="160.42" y="708.29" width="2.85" height="8.55"/>
+<rect class="pull" x="160.42" y="523.83" width="2.85" height="8.55"/>
+<rect class="pull" x="160.42" y="339.37" width="2.85" height="8.55"/>
+<rect class="pull" x="160.42" y="154.91" width="2.85" height="8.55"/>
+<line class="ext" x1="70.0" y1="70.0" x2="70.0" y2="118.0"/>
+<line class="ext" x1="175.7" y1="70.0" x2="175.7" y2="118.0"/>
+<line class="dim" x1="70.0" y1="70.0" x2="175.7" y2="70.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="122.8" y="65.0" text-anchor="middle">case 11 ⅛″</text>
+<line class="ext" x1="175.7" y1="94.0" x2="175.7" y2="118.0"/>
+<line class="ext" x1="183.4" y1="94.0" x2="183.4" y2="118.0"/>
+<line class="dim" x1="175.7" y1="94.0" x2="183.4" y2="94.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="179.5" y="89.0" text-anchor="middle">13/16″</text>
+<line class="ext" x1="70.0" y1="44.0" x2="70.0" y2="118.0"/>
+<line class="ext" x1="183.4" y1="44.0" x2="183.4" y2="118.0"/>
+<line class="dim" x1="70.0" y1="44.0" x2="183.4" y2="44.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="126.7" y="39.0" text-anchor="middle">11.9375″ overall: case + 1/16″ + ¾″ door</text>
+<line class="ext" x1="241.4" y1="751.8" x2="156.7" y2="751.8"/>
+<line class="ext" x1="241.4" y1="804.0" x2="156.7" y2="804.0"/>
+<line class="dim" x1="241.4" y1="751.8" x2="241.4" y2="804.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(235.4,777.9) rotate(-90)" text-anchor="middle">plinth 5 ½″</text>
+<line class="ext" x1="241.4" y1="120.0" x2="183.4" y2="120.0"/>
+<line class="ext" x1="241.4" y1="751.8" x2="183.4" y2="751.8"/>
+<line class="dim" x1="241.4" y1="120.0" x2="241.4" y2="751.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(235.4,435.9) rotate(-90)" text-anchor="middle">case 66 ½″ (top at 72″)</text>
+<text class="n" x="279.4" y="378.5" text-anchor="start">organizer 1″ proud;</text>
+<text class="n" x="279.4" y="392.5" text-anchor="start">5/16″ clear of the shelf fronts</text>
+<text class="n" x="279.4" y="586.3" text-anchor="start">fixed shelf, full depth</text>
+<text class="n" x="279.4" y="508.3" text-anchor="start">adjustable shelves 9 ⅝″ deep,</text>
+<text class="n" x="279.4" y="522.3" text-anchor="start">set back 1¼″ from the front</text>
+<text class="n" x="78.5" y="169.5" text-anchor="start">back ¼″, in rabbets</text>
+<text class="n" x="85.1" y="141.0" text-anchor="start">top nailer</text>
+<text class="n" x="279.4" y="723.2" text-anchor="start">small dark marks near the front:</text>
+<text class="n" x="279.4" y="737.2" text-anchor="start">hinge plates, screw line 37 mm</text>
+<text class="n" x="279.4" y="751.2" text-anchor="start">(1 7/16″) from the front edge (est.)</text>
+</svg>
