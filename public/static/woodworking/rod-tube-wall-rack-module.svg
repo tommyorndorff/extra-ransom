@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 761" width="1038" height="761" role="img" aria-label="One printed module">
+<title>One printed module</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .gray{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
+  .trim{fill:#e9dfc9;stroke:#7a6a4a;stroke-width:1.2}
+  .t4{fill:#d3e6f6;stroke:#1f5fa8;stroke-width:1.2}
+  .t2{fill:#f6dfcb;stroke:#a85f1f;stroke-width:1.2}
+  .slot{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+  .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
+  .stud{stroke:#b0a080;stroke-width:1;stroke-dasharray:2 4}
+  .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+  .ma{fill:#bfe3d6;stroke:#1d6b55;stroke-width:1.4;stroke-linejoin:round}
+  .mb{fill:#c6d8f0;stroke:#2a5a99;stroke-width:1.4;stroke-linejoin:round}
+  .hole{fill:#fff;stroke:#222;stroke-width:1.2}
+  .head{fill:none;stroke:#b03a2e;stroke-width:1.1}
+</style><rect class="bg" width="1038" height="761"/>
+<text class="h" x="519.0" y="26.0" text-anchor="middle">One printed module (print 12 of the same part): a back strip and a sloped finger</text>
+<polygon class="ma" points="90.0,353.5 152.0,353.5 570.5,264.6 570.5,217.0 193.9,297.1 152.0,100.0 90.0,100.0"/>
+<rect class="hole" x="90.00" y="315.08" width="38.75" height="8.72"/>
+<rect class="hole" x="90.00" y="181.78" width="38.75" height="8.72"/>
+<line class="ext" x1="90.0" y1="387.5" x2="90.0" y2="353.5"/>
+<line class="ext" x1="570.5" y1="387.5" x2="570.5" y2="353.5"/>
+<line class="dim" x1="90.0" y1="387.5" x2="570.5" y2="387.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="330.2" y="382.5" text-anchor="middle">7 ¾″ deep</text>
+<line class="ext" x1="55.9" y1="100.0" x2="90.0" y2="100.0"/>
+<line class="ext" x1="55.9" y1="353.5" x2="90.0" y2="353.5"/>
+<line class="dim" x1="55.9" y1="100.0" x2="55.9" y2="353.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(49.9,226.8) rotate(-90)" text-anchor="middle">4 3/32″ band</text>
+<line class="ext" x1="90.0" y1="70.0" x2="90.0" y2="100.0"/>
+<line class="ext" x1="152.0" y1="70.0" x2="152.0" y2="100.0"/>
+<line class="dim" x1="90.0" y1="70.0" x2="152.0" y2="70.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="121.0" y="65.0" text-anchor="middle">strip 1″</text>
+<line class="dim" x1="400.0" y1="253.3" x2="409.7" y2="298.8" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="408.0" y="243.3" text-anchor="start">¾″ square to the floor</text>
+<text class="n" x="566.5" y="209.0" text-anchor="end">12° rise to the mouth</text>
+<text class="n" x="209.4" y="278.0" text-anchor="start">slot end wall</text>
+<text class="t" x="142.8" y="323.4" text-anchor="start">1</text>
+<text class="t" x="142.8" y="190.1" text-anchor="start">2</text>
+<text class="n" x="90.0" y="431.5" text-anchor="start">pilot 1: blind hole 9/64″ × ⅝″ deep, 9/16″ up from the band's bottom, 2.96″ of plastic behind it</text>
+<text class="n" x="90.0" y="451.5" text-anchor="start">pilot 2: blind hole 9/64″ × ⅝″ deep, 2 11/16″ up from the band's bottom, 0.67″ of plastic behind it</text>
+<text class="n" x="90.0" y="481.5" text-anchor="start">Print with the plate flat on the bed (⅝″ thick), 6 walls, 40% infill, no supports.</text>
+<text class="n" x="90.0" y="501.5" text-anchor="start">ASA or PETG: not PLA, which creeps in a hot garage.</text>
+<text class="n" x="90.0" y="521.5" text-anchor="start">Mass about 80 g each at that infill (135 g solid, PETG) (est.).</text>
+<text class="n" x="90.0" y="541.5" text-anchor="start">Stacked, modules butt along the strip; the strip is exactly one pitch tall.</text>
+<text class="warn" x="90.0" y="561.5" text-anchor="start">Print ONE, screw it to a scrap of backer, and hang 25 lb from the finger tip before printing the rest.</text>
+<text class="n" x="660.5" y="74.0" text-anchor="start">back face (against the backer)</text>
+<rect class="ma" x="660.5" y="100.0" width="38.8" height="253.5"/>
+<circle class="hole" cx="679.9" cy="319.4" r="4.4"/>
+<circle class="hole" cx="679.9" cy="186.1" r="4.4"/>
+<line class="dim" x1="660.5" y1="371.5" x2="699.2" y2="371.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="679.9" y="389.5" text-anchor="middle">⅝″</text>
+</svg>

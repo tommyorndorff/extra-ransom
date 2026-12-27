@@ -31,6 +31,10 @@
   .ghost{fill:none;stroke:#8a8a8a;stroke-width:1.1;stroke-dasharray:5 3}
   .stud{stroke:#b0a080;stroke-width:1;stroke-dasharray:2 4}
   .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
+  .ma{fill:#bfe3d6;stroke:#1d6b55;stroke-width:1.4;stroke-linejoin:round}
+  .mb{fill:#c6d8f0;stroke:#2a5a99;stroke-width:1.4;stroke-linejoin:round}
+  .hole{fill:#fff;stroke:#222;stroke-width:1.2}
+  .head{fill:none;stroke:#b03a2e;stroke-width:1.1}
 </style><rect class="bg" width="792" height="484"/>
 <text class="h" x="396.0" y="24.0" text-anchor="middle">Plan: rails, cleat and the top-level tubes (looking down)</text>
 <rect class="gray" x="-4.00" y="58.00" width="792.00" height="22.00"/>
@@ -42,9 +46,9 @@
 <rect class="shelf" x="62.00" y="80.00" width="484.00" height="8.25"/>
 <text class="n" x="304.0" y="71.2" text-anchor="middle">wall (the 44″ cleat, screwed to the studs, is the strip just below)</text>
 <rect class="face" x="152.75" y="88.25" width="38.50" height="7.81"/>
-<rect class="wood" x="168.09" y="96.06" width="7.81" height="85.25"/>
+<rect class="ma" x="168.56" y="96.06" width="6.88" height="85.25"/>
 <rect class="face" x="416.75" y="88.25" width="38.50" height="7.81"/>
-<rect class="wood" x="432.10" y="96.06" width="7.81" height="85.25"/>
+<rect class="ma" x="432.56" y="96.06" width="6.88" height="85.25"/>
 <rect class="t4" x="128.11" y="110.70" width="351.78" height="33.00"/>
 <text class="n" x="304.0" y="131.2" text-anchor="middle">rear tube, 32″</text>
 <rect class="t2" x="53.86" y="144.36" width="500.28" height="30.25"/>
