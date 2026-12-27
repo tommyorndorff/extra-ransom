@@ -1,0 +1,14 @@
+N,Closet cabinet 3/4 ply
+M,3/4 in maple plywood
+K,0.125
+@,Length,Width,Quantity,Grain,Label
+S,96,48,1,h
+P,66.5000,11.0000,2,h,Side
+P,25.0000,11.0000,1,h,Top
+P,25.0000,11.0000,1,h,Bottom
+P,25.0000,10.7500,1,h,Fixed shelf
+P,24.7500,9.5000,4,h,Adjustable shelf
+P,25.0000,3.0000,2,h,Nailer
+P,66.5000,2.0000,1,h,Filler (scribe to wall)
+P,26.0000,5.3750,2,h,Plinth rail
+P,6.5000,5.3750,3,h,Plinth cross piece

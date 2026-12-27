@@ -4,7 +4,7 @@ sidebar:
   order: 51
 ---
 
-A **proposed** painted plywood cabinet for a gap in a walk-in closet: **28″ wide, 72″ tall (up to the little shelf) and about 12″ deep**, beside a white modular closet unit. It is a plain frameless box on a separate plinth with **two full-overlay doors** on Blum CLIP top BLUMOTION 110° hinges, a 1½″ filler on the left that is scribed to the wall, and a layout inside for **folded clothes, caps and bags, with a bay left for two lift-out bins**, with a belt-and-tie rack on the inside of the doors. Hanging clothes don't fit 12″ deep, so there is no rod. **Designed, not built.** Most wall numbers are read off a photo, so measure before you cut.
+A **proposed** painted plywood cabinet for a gap in a walk-in closet: **28″ wide, 72″ tall (up to the little shelf) and about 12″ deep**, beside a white modular closet unit. It is a plain frameless box on a separate plinth with **one frame-and-panel door**, hinged on the right on Blum CLIP top BLUMOTION 110° hinges, a filler on the left (about 1 7⁄16″ showing) that is scribed to the wall, and a layout inside for **folded clothes, caps and bags, with a bay left for two lift-out bins**, with a belt-and-tie rack on the inside of the door. Hanging clothes don't fit 12″ deep, so there is no rod. **Designed, not built.** Most wall numbers are read off a photo, so measure before you cut.
 
 Labels: **(stated)** from the owner, **(est.)** read off her photo, a retailer's listing, or assumed, **(chosen)** a design decision, **(derived)** worked out from those.
 
@@ -14,26 +14,28 @@ Labels: **(stated)** from the owner, **(est.)** read off her photo, a retailer's
 |---|---|
 | Gap, left wall to the white unit's side panel | **28″** at the back plane **(stated)**; measure it at three heights |
 | Height | **72″**, up to the top of the little shelf **(stated)**; the cabinet top ends level with it |
-| Depth | **about 12″** **(stated)**; the design uses 11 15⁄16″ to the door fronts |
+| Depth | **about 12″** **(stated)**; the design uses 11 13⁄16″ to the door front |
 | White unit's side panel | its front edge stands **10″** out from the same back plane **(stated)** |
 | Light switch | **14″** out from the back wall, on the left wall **(stated)**; the plate is taken as 2¾″ wide, centred on 14″, standing out 0.45″ **(est.)** |
 | Door casing | starts **24″** out on the left wall **(stated)**; it stands out about ¾″ **(est.)** |
 | Floor and baseboard | carpet; baseboard ¾″ thick and up to 5¼″ tall, on both walls **(est.)** |
 | Floor in front | all clear **(stated)** |
 | What goes in | clothes and "such" **(stated)**; no hanging clothes |
-| Doors and finish | two doors; painted, to match the white unit **(stated)** |
+| Door and finish | one door, hinged on the right, opening into the room; rail and panel, with two ¼″ plywood panels; painted, to match the white unit **(stated)** |
 | Joinery | frameless case; Festool Domino |
 | Hinges | about 16 Blum CLIP top BLUMOTION, full overlay, 110°, for frameless cabinets, which she already owns **(stated)** |
 
 ## The design in a paragraph
 
-The case is a ¾″ maple-veneer plywood box, **26⅜″ wide × 11⅛″ deep × 66½″ tall**, standing on a 5½″ plinth so that the case passes over the baseboard and its top ends at 72″. Its right side stands ⅛″ from the white unit's panel. Its left side stands **1½″ from the left wall**, and a ¾″ plywood **filler** (cut 2″ wide, planed to the wall) closes that gap flush with the case front. The 1½″ is not decoration: a door hinged beside a wall that runs out past it needs its hinge edge about this far from the wall to open to 90° (see *Door swing*). The two doors are **13 1⁄16″ × 66¼″**, with a ⅛″ gap between them.
+The case is a ¾″ maple-veneer plywood box, **25″ wide inside × 11″ deep × 66½″ tall** (about 26 7⁄16″ wide outside), standing on a 5½″ plinth so that the case passes over the baseboard and its top ends at 72″. Its right side stands ⅛″ from the white unit's panel. Its left side stands **about 1 7⁄16″ from the left wall**, and a ¾″ plywood **filler** (cut 2″ wide, planed to the wall) closes that gap flush with the case front. One door, **26¼″ × 66¼″**, covers the front edges of both case sides. It hinges on the right, beside the white unit, and leaves the filler showing on the left.
 
-[![Plan: the cabinet, its doors and what they swing past](/static/woodworking/closet-cabinet-plan.svg)](/static/woodworking/closet-cabinet-plan.svg)
+**The cut sizes are round numbers; the plywood takes up the odd fractions.** The plan assumes ¾″ plywood that really measures 0.71″ **(est.)**. Keep the 25″ parts at 25″ whatever yours measures: a thicker sheet makes the case wider outside and the filler narrower by twice the difference (true ¾″ ply gives a 26½″ case and a 1⅜″ filler).
 
-[![Front, doors closed and doors off](/static/woodworking/closet-cabinet-front.svg)](/static/woodworking/closet-cabinet-front.svg)
+[![Plan: the cabinet, its door and what it swings past](/static/woodworking/closet-cabinet-plan.svg?v=3)](/static/woodworking/closet-cabinet-plan.svg?v=3)
 
-[![Side section](/static/woodworking/closet-cabinet-section.svg)](/static/woodworking/closet-cabinet-section.svg)
+[![Front, door closed and door off](/static/woodworking/closet-cabinet-front.svg?v=3)](/static/woodworking/closet-cabinet-front.svg?v=3)
+
+[![Side section](/static/woodworking/closet-cabinet-section.svg?v=3)](/static/woodworking/closet-cabinet-section.svg?v=3)
 
 Regenerate with `python3 tools/woodworking/closet_cabinet_drawings.py`.
 
@@ -41,15 +43,40 @@ Regenerate with `python3 tools/woodworking/closet_cabinet_drawings.py`.
 
 | Item | Value |
 |---|---|
-| Gap across the back | 28″ = filler 1½″ + case 26⅜″ + ⅛″ to the white unit's panel **(derived)** |
-| Case | 26⅜″ W × 11⅛″ D × 66½″ H outside; **24.96″ W × 10⅞″ D × 65.08″ H** inside **(derived)** |
-| Plinth | 5½″ tall; its rails 26⅛″ wide × 8¼″ deep, set back 2″ from the case front **(chosen)**; the case passes over a baseboard up to 5¼″ tall |
+| Gap across the back | 28″ = filler 1.455″ (about 1 7⁄16″) + case 26.42″ (about 26 7⁄16″) + ⅛″ to the white unit's panel **(derived)** |
+| Case, inside | **25″ W** **(chosen)** × 10¾″ D × 65.08″ H **(derived)** |
+| Case, outside | 26.42″ W **(derived:** 25″ + two sides at 0.71″**)** × **11″ D** × 66½″ H **(chosen)** |
+| Plinth | 5½″ tall; 26″ wide, set back 2″ from the case front **(chosen)**; 7.92″ (about 7 15⁄16″) deep overall **(derived)**; the case passes over a baseboard up to 5¼″ tall |
 | Total height | plinth 5½″ + case 66½″ = **72″** **(derived)** |
-| Depth to the door fronts | case 11⅛″ + 1⁄16″ gap + ¾″ door = **11.9375″**, under the 12″ limit **(derived)** |
-| Doors | 13.04″ (13 1⁄16″) × 66¼″, ¾″ thick; edges at 1.58″ to 14.63″ and 14.75″ to 27.80″ from the left wall; ⅛″ between them **(derived)** |
-| Door edge to the side's outside face | 0.08″ (about 2 mm), because a 16 mm overlay covers 0.63″ of the 0.71″ side **(est.)** |
+| Depth to the door front | case 11″ + 1⁄16″ gap + ¾″ door = **11 13⁄16″**, under the 12″ limit **(derived)** |
+| Door | **26¼″ × 66¼″**, ¾″ thick **(chosen)**; its edges are 1.54″ and 27.79″ from the left wall **(derived)** |
+| Door edge to each side's outside face | 0.085″ (about 2 mm): the door covers ⅝″ (15.9 mm) of the 0.71″ side, close to the hinge's 16 mm overlay **(est.)** |
 | Door to the case top and bottom | ⅛″ **(chosen)** |
-| Case weight | about 99 lb empty; about 274 lb with five shelves at 35 lb **(est.)** |
+| Weight | about 86 lb empty, door included; about 261 lb with five shelves at 35 lb **(est.)** |
+
+## The door
+
+[![The door: elevation, joint and hinge stile](/static/woodworking/closet-cabinet-door.svg?v=1)](/static/woodworking/closet-cabinet-door.svg?v=1)
+
+A ¾″ **poplar** frame holds two ¼″ plywood panels. Poplar is stable, light, cheap and takes paint well **(chosen)**. It dents more easily than maple, so use soft maple if that worries you; the door would be about 3 lb heavier **(est.)**.
+
+| Item | Size |
+|---|---|
+| Stiles | **3″** wide, full height, 66¼″ |
+| Top rail, mid-rail | **3″** wide × 20¼″ |
+| Bottom rail | **5¼″** wide × 20¼″ |
+| Mid-rail | from 27¼″ to 30¼″ up from the door's bottom edge; its middle is about 34⅜″ above the floor **(derived)** |
+| Panel openings | lower 20¼″ × **22″**, upper 20¼″ × **33″** |
+| Panels | 20⅞″ × 22⅝″ and 20⅞″ × 33⅝″ |
+| Groove | ¼″ wide × ⅜″ deep, centred in the ¾″ edge; the panel stops 1⁄16″ short of the bottom on every edge |
+
+All of these are **(chosen)** unless marked. **The proportions:** the openings are 2 to 3, so the lower panel is nearly square and the upper one is about 1.6 times as tall as it is wide, and the heavier bottom rail gives the door a visual base.
+
+- **Joints:** 6 × 40 Dominos, set 20 mm into each piece, 14 in all. Centre them at ¾″ and 1¾″ down from the top of the door, at 1″ and 2″ up from the mid-rail's lower edge, and at ¾″, 2¼″ and 3¾″ up from the bottom of the door.
+- **Groove and Dominos:** both sit in the middle of the ¾″ edge, so they must not overlap. Run the rail grooves right through. **Stop the stile grooves ½″ past each opening**, cut with a ¼″ straight bit in a router table. The Dominos then sit in solid wood, at least 0.1″ from the end of a groove.
+- **Panel fit:** much ¼″ plywood is really thinner than ¼″ **(est.)**. Measure yours and cut a test groove; if the panel rattles, make the groove narrower to suit. Don't glue the panels.
+- **Edges:** just ease the sharp corners with sandpaper. The recessed panels do the rest.
+- **Knob:** one, about 1¼″ across, 1½″ in from the free edge and level with the middle of the mid-rail (28¾″ up from the door's bottom) **(chosen)**. The style is yours; matching the white unit's hardware would look best. It will stand out about 1″ past the door front **(est.)**, so past the 12″ line at that one spot.
 
 ## Hinges (Blum CLIP top BLUMOTION, 110°, full overlay)
 
@@ -60,32 +87,39 @@ These are metric by nature, so millimetres come first with inches after. **I cou
 | Opening angle | **110°** | **(stated)** on her package |
 | Cup bore | **35 mm (1.378″)**; a 1⅜″ bit is 34.9 mm | the [71B3550 listing](https://www.cabinetparts.com/p/blum-standard-european-cabinet-hinges-BH71B3550-p6655) ([archive](https://web.archive.org/web/2024/https://www.cabinetparts.com/p/blum-standard-european-cabinet-hinges-BH71B3550-p6655)), read as a search result |
 | Cup depth | 13 mm (0.512″); bore **12.5 mm (0.492″)** deep **(est.)** | the same listing; the bore depth is my choice |
-| Minimum door thickness | 16 mm (⅝″); a ¾″ door is 18 mm, leaving 5.5 mm behind the cup | the same listing |
+| Minimum door thickness | 16 mm (⅝″); the ¾″ stile is 19 mm, leaving 6.5 mm behind the cup | the same listing |
 | Edge of the hole to the door edge | **5 mm (0.197″)**, so the **cup centre is 22.5 mm (0.886″)** from the door edge; Blum allows 3 to 6 mm **(est.)** | a "5 mm tab" on the listing |
 | Plate | 0 mm cruciform plate, screw line **37 mm (1.457″)** from the case's front edge **(est.)** | the usual frameless figure; not read on a page |
 | Overlay | about 16 mm (0.63″) of the side panel's edge **(est.)** | typical for this hinge; not read on a page |
-| Door gap | ⅛″ between the doors and above and below **(chosen)**; I did not find Blum's minimum gap | |
+| Door gap | ⅛″ above and below **(chosen)**; I did not find Blum's minimum gap | |
 
-**How many.** Blum sets the number by the door's weight and height: its CLIP top page calls for 2 hinges at 4 to 6 kg and 3 at 6 to 12 kg, and says to add one for a tall, narrow door ([Blum, number of hinges](https://ea.blum.com/en/number-of-hinges/) ([archive](https://web.archive.org/web/2024/https://ea.blum.com/en/number-of-hinges/)), read as a search result; I could not read its height-by-weight chart). Each door here weighs about **6.2 kg (13.7 lb)** **(est.)** and is **66¼″ (1683 mm)** tall, which puts it at the low end of the 3-hinge band but very tall, so **4 per door** it is: eight hinges, 19.4″ apart, which is wider than the door, as Blum advises. You have about 16, so there are spares for another project, and four per door also helps keep tall plywood doors flat.
+**How many.** Blum sets the number by the door's weight and height: its CLIP top page calls for 2 hinges at 4 to 6 kg and 3 at 6 to 12 kg, and says to add one for a tall, narrow door ([Blum, number of hinges](https://ea.blum.com/en/number-of-hinges/) ([archive](https://web.archive.org/web/2024/https://ea.blum.com/en/number-of-hinges/)), read as a search result; I could not read its height-by-weight chart). This door weighs about **6.4 kg (14.2 lb)**, or about 8.7 kg with belts and ties on it **(est.)**. That is in the 3-hinge band, and it is **66¼″ (1683 mm)** tall, so with one added it gets **4 hinges**. You have about 16, so about 12 are left over. The door is also wide, 26¼″ (667 mm), and I could not check whether Blum's chart covers that width: look at the sheet in your package before you bore. The top and bottom hinges are 54¾″ apart, about twice the door's width, which is what keeps a wide door from sagging.
 
-[![Hinge boring and plate heights](/static/woodworking/closet-cabinet-hinge.svg)](/static/woodworking/closet-cabinet-hinge.svg)
+[![Hinge boring and plate heights](/static/woodworking/closet-cabinet-hinge.svg?v=3)](/static/woodworking/closet-cabinet-hinge.svg?v=3)
 
-Hinge centres are **4″, 23⁷⁄₁₆″, 42¹³⁄₁₆″ and 62¼″** up from the door's bottom edge, and the plates on the case sides go at the same heights plus ⅛″ (the door's reveal) above the case's bottom edge: **4⅛″, 23⁹⁄₁₆″, 42¹⁵⁄₁₆″ and 62⅜″**. The 4″ end offset is my figure, in the usual 80 to 100 mm range **(est.)**.
+Mark the plates on the **right case side** at **7″, 25¼″, 43½″ and 61¾″** up from the case's bottom edge, an even 18¼″ apart. The cup centres on the door are ⅛″ less (the door's reveal), up from the door's bottom edge: **6⅞″, 25⅛″, 43⅜″ and 61⅝″**. Mark which end of the door is the bottom, because the heights are not the same from both ends.
+
+These heights keep every plate 1¼″ or more from a shelf, taking the plate as about 2″ tall **(est.)**, and keep every cup off a rail joint. The end hinges are 6⅞″ and 4⅝″ in from the door's ends, further than the usual 80 to 100 mm (3⅛″ to 4″) **(est.)**, because the rails are in the way there. The cup reaches 1.57″ in from the hinge edge, so it clears the Domino mortises by 0.64″ and the panel groove by 1.05″ **(derived)**.
 
 You need a **35 mm Forstner bit** (or a boring jig). Put the cups in a test piece first and check the hinge sits flush.
 
 ## Door swing and what is near
 
-The left door hinges beside a wall; the right door hinges beside the white unit.
+The door hinges beside the white unit and swings out into the room, away from the left wall.
 
 | Check | Result |
 |---|---|
-| Door fronts to the light switch | the doors stand 11.9375″ out; the plate's near edge is at 12.625″ if 14″ is its centre (**0.69″** clear) or 14″ if that is its near edge (**2.06″** clear) |
-| Left door at 90° | its slab lies 0.83″ to 1.58″ from the wall, so it clears a 0.45″ switch plate by **0.38″** |
-| Left door, how far it opens | **about 90°**, then its far corner meets the casing, which starts 24″ out and stands out ¾″ **(est.)**: the corner sits only 0.08″ clear of it at 90° |
-| Right door at 110° | opens fully; its hinge-side corner stays **0.93″** in front of the white panel's front edge **(est.)** |
+| Closed door to the light switch | the door stands 11 13⁄16″ out; the plate's near edge is at 12⅝″ if 14″ is its centre (**0.81″** clear) or 14″ if that is its near edge (**2.19″** clear) |
+| Free edge to the left wall | nearest when closed, **1.54″** from the wall; it only moves away as it opens, so it never meets the filler, the switch plate or the casing |
+| How far it opens | the hinge's full **110°**; its hinge-side corner stays **0.81″** in front of the white panel's front edge **(est.)** |
+| In front of the white unit | at 90° the open door covers the first **0.54″** of the unit's front; at 110°, the first **9½″** **(est.)** |
+| Floor it needs | it sweeps out to **37 5⁄16″** from the back wall **(est.)** |
 
-So the hinges are good for 110° but the left door will be stopped at about 90°. Put a **felt bumper on the filler** so it stops there (the hinge is made to open further; a stop at 90° is normal). The casing figures are the sensitive ones: if it starts closer than 24″ or stands out more than ¾″, the left door will hit it sooner, and the cure is a narrower left door (take ¾″ off and give it to the right).
+The pivot is taken at the door's back corner on the hinge side, which is an estimate; the real hinge moves the door a little as it opens.
+
+**The white unit is the thing to check.** With this door open past 90°, a drawer or door in the first 9½″ of the unit can't open fully, and a knob close to the unit's left edge could touch the door. Stop the door at about 90° and nearly all of the unit's front is free. Blum makes a clip that limits this kind of hinge to about 86° **(est., from memory; check that it fits yours)**. No bumper is needed on the filler or the left wall, and the hinges close softly. If the open door does touch a knob on the white unit, put a felt dot there.
+
+The doorway's casing starts 24″ out on the left wall, so the door swings across the floor just inside it. If the room's own door opens into the closet, make sure the two can't meet.
 
 ## Inside
 
@@ -100,26 +134,25 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 | Folded clothes 3 | 10¼″ | 62.01″ |
 | Caps | 9¼″ | the top panel |
 
-- **Shelves:** the fixed shelf is full depth (10⅞″). The four adjustable shelves are **24.7″ × 9⅝″**; they pass through the doors' opening and drop onto the pins. At 35 lb a shelf sags about 0.02″ **(est.)**.
-- **Pin rows:** drill two rows of ¼″ holes in each side, 1¾″ in from the front and back edges, every 1½″ from 21″ up to 62″. A scrap strip with holes drilled at 1½″ is the template; no 32 mm system is needed.
-- **Bin bay:** the 7½″ bay is left open for two lift-out bins. **They are not in the cut list or the bill of materials**: build them later from scraps. Size them no bigger than 11½″ × 9½″ × 5¾″ each (together 23″ across, so both fit the 24.96″ interior). The dashed boxes on the front sheet show that size.
-- **Door organizer:** two rails on the inside of each door, one at about 45¼″ and one at 56¼″ above the floor, each a ¼″ × 1″ × 11¼″ hardwood strip with five ¼″ dowel pegs sticking out ¾″, for belts and ties. They stand **1″ proud**, which clears the shelf fronts by 5⁄16″. Screw each to the door with two #6 × ¾″ pan-head screws (a ¾″ door leaves plenty behind).
-- **Finger dish:** bore a 1⅜″ dish ⅜″ deep with the same Forstner at the seam of each door, centred ½″ in from the edge so it opens out through the edge. No pull sticks out to hit the wall.
+- **Shelves:** the fixed shelf is full depth (**25″ × 10¾″**); its underside sits **14″** above the bottom panel, so a 14″ spacer block sets it. The four adjustable shelves are **24¾″ × 9½″**, ⅛″ clear at each end; they pass through the door opening and drop onto the pins. At 35 lb a shelf sags about 0.02″ **(est.)**.
+- **Pin rows:** drill two rows of ¼″ holes in each side, 1¾″ in from the front and back edges, every 1½″ from 15½″ to 56″ up from the side's bottom edge (21″ to 61½″ above the floor). For the bays in the table use the holes at **23″, 33½″, 45½″ and 56″**; the bays then come out within an inch of the heights shown, and every shelf clears the hinge plates. The hinge plates on the right side cover some of the other front holes. A scrap strip with holes drilled at 1½″ is the template; no 32 mm system is needed.
+- **Bin bay:** the 7½″ bay is left open for two lift-out bins. **They are not in the cut list or the bill of materials**: build them later from scraps. Size them no bigger than 11½″ × 9½″ × 5¾″ each (together 23″ across, so both fit the 25″ interior). The dashed boxes on the front sheet show that size.
+- **Door organizer:** two rails across the back of the upper panel, screwed to the **stiles** (the ¼″ panel can't hold a screw). Centre them **39½″ and 50½″** up from the door's bottom edge (about 45⅛″ and 56⅛″ above the floor). Each is a ⅜″ × 1″ × **23¾″** hardwood strip that laps 1¾″ onto each stile, starting 1¼″ in from the door's edge so that it passes inside the case sides. Each has nine ¼″ dowel pegs, 2¼″ apart, sticking out ⅝″, for belts and ties. They stand **1″ behind the frame**, which clears the shelf fronts by 5⁄16″. Use two #6 × 1″ pan-head screws at each end, ⅜″ and 1⅛″ in from the rail's end so they miss the panel groove, with a depth stop on the bit: the screw goes ⅝″ into the ¾″ stile.
 
 ## Case and plinth
 
 - **Joinery:** ¾″ plywood sides, top, bottom and a fixed shelf, joined with **4 × 20 Dominos** set 10 mm deep each side, which leaves 0.32″ of the 0.71″ ply (about 24 Dominos in all). A 5 × 30 would leave too little. Glue and clamp square.
-- **Back:** ¼″ plywood in a ¼″ × ⅜″ rabbet along the back inside edges of the four panels, flush with the sides' rear edges so the whole case stands 11⅛″ deep.
-- **Nailers:** two 3″ × 24.96″ strips of ¾″ ply, one under the top and one over the bottom, against the back panel; the case screws to the wall through them.
-- **Filler:** ¾″ ply, 2″ wide and 66½″ long, fixed flush with the case's front on the left side's outside face with Dominos and glue. Scribe its wall edge so it fits tight, to about 1½″ wide; the plywood edge is painted.
-- **Plinth:** two rails and three cross pieces of ¾″ ply, 5⅜″ tall (⅛″ short so it can be shimmed), 26⅛″ wide and 8¼″ deep. It stands ⅞″ off the back wall so that it clears the baseboard, and ⅞″ clear of the left baseboard. The front face is 2″ back from the case front.
+- **Back:** ¼″ plywood in a ¼″ × ⅜″ rabbet along the back inside edges of the four panels, flush with the sides' rear edges so the whole case stands 11″ deep. It is cut 25¾″ × 65¾″, about 1⁄16″ short of the rabbets in height; check the glued case and trim if it binds.
+- **Nailers:** two 3″ × 25″ strips of ¾″ ply, one under the top and one over the bottom, against the back panel; the case screws to the wall through them.
+- **Filler:** ¾″ ply, 2″ wide and 66½″ long, fixed flush with the case's front on the left side's outside face with Dominos and glue. Scribe its wall edge so it fits tight, to about 1 7⁄16″ wide; the plywood edge is painted.
+- **Plinth:** two rails and three cross pieces of ¾″ ply, 5⅜″ tall (⅛″ short so it can be shimmed), 26″ wide; the 6½″ cross pieces between the rails make it about 7 15⁄16″ deep. Centre it under the case (about 3⁄16″ in from each side). It stands about 1 1⁄16″ off the back wall so that it clears the baseboard, and about ⅞″ clear of the left baseboard. The front face is 2″ back from the case front: set it by that.
 
 ## Anchoring, tip-over and load
 
 | Item | Value |
 |---|---|
-| Case weight | about 99 lb; loaded about 274 lb **(est.)** |
-| Tipping force | unanchored, a pull of about **7 lb at 60″ high** tips it forward **(est.)**; it must be anchored |
+| Weight | about 86 lb; loaded about 261 lb **(est.)** |
+| Tipping force | unanchored and empty, a pull of about **6 lb at 60″ high** tips it forward, and only about **1 lb with the door open** **(est.)**; it must be anchored |
 | Anchors | 8 **#8 × 3″ structural screws** through the two nailers and the back into studs, two per stud at the top and at the bottom |
 | Studs | assumed 16″ on centre, so one or two studs lie behind a 25″ interior; find and mark them first |
 | The white unit | do not drill it or fasten to it |
@@ -129,70 +162,89 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 
 | Part | Qty | Thickness | Size (W × L) | Notes |
 |---|---:|---|---|---|
-| Side | 2 | ¾″ ply | 11⅛″ × 66½″ | rabbet on the back inside edge |
-| Top, bottom | 2 | ¾″ ply | 24.96″ × 11⅛″ | rabbeted |
-| Fixed shelf | 1 | ¾″ ply | 24.96″ × 10⅞″ | |
-| Adjustable shelf | 4 | ¾″ ply | 24.7″ × 9⅝″ | |
-| Door | 2 | ¾″ ply | 13 1⁄16″ × 66¼″ | edge-banded all round; four 35 mm cups each |
-| Nailer | 2 | ¾″ ply | 3″ × 24.96″ | |
-| Filler | 1 | ¾″ ply | 2″ × 66½″ | scribed to about 1½″ |
-| Plinth rail | 2 | ¾″ ply | 5⅜″ × 26⅛″ | |
-| Plinth cross piece | 3 | ¾″ ply | 5⅜″ × 6¹³⁄₁₆″ | |
-| Back | 1 | ¼″ ply | 25¹¹⁄₁₆″ × 65¹³⁄₁₆″ | |
-| Organizer rail | 4 | ¼″ hardwood | 1″ × 11¼″ | |
+| Side | 2 | ¾″ ply | 11″ × 66½″ | rabbet on the back inside edge |
+| Top, bottom | 2 | ¾″ ply | 25″ × 11″ | rabbeted |
+| Fixed shelf | 1 | ¾″ ply | 25″ × 10¾″ | |
+| Adjustable shelf | 4 | ¾″ ply | 24¾″ × 9½″ | |
+| Nailer | 2 | ¾″ ply | 3″ × 25″ | |
+| Filler | 1 | ¾″ ply | 2″ × 66½″ | scribed to about 1 7⁄16″ |
+| Plinth rail | 2 | ¾″ ply | 5⅜″ × 26″ | |
+| Plinth cross piece | 3 | ¾″ ply | 5⅜″ × 6½″ | |
+| Back | 1 | ¼″ ply | 25¾″ × 65¾″ | |
+| Door panel, upper | 1 | ¼″ ply | 20⅞″ × 33⅝″ | cut after the frame's dry fit |
+| Door panel, lower | 1 | ¼″ ply | 20⅞″ × 22⅝″ | cut after the frame's dry fit |
+| Door stile | 2 | ¾″ poplar | 3″ × 66¼″ | stopped groove; four 35 mm cups in the right-hand one |
+| Door top rail | 1 | ¾″ poplar | 3″ × 20¼″ | 2 Dominos each end |
+| Door mid-rail | 1 | ¾″ poplar | 3″ × 20¼″ | grooved on both edges; 2 Dominos each end |
+| Door bottom rail | 1 | ¾″ poplar | 5¼″ × 20¼″ | 3 Dominos each end |
+| Organizer rail | 2 | ⅜″ hardwood | 1″ × 23¾″ | nine ¼″ pegs each |
 
-[![Cut layout](/static/woodworking/closet-cabinet-cuts.svg)](/static/woodworking/closet-cabinet-cuts.svg)
+**The rails are at finished length:** they butt against the stiles and 6 × 40 Dominos join them, so there is no tenon to add.
 
-That is about 39 sq ft of ¾″ plywood: **two 4 × 8 sheets**, laid out as above (the first holds the two doors, a side, the filler, the top, bottom, fixed shelf and nailers; the second the other side, shelves and plinth), plus one ¼″ sheet. **Edge banding:** about 52 ft of ¾″ iron-on tape (doors all round, the sides' front edges, and the front edges of the top, bottom and shelves).
+**Door hardwood:** 4.3 board feet of 4/4 poplar, **5.0 with 15% waste** **(est.)**; the bill of materials buys 6. One straight 7″ × 10′ board (5.8 board feet) holds everything: both stiles side by side, then the top and mid-rails side by side, then the bottom rail.
+
+**Edge banding:** about 26 ft of ¾″ iron-on tape (the sides' front edges, and the front edges of the top, bottom and shelves). The door needs none.
+
+[![Cut layout](/static/woodworking/closet-cabinet-cuts.svg?v=4)](/static/woodworking/closet-cabinet-cuts.svg?v=4)
+
+**Every ¾″ plywood part fits on one 4 × 8 sheet** (kerf ⅛″, grain along the 96″; the arrangement came from opticutter.com, and after the sizes changed the fit was checked only by the drawing script's geometry, not re-run on the site): two sides, filler, two nailers, top, bottom, fixed shelf, four adjustable shelves and the plinth parts, about 27 of its 32 sq ft. It has **¾″ to spare across the 48″**, enough for one light clean-up cut on a factory edge. Rip the 11″ strip with one side and the plinth rails off first, then crosscut the rest at 25″; every other part comes out of those two pieces with straight cuts. The offcut is about 5 sq ft.
+
+**The ¼″ sheet** holds the back with both door panels beside it, and has 1¼″ to spare across the 48″ (a hand layout, checked by the script). A piece about 30″ × 48″ is left at the end. The import files for opticutter.com are the [¾″ parts](/static/woodworking/closet-cabinet-opticutter-three-quarter-ply.csv) and the [¼″ parts](/static/woodworking/closet-cabinet-opticutter-quarter-ply.csv).
 
 ## Hardware and cost
 
-Prices are **(est.)**, not checked. Hinges, plates and the Forstner bit are yours already.
+Prices are **(est.)**: my guesses, not looked up, the poplar (at $7 a board foot) and Dominos included. The four hinges, their plates and the Forstner bit are yours already.
 
 | Item | Qty | Cost |
 |---|---:|---:|
-| ¾″ maple-veneer plywood, 4 × 8 sheet | 2 | $180.00 |
-| ¼″ plywood, 4 × 8 sheet (or two 2 × 4) | 1 | $38.00 |
-| ¼″ hardwood dowel and strip for the organizer rails | 1 | $10.00 |
-| ¾″ iron-on edge banding, 100 ft roll (about 56 ft used) | 1 | $22.00 |
+| ¾″ maple-veneer plywood, 4 × 8 sheet | 1 | $90.00 |
+| ¼″ plywood, 4 × 8 sheet (back and door panels) | 1 | $38.00 |
+| 4/4 poplar for the door frame, board feet | 6 | $42.00 |
+| Dominos: 14 of 6 × 40 (door), about 24 of 4 × 20 (case), priced by the piece | 38 | $9.50 |
+| ¼″ dowel and ⅜″ × 1″ hardwood strip for the organizer rails | 1 | $10.00 |
+| ¾″ iron-on edge banding, 50 ft roll (about 26 ft used) | 1 | $14.00 |
 | ¼″ shelf pins | 20 | $7.00 |
 | #8 × 3″ structural screws (case to studs) | 8 | $6.40 |
 | #8 × 1¼″ wood screws (plinth, nailers, filler) | 40 | $4.80 |
-| #6 × ¾″ pan-head screws (organizer rails) | 8 | $0.96 |
-| Self-adhesive felt bumpers (door stops) | 1 | $5.00 |
+| #6 × 1″ pan-head screws (organizer rails) | 8 | $0.96 |
+| Knob, about 1¼″ | 1 | $6.00 |
 | Stain-blocking primer, quart | 1 | $17.00 |
 | White paint to match, quart | 1 | $28.00 |
 | Glue, sandpaper, rags | 1 | $14.00 |
-| **Total** | | **$333.16** |
+| **Total** | | **$287.66** |
 
-Drill bits in inches: a ¼″ bit for the shelf-pin holes, and 7⁄64″ and 11⁄64″ for screw pilots and clearance.
+Drill bits in inches: a ¼″ bit for the shelf-pin and peg holes, a ¼″ straight router bit for the grooves, and 7⁄64″ and 11⁄64″ for screw pilots and clearance.
 
 ## Build order
 
-1. **Measure the alcove:** the gap at the back at three heights (and the top), whether the walls are plumb, the baseboard's height and thickness, the switch plate's size, distance and projection, and the casing's start and projection. Tape the 12″-deep outline on the floor and the walls.
-2. **Cut the plywood** to the cut list. Cut the rabbets, drill the pin rows and the Domino mortises.
+1. **Measure the alcove:** the gap at the back at three heights (and the top), whether the walls are plumb, the baseboard's height and thickness, the switch plate's size, distance and projection, and where the white unit's drawers, doors and knobs are. Tape the 12″-deep outline and the door's swing on the floor.
+2. **Cut the plywood** to the cut list, but leave the two door panels until step 5. Cut the rabbets, drill the pin rows and the Domino mortises.
 3. **Glue the case** square (sides, top, bottom, fixed shelf, nailers) and fit the back.
-4. **Make the doors:** edge-band, then bore the four cups in each, 22.5 mm from the hinge edge. Fit the hinge cups.
-5. **Fit the plates** to the case sides at the plate heights, on the 37 mm screw line. Hang the doors and adjust them.
-6. **Take the doors off** and prime and paint everything, both faces equally, so the tall doors stay flat.
-7. **Build and level the plinth** on the carpet with shims, ⅞″ off the back wall.
-8. **Carry in** the carcass without doors, set it on the plinth, scribe and fit the filler, shim behind the case, check it is plumb and level, then screw through the nailers into studs.
-9. **Hang the doors again**, fit the felt bumpers (the left door stops at 90°), the shelves and organizer rails (and your bins, when you build them).
+4. **Mill the door frame:** pick straight-grained poplar and let it sit indoors for a few days. Plane it to ¾″, rip to width and cut to length. Mark the front faces and which end is the bottom. Cut the Domino mortises with the fence on the front faces, then the ¼″ × ⅜″ grooves: right through on the rails, stopped ½″ past each opening on the stiles.
+5. **Dry-fit the frame** and measure the openings. Cut each panel ⅝″ bigger than its opening each way, and dry-fit again with the panels in.
+6. **Prime and paint the panels**, both faces and all edges, before assembly, so no bare wood shows at the frame.
+7. **Glue the frame** around the panels: glue on the Dominos and the rail ends only, none in the grooves. Clamp on a flat surface, and check that the diagonals match and the door isn't twisted. Sand the joints flush.
+8. **Bore the four cups** in the back of the right-hand stile (on your left with the door face down), 22.5 mm from the edge. Drill for the knob and fit the hinge cups.
+9. **Fit the plates** to the right case side at the plate heights, on the 37 mm screw line. Hang the door and adjust it.
+10. **Take the door off** and prime and paint everything else, both faces of the door frame equally, so it stays flat.
+11. **Build and level the plinth** on the carpet with shims, about 1 1⁄16″ off the back wall (its front 2″ behind where the case front will be).
+12. **Carry in** the carcass without the door, set it on the plinth, scribe and fit the filler, shim behind the case, check it is plumb and level, then screw through the nailers into studs.
+13. **Hang the door again**, only once the case is anchored. Fit the knob, the shelves and the organizer rails (and your bins, when you build them).
 
 ## Safety
 
 - **Tipping:** a 12″-deep, 6-foot cabinet tips easily. Anchor it into studs before loading it, and never to the white unit.
-- **Doors:** keep fingers out of the hinge side. The left door stops at 90°.
+- **Door:** hang it only after the case is screwed to the studs: an open 14 lb door nearly tips the empty cabinet by itself. Keep fingers out of the hinge side.
 - **Dust:** wear a mask for sanding and priming.
 
 ## Open questions
 
 1. **The exact gap** at three heights, and whether the left wall and the white unit's panel are plumb.
 2. **The switch:** is 14″ the plate's centre or its near edge, how wide and how far does it stand out?
-3. **The casing:** how far does it stand out, and exactly where does it start? This decides whether the left door clears at 90°.
-4. **Your hinges:** confirm the packages are CLIP top BLUMOTION 110° full-overlay hinges **with their cruciform plates (0 mm)**, and read the boring distance and the plate screw line from the sheet inside. Then confirm the Forstner is 35 mm.
+3. **The room door:** does it open into the closet, and could it meet this door, which sweeps out to 37 5⁄16″ from the back wall?
+4. **Your hinges:** confirm the packages are CLIP top BLUMOTION 110° full-overlay hinges **with their cruciform plates (0 mm)**, and read the boring distance, the plate screw line and the number of hinges for a 26¼″ × 66¼″ door from the sheet inside. Then confirm the Forstner is 35 mm.
 5. **The baseboard** (height and thickness), the depth to the little shelf, and whether it hides furring over masonry.
-6. **The white unit:** does its panel stand clear of 10″, does it have its own base that the plinth must clear, and may drawers be left open?
+6. **The white unit:** the open door is 26¼″ wide and stands in front of the unit's first 9½″ at 110°. What is there: drawers, a door, knobs? How far do the knobs stand out? If you need to use that part with this door open, stop the door at about 90°, or hinge it on the left instead (the casing would then stop it at about 90°). Also, does the panel stand clear of 10″, and does the unit have its own base that the plinth must clear?
 7. **What actually goes in,** so the bay heights suit it (this is easy to change: only the fixed shelf is fixed).
 8. **The paint:** take a chip of the white unit to the store.
 
@@ -200,8 +252,8 @@ Drill bits in inches: a ¼″ bit for the shelf-pin holes, and 7⁄64″ and 11�
 provenance:
   status: designed, not built (2026-12)
   tags: "(stated) = from the owner; (est.) = read off her photo, a retailer listing, a search snippet or assumed; (chosen) = design decision; (derived) = worked out from those"
-  drawings: tools/woodworking/closet_cabinet_drawings.py -> public/static/woodworking/closet-cabinet-{plan,front,section,hinge,cuts}.svg
-  checks_in_script: depth to the door fronts <= 12 in; heights sum to 72 in; doors and reveals equal the case width; the left door opens to at least 88 degrees before touching the wall, switch plate or casing; the right door opens the full 110 degrees clear of the panel; the plinth clears both baseboards; shelves pass through the opening; the organizer clears the shelf fronts; hinge spacing wider than the door; cut layout pieces do not overlap
+  drawings: tools/woodworking/closet_cabinet_drawings.py -> public/static/woodworking/closet-cabinet-{plan,front,section,door,hinge,cuts}.svg
+  checks_in_script: depth to the door front <= 12 in; heights sum to 72 in; door and reveals equal the case width; rails and openings sum to the door height; the door opens the full 110 degrees clear of the panel, wall, switch plate and casing; the plinth clears both baseboards; shelves pass through the opening; the organizer clears the shelf fronts, lands on the stiles and its screws miss the panel groove; the overlay stays within 0.5 mm of the hinge's 16 mm; top-to-bottom hinge span at least twice the door width; hinge plates clear the shelves (as drawn and on the named pin holes) and organizer rails; hinge cups clear the rail joints, Domino mortises and panel groove; mortises clear the grooves; the back fits its rabbets; cut layout pieces do not overlap
   sources: Blum CLIP top 71B3550 retailer listing (cabinetparts.com), Blum number-of-hinges page (ea.blum.com), Blum 2024-2025 catalogue (publications.blum.com); search snippets only, the 37 mm plate line, 16 mm overlay and hinge-count chart were not read
-  history: the owner has about 16 of these hinges and a Forstner bit; the door swing numbers use pivots at the door's hinge-edge back corner, which is an estimate
+  history: the owner has about 16 of these hinges and a Forstner bit; the door swing numbers use a pivot at the door's hinge-edge back corner, which is an estimate; 2026-12: re-dimensioned to round cut sizes (owner: sides 11 in deep, top 25 in wide), the filler and case outside width taking up the ply's 0.71 in; 2026-12: two slab doors replaced by one right-hinged frame-and-panel door (owner: one door hinged right, rail and panel, two 1/4 in ply panels; frame wood, widths, joints, knob and hinge heights are design choices)
 -->

@@ -1,0 +1,8 @@
+N,Closet cabinet 1/4 ply
+M,1/4 in plywood
+K,0.125
+@,Length,Width,Quantity,Grain,Label
+S,96,48,1,h
+P,65.7500,25.7500,1,h,Back
+P,33.6250,20.8750,1,h,Door panel upper
+P,22.6250,20.8750,1,h,Door panel lower
