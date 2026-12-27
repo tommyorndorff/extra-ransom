@@ -86,10 +86,5 @@
 <text class="t" x="552.0" y="52.0" text-anchor="middle">¼″ sheet</text>
 <rect class="ply" x="456.0" y="60.0" width="102.8" height="263.3"/>
 <text class="n" x="507.4" y="191.7" text-anchor="middle">back</text>
-<rect class="ply" x="559.3" y="60.0" width="46.0" height="38.0"/>
-<text class="n" x="582.3" y="79.0" text-anchor="middle">bin bottom</text>
-<rect class="ply" x="559.3" y="98.5" width="46.0" height="38.0"/>
-<text class="n" x="582.3" y="117.5" text-anchor="middle">bin bottom</text>
 <text class="n" x="456.0" y="462.0" text-anchor="start">back ×1: 25 11/16″ × 65 13/16″</text>
-<text class="n" x="456.0" y="476.0" text-anchor="start">bin bottom ×2: 11 ½″ × 9 ½″</text>
 </svg>
