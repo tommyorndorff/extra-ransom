@@ -58,6 +58,7 @@ export default defineConfig({
           ],
         },
         section('Woodworking', 'woodworking', [sub('Furniture plans', 'woodworking/furniture-plans'), sub('Shop: benches, jigs & tools', 'woodworking/shop'), sub('Household & yard', 'woodworking/household'), sub('Kitchen', 'woodworking/kitchen'), sub('Vernacular furniture', 'woodworking/vernacular-furniture')]),
+        section('Machine shop', 'machine-shop', [sub('Mill DRO', 'machine-shop/mill-dro'), sub('Mill CNC conversion', 'machine-shop/mill-cnc'), sub('Lathe DRO', 'machine-shop/lathe-dro')]),
         section('Coffee roasting', 'coffee-roasting'),
         section('Hydroponics', 'hydroponics'),
         section('Electronics & homelab', 'electronics'),
