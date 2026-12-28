@@ -12,6 +12,8 @@ Projects for a manual Sherline mill and lathe, built up over time from second-ha
 | 12″ Deluxe Tabletop Mill, Package A, inch | 5400A (manual) | [Add a digital readout](/docs/machine-shop/mill-dro/), keeping it manual (the more achievable one), or [convert to CNC](/docs/machine-shop/mill-cnc/) |
 | 17″ Benchtop Lathe | 4400, inch (manual) | [Add a digital readout](/docs/machine-shop/lathe-dro/) |
 
+Also for both machines: a printed [tommy bar handle](/docs/machine-shop/tommy-bar-handle/).
+
 ## Where Sherline stands
 
 As of 2026-12-28:
