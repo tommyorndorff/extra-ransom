@@ -83,7 +83,7 @@ Heights are measured up from the **bottom edge of the stack** (the backer's bott
 
 ## The module
 
-[`rod_tube_rack_module.stl`](/static/woodworking-3d/rod_tube_rack_module.stl) · print **12** (or 10) · [generator](/static/woodworking-3d/generate_rod_tube_rack_module_stl.py)
+[`rod_tube_rack_module.stl`](/static/woodworking-3d/rod_tube_rack_module.stl) · print **12** (or 10) · [four to a Bambu P1S plate (3MF)](/static/woodworking-3d/rod_tube_rack_module_x4_P1S.3mf), so three plates · [generator](/static/woodworking-3d/generate_rod_tube_rack_module_stl.py)
 
 ![Side view of one module as modelled, with its two stepped screw holes](/static/woodworking-3d/previews/rod_tube_rack_module.png)
 
