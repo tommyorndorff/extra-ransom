@@ -13,5 +13,10 @@
     "astro": "^7.5.3",
     "sharp": "^0.35.5",
     "starlight-links-validator": "^0.27.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   }
 }
