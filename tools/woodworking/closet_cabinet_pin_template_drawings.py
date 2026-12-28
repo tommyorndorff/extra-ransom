@@ -3,6 +3,8 @@
 
 Standard library only. Usage:  python3 tools/woodworking/closet_cabinet_pin_template_drawings.py
 Writes public/static/woodworking/closet-cabinet-pin-template.svg (inches; a white background so it reads in dark mode).
+The template hooks the panel's TOP edge and one long edge, so the holes are measured DOWN from the top and the blade is only as
+long as the lowest hole needs (a bottom-hooked blade would have to reach 57 1/2 in up the panel).
 
 The cabinet's own numbers (plywood thickness, plinth, reveal, hinge heights, the shelf-pin heights the design uses) are
 READ from closet_cabinet_drawings.py, never repeated, so they cannot drift. Asserts that every template hole is on the
@@ -46,7 +48,12 @@ STEP = 1.5
 OFFSETS = {0: (-1.5, 0.0, 4.5), 1: (-1.5, 0.0, 1.5), 2: (0.0, 1.5, 3.0), 3: (-1.5, 0.0, 1.5)}  # low/design/high step from PIN_USE
 HOLES = [[PIN_USE[i] + d for d in OFFSETS[i]] for i in range(4)]
 FENCE = 0.5                         # fence thickness = blade overhang
-BLADE_W, BLADE_L = SIDE_D + FENCE, 60.0 + FENCE
+flat = [h for row in HOLES for h in row]
+DOWN = [[SIDE_H - h for h in row] for row in HOLES]       # measured down from the panel's top edge, where the fence hooks
+MARGIN = 3.0                                              # blade left below the lowest hole
+BLADE_W = SIDE_D + FENCE
+BLADE_L = (SIDE_H - min(flat)) + MARGIN + FENCE
+OLD_BLADE_L = 60.0 + FENCE                                # what hooking the bottom edge needed
 BIN_H = 5.75                        # a bin's height (cabinet page)
 FIXED_TOP = PLY + 14.0 + PLY        # fixed shelf: its underside is 14 in above the bottom panel's top (cabinet page)
 BOTTOM_TOP, TOP_UNDER = PLY, SIDE_H - PLY
@@ -55,7 +62,7 @@ PLATES = [z + REVEAL for z in HINGE_Z]
 RAILS = [z + REVEAL for z in ORG_RAIL_UP]   # up from the side's bottom edge (the door's bottom edge is the case's bottom plus REVEAL)
 
 # ---- checks ----
-flat = [h for row in HOLES for h in row]
+assert all(abs(d / STEP - round(d / STEP)) < 1e-9 for row in DOWN for d in row), "a down-from-top distance is off the 1.5 in grid"
 assert all(abs((h - 15.5) / STEP - round((h - 15.5) / STEP)) < 1e-9 for h in flat), "a hole is off the 1.5 in grid"
 for i, row in enumerate(HOLES):
     assert PIN_USE[i] in row
@@ -96,38 +103,41 @@ add('<style>.t{font-size:12px;fill:#222}.s{font-size:11px;fill:#555}.b{font-size
 add(f'<text class="b" x="30" y="30" font-size="18">Closet cabinet: shelf-pin template and where the shelves go</text>')
 add(f'<text class="s" x="30" y="48">Inches. Heights are up from the side panel\'s bottom edge. Hinge-plate heights are estimates. Drawn to scale, holes enlarged.</text>')
 
-# --- the template (left) ---
+# --- the template (left), hooked over the panel's top edge ---
 XB = 90.0
 xd = XB + FENCE * S                  # datum: the side fence's inner face
-add(f'<text class="b" x="{XB}" y="{Y(BLADE_L - FENCE) - 26}">Template, from above</text>')
-add(f'<text class="s" x="{XB}" y="{Y(BLADE_L - FENCE) - 10}">blade {frac(BLADE_W)} × {frac(BLADE_L)}, ¾″ MDF, fences ½″ × ½″ underneath</text>')
-add(f'<rect x="{XB}" y="{Y(BLADE_L - FENCE)}" width="{BLADE_W * S}" height="{BLADE_L * S}" fill="#f3ead6" stroke="#6a5a3a" stroke-width="1.5"/>')
-add(f'<rect x="{XB}" y="{Y(BLADE_L - FENCE)}" width="{FENCE * S}" height="{BLADE_L * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
-add(f'<rect x="{XB}" y="{Y(0)}" width="{BLADE_W * S}" height="{FENCE * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
-add(f'<line x1="{xd}" y1="{Y(0)}" x2="{xd + SIDE_D * S}" y2="{Y(0)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
-add(f'<line x1="{xd}" y1="{Y(BLADE_L - FENCE)}" x2="{xd}" y2="{Y(0)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
-add(f'<text class="s" x="{XB - 8}" y="{Y(0) + 26}" text-anchor="start" fill="#b02020">bottom fence (hooks the panel\'s bottom edge)</text>')
-add(f'<text class="s" x="{XB - 6}" y="{Y(30)}" transform="rotate(-90 {XB - 6} {Y(30)})" text-anchor="middle">side fence (hooks a long edge), ½″ × ½″, under the blade</text>')
+TOPH = SIDE_H + FENCE                # height of the blade's top end (it overhangs the panel's top by the fence)
+BOT = SIDE_H - (BLADE_L - FENCE)     # height of the blade's lower end
+add(f'<text class="b" x="{XB}" y="{Y(TOPH) - 26}">Template, from above</text>')
+add(f'<text class="s" x="{XB}" y="{Y(TOPH) - 10}">blade {frac(BLADE_W)} × {frac(BLADE_L)}, ¾″ MDF, fences ½″ × ½″ underneath</text>')
+add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{BLADE_W * S}" height="{BLADE_L * S}" fill="#f3ead6" stroke="#6a5a3a" stroke-width="1.5"/>')
+add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{FENCE * S}" height="{BLADE_L * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
+add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{BLADE_W * S}" height="{FENCE * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
+add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{xd + SIDE_D * S}" y2="{Y(SIDE_H)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
+add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{xd}" y2="{Y(BOT)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
+add(f'<text class="s" x="{xd + 6}" y="{Y(SIDE_H) + 14}" fill="#b02020">top fence: hooks the panel\'s top edge</text>')
+add(f'<text class="s" x="{XB - 6}" y="{Y(SIDE_H - 20)}" transform="rotate(-90 {XB - 6} {Y(SIDE_H - 20)})" text-anchor="middle">side fence: hooks a long edge</text>')
 for hs in HOLES:
     for k, h in enumerate(hs):
         for c in COLS:
             cx = xd + c * S
             add(f'<circle cx="{cx:.1f}" cy="{Y(h):.1f}" r="4" fill="{"#222" if h in PIN_USE else "#fff"}" stroke="#222" stroke-width="1.2"/>')
-        add(f'<text class="h" x="{xd + SIDE_D * S + 8:.1f}" y="{Y(h) + 4:.1f}">{frac(h)}</text>')
+        add(f'<text class="h" x="{xd + SIDE_D * S + 8:.1f}" y="{Y(h) + 4:.1f}">{frac(SIDE_H - h)} down <tspan fill="#777">({frac(h)} up)</tspan></text>')
 # diagonals
 lo_h, hi_h = min(flat), max(flat)
 for (c0, c1) in ((COLS[0], COLS[1]), (COLS[1], COLS[0])):
     add(f'<line x1="{xd + c0 * S:.1f}" y1="{Y(lo_h):.1f}" x2="{xd + c1 * S:.1f}" y2="{Y(hi_h):.1f}" stroke="#b02020" stroke-width="0.8" stroke-dasharray="2 3"/>')
 add(f'<text class="s" x="{xd + 18}" y="{Y(39.5)}" fill="#b02020">both diagonals {diag:.2f}″</text>')
 add(f'<text class="s" x="{xd + 18}" y="{Y(39.5) + 13}" fill="#b02020">(corner to corner)</text>')
-add(f'<text class="s" x="{xd + COLS[0] * S - 20}" y="{Y(0) - 8}" >{frac(COLS[0])}</text>')
-add(f'<text class="s" x="{xd + COLS[1] * S - 10}" y="{Y(0) - 8}">{frac(COLS[1])}</text>')
+add(f'<text class="s" x="{xd + COLS[0] * S - 12}" y="{Y(BOT) + 16}">{frac(COLS[0])}</text>')
+add(f'<text class="s" x="{xd + COLS[1] * S - 6}" y="{Y(BOT) + 16}">{frac(COLS[1])}</text>')
+add(f'<text class="s" x="{XB}" y="{Y(BOT) + 32}" fill="#3a6a3a">{frac(BLADE_L)} long, not {frac(OLD_BLADE_L)}: hooking the top edge saves {frac(OLD_BLADE_L - BLADE_L)}</text>')
 
 # --- guide lines across to the panel ---
 XP = 520.0
 for hs in HOLES:
     for h in hs:
-        add(f'<line x1="{xd + SIDE_D * S + 38:.1f}" y1="{Y(h):.1f}" x2="{XP - 34}" y2="{Y(h):.1f}" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>')
+        add(f'<line x1="{xd + SIDE_D * S + 118:.1f}" y1="{Y(h):.1f}" x2="{XP - 34}" y2="{Y(h):.1f}" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>')
 
 # --- the side panel (right) ---
 add(f'<text class="b" x="{XP - 30}" y="{Y(SIDE_H) - 34}">Side panel, inside face (either side)</text>')
@@ -183,7 +193,7 @@ add(f'<circle cx="40" cy="{ly}" r="4" fill="#222" stroke="#222"/><text class="s"
 add(f'<circle cx="260" cy="{ly}" r="4" fill="#fff" stroke="#222"/><text class="s" x="272" y="{ly + 4}">the shelf\'s other two positions</text>')
 add(f'<line x1="470" y1="{ly}" x2="500" y2="{ly}" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="{ly + 4}">shelf underside at those positions</text>')
 add(f'<rect x="760" y="{ly - 6}" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="{ly + 4}">hinge plate (2″ tall, est.)</text>')
-add(f'<text class="s" x="40" y="{ly + 22}">Blade ½″ longer and wider than the panel because the fences hook under it. Holes are 6.5 mm in the blade for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate.</text>')
+add(f'<text class="s" x="40" y="{ly + 22}">Blade ½″ longer and wider than the panel because the fences hook over its top edge and one long edge. Holes are 6.5 mm in the blade for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate.</text>')
 add('</svg>')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, "w", encoding="utf-8").write("\n".join(o))
@@ -192,7 +202,10 @@ print("hole heights (up from the side's bottom edge):")
 for i, hs in enumerate(HOLES):
     print(f"  shelf {i + 1}: " + ", ".join(frac(h) for h in hs) + f"   (design {frac(PIN_USE[i])})")
 print(f"holes: {len(flat)} heights x 2 columns x 2 sides = {len(flat) * 4}; pins in use {len(HOLES) * 4}")
-print(f"template: blade {frac(BLADE_W)} x {frac(BLADE_L)}; datum {FENCE:g} in from the bottom end and the fenced edge; columns {COLS[0]:g} and {COLS[1]:g}")
+print(f"template hooks the TOP edge: blade {frac(BLADE_W)} x {frac(BLADE_L)} (bottom-hooked it was {frac(OLD_BLADE_L)}, saving {OLD_BLADE_L - BLADE_L:g} in); datum {FENCE:g} in from the top end and the fenced edge; columns {COLS[0]:g} and {COLS[1]:g}")
+print("holes DOWN from the top edge:")
+for i, row in enumerate(DOWN):
+    print(f"  shelf {i + 1}: " + ", ".join(frac(d) for d in row))
 print(f"diagonals {diag:.4f} in")
 print(f"shelf 1 low leaves {HOLES[0][0] + PIN_R - FIXED_TOP:.2f} in above the fixed shelf (bins {BIN_H})")
 print("bays at the design positions: " + ", ".join(f"{n} {c:.2f}" for n, c in BAYS))

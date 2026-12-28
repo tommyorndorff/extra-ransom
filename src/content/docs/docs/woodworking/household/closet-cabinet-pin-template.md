@@ -13,7 +13,7 @@ Tags: **(stated)** is from you or a maker's sheet, **(derived)** is worked out f
 
 ## What it is
 
-A T-square-style jig. A long blade lies on a side panel's inside face. A small fence under its bottom end hooks the panel's bottom edge, and another under one long edge hooks a long edge. Every hole is measured from those two fence faces.
+A T-square-style jig. A long blade lies on a side panel's inside face. A small fence under its top end hooks the panel's **top** edge, and another under one long edge hooks a long edge. Every hole is measured from those two fence faces, so the heights are measured **down from the top edge**.
 
 **One template drills both sides.** The two rows are 1¾″ in from each long edge, so the pattern is symmetric across the panel. With no rabbet the two sides are the same rectangle, so either edge can go against the fence. Keep each panel inside-face up, and don't flip the template.
 
@@ -21,7 +21,7 @@ This holds whether you cut the sides 10¾″ deep (the case stays 11″ with the
 
 ## Diagram
 
-[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261227)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261227)
+[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261228)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261228)
 
 On the left, the template seen from above, as it lies on the panel (the fences are under the blade). On the right, the side panel's inside face. The holes sit at the same heights on both, so you can read across. Solid dots are each shelf's design position and open circles are the two others. Dashed lines are where the shelf's underside would be. The red boxes are hinge plates and the blue ticks are the door organizer's rails.
 
@@ -37,9 +37,17 @@ On the left, the template seen from above, as it lies on the panel (the fences a
 
 Shelf 3's design hole is its lowest allowed one, 45½″, because the hinge plate at 43½″ rules out 44″. That leaves folded clothes 2 about 1″ taller and folded clothes 3 about ½″ shorter than the cabinet page. Move shelf 3 up one step if you'd rather have them even. All the heights are within an inch of the page's, as it says.
 
+## Why the top edge
+
+The lowest hole is 21½″ up the panel and the highest is 57½″. Hooked over the bottom edge, the blade has to reach 57½″ up to the highest hole, so it is 60½″ long. Hooked over the top edge, it only has to reach 45″ down to the lowest, so it is **48½″** long. That is 12″ less MDF, and a blade that fits in a 4′ × 4′ offcut, weighs less and clamps more easily.
+
+**The trade-off:** the shelf heights are now measured from the top edge, so they depend on the panel being cut to its full length. A side cut 1⁄16″ long puts every hole 1⁄16″ higher above the floor, and one cut short puts them lower. Cut both sides at one stop and they match each other, so the shelves sit level, which is what matters. Check the real length of your sides against the cut list's 66½″ before you drill. The margins that matter **(derived)**: a long side eats shelf 1's clearance from the hinge plate at 25¼″, which is only about 0.17″, and a short side eats shelf 3's clearance from the plate at 43½″, about 0.88″. So keep the sides within 1⁄16″ of 66½″.
+
+Drill the pin rows before you cut the Domino mortises in the top edge. The fence then lands on a clean edge. It would still work with mortises, as the fence bridges them, but a clean edge is better.
+
 ## Hole positions
 
-Heights are up from the side's bottom edge. Each shelf gets three holes in each row, in each side.
+Heights are up from the side's bottom edge. The template is measured **down from the top edge**, which is 66½″ up: the second table gives those distances. Each shelf gets three holes in each row, in each side.
 
 | Shelf | Low | Design | High | Why that range |
 |---|---:|---:|---:|---|
@@ -48,7 +56,16 @@ Heights are up from the side's bottom edge. Each shelf gets three holes in each 
 | 3 | none | **45½″** | 47″ and 48½″ | 44″ meets the plate at 43½″. This shelf only moves up. |
 | 4 | 54½″ | **56″** | 57½″ | 60½″ meets the plate at 61¾″. |
 
-All twelve heights sit on the page's 1½″ grid **(chosen)**. 57½″ is one step past the grid's top hole at 56″.
+**Measured down from the top edge, as the template is marked:**
+
+| Shelf | Low | Design | High |
+|---|---:|---:|---:|
+| 1 | 45″ | **43½″** | 39″ |
+| 2 | 34½″ | **33″** | 31½″ |
+| 3 | none | **21″** | 19½″ and 18″ |
+| 4 | 12″ | **10½″** | 9″ |
+
+Here "low" and "high" mean the shelf's position, so the low hole is the one furthest down the panel. All twelve heights sit on the page's 1½″ grid **(chosen)**, and the down-from-top distances do too. 57½″ is one step past the grid's top hole at 56″.
 
 **How the heights were checked (derived).** A pin of ¼″ puts the shelf's underside ⅛″ above the hole's centre. The shelf is 0.71″ thick **(est.)**. A hinge plate's centre must be at least 1¼″ below the underside or 1¼″ above the shelf's top, the same rule the cabinet's script uses. The plates are at 7″, 25¼″, 43½″ and 61¾″ up from the case's bottom edge. The plates are on the right side only, but the shelf must be level, so both sides get the same heights. The door organizer's rails (39½″ and 50½″ up the door) clear every position.
 
@@ -58,23 +75,23 @@ Count: 12 heights × 2 rows × 2 sides = **48 holes**. Sixteen pins are in use a
 
 ## Materials
 
-- **Blade:** ¾″ MDF or Baltic birch plywood, **11¼″ × 60½″**, cut from a factory edge.
-- **Two fences:** ½″ × ½″ hardwood, one **11¼″** and one **60½″** long. They must be lower than the panel is thick (about 0.71″ **(est.)**; measure yours), or the blade will rock.
+- **Blade:** ¾″ MDF or Baltic birch plywood, **11¼″ × 48½″**, cut from a factory edge.
+- **Two fences:** ½″ × ½″ hardwood, one **11¼″** and one **48½″** long. They must be lower than the panel is thick (about 0.71″ **(est.)**; measure yours), or the blade will rock.
 - Wood glue, 1″ brads, a steel rule, a sharp awl, and a **6.5 mm** drill bit.
-- A **¼″ brad-point bit**, a stop collar, and two clamps that reach across 11¼″.
+- A **¼″ brad-point or Forstner bit** (a Forstner leaves a flat-bottomed hole and the guide hole keeps it straight; set its depth from the rim, run it slowly and clear the chips often), a stop collar, and two clamps that reach across 11¼″.
 
 ## Build the template
 
-1. **Scribe the datums** on the blade's underside: a line ½″ in from the bottom end, and another ½″ in from one long edge.
+1. **Scribe the datums** on the blade's underside: a line ½″ in from the **top** end, and another ½″ in from one long edge.
 2. **Glue the fences** on the outside of those lines, so each fence's inner face sits exactly on its line. Check them square to each other before the glue sets, and add brads every 8″, clear of the hole positions.
-3. **Lay out every hole from the two lines.** The columns are **1¾″** and **9″** in from the side-fence line, and the heights are those in the table, up from the bottom-fence line. Mark each from the rule, not from the last hole.
+3. **Lay out every hole from the two lines.** The columns are **1¾″** and **9″** in from the side-fence line, and the distances are those in the "down from the top edge" table, measured down from the top-fence line. Mark each from the rule, not from the last hole.
 4. **Awl each centre.** Check three of them a second way.
 5. **Drill with the 6.5 mm bit** (0.256″), so the ¼″ bit has 0.006″ of slack. Use a drill press, with the blade's far edge against a fence 1¾″ from the bit, then move the fence to 9″ for the second column.
-6. **Check the diagonals.** Measure from the top hole in one column to the bottom hole in the other, both ways. Both should read **36.72″** (36 23/32″), within 1/64″.
+6. **Check the diagonals.** Measure from the top hole in one column to the bottom hole in the other, both ways. They are the same 36.72″ whichever edge you hook. Both should read **36.72″** (36 23/32″), within 1/64″.
 
 ## Drill the panels
 
-1. Lay a panel on the bench, inside face up. Seat the blade so both fences touch the panel's edges. Clamp it in the gaps between holes, for example at 36½″ to 44″ and 49″ to 54″.
+1. Lay a panel on the bench, inside face up. Hang the top fence over the panel's top edge and push the side fence against a long edge. Clamp the blade in the gaps between holes, for example about 15″, 26″ and 41″ down from the top.
 2. Set the stop collar so the bit sticks out of the blade's top by **¾″ plus the pin's shank plus 1/16″**. For a ⅜″ shank that is 1³⁄₁₆″. Keep the hole to ½″ or less, so at least ¼″ is left behind it.
 3. Drill each hole with the bit square to the face. Use a drill-guide block if you're drilling by hand.
 4. Do the other panel the same way.
