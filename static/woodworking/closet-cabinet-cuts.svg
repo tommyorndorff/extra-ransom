@@ -46,39 +46,39 @@
 <text class="t" x="136.0" y="52.0" text-anchor="middle">¾″ sheet (case, filler, plinth)</text>
 <rect class="ply" x="40.0" y="60.0" width="44.0" height="266.0"/>
 <text class="n" x="62.0" y="193.0" text-anchor="middle">side</text>
-<rect class="ply" x="84.5" y="60.0" width="44.0" height="266.0"/>
-<text class="n" x="106.5" y="193.0" text-anchor="middle">side</text>
-<rect class="ply" x="129.0" y="60.0" width="8.0" height="266.0"/>
-<rect class="ply" x="137.5" y="60.0" width="43.0" height="100.0"/>
-<text class="n" x="159.0" y="110.0" text-anchor="middle">fixed</text>
-<rect class="ply" x="181.0" y="60.0" width="43.0" height="100.0"/>
-<text class="n" x="202.5" y="110.0" text-anchor="middle">fixed</text>
-<rect class="ply" x="137.5" y="160.5" width="43.0" height="100.0"/>
-<text class="n" x="159.0" y="210.5" text-anchor="middle">fixed</text>
-<rect class="ply" x="181.0" y="160.5" width="38.0" height="99.0"/>
-<text class="n" x="200.0" y="210.0" text-anchor="middle">shelf</text>
-<rect class="ply" x="219.5" y="160.5" width="12.0" height="100.0"/>
-<rect class="ply" x="137.5" y="261.0" width="21.5" height="26.0"/>
-<rect class="ply" x="137.5" y="287.5" width="21.5" height="26.0"/>
-<rect class="ply" x="159.5" y="261.0" width="21.5" height="26.0"/>
-<rect class="ply" x="40.0" y="326.5" width="44.0" height="100.0"/>
-<text class="n" x="62.0" y="376.5" text-anchor="middle">top</text>
-<rect class="ply" x="84.5" y="326.5" width="44.0" height="100.0"/>
-<text class="n" x="106.5" y="376.5" text-anchor="middle">bottom</text>
-<rect class="ply" x="129.0" y="326.5" width="43.0" height="100.0"/>
-<text class="n" x="150.5" y="376.5" text-anchor="middle">fixed</text>
-<rect class="ply" x="173.0" y="326.5" width="21.5" height="104.0"/>
-<rect class="ply" x="195.0" y="326.5" width="21.5" height="104.0"/>
-<rect class="ply" x="217.0" y="326.5" width="12.0" height="100.0"/>
+<rect class="ply" x="40.0" y="326.5" width="21.5" height="104.0"/>
+<rect class="ply" x="62.0" y="326.5" width="21.5" height="104.0"/>
+<rect class="ply" x="84.5" y="60.0" width="44.0" height="100.0"/>
+<text class="n" x="106.5" y="110.0" text-anchor="middle">top</text>
+<rect class="ply" x="84.5" y="160.5" width="44.0" height="266.0"/>
+<text class="n" x="106.5" y="293.5" text-anchor="middle">side</text>
+<rect class="ply" x="129.0" y="60.0" width="12.0" height="100.0"/>
+<rect class="ply" x="141.5" y="60.0" width="44.0" height="100.0"/>
+<text class="n" x="163.5" y="110.0" text-anchor="middle">bottom</text>
+<rect class="ply" x="186.0" y="60.0" width="43.0" height="100.0"/>
+<text class="n" x="207.5" y="110.0" text-anchor="middle">fixed</text>
+<rect class="ply" x="129.0" y="160.5" width="8.0" height="266.0"/>
+<rect class="ply" x="137.5" y="160.5" width="38.0" height="99.0"/>
+<text class="n" x="156.5" y="210.0" text-anchor="middle">shelf</text>
+<rect class="ply" x="137.5" y="260.0" width="38.0" height="99.0"/>
+<text class="n" x="156.5" y="309.5" text-anchor="middle">shelf</text>
+<rect class="ply" x="176.0" y="160.5" width="38.0" height="99.0"/>
+<text class="n" x="195.0" y="210.0" text-anchor="middle">shelf</text>
+<rect class="ply" x="176.0" y="260.0" width="38.0" height="99.0"/>
+<text class="n" x="195.0" y="309.5" text-anchor="middle">shelf</text>
+<rect class="ply" x="214.5" y="160.5" width="12.0" height="100.0"/>
+<rect class="ply" x="137.5" y="359.5" width="21.5" height="26.0"/>
+<rect class="ply" x="137.5" y="386.0" width="21.5" height="26.0"/>
+<rect class="ply" x="137.5" y="412.5" width="21.5" height="26.0"/>
 <text class="n" x="40.0" y="462.0" text-anchor="start">side ×2: 11″ × 66 ½″</text>
-<text class="n" x="40.0" y="476.0" text-anchor="start">filler ×1: 2″ × 66 ½″</text>
-<text class="n" x="40.0" y="490.0" text-anchor="start">fixed ×4: 10 ¾″ × 25″</text>
-<text class="n" x="40.0" y="504.0" text-anchor="start">shelf ×1: 9 ½″ × 24 ¾″</text>
-<text class="n" x="40.0" y="518.0" text-anchor="start">nailer ×2: 3″ × 25″</text>
-<text class="n" x="40.0" y="532.0" text-anchor="start">cross ×3: 5 ⅜″ × 6 ½″</text>
-<text class="n" x="40.0" y="546.0" text-anchor="start">top ×1: 11″ × 25″</text>
-<text class="n" x="40.0" y="560.0" text-anchor="start">bottom ×1: 11″ × 25″</text>
-<text class="n" x="40.0" y="574.0" text-anchor="start">plinth rail ×2: 5 ⅜″ × 26″</text>
+<text class="n" x="40.0" y="476.0" text-anchor="start">plinth rail ×2: 5 ⅜″ × 26″</text>
+<text class="n" x="40.0" y="490.0" text-anchor="start">top ×1: 11″ × 25″</text>
+<text class="n" x="40.0" y="504.0" text-anchor="start">nailer ×2: 3″ × 25″</text>
+<text class="n" x="40.0" y="518.0" text-anchor="start">bottom ×1: 11″ × 25″</text>
+<text class="n" x="40.0" y="532.0" text-anchor="start">fixed ×1: 10 ¾″ × 25″</text>
+<text class="n" x="40.0" y="546.0" text-anchor="start">filler ×1: 2″ × 66 ½″</text>
+<text class="n" x="40.0" y="560.0" text-anchor="start">shelf ×4: 9 ½″ × 24 ¾″</text>
+<text class="n" x="40.0" y="574.0" text-anchor="start">cross ×3: 5 ⅜″ × 6 ½″</text>
 <rect class="case" x="248.0" y="60.0" width="192.0" height="384.0"/>
 <text class="t" x="344.0" y="52.0" text-anchor="middle">¼″ sheet</text>
 <rect class="ply" x="248.0" y="60.0" width="103.0" height="263.0"/>

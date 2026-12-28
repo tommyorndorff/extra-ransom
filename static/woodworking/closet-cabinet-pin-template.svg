@@ -4,56 +4,110 @@
 <text class="b" x="30" y="30" font-size="18">Closet cabinet: shelf-pin template and where the shelves go</text>
 <text class="s" x="30" y="48">Inches. Heights are up from the side panel's bottom edge. Hinge-plate heights are estimates. Drawn to scale, holes enlarged.</text>
 <text class="b" x="90.0" y="79.0">Template, from above</text>
-<text class="s" x="90.0" y="95.0">blade 4½″ × 15½″, ¾″ MDF, one column of holes</text>
+<text class="s" x="90.0" y="95.0">blade 4½″ × 48½″, ¾″ MDF, one column of holes</text>
 <text class="s" x="90.0" y="109.0">fences ½″ × ½″ under the blade; the side fence moves</text>
-<rect x="150.0" y="119.0" width="49.5" height="170.5" fill="#f3ead6" stroke="#6a5a3a" stroke-width="1.5"/>
-<rect x="150.0" y="119.0" width="5.5" height="170.5" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>
-<rect x="194.0" y="119.0" width="5.5" height="170.5" fill="none" stroke="#6a5a3a" stroke-dasharray="1 4"/>
+<rect x="150.0" y="119.0" width="49.5" height="533.5" fill="#f3ead6" stroke="#6a5a3a" stroke-width="1.5"/>
+<rect x="150.0" y="119.0" width="5.5" height="533.5" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>
+<rect x="194.0" y="119.0" width="5.5" height="533.5" fill="none" stroke="#6a5a3a" stroke-dasharray="1 4"/>
 <rect x="150.0" y="119.0" width="49.5" height="5.5" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>
 <line x1="155.5" y1="124.5" x2="194.0" y2="124.5" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>
-<line x1="155.5" y1="124.5" x2="155.5" y2="289.5" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>
-<line x1="194.0" y1="124.5" x2="194.0" y2="289.5" stroke="#b02020" stroke-width="1" stroke-dasharray="1 4"/>
+<line x1="155.5" y1="124.5" x2="155.5" y2="652.5" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>
+<line x1="194.0" y1="124.5" x2="194.0" y2="652.5" stroke="#b02020" stroke-width="1" stroke-dasharray="1 4"/>
 <text class="s" x="146.0" y="140.5" text-anchor="end" fill="#b02020">top fence</text>
 <text class="s" x="146.0" y="153.5" text-anchor="end" fill="#b02020">(top edge)</text>
-<text class="s" x="90.0" y="321.5" fill="#6a5a3a">side fence in the solid position: front-edge pass;</text>
-<text class="s" x="90.0" y="334.5" fill="#6a5a3a">moved to the dotted edge: back-edge pass</text>
+<text class="s" x="142.0" y="652.5" transform="rotate(-90 142.0 652.5)" fill="#6a5a3a">side fence here (solid): front-edge pass</text>
+<text class="s" x="216.5" y="652.5" transform="rotate(-90 216.5 652.5)" fill="#6a5a3a">move it here (dotted): back-edge pass</text>
+<circle cx="174.8" cy="619.5" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="623.5">45″ down <tspan fill="#777">(21½″ up)</tspan></text>
+<circle cx="174.8" cy="603.0" r="4" fill="#222" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="607.0">43½″ down <tspan fill="#777">(23″ up)</tspan></text>
+<circle cx="174.8" cy="553.5" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="557.5">39″ down <tspan fill="#777">(27½″ up)</tspan></text>
+<circle cx="174.8" cy="504.0" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="508.0">34½″ down <tspan fill="#777">(32″ up)</tspan></text>
+<circle cx="174.8" cy="487.5" r="4" fill="#222" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="491.5">33″ down <tspan fill="#777">(33½″ up)</tspan></text>
+<circle cx="174.8" cy="471.0" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="475.0">31½″ down <tspan fill="#777">(35″ up)</tspan></text>
+<circle cx="174.8" cy="355.5" r="4" fill="#222" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="359.5">21″ down <tspan fill="#777">(45½″ up)</tspan></text>
+<circle cx="174.8" cy="339.0" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="343.0">19½″ down <tspan fill="#777">(47″ up)</tspan></text>
+<circle cx="174.8" cy="322.5" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text class="h" x="229.5" y="326.5">18″ down <tspan fill="#777">(48½″ up)</tspan></text>
 <circle cx="174.8" cy="256.5" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
 <text class="h" x="229.5" y="260.5">12″ down <tspan fill="#777">(54½″ up)</tspan></text>
 <circle cx="174.8" cy="240.0" r="4" fill="#222" stroke="#222" stroke-width="1.2"/>
 <text class="h" x="229.5" y="244.0">10½″ down <tspan fill="#777">(56″ up)</tspan></text>
 <circle cx="174.8" cy="223.5" r="4" fill="#fff" stroke="#222" stroke-width="1.2"/>
 <text class="h" x="229.5" y="227.5">9″ down <tspan fill="#777">(57½″ up)</tspan></text>
-<text class="s" x="174.8" y="305.5" text-anchor="middle">1¾″ from each fence face</text>
-<text class="s" x="90.0" y="353.5" fill="#3a6a3a">4½″ × 15½″ = 70 in², against 174 for the two-column blade</text>
-<text class="s" x="90.0" y="366.5" fill="#3a6a3a">and 686 for a blade hooked over the bottom edge</text>
+<text class="s" x="174.8" y="668.5" text-anchor="middle">1¾″ from each fence face</text>
+<text class="s" x="90.0" y="684.5" fill="#3a6a3a">4½″ × 48½″ = 218 in², against 546 for the two-column blade</text>
+<text class="s" x="90.0" y="697.5" fill="#3a6a3a">and 681 for a blade hooked over the bottom edge</text>
+<line x1="311.5" y1="619.5" x2="486.0" y2="619.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="603.0" x2="486.0" y2="603.0" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="553.5" x2="486.0" y2="553.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="504.0" x2="486.0" y2="504.0" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="487.5" x2="486.0" y2="487.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="471.0" x2="486.0" y2="471.0" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="355.5" x2="486.0" y2="355.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="339.0" x2="486.0" y2="339.0" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="311.5" y1="322.5" x2="486.0" y2="322.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
 <line x1="311.5" y1="256.5" x2="486.0" y2="256.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
 <line x1="311.5" y1="240.0" x2="486.0" y2="240.0" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
 <line x1="311.5" y1="223.5" x2="486.0" y2="223.5" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>
 <text class="b" x="490.0" y="80.5">Side panel, inside face (either side)</text>
 <rect x="520.0" y="124.5" width="118.25" height="731.5" fill="#fffdf6" stroke="#333" stroke-width="1.8"/>
-<rect x="514.5" y="119.0" width="49.5" height="170.5" fill="none" stroke="#2060a0" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="514.5" y="119.0" width="49.5" height="533.5" fill="none" stroke="#2060a0" stroke-width="1" stroke-dasharray="3 3"/>
 <text class="s" x="539.2" y="100.5" text-anchor="middle" fill="#2060a0">pass 1</text>
-<rect x="594.2" y="119.0" width="49.5" height="170.5" fill="none" stroke="#2060a0" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="594.2" y="119.0" width="49.5" height="533.5" fill="none" stroke="#2060a0" stroke-width="1" stroke-dasharray="3 3"/>
 <text class="s" x="619.0" y="100.5" text-anchor="middle" fill="#2060a0">pass 2</text>
 <text class="s" x="520.0" y="116.5">FRONT</text>
 <text class="s" x="638.25" y="116.5" text-anchor="end">BACK</text>
 <rect x="520.0" y="848.19" width="118.25" height="7.81" fill="#cfc2a0" stroke="#7a6a4a"/>
 <rect x="520.0" y="124.5" width="118.25" height="7.81" fill="#cfc2a0" stroke="#7a6a4a"/>
 <rect x="520.0" y="686.38" width="118.25" height="7.81" fill="#b9ab88" stroke="#6a5a3a"/>
-<text class="s" x="646.25" y="690.38">fixed shelf 1 (top 15.4″ up)</text>
-<rect x="520.0" y="596.0699999999999" width="118.25" height="7.81" fill="#b9ab88" stroke="#6a5a3a"/>
-<text class="s" x="646.25" y="600.0699999999999">fixed shelf 2 (top 23.6″ up)</text>
-<rect x="520.0" y="475.51" width="118.25" height="7.81" fill="#b9ab88" stroke="#6a5a3a"/>
-<text class="s" x="646.25" y="479.51">fixed shelf 3 (top 34.6″ up)</text>
-<rect x="520.0" y="354.94999999999993" width="118.25" height="7.81" fill="#b9ab88" stroke="#6a5a3a"/>
-<text class="s" x="646.25" y="358.94999999999993">fixed shelf 4 (top 45.6″ up)</text>
+<text class="s" x="646.25" y="690.38">fixed shelf (top 15.4″)</text>
 <text class="s" x="646.25" y="846.19">bottom panel</text>
 <text class="s" x="646.25" y="136.5">top panel</text>
+<line x1="533.8" y1="618.1" x2="638.2" y2="618.1" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="533.8" y1="552.1" x2="638.2" y2="552.1" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<rect x="533.8" y="593.8" width="104.5" height="7.8" fill="#e6d3a3" stroke="#6a5a3a" stroke-width="1.2"/>
+<text class="b" x="539.8" y="601.8" font-size="11">shelf 1</text>
+<text class="s" x="646.25" y="596.625">shelf 1: 21½″, 23″, 27½″ up</text>
+<line x1="533.8" y1="502.6" x2="638.2" y2="502.6" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="533.8" y1="469.6" x2="638.2" y2="469.6" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<rect x="533.8" y="478.3" width="104.5" height="7.8" fill="#e6d3a3" stroke="#6a5a3a" stroke-width="1.2"/>
+<text class="b" x="539.8" y="486.3" font-size="11">shelf 2</text>
+<text class="s" x="646.25" y="481.125">shelf 2: 32″, 33½″, 35″ up</text>
+<line x1="533.8" y1="337.6" x2="638.2" y2="337.6" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="533.8" y1="321.1" x2="638.2" y2="321.1" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
+<rect x="533.8" y="346.3" width="104.5" height="7.8" fill="#e6d3a3" stroke="#6a5a3a" stroke-width="1.2"/>
+<text class="b" x="539.8" y="354.3" font-size="11">shelf 3</text>
+<text class="s" x="646.25" y="349.125">shelf 3: 45½″, 47″, 48½″ up</text>
 <line x1="533.8" y1="255.1" x2="638.2" y2="255.1" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
 <line x1="533.8" y1="222.1" x2="638.2" y2="222.1" stroke="#8a7a50" stroke-width="1" stroke-dasharray="5 3"/>
 <rect x="533.8" y="230.8" width="104.5" height="7.8" fill="#e6d3a3" stroke="#6a5a3a" stroke-width="1.2"/>
-<text class="b" x="555.2" y="238.8" font-size="11">top shelf</text>
-<text class="s" x="646.25" y="233.625">top shelf, on pins: 54½″, 56″, 57½″ up</text>
+<text class="b" x="539.8" y="238.8" font-size="11">shelf 4</text>
+<text class="s" x="646.25" y="233.625">shelf 4: 54½″, 56″, 57½″ up</text>
+<circle cx="539.2" cy="619.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="619.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="603.0" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="603.0" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="553.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="553.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="504.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="504.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="487.5" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="487.5" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="471.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="471.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="355.5" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="355.5" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="339.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="339.0" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="539.2" cy="322.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
+<circle cx="619.0" cy="322.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
 <circle cx="539.2" cy="256.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
 <circle cx="619.0" cy="256.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
 <circle cx="539.2" cy="240.0" r="3.3" fill="#222" stroke="#222" stroke-width="1.1"/>
@@ -69,8 +123,11 @@
 <text class="s" x="648.25" y="424.1" fill="#2060a0">door organizer rail (39.625″)</text>
 <line x1="638.25" y1="299.1" x2="644.25" y2="299.1" stroke="#2060a0" stroke-width="2"/>
 <text class="s" x="648.25" y="303.1" fill="#2060a0">door organizer rail (50.625″)</text>
-<text class="s" x="542.0" y="310.8" fill="#3a6a3a">folded 3: 10.6″ clear</text>
-<text class="s" x="542.0" y="185.6" fill="#3a6a3a">caps: 9.0″ clear</text>
+<text class="s" x="549.7" y="648.0" fill="#3a6a3a">bin bay · 7.7″</text>
+<text class="s" x="549.7" y="544.0" fill="#3a6a3a">folded 1 · 9.8″</text>
+<text class="s" x="549.7" y="420.2" fill="#3a6a3a">folded 2 · 11.3″</text>
+<text class="s" x="549.7" y="296.5" fill="#3a6a3a">folded 3 · 9.8″</text>
+<text class="s" x="549.7" y="185.6" fill="#3a6a3a">caps · 9.0″</text>
 <line x1="498.0" y1="856.0" x2="504.0" y2="856.0" stroke="#555"/><text class="s" x="494.0" y="860.0" text-anchor="end">0</text>
 <line x1="498.0" y1="746.0" x2="504.0" y2="746.0" stroke="#555"/><text class="s" x="494.0" y="750.0" text-anchor="end">10</text>
 <line x1="498.0" y1="636.0" x2="504.0" y2="636.0" stroke="#555"/><text class="s" x="494.0" y="640.0" text-anchor="end">20</text>
@@ -79,10 +136,11 @@
 <line x1="498.0" y1="306.0" x2="504.0" y2="306.0" stroke="#555"/><text class="s" x="494.0" y="310.0" text-anchor="end">50</text>
 <line x1="498.0" y1="196.0" x2="504.0" y2="196.0" stroke="#555"/><text class="s" x="494.0" y="200.0" text-anchor="end">60</text>
 <text class="s" x="519.25" y="872.0">1¾″</text><text class="s" x="607.0" y="872.0">9″</text>
+<text class="s" x="549.7" y="150.5" fill="#3a6a3a">clear height of each bay</text>
 <circle cx="40" cy="921" r="4" fill="#222" stroke="#222"/><text class="s" x="52" y="925">design position (shelf rests here)</text>
 <circle cx="260" cy="921" r="4" fill="#fff" stroke="#222"/><text class="s" x="272" y="925">the shelf's other two positions</text>
 <line x1="470" y1="921" x2="500" y2="921" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="925">shelf underside at those positions</text>
 <rect x="760" y="915" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="925">hinge plate (2″ tall, est.)</text>
 <rect x="900" y="915" width="16" height="12" fill="none" stroke="#2060a0" stroke-dasharray="3 3"/><text class="s" x="922" y="925">blade position</text>
-<text class="s" x="40" y="943">Blade holes are 6.5 mm for a ¼″ bit. Only the top shelf is adjustable: the lower four are glued in. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>
+<text class="s" x="40" y="943">Blade holes are 6.5 mm for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>
 </svg>
