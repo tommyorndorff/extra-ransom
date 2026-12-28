@@ -33,9 +33,9 @@ The case is a ¾″ maple-veneer plywood box, **25″ wide inside × 11″ deep 
 
 [![Plan: the cabinet, its door and what it swings past](/static/woodworking/closet-cabinet-plan.svg?v=3)](/static/woodworking/closet-cabinet-plan.svg?v=3)
 
-[![Front, door closed and door off](/static/woodworking/closet-cabinet-front.svg?v=3)](/static/woodworking/closet-cabinet-front.svg?v=3)
+[![Front, door closed and door off](/static/woodworking/closet-cabinet-front.svg?v=4)](/static/woodworking/closet-cabinet-front.svg?v=4)
 
-[![Side section](/static/woodworking/closet-cabinet-section.svg?v=3)](/static/woodworking/closet-cabinet-section.svg?v=3)
+[![Side section](/static/woodworking/closet-cabinet-section.svg?v=4)](/static/woodworking/closet-cabinet-section.svg?v=4)
 
 Regenerate with `python3 tools/woodworking/closet_cabinet_drawings.py`.
 
@@ -123,25 +123,25 @@ The doorway's casing starts 24″ out on the left wall, so the door swings acros
 
 ## Inside
 
-Measured up from the top of the bottom panel. The adjustable shelves rest on ¼″ shelf pins, set back 1¼″ from the case front so that the door organizer clears them.
+Measured up from the top of the bottom panel. The four lower shelves are fixed, glued in with Dominos; only the top one is adjustable, resting on ¼″ shelf pins and set back 1¼″ from the case front so that the door organizer clears it.
 
 | Bay | Clear height | Shelf top above the floor |
 |---|---:|---:|
 | Bags and backpacks | 14″ | fixed shelf, 20.92″ |
-| Bin bay (bins not in the cut list) | 7½″ | 29.13″ |
-| Folded clothes 1 | 10¼″ | 40.09″ |
-| Folded clothes 2 | 10¼″ | 51.05″ |
-| Folded clothes 3 | 10¼″ | 62.01″ |
+| Bin bay (bins not in the cut list) | 7½″ | fixed shelf, 29.13″ |
+| Folded clothes 1 | 10¼″ | fixed shelf, 40.09″ |
+| Folded clothes 2 | 10¼″ | fixed shelf, 51.05″ |
+| Folded clothes 3 | 10¼″ | adjustable shelf, 62.01″ |
 | Caps | 9¼″ | the top panel |
 
-- **Shelves:** the fixed shelf is full depth (**25″ × 10¾″**); its underside sits **14″** above the bottom panel, so a 14″ spacer block sets it. The four adjustable shelves are **24¾″ × 9½″**, ⅛″ clear at each end; they pass through the door opening and drop onto the pins. At 35 lb a shelf sags about 0.02″ **(est.)**.
-- **Pin rows:** drill two rows of ¼″ holes in each side, 1¾″ in from the front and back edges, every 1½″ from 15½″ to 56″ up from the side's bottom edge (21″ to 61½″ above the floor). For the bays in the table use the holes at **23″, 33½″, 45½″ and 56″**; the bays then come out within an inch of the heights shown, and every shelf clears the hinge plates. The hinge plates on the right side cover some of the other front holes. A drilled template does the work; no 32 mm system is needed. For a template that drills only three positions per shelf (48 holes, not 112) and fits a rabbet-free case, see the [shelf-pin drilling template](/docs/woodworking/household/closet-cabinet-pin-template/).
+- **Shelves:** the four fixed shelves are full depth (**25″ × 10¾″**) and flush with the case front, glued into the sides with 4 × 20 Dominos (two joints of four each, like the top and bottom). Their tops are **20 15⁄16″, 29⅛″, 40 1⁄16″ and 51 1⁄16″** above the floor, which leaves the bay heights in the table. Cut each side's mortises from one marked story stick, and glue up on spacer blocks cut to those four heights (14″, 7½″, 10¼″, 10¼″), so every bay is square and the same on both sides. The top shelf is **24¾″ × 9½″**, ⅛″ clear at each end; it passes through the door opening and drops onto the pins. At 35 lb a shelf sags about 0.02″ **(est.)**.
+- **Pin holes:** only the top shelf needs them. Drill ¼″ holes in each side, 1¾″ in from the front and back edges, at **54½″, 56″ and 57½″** up from the side's bottom edge (the shelf's top then sits about 60⅞″, 62⅜″ or 63⅞″ above the floor); 56″ is the drawn height, and all three clear the hinge plate at 61¾″ and the organizer rails. That is 12 holes. A drilled template does the work; no 32 mm system is needed. See the [shelf-pin drilling template](/docs/woodworking/household/closet-cabinet-pin-template/).
 - **Bin bay:** the 7½″ bay is left open for two lift-out bins. **They are not in the cut list or the bill of materials**: build them later from scraps. Size them no bigger than 11½″ × 9½″ × 5¾″ each (together 23″ across, so both fit the 25″ interior). The dashed boxes on the front sheet show that size.
 - **Door organizer:** two rails across the back of the upper panel, screwed to the **stiles** (the ¼″ panel can't hold a screw). Centre them **39½″ and 50½″** up from the door's bottom edge (about 45⅛″ and 56⅛″ above the floor). Each is a ⅜″ × 1″ × **23¾″** hardwood strip that laps 1¾″ onto each stile, starting 1¼″ in from the door's edge so that it passes inside the case sides. Each has nine ¼″ dowel pegs, 2¼″ apart, sticking out ⅝″, for belts and ties. They stand **1″ behind the frame**, which clears the shelf fronts by 5⁄16″. Use two #6 × 1″ pan-head screws at each end, ⅜″ and 1⅛″ in from the rail's end so they miss the panel groove, with a depth stop on the bit: the screw goes ⅝″ into the ¾″ stile.
 
 ## Case and plinth
 
-- **Joinery:** ¾″ plywood sides, top, bottom and a fixed shelf, joined with **4 × 20 Dominos** set 10 mm deep each side, which leaves 0.32″ of the 0.71″ ply (about 24 Dominos in all). A 5 × 30 would leave too little. Glue and clamp square.
+- **Joinery:** ¾″ plywood sides, top, bottom and four fixed shelves, joined with **4 × 20 Dominos** set 10 mm deep each side, which leaves 0.32″ of the 0.71″ ply (about 48 Dominos in all). Check that no mortise lands under a hinge plate's screws: the plates stand at least 1¼″ from every shelf face, and the Dominos sit within the shelf's thickness, so they should clear. A 5 × 30 would leave too little. Glue and clamp square.
 - **Back:** ¼″ plywood in a ¼″ × ⅜″ rabbet along the back inside edges of the four panels, flush with the sides' rear edges so the whole case stands 11″ deep. It is cut 25¾″ × 65¾″, about 1⁄16″ short of the rabbets in height; check the glued case and trim if it binds.
 - **Nailers:** two 3″ × 25″ strips of ¾″ ply, one under the top and one over the bottom, against the back panel; the case screws to the wall through them.
 - **Filler:** ¾″ ply, 2″ wide and 66½″ long, fixed flush with the case's front on the left side's outside face with Dominos and glue. Scribe its wall edge so it fits tight, to about 1 7⁄16″ wide; the plywood edge is painted.
@@ -164,8 +164,8 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 |---|---:|---|---|---|
 | Side | 2 | ¾″ ply | 11″ × 66½″ | rabbet on the back inside edge |
 | Top, bottom | 2 | ¾″ ply | 25″ × 11″ | rabbeted |
-| Fixed shelf | 1 | ¾″ ply | 25″ × 10¾″ | |
-| Adjustable shelf | 4 | ¾″ ply | 24¾″ × 9½″ | |
+| Fixed shelf | 4 | ¾″ ply | 25″ × 10¾″ | full depth; Dominos |
+| Adjustable shelf | 1 | ¾″ ply | 24¾″ × 9½″ | the top shelf, on pins |
 | Nailer | 2 | ¾″ ply | 3″ × 25″ | |
 | Filler | 1 | ¾″ ply | 2″ × 66½″ | scribed to about 1 7⁄16″ |
 | Plinth rail | 2 | ¾″ ply | 5⅜″ × 26″ | |
@@ -185,9 +185,9 @@ Measured up from the top of the bottom panel. The adjustable shelves rest on ¼�
 
 **Edge banding:** about 26 ft of ¾″ iron-on tape (the sides' front edges, and the front edges of the top, bottom and shelves). The door needs none.
 
-[![Cut layout](/static/woodworking/closet-cabinet-cuts.svg?v=4)](/static/woodworking/closet-cabinet-cuts.svg?v=4)
+[![Cut layout](/static/woodworking/closet-cabinet-cuts.svg?v=5)](/static/woodworking/closet-cabinet-cuts.svg?v=5)
 
-**Every ¾″ plywood part fits on one 4 × 8 sheet** (kerf ⅛″, grain along the 96″; the arrangement came from opticutter.com, and after the sizes changed the fit was checked only by the drawing script's geometry, not re-run on the site): two sides, filler, two nailers, top, bottom, fixed shelf, four adjustable shelves and the plinth parts, about 27 of its 32 sq ft. It has **¾″ to spare across the 48″**, enough for one light clean-up cut on a factory edge. Rip the 11″ strip with one side and the plinth rails off first, then crosscut the rest at 25″; every other part comes out of those two pieces with straight cuts. The offcut is about 5 sq ft.
+**Every ¾″ plywood part fits on one 4 × 8 sheet** (kerf ⅛″, grain along the 96″; the arrangement came from opticutter.com, and after the sizes changed the fit was checked only by the drawing script's geometry, not re-run on the site): two sides, filler, two nailers, top, bottom, four fixed shelves, the adjustable shelf and the plinth parts, about 27.7 of its 32 sq ft. It is now a tight fit, with only **⅛″ to spare across the 48″**: no clean-up cut on a factory edge, so check the sheet is a full 48″ and the kerf is no more than ⅛″, or buy a second sheet. Rip the 11″ strip with the two sides off first, then follow the cut-layout drawing: the two sides and the filler run the long way, and every other part comes out of the 25″ crosscuts. The offcut is about 4 sq ft. The OptiCutter CSV matches this list, but I haven't re-run it on the site.
 
 **The ¼″ sheet** holds the back with both door panels beside it, and has 1¼″ to spare across the 48″ (a hand layout, checked by the script). A piece about 30″ × 48″ is left at the end. The import files for opticutter.com are the [¾″ parts](/static/woodworking/closet-cabinet-opticutter-three-quarter-ply.csv) and the [¼″ parts](/static/woodworking/closet-cabinet-opticutter-quarter-ply.csv).
 
@@ -200,10 +200,10 @@ Prices are **(est.)**: my guesses, not looked up, the poplar (at $7 a board foot
 | ¾″ maple-veneer plywood, 4 × 8 sheet | 1 | $90.00 |
 | ¼″ plywood, 4 × 8 sheet (back and door panels) | 1 | $38.00 |
 | 4/4 poplar for the door frame, board feet | 6 | $42.00 |
-| Dominos: 14 of 6 × 40 (door), about 24 of 4 × 20 (case), priced by the piece | 38 | $9.50 |
+| Dominos: 14 of 6 × 40 (door), about 48 of 4 × 20 (case), priced by the piece | 62 | $15.50 |
 | ¼″ dowel and ⅜″ × 1″ hardwood strip for the organizer rails | 1 | $10.00 |
 | ¾″ iron-on edge banding, 50 ft roll (about 26 ft used) | 1 | $14.00 |
-| ¼″ shelf pins | 20 | $7.00 |
+| ¼″ shelf pins (4 in use, 2 spare) | 6 | $2.10 |
 | #8 × 3″ structural screws (case to studs) | 8 | $6.40 |
 | #8 × 1¼″ wood screws (plinth, nailers, filler) | 40 | $4.80 |
 | #6 × 1″ pan-head screws (organizer rails) | 8 | $0.96 |
@@ -211,15 +211,15 @@ Prices are **(est.)**: my guesses, not looked up, the poplar (at $7 a board foot
 | Stain-blocking primer, quart | 1 | $17.00 |
 | White paint to match, quart | 1 | $28.00 |
 | Glue, sandpaper, rags | 1 | $14.00 |
-| **Total** | | **$287.66** |
+| **Total** | | **$288.76** |
 
 Drill bits in inches: a ¼″ bit for the shelf-pin and peg holes, a ¼″ straight router bit for the grooves, and 7⁄64″ and 11⁄64″ for screw pilots and clearance.
 
 ## Build order
 
 1. **Measure the alcove:** the gap at the back at three heights (and the top), whether the walls are plumb, the baseboard's height and thickness, the switch plate's size, distance and projection, and where the white unit's drawers, doors and knobs are. Tape the 12″-deep outline and the door's swing on the floor.
-2. **Cut the plywood** to the cut list, but leave the two door panels until step 5. Cut the rabbets, drill the pin rows and the Domino mortises.
-3. **Glue the case** square (sides, top, bottom, fixed shelf, nailers) and fit the back.
+2. **Cut the plywood** to the cut list, but leave the two door panels until step 5. Cut the rabbets, drill the top shelf's pin holes and the Domino mortises (the four shelves' on a story stick).
+3. **Glue the case** square (sides, top, bottom, the four fixed shelves, nailers) on spacer blocks cut to the bay heights, and fit the back. Do it in two goes if clamps or time run short: the bottom and the lower two shelves first, then the rest.
 4. **Mill the door frame:** pick straight-grained poplar and let it sit indoors for a few days. Plane it to ¾″, rip to width and cut to length. Mark the front faces and which end is the bottom. Cut the Domino mortises with the fence on the front faces, then the ¼″ × ⅜″ grooves: right through on the rails, stopped ½″ past each opening on the stiles.
 5. **Dry-fit the frame** and measure the openings. Cut each panel ⅝″ bigger than its opening each way, and dry-fit again with the panels in.
 6. **Prime and paint the panels**, both faces and all edges, before assembly, so no bare wood shows at the frame.
@@ -245,7 +245,7 @@ Drill bits in inches: a ¼″ bit for the shelf-pin and peg holes, a ¼″ strai
 4. **Your hinges:** confirm the packages are CLIP top BLUMOTION 110° full-overlay hinges **with their cruciform plates (0 mm)**, and read the boring distance, the plate screw line and the number of hinges for a 26¼″ × 66¼″ door from the sheet inside. Then confirm the Forstner is 35 mm.
 5. **The baseboard** (height and thickness), the depth to the little shelf, and whether it hides furring over masonry.
 6. **The white unit:** the open door is 26¼″ wide and stands in front of the unit's first 9½″ at 110°. What is there: drawers, a door, knobs? How far do the knobs stand out? If you need to use that part with this door open, stop the door at about 90°, or hinge it on the left instead (the casing would then stop it at about 90°). Also, does the panel stand clear of 10″, and does the unit have its own base that the plinth must clear?
-7. **What actually goes in,** so the bay heights suit it (this is easy to change: only the fixed shelf is fixed).
+7. **What actually goes in,** so the bay heights suit it (four shelves are now glued in, so the bay heights are hard to change after step 3; settle them first, or use the pin template page to drill more positions).
 8. **The paint:** take a chip of the white unit to the store.
 
 <!--

@@ -50,9 +50,9 @@
 <rect class="ply" x="70.00" y="120.00" width="104.50" height="6.74"/>
 <rect class="case" x="70.00" y="126.74" width="2.38" height="618.26"/>
 <rect class="ply" x="72.38" y="605.26" width="102.12" height="6.75"/>
-<rect class="ply" x="72.38" y="527.26" width="90.25" height="6.75"/>
-<rect class="ply" x="72.38" y="423.14" width="90.25" height="6.75"/>
-<rect class="ply" x="72.38" y="319.02" width="90.25" height="6.75"/>
+<rect class="ply" x="72.38" y="527.26" width="102.12" height="6.75"/>
+<rect class="ply" x="72.38" y="423.14" width="102.12" height="6.75"/>
+<rect class="ply" x="72.38" y="319.02" width="102.12" height="6.75"/>
 <rect class="ply" x="72.38" y="214.90" width="90.25" height="6.75"/>
 <rect class="wood" x="72.38" y="126.74" width="6.74" height="28.50"/>
 <rect class="wood" x="72.38" y="716.50" width="6.74" height="28.50"/>
@@ -92,9 +92,9 @@
 <text class="n" x="278.2" y="379.3" text-anchor="start">organizer 1″ behind the frame;</text>
 <text class="n" x="278.2" y="393.3" text-anchor="start">5/16″ clear of the shelf fronts</text>
 <text class="n" x="278.2" y="481.4" text-anchor="start">door mid-rail; ¼″ panels above and below</text>
-<text class="n" x="278.2" y="586.3" text-anchor="start">fixed shelf, full depth</text>
-<text class="n" x="278.2" y="508.3" text-anchor="start">adjustable shelves 9 ½″ deep,</text>
-<text class="n" x="278.2" y="522.3" text-anchor="start">set back 1¼″ from the front</text>
+<text class="n" x="278.2" y="586.3" text-anchor="start">fixed shelves (four), full depth</text>
+<text class="n" x="278.2" y="195.9" text-anchor="start">top shelf adjustable, 9 ½″ deep,</text>
+<text class="n" x="278.2" y="209.9" text-anchor="start">set back 1¼″ from the front</text>
 <text class="n" x="78.5" y="193.2" text-anchor="start">back ¼″, in rabbets</text>
 <text class="n" x="85.1" y="141.0" text-anchor="start">top nailer</text>
 <text class="n" x="278.2" y="723.2" text-anchor="start">small dark marks near the front:</text>
