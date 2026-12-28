@@ -61,7 +61,7 @@ extra-ransom/
 - **starlight-links-validator**: `npm run build` fails on a broken internal link. Standalone pages and assets (`/warbirds/**`, `/salamanders/**`, `/norway/**`, `/cross-country/**`, `/frame-calc/**`, `/static/**`, `/goat/**`) are excluded because they are not Starlight pages.
 - **Static SVG diagrams** under `public/goat/` (originally GoAT ASCII art, rendered once).
 - Hosted on **AWS S3** (`s3://www.extra-ransom.net`) behind **CloudFront** (`E2498U24MEPPED`); mirrored to **GitHub Pages** via `peaceiris/actions-gh-pages`.
-- Node 22 (CI uses Node 22; `package-lock.json` is the source of truth for dependencies).
+- Node 22.23.4 or newer (CI uses `^22.23.4`; `package-lock.json` is the source of truth for dependencies).
 
 ## Development
 
@@ -127,14 +127,14 @@ There is no manual deploy path any more (the old `hugo deploy` flow is gone): de
 
 `.github/workflows/workflow.yml` ("Deploy") triggers on push to `main` (and `workflow_dispatch`):
 1. Checkout (`fetch-depth: 0`).
-2. `actions/setup-node@v4` (Node 22, npm cache), `npm ci`.
+2. `actions/setup-node@v4` (Node `^22.23.4`, npm cache), `npm ci`.
 3. `npm run build` -> `dist/` (fails on broken internal links).
 4. Assume AWS role via **OIDC** (`role-to-assume: …:role/extra-ransom-github-deploy`) — no long-lived keys.
 5. Two-pass `aws s3 sync ./dist/ …` (both `--delete`): the first pass sets a 1-year immutable cache on css/js/svg/img/fonts/ico (this covers Astro's hashed `/_astro/` files) but **excludes `pagefind/*`**; the second pass sets `max-age=0, must-revalidate` on everything else and explicitly re-includes `pagefind/*`. Pagefind's files have fixed names (`pagefind.js`, `pagefind-ui.js`, entry json) and change on every build, so they must not be cached as immutable.
 6. `aws cloudfront create-invalidation … --paths "/*"`.
 7. Deploy `./dist` to the `gh-pages` branch via `peaceiris/actions-gh-pages` with `cname: extra-ransom.net`.
 
-`pr-checks.yml` (build + lychee offline internal-link check on `dist/`) and `link-check.yml` (lychee external link check, config in `.lychee.toml`) also build with Node 22 and check `./dist`.
+`pr-checks.yml` (build + lychee offline internal-link check on `dist/`) and `link-check.yml` (lychee external link check, config in `.lychee.toml`) also build with that Node and check `./dist`.
 
 Auth: GitHub OIDC (IAM role trust), not access-key secrets. See `README.md` and `docs/aws-oidc-setup.md`.
 

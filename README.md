@@ -6,7 +6,7 @@ Built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.
 
 ## Development
 
-Requires Node 22.
+Requires Node 22.23.4 or newer (Astro refuses older 22.x).
 
 ```bash
 npm ci            # install dependencies
