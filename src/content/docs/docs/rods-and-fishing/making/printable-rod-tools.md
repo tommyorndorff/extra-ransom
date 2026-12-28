@@ -7,7 +7,7 @@ sidebar:
 
 Small shop tools for the bamboo build process. The blank-making tools tie to steps of the [Morgan Hand Mill workflow](/docs/rods-and-fishing/making/morgan-hand-mill/); the grip, ferrule, and finishing tools serve the later stages the class notes stop short of. All are FDM-printable in PETG or PLA, generated parametrically, and validated watertight. STLs export in print orientation.
 
-**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper has its own script, linked in its section.
+**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper and the bodkin have their own scripts, linked in their sections.
 
 ---
 
@@ -109,6 +109,65 @@ Coin sizes are the legal or Mint figures ([31 U.S.C. § 5112](https://www.law.co
 
 **Why not something simpler?** A downloaded set of printed outside calipers was looked at for comparison; none of its geometry is used. It has two 3 mm arms on a 6 mm pin and no scale, so you would still need a ruler. Its pin and holes are both exactly 6 mm, with no clearance, and its arms are stacked, so the tips sit in different planes. A one-piece tapered V slot was also considered. At a 5° half-angle it spreads the scale well, but it wedges: it squeezes the cork with nearly six times the push (ignoring friction), and the contact point is hard to see.
 
+## Bodkin
+
+[![The needle lying in its pocket and cradle at the second pause, the finished bodkin, and cuts through the needle and a magnet](/static/rod-tools-3d/previews/bodkin_body.png)](/static/rod-tools-3d/previews/bodkin_body.png)
+
+**For:** a needle with a proper handle, for picking out thread, placing a drop of varnish or cleaning a guide foot. Three small magnets park it on a steel tool or lamp, by its side or its butt. The print pauses twice, for the magnets and for a sewing needle, and closes over them all. Designed, not printed or tested yet.
+
+| | |
+|---|---|
+| Needle it fits | 1.25 mm round shank; flat eye end 0.88 mm thick, 1.91 mm wide, 15 mm long |
+| Needle in the body | 30 mm: the 15 mm eye end and 15 mm of shank |
+| Body | 75 mm long, 16 mm hexagon across the flats, every outside edge and corner rounded to 1.6 mm |
+| Pocket width | 1.55 mm at the shank, 2.21 mm at the eye (0.15 mm clearance each side) |
+| Glue cup | 5 mm across inside a rounded rim, 2 mm deep; holds about 0.03 ml, roughly a drop |
+| Break-off cradle | 20 mm in front of the nose, joined by a tab one layer (0.2 mm) thick and 1.2 mm wide at the snap |
+| Longest needle it balances | about 95 mm overall; drawn and checked for 80 mm |
+| Flat magnets | two 6 × 2 mm discs, 0.8 mm above the bed-side face, centered 13 and 27 mm from the butt |
+| Butt magnet | one 6 × 2 mm disc on edge, 0.9 mm behind the butt face and 2.4 mm below its center |
+| Magnets' pull on thick, flat steel | about 500 g for the two flat ones, 190 g at the butt (est.: calculated for N42); the bodkin weighs 20 g or less |
+| Carving | scrolls, bands and fans of side-by-side gouge cuts, 0.6 mm wide and 0.4 mm deep, in the face opposite the flat magnets |
+| **Pause 1, two flat magnets** | **at 3.0 mm: after layer 15, before layer 16** (0.2 mm layers) |
+| **Pause 2, butt magnet and needle** | **at 8.6 mm: after layer 43, before layer 44** |
+
+The 16 mm hexagon makes a stout handle, a bit over four times as long as it is wide, that is easy to grip and slow to roll. The flat it prints on is trimmed by 0.2 mm so the rounded edges beside it print cleanly; the body is 15.8 mm that way. The needle runs 30 of the 75 mm; the rest is handle. The eye lies flat and is wider than the shank's slot, so it can't pull through or roll over; the glue takes up the last bit of play.
+
+A needle longer than about 56 mm is nose-heavy and would tip out of the open pocket. So the print includes a small cradle in front of the nose, with a slot in line with the pocket and at the same height. The needle lies in both until the body closes over it, and then the cradle snaps off.
+
+The two flat magnets hold through the face the bodkin was printed on, the one with the cradle's tab; the carving marks the opposite side. The third holds the bodkin by its butt. It sits a little below the center of the butt face so it can go in at the same pause as the needle, instead of needing a third pause. Either pole can face either way, since both hold to steel. Hung by the butt, the needle points straight out, so use the flat side anywhere a hand might brush past.
+
+[`bodkin_body.stl`](/static/rod-tools-3d/bodkin_body.stl) · print 1 · hardware: one sewing needle, three 6 × 2 mm neodymium disc magnets, CA glue · source: [`generate_bodkin_stl.py`](/static/rod-tools-3d/generate_bodkin_stl.py) (needs `generate_rod_tools_stls.py` beside it)
+
+**Slice.** PETG or PLA, 0.4 mm nozzle, 4 perimeters, 40% infill, no supports, lying on a flat as supplied. Every layer must be 0.2 mm, **including the first**, with variable layer height off, or the pauses land at the wrong height. PLA is the safer choice for the magnets: ordinary neodymium magnets are rated to about 80 °C (K&J Magnetics' figure), and above that they can lose strength for good. A 60 °C PLA bed stays under it; a PETG bed at 70–80 °C is at the edge, so use the coolest bed that holds, or buy a high-temperature (SH) magnet. The hot plastic laid over the magnets is a thin layer that cools fast, but how warm they get is untested. The carving is about as fine as a 0.4 mm nozzle can go: the lands between cuts are one line wide. Leave ironing off, turn on the Arachne wall generator if your slicer has it, slow the last two layers down, and check in the preview that they show the cuts. If a land feels sharp, rub the face with fine sandpaper. Keep the body and cradle as one object: don't split them or let the slicer drop the thin tab. In the preview, layer 1 should show the tab joined to the body. The cradle is a small tower on a 14 mm foot one layer thick, so start on a clean bed and make sure the foot has stuck. If you add a brim, it will cover the snap point, and you will have to cut it there with a knife. Print it alone, with the nose pointing at empty bed, because the needle sticks out over the plate for the second half. Turn off any purge or wipe tower.
+
+**Add both pauses.** Slice, open the preview and drag the vertical layer slider to **layer 16, height 3.2 mm**. Add a pause, then do the same at **layer 44, height 8.8 mm**.
+
+- **PrusaSlicer:** right-click the orange plus on the slider and choose *Add pause print (M601)*. The pause comes [before the chosen layer](https://help.prusa3d.com/article/insert-pause-or-custom-g-code-at-layer_120490) ([archive](https://web.archive.org/web/2024/https://help.prusa3d.com/article/insert-pause-or-custom-g-code-at-layer_120490)).
+- **Bambu Studio or OrcaSlicer:** right-click the plus on the slider and choose *Add Pause*. Set the print sequence to by layer, not by object.
+
+Check both before printing. At layer 15 the preview shows the two round magnet pockets open, and at layer 16 they are roofed over. The needle's pocket and the slot at the butt are open at layer 43 and roofed at layer 44. The printer has to stop between the two layers of each pair. Menu names change between versions, and the printer's firmware must support the pause command.
+
+**First pause: the two flat magnets.**
+
+1. Try each magnet dry, with plastic or brass tweezers. It should drop in and sit 0.2 mm below the printed surface. Lift it out again with a bit of steel.
+2. Put a small dot of gel CA on each pocket floor, press the magnets down one at a time and let the glue set. Keep the spares well away, or they will jump together. **Don't skip the glue.** A hardened-steel nozzle, and some stainless ones, are magnetic and can lift a loose magnet into the print. A plain brass nozzle isn't, but other steel parts of the print head may still pull. A steel print plate pulls the magnets down, which helps.
+3. Check that they are stuck: touch a steel screwdriver to each and lift gently. Then lay a straightedge across the top. Nothing may stand above the print.
+4. Resume, and watch the first two layers close over the magnets. The roofs are 6 mm bridges, and may sag onto the magnets, which does no harm.
+
+**Second pause: the butt magnet, then the needle.**
+
+Glue the third magnet first: a dot of gel CA in the slot behind the butt face, then push the magnet down on edge until it touches bottom, 0.2 mm below the surface. Let it set and give it the same screwdriver test. Then:
+
+1. Lay the needle straight down into the pocket and the cradle together, eye end first and flat side down, with the point past the cradle. It should drop in and sit just below the printed surface (0.15 mm by design). If it doesn't fit, clear the slot with a knife tip or cancel here. Raise `CLR` in the script and try again.
+2. Let go. The needle should stay put with no glue. If its point is so near the cradle that the thin part rests in the slot, the eye end may lift; hold that one down with a tiny dot of gel CA under the shank, let it set, and ventilate, because hot CA gives off irritating fumes.
+3. Lay a straightedge across the top of the body. **Nothing may stand above the print**, or the nozzle will hit it.
+4. Keep the bed hot, don't push the part loose, and resume. Watch the first layer go over the pocket.
+
+**Finish.** Take the print off the bed with the cradle still on; the magnets will cling to a steel plate, so flex it. Hold the body and bend the cradle down, away from the needle, until the tab snaps at the nose. Trim the stub and sand it flush, along with any ridge on the bed side; the edges only feel soft once those are gone. Then stand the bodkin point up and put one drop of thin CA in the cup. Let it soak down the needle, and top up if you want the cup full. Mind the point: push it into a cork when you put it away.
+
+**Other needles.** Measure yours and change the needle block at the top of the script. A different thickness also means moving `Z_FLOOR` and `Z_PAUSE` in steps of 0.2 mm. The script stops with a message if the needle doesn't fit, stands too high at the pause, misses the cradle or isn't fully covered, and it prints both pause layers. The magnets and the carving have their own blocks. The scrolls and bands are laid out in `carving()`; the fans between them are placed at random from a fixed seed (`CV_SEED`).
+
 ## Finishing V-stands
 
 <img src="/static/rod-tools-3d/previews/finishing_v_stand.png" width="180" align="right">
@@ -143,7 +202,7 @@ Caps the tube; the Ø10 centre hole passes the hanging wire so the freshly dippe
 
 ## Print settings
 
-PETG or PLA, 0.2 mm layers, 3–4 perimeters, 30–40% infill. No supports on any part. The depth-gauge base benefits from a dead-flat first layer — print it alone on a clean bed.
+PETG or PLA, 0.2 mm layers, 3–4 perimeters, 30–40% infill, unless a tool's section says otherwise. No supports on any part. The depth-gauge base benefits from a dead-flat first layer — print it alone on a clean bed.
 
 ## Related
 
