@@ -27,7 +27,7 @@ This procedure is a suggestion, not taken from a source.
 
 1. Put the zero at the front (winding-check) end and record the overall length.
 2. Mark every ½″, plus each high and low point.
-3. Caliper each mark twice, 90° apart, with light jaw pressure.
+3. Caliper each mark twice, 90° apart, with light jaw pressure. No calipers? [Print one](/docs/rods-and-fishing/making/printable-rod-tools/#cork-grip-caliper).
 4. Record the bore at each end and any hood inlet depth.
 5. Plot half of each diameter about a centre line at full size.
 
