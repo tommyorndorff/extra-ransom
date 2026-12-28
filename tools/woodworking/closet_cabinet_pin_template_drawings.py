@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Diagram for closet-cabinet-pin-template.md: the drilling template beside a side panel, with the shelves it places.
+"""Diagram for closet-cabinet-pin-template.md: the drilling template beside a side panel, with the one adjustable shelf it places.
+
+The cabinet's lower four shelves are fixed (glued in with Dominos); only the top shelf sits on pins, so the template drills just
+three positions for that one shelf. The fixed shelves are drawn from the cabinet script's bay heights.
 
 Standard library only. Usage:  python3 tools/woodworking/closet_cabinet_pin_template_drawings.py
 Writes public/static/woodworking/closet-cabinet-pin-template.svg (inches; a white background so it reads in dark mode).
@@ -41,13 +44,19 @@ PIN_USE = cab("PIN_USE")
 PLATE_SETBACK = cab("PLATE_SETBACK_MM") / 25.4
 SHELF_SETBACK = cab("SHELF_SETBACK")
 ORG_RAIL_UP = cab("ORG_RAIL_UP")
+N_FIXED = cab("N_FIXED")
+BAYS_H = {}
+for line in open(CAB, encoding="utf-8"):
+    m = re.match(r"BAGS, BINS, CLOTHES = (.+?)\s*(#.*)?$", line)
+    if m:
+        BAYS_H = dict(zip(("BAGS", "BINS", "CLOTHES"), ast.literal_eval("(" + m.group(1) + ")")))
 
 # ---- this page's choices (inches) ----
 SIDE_H, SIDE_D = 66.5, 10.75        # the side panel; the template is the same width + 1/2 in overhang
 COLS = (1.75, SIDE_D - 1.75)        # pin columns from the front edge: symmetric, so either edge can sit on the fence
 STEP = 1.5
-OFFSETS = {0: (-1.5, 0.0, 4.5), 1: (-1.5, 0.0, 1.5), 2: (0.0, 1.5, 3.0), 3: (-1.5, 0.0, 1.5)}  # low/design/high step from PIN_USE
-HOLES = [[PIN_USE[i] + d for d in OFFSETS[i]] for i in range(4)]
+OFFSETS = {0: (-1.5, 0.0, 1.5)}  # low/design/high step from PIN_USE (the top shelf only)
+HOLES = [[PIN_USE[i] + d for d in OFFSETS[i]] for i in range(len(PIN_USE))]
 FENCE = 0.5                         # fence thickness = blade overhang
 flat = [h for row in HOLES for h in row]
 DOWN = [[SIDE_H - h for h in row] for row in HOLES]       # measured down from the panel's top edge, where the fence hooks
@@ -56,10 +65,14 @@ assert abs(COLS[0] + COLS[1] - SIDE_D) < 1e-9, "the columns must be symmetric ac
 BLADE_W = 2 * COLS[0] + 2 * FENCE                          # 1 3/4 in either side of the column, plus the fence overhang on each edge
 WIDE_BLADE_W = SIDE_D + FENCE                              # the two-column blade this replaces
 BLADE_L = (SIDE_H - min(flat)) + MARGIN + FENCE
-OLD_BLADE_L = 60.0 + FENCE                                # what hooking the bottom edge needed
+OLD_BLADE_L = max(flat) + MARGIN + FENCE                   # what hooking the bottom edge would need
 assert abs(BLADE_W / 2 - FENCE - COLS[0]) < 1e-9, "the column is not 1 3/4 in from the fence face on either side"
-BIN_H = 5.75                        # a bin's height (cabinet page)
-FIXED_TOP = PLY + 14.0 + PLY        # fixed shelf: its underside is 14 in above the bottom panel's top (cabinet page)
+FIXED_TOPS = []                     # the four glued-in shelves' tops, up from the side's bottom edge
+z = PLY
+for bay in (BAYS_H["BAGS"], BAYS_H["BINS"], BAYS_H["CLOTHES"], BAYS_H["CLOTHES"]):
+    z += bay + PLY
+    FIXED_TOPS.append(z)
+assert len(FIXED_TOPS) == N_FIXED and len(HOLES) == 1, "this page draws four fixed shelves and one adjustable"
 BOTTOM_TOP, TOP_UNDER = PLY, SIDE_H - PLY
 PIN_R = 0.125                       # 1/4 in pin: the shelf's underside is 1/8 in above the hole's centre
 PLATES = [z + REVEAL for z in HINGE_Z]
@@ -74,10 +87,8 @@ for i, row in enumerate(HOLES):
         u = h + PIN_R
         assert all(q <= u - PLATE_CLEAR or q >= u + PLY + PLATE_CLEAR for q in PLATES), f"shelf {i + 1} at {h} meets a hinge plate"
         assert all(not (u - 0.5 < r < u + PLY + 0.5) for r in RAILS), f"shelf {i + 1} at {h} meets an organizer rail"
-assert HOLES[0][0] + PIN_R - FIXED_TOP >= BIN_H, "shelf 1's lowest position leaves the bins no room"
-for a, b in zip(HOLES, HOLES[1:]):
-    assert max(a) + PIN_R + PLY < min(b) + PIN_R - 1.0, "two shelves can collide"
-assert max(HOLES[3]) + PIN_R + PLY < TOP_UNDER, "top shelf reaches the top panel"
+assert HOLES[0][0] + PIN_R - FIXED_TOPS[-1] >= 9.0, "the lowest position leaves the folded-clothes bay under 9 in (chosen)"
+assert max(HOLES[0]) + PIN_R + PLY < TOP_UNDER, "the top shelf reaches the top panel"
 
 # ---- drawing ----
 S = 11.0                            # px per inch
@@ -124,15 +135,15 @@ add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{xd}" y2="{Y(BOT)}" stroke="#b02020" 
 add(f'<line x1="{XB + (BLADE_W - FENCE) * S}" y1="{Y(SIDE_H)}" x2="{XB + (BLADE_W - FENCE) * S}" y2="{Y(BOT)}" stroke="#b02020" stroke-width="1" stroke-dasharray="1 4"/>')
 add(f'<text class="s" x="{XB - 4}" y="{Y(SIDE_H) + 16}" text-anchor="end" fill="#b02020">top fence</text>')
 add(f'<text class="s" x="{XB - 4}" y="{Y(SIDE_H) + 29}" text-anchor="end" fill="#b02020">(top edge)</text>')
-add(f'<text class="s" x="{XB - 8}" y="{Y(BOT)}" transform="rotate(-90 {XB - 8} {Y(BOT)})" fill="#6a5a3a">side fence here (solid): front-edge pass</text>')
-add(f'<text class="s" x="{XB + BLADE_W * S + 17}" y="{Y(BOT)}" transform="rotate(-90 {XB + BLADE_W * S + 17} {Y(BOT)})" fill="#6a5a3a">move it here (dotted): back-edge pass</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 32}" fill="#6a5a3a">side fence in the solid position: front-edge pass;</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 45}" fill="#6a5a3a">moved to the dotted edge: back-edge pass</text>')
 for hs in HOLES:
     for k, h in enumerate(hs):
         add(f'<circle cx="{xc:.1f}" cy="{Y(h):.1f}" r="4" fill="{"#222" if h in PIN_USE else "#fff"}" stroke="#222" stroke-width="1.2"/>')
         add(f'<text class="h" x="{XB + BLADE_W * S + 30:.1f}" y="{Y(h) + 4:.1f}">{frac(SIDE_H - h)} down <tspan fill="#777">({frac(h)} up)</tspan></text>')
 add(f'<text class="s" x="{xc:.1f}" y="{Y(BOT) + 16}" text-anchor="middle">{frac(COLS[0])} from each fence face</text>')
-add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 32}" fill="#3a6a3a">{frac(BLADE_W)} × {frac(BLADE_L)} = {BLADE_W * BLADE_L:.0f} in², against {WIDE_BLADE_W * BLADE_L:.0f} for the two-column blade</text>')
-add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 45}" fill="#3a6a3a">and {WIDE_BLADE_W * OLD_BLADE_L:.0f} for a blade hooked over the bottom edge</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 64}" fill="#3a6a3a">{frac(BLADE_W)} × {frac(BLADE_L)} = {BLADE_W * BLADE_L:.0f} in², against {WIDE_BLADE_W * BLADE_L:.0f} for the two-column blade</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 77}" fill="#3a6a3a">and {WIDE_BLADE_W * OLD_BLADE_L:.0f} for a blade hooked over the bottom edge</text>')
 
 # --- guide lines across to the panel ---
 XP = 520.0
@@ -150,9 +161,9 @@ add(f'<text class="s" x="{XP}" y="{Y(SIDE_H) - 8}">FRONT</text>')
 add(f'<text class="s" x="{XP + SIDE_D * S}" y="{Y(SIDE_H) - 8}" text-anchor="end">BACK</text>')
 add(f'<rect x="{XP}" y="{Y(BOTTOM_TOP)}" width="{SIDE_D * S}" height="{PLY * S}" fill="#cfc2a0" stroke="#7a6a4a"/>')
 add(f'<rect x="{XP}" y="{Y(SIDE_H)}" width="{SIDE_D * S}" height="{PLY * S}" fill="#cfc2a0" stroke="#7a6a4a"/>')
-fx = 14.0 + PLY
-add(f'<rect x="{XP}" y="{Y(FIXED_TOP)}" width="{SIDE_D * S}" height="{PLY * S}" fill="#b9ab88" stroke="#6a5a3a"/>')
-add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(FIXED_TOP) + 4}">fixed shelf (top {FIXED_TOP:.1f}″)</text>')
+for k, ft in enumerate(FIXED_TOPS):
+    add(f'<rect x="{XP}" y="{Y(ft)}" width="{SIDE_D * S}" height="{PLY * S}" fill="#b9ab88" stroke="#6a5a3a"/>')
+    add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(ft) + 4}">fixed shelf {k + 1} (top {ft:.1f}″ up)</text>')
 add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(BOTTOM_TOP) - 2}">bottom panel</text>')
 add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(SIDE_H) + 12}">top panel</text>')
 sx0 = XP + SHELF_SETBACK * S
@@ -165,9 +176,8 @@ for i, hs in enumerate(HOLES):
     d = PIN_USE[i]
     u = d + PIN_R
     add(f'<rect x="{sx0:.1f}" y="{Y(u + PLY):.1f}" width="{sw:.1f}" height="{PLY * S:.1f}" fill="#e6d3a3" stroke="#6a5a3a" stroke-width="1.2"/>')
-    add(f'<text class="b" x="{sx0 + 6:.1f}" y="{Y(u + PLY) + 8:.1f}" font-size="11">shelf {i + 1}</text>')
-    bay_lo = FIXED_TOP if i == 0 else PIN_USE[i - 1] + PIN_R + PLY
-    add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(u) - 5}">shelf {i + 1}: {frac(hs[0])}, {frac(hs[1])}, {frac(hs[2])} up</text>')
+    add(f'<text class="b" x="{XP + 3.2 * S:.1f}" y="{Y(u + PLY) + 8:.1f}" font-size="11">top shelf</text>')
+    add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(u) - 5}">top shelf, on pins: {frac(hs[0])}, {frac(hs[1])}, {frac(hs[2])} up</text>')
 for hs in HOLES:
     for h in hs:
         for c in COLS:
@@ -180,17 +190,16 @@ for r in RAILS:
     add(f'<line x1="{XP + SIDE_D * S}" y1="{Y(r):.1f}" x2="{XP + SIDE_D * S + 6}" y2="{Y(r):.1f}" stroke="#2060a0" stroke-width="2"/>')
     add(f'<text class="s" x="{XP + SIDE_D * S + 10}" y="{Y(r) + 4:.1f}" fill="#2060a0">door organizer rail ({r:g}″)</text>')
 # clear height of each bay at the design positions
-tops = [FIXED_TOP] + [PIN_USE[i] + PIN_R + PLY for i in range(4)]
-unders = [PIN_USE[i] + PIN_R for i in range(4)] + [TOP_UNDER]
-names = ["bin bay", "folded 1", "folded 2", "folded 3", "caps"]
+tops = [FIXED_TOPS[-1], PIN_USE[0] + PIN_R + PLY]
+unders = [PIN_USE[0] + PIN_R, TOP_UNDER]
+names = ["folded 3", "caps"]
 BAYS = [(n, u - t) for n, t, u in zip(names, tops, unders)]
 for (n, c), t, u in zip(BAYS, tops, unders):
-    add(f'<text class="s" x="{XP + 2.7 * S:.1f}" y="{Y((t + u) / 2) + 4:.1f}" fill="#3a6a3a">{n} · {c:.1f}″</text>')
+    add(f'<text class="s" x="{XP + 2.0 * S:.1f}" y="{Y((t + u) / 2) + (14 if n == "folded 3" else 4):.1f}" fill="#3a6a3a">{n}: {c:.1f}″ clear</text>')
 # ruler of the panel's height
 for h in range(0, 67, 10):
     add(f'<line x1="{XP - 22}" y1="{Y(h):.1f}" x2="{XP - 16}" y2="{Y(h):.1f}" stroke="#555"/><text class="s" x="{XP - 26}" y="{Y(h) + 4:.1f}" text-anchor="end">{h}</text>')
 add(f'<text class="s" x="{XP + COLS[0] * S - 20}" y="{Y(0) + 16}">{frac(COLS[0])}</text><text class="s" x="{XP + COLS[1] * S - 12}" y="{Y(0) + 16}">{frac(COLS[1])}</text>')
-add(f'<text class="s" x="{XP + 2.7 * S:.1f}" y="{Y(SIDE_H) + 26}" fill="#3a6a3a">clear height of each bay</text>')
 # legend
 ly = H - 55
 add(f'<circle cx="40" cy="{ly}" r="4" fill="#222" stroke="#222"/><text class="s" x="52" y="{ly + 4}">design position (shelf rests here)</text>')
@@ -198,7 +207,7 @@ add(f'<circle cx="260" cy="{ly}" r="4" fill="#fff" stroke="#222"/><text class="s
 add(f'<line x1="470" y1="{ly}" x2="500" y2="{ly}" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="{ly + 4}">shelf underside at those positions</text>')
 add(f'<rect x="760" y="{ly - 6}" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="{ly + 4}">hinge plate (2″ tall, est.)</text>')
 add(f'<rect x="900" y="{ly - 6}" width="16" height="12" fill="none" stroke="#2060a0" stroke-dasharray="3 3"/><text class="s" x="922" y="{ly + 4}">blade position</text>')
-add(f'<text class="s" x="40" y="{ly + 22}">Blade holes are 6.5 mm for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>')
+add(f'<text class="s" x="40" y="{ly + 22}">Blade holes are 6.5 mm for a ¼″ bit. Only the top shelf is adjustable: the lower four are glued in. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>')
 add('</svg>')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, "w", encoding="utf-8").write("\n".join(o))
@@ -206,12 +215,12 @@ open(OUT, "w", encoding="utf-8").write("\n".join(o))
 print("hole heights (up from the side's bottom edge):")
 for i, hs in enumerate(HOLES):
     print(f"  shelf {i + 1}: " + ", ".join(frac(h) for h in hs) + f"   (design {frac(PIN_USE[i])})")
-print(f"holes: {len(flat)} heights x 2 columns x 2 sides = {len(flat) * 4}; pins in use {len(HOLES) * 4}")
+print(f"holes: {len(flat)} heights x 2 columns x 2 sides = {len(flat) * 4}; pins in use {len(HOLES) * 4}; fixed shelf tops {', '.join(f'{t:.2f}' for t in FIXED_TOPS)}")
 print(f"template hooks the TOP edge: blade {frac(BLADE_W)} x {frac(BLADE_L)} = {BLADE_W * BLADE_L:.0f} sq in ({WIDE_BLADE_W * BLADE_L:.0f} for the two-column blade, {WIDE_BLADE_W * OLD_BLADE_L:.0f} bottom-hooked); datum {FENCE:g} in from the top end and the fenced edge; ONE column, {COLS[0]:g} in from the fence face either way; {len(flat)} holes in the blade")
 print("holes DOWN from the top edge:")
 for i, row in enumerate(DOWN):
     print(f"  shelf {i + 1}: " + ", ".join(frac(d) for d in row))
 print(f"span from the top hole to the bottom hole {max(flat) - min(flat):g} in")
-print(f"shelf 1 low leaves {HOLES[0][0] + PIN_R - FIXED_TOP:.2f} in above the fixed shelf (bins {BIN_H})")
+print(f"the lowest position leaves {HOLES[0][0] + PIN_R - FIXED_TOPS[-1]:.2f} in above fixed shelf 4")
 print("bays at the design positions: " + ", ".join(f"{n} {c:.2f}" for n, c in BAYS))
 print(f"hinge plates at {', '.join(f'{q:g}' for q in PLATES)}; rails at {', '.join(f'{r:g}' for r in RAILS)}")
