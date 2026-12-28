@@ -7,7 +7,7 @@ sidebar:
 
 A running list of 3D-printed organizers that hang on an IKEA Skadis pegboard. Each one is a printed STL with its own hooks, so it needs no pegs, screws or glue. New ones go in the table below, and each gets a section with its numbers.
 
-> **Status (2026-12-27):** two organizers so far, the 105 mm round shelf and a mason-jar lid holder. Nothing here has been printed or hung yet. The round shelf's sizes come from measuring its STL, the lid holder's from its generator script; neither has met a real board or a real lid.
+> **Status (2026-12-27):** three organizers so far, the 105 mm round shelf, a mason-jar lid holder and a cup hook. Nothing here has been printed or hung yet. The round shelf's sizes come from measuring its STL, the lid holder's and the cup hook's from their generator scripts; none has met a real board or a real lid.
 
 ## The list
 
@@ -15,6 +15,7 @@ A running list of 3D-printed organizers that hang on an IKEA Skadis pegboard. Ea
 |---|---|---|---|
 | [Round shelf, 105 mm](#round-shelf-105-mm) | one round thing up to 105 mm across | [`round-shelf-105mm.stl`](/static/skadis/round-shelf-105mm.stl) | not printed |
 | [Mason-jar lid holder](#mason-jar-lid-holder) | a stack of 3½″ lids on edge, 1¼″ deep | [`mason_lid_holder.stl`](/static/skadis/mason_lid_holder.stl) | designed, not printed |
+| [Cup hook](#cup-hook) | a cup by its finger loop | [`cup_hook.stl`](/static/skadis/cup_hook.stl) | designed, not printed |
 
 ## Round shelf, 105 mm
 
@@ -95,6 +96,53 @@ As modelled, like the round shelf: floor on the bed, opening up, tree supports u
 - The real lid and band diameters. If lids and bands are mixed, the clearance may be too loose for the lids; print one holder per size rather than one for both.
 - How far a short stack leans sideways in the cradle. The slack is 2.5 mm a side at the bottom, more higher up; print one and try it with two lids.
 - The hooks have the round shelf's open questions: slot width, board thickness, spacing.
+
+## Cup hook
+
+A hook for a cup's finger loop, in the style of a two-tab Skadis hook: a flat backplate that sits against the board, two tabs 40 mm apart that go through two slots in the same column, and a square arm that leaves the backplate with a big root fillet. The arm goes **out, turns right across a 15 mm gap, then rises 5 mm** into a lip. The loop sits in the gap and rests on the arm's turned leg, and the lip stops it riding off the end.
+
+[![Cup hook, three-quarter view, plan and front](/static/skadis/previews/cup_hook.png)](/static/skadis/previews/cup_hook.png)
+
+**Right is the walker's right.** Facing away from the board, the arm turns to your right. Seen from the front, looking at the board, that is to the left.
+
+**The style comes from a hook file you supplied** (`hook.stl`, source unknown). I measured its sizes and drew the part again from them. None of its geometry is copied, and the file is not in the repo. Its arm curled up in a J; this one turns sideways instead.
+
+`public/static/skadis/generate_cup_hook_stl.py` makes the STL and the preview. It checks that the STL is one watertight body, that the gap is empty and exactly 15 mm wide, and that the lip stands 5 mm above the leg. It prints the strength estimate below.
+
+**How I read your numbers:**
+- **10 mm out:** the arm's centre line, from the backplate's front face. That is 15 mm from the board itself. The turned leg is 7 mm wide, so it spans 6.5 to 13.5 mm out from the backplate.
+- **15 mm:** the clear gap between the arm's side face and the lip, where the handle sits.
+- **5 mm up:** the lip's height above the turned leg's top face.
+
+If you meant something else, change `OUT`, `CLEAR` or `LIP_H` in the script and re-run.
+
+### Numbers
+
+Millimetres. **(derived)** is measured from the supplied file, **(stated)** is from you, **(chosen)** is my choice, **(est.)** is a guess.
+
+| Item | Size | Note |
+|---|---|---|
+| Backplate | 5 × 50 × 7 **(derived)** | Against the board's front face. Corners rounded 0.7 in plan. |
+| Tabs | Two, 4.5 thick, 40 apart **(derived)** | Each is a 6.5-thick arm through the slot and a 5-wide drop, 13 tall, behind the board. Forty is the pitch of two slots in one column. |
+| Board | 5 thick **(est.)** | Skadis is 5 mm, from memory. |
+| Arm | 7 × 7 square **(derived)**, root fillet 10 **(derived)** | Leaves the backplate 6.5 mm below the plate's centre height, as the supplied hook does. |
+| Out | Centre line 10 from the backplate **(stated)** | See above. |
+| Gap | 15 clear **(stated)** | From the arm's side face to the lip. |
+| Lip | 5 above the leg, 7 thick **(stated, chosen)** | Rounded corners (3 outside, 2 inside) so the loop doesn't catch. |
+| Overall | 28.5 × 53 × 29 **(derived)** | |
+| Volume | 4.8 cm³ **(derived)** | About 6 g in PETG. |
+| Load | 0.6 kg design **(chosen)** | A full mug. Bending stress in the turned leg is 0.8 MPa with the loop in the middle of the gap and 1.5 MPa at the lip **(derived)**, against about 20 MPa for PETG across its layers **(est.)**, a factor of 13 to 26. |
+
+### Printing
+
+As modelled and as the supplied file lies: the flat face on the bed, so the backplate, tabs and arm print flat and their layers run along the load. The turned leg then stands 29 mm tall, and the lip's inner face bridges 5 mm over air, which should print without supports. If it sags, add one small support. Use PETG, 0.2 mm layers and 4 walls. Print one first and hang the real mug on it, then add weight in steps.
+
+### Open questions
+
+- **The handle:** its top bar must fit in 15 mm, and the lip must be tall enough to stop it riding off. Measure the loop's thickness and the mug's full weight.
+- **Clearance to the board:** the loop hangs from the leg 15 mm from the board. A loop's body can extend 5 to 8 mm behind its hole, so check that it clears the board and the hook next to it.
+- **Which "10":** to the leg's centre line, as drawn, or to its rear or far face. That moves the leg by 3.5 mm.
+- **Slots:** the tabs assume the slot size and board thickness the shelf does, which I haven't measured on the real board.
 
 ## Adding another organizer
 
