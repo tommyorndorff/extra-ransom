@@ -9,6 +9,8 @@ Status: **collecting parts.** Nothing is bought or modified yet.
 
 Tags: **(Sherline)** comes from a Sherline sheet or page, **(judgment)** is planning opinion that hasn't been tried.
 
+A [readout on the manual mill](/docs/machine-shop/mill-dro/) is the smaller alternative.
+
 ## The machine
 
 The "12″ Deluxe Tabletop Mill, Package A, inch" is the 5400A ([part numbers](https://www.sherline.com/product-information/understanding-sherline-part-numbers/) ([archive](https://web.archive.org/web/2024/https://www.sherline.com/product-information/understanding-sherline-part-numbers/))). Before buying anything, check it against these ([5400 page](https://www.sherline.com/product/54005410-deluxe-mill/) ([archive](https://web.archive.org/web/2024/https://www.sherline.com/product/54005410-deluxe-mill/))):

@@ -53,7 +53,7 @@ If no kit turns up (all judgment, none designed):
 
 | Route | What it is | Trade-off |
 |---|---|---|
-| Used mill DRO box | The mode sheet covers mill and lathe with one chip | Needs lathe collars; compatibility unconfirmed |
+| Used mill DRO kit | The [mill kit](/docs/machine-shop/mill-dro/) lists the same box (81010) and handwheels | Needs the lathe leadscrew collar (81508); untried |
 | Add-on linear scales | Generic scales on the crosslide and bed with their own display | Reads actual position, but space on a lathe this small is tight |
 | Home-built encoder readout | Encoders on the screws and a microcontroller | A design project of its own |
 

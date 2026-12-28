@@ -5,11 +5,11 @@ sidebar:
   label: Overview
 ---
 
-Two projects on a manual Sherline mill and lathe, built up over time from second-hand parts.
+Projects for a manual Sherline mill and lathe, built up over time from second-hand parts.
 
 | Machine | Model | Project |
 |---|---|---|
-| 12″ Deluxe Tabletop Mill, Package A, inch | 5400A (manual) | [Convert to CNC](/docs/machine-shop/mill-cnc/) |
+| 12″ Deluxe Tabletop Mill, Package A, inch | 5400A (manual) | [Add a digital readout](/docs/machine-shop/mill-dro/), keeping it manual (the more achievable one), or [convert to CNC](/docs/machine-shop/mill-cnc/) |
 | 17″ Benchtop Lathe | 4400, inch (manual) | [Add a digital readout](/docs/machine-shop/lathe-dro/) |
 
 ## Where Sherline stands
@@ -27,6 +27,7 @@ Sherline's instruction sheets carry the hole sizes, parts lists and part numbers
 | Sheet | Covers |
 |---|---|
 | [6700](https://sherline.com/wp-content/uploads/2015/12/6700inst.pdf) ([archive](https://web.archive.org/web/2024/https://sherline.com/wp-content/uploads/2015/12/6700inst.pdf)) | Mill stepper motor mounts |
+| [8100](https://sherline.com/wp-content/uploads/2015/11/8100inst_2021.pdf) ([archive](https://web.archive.org/web/2024/https://sherline.com/wp-content/uploads/2015/11/8100inst_2021.pdf)) | Mill digital readout |
 | [8200](https://sherline.com/wp-content/uploads/2015/02/8200inst_2021.pdf) ([archive](https://web.archive.org/web/2024/https://sherline.com/wp-content/uploads/2015/02/8200inst_2021.pdf)) | Lathe digital readout |
 | [DRO modes](https://www.sherline.com/wp-content/uploads/2021/07/dro_mode_inst.pdf) ([archive](https://web.archive.org/web/2024/https://www.sherline.com/wp-content/uploads/2021/07/dro_mode_inst.pdf)) | DRO setup modes and tach |
 | [4017Z](https://sherline.com/wp-content/uploads/2015/12/4017zinst.pdf) ([archive](https://web.archive.org/web/2024/https://sherline.com/wp-content/uploads/2015/12/4017zinst.pdf)) | Mill Z-axis backlash lock |
