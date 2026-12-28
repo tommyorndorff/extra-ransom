@@ -82,7 +82,7 @@ PLINTH_H = 5.5          # the case passes over the baseboard (chosen)
 TOE_RECESS = 2.0
 W_PL = 26.0             # plinth rail length (chosen)
 CROSS_L = 6.5           # plinth cross piece length (chosen)
-SHELF_SETBACK = 1.25    # the adjustable (top) shelf stops short of the case front so the door organizer clears
+SHELF_SETBACK = 1.25    # adjustable shelves stop short of the case front so the door organizer clears
 SHELF_W_CLR = 0.125     # shelf width under the interior so it drops onto the pins
 # ---- the door: a hardwood frame with two loose plywood panels (all chosen) -----------------------------------
 STILE_W, TOP_RAIL_W, MID_RAIL_W, BOT_RAIL_W = 3.0, 3.0, 3.0, 5.25
@@ -103,8 +103,7 @@ JOINT_CLEAR = 0.25      # cup edge to the nearest rail-to-stile joint, at least
 HINGE_END_MAX = 7.0     # Blum's rule of thumb is about 80-100 mm (est.); the rails push these further in
 PLATE_CLEAR = 1.25      # plate centre to the nearest shelf face (est.: the plate is taken as about 2 in tall)
 PIN_HOLES = [15.5 + 1.5 * i for i in range(28)]     # shelf-pin holes up from the side's bottom edge
-PIN_USE = (56.0,)                                   # the hole that suits the drawn bay: only the top shelf is adjustable
-N_FIXED = 4             # the four lower shelves are glued in (Dominos) at the drawn heights; the top shelf sits on pins
+PIN_USE = (23.0, 33.5, 45.5, 56.0)                  # the holes that suit the drawn bays
 ORG_RAIL_T, ORG_RAIL_W, PEG_PROUD = 0.375, 1.0, 0.625   # door organizer (chosen)
 ORG_RAIL_L = 23.75      # spans the panel opening and laps 1 3/4 in onto each stile
 ORG_SCREWS = (0.375, 1.125)  # screw positions in from each end
@@ -227,7 +226,7 @@ REACH = max(p[1] for a in range(int(HINGE_OPEN) + 1) for p in slab(a))        # 
 # ---- weights and loads (est.) -------------------------------------------------------------------------
 PLY_PARTS = [
     ("Side", 2, D_C, H_C), ("Top", 1, W_I, D_C), ("Bottom", 1, W_I, D_C),
-    ("Fixed shelf", N_FIXED, SHELF_FIXED_W, SHELF_FIXED_D), ("Adjustable shelf", N_SHELVES - N_FIXED, SHELF_ADJ_W, SHELF_ADJ_D),
+    ("Fixed shelf", 1, SHELF_FIXED_W, SHELF_FIXED_D), ("Adjustable shelf", 4, SHELF_ADJ_W, SHELF_ADJ_D),
     ("Nailer", 2, NAILER_W, W_I), ("Filler", 1, FILLER_BLANK, H_C),
     ("Plinth rail", 2, PL_H, W_PL), ("Plinth cross piece", 3, PL_H, CROSS_L),
 ]
@@ -248,7 +247,7 @@ CG_Y = 5.0
 TIP_FORCE_60 = CASE_LB * (PL_Y1 - CG_Y) / 60.0
 DOOR_ARM = Y_DOOR_B + DOOR_W / 2 - PL_Y1     # the open door's centre, this far in front of the plinth's front edge
 TIP_FORCE_60_OPEN = (BODY_LB * (PL_Y1 - CG_Y) - DOOR_LB * DOOR_ARM) / 60.0
-EDGE_BAND_IN = 2 * H_C + (2 + N_FIXED) * W_I + (N_SHELVES - N_FIXED) * SHELF_ADJ_W   # the sides' front edges, top/bottom/fixed shelf fronts, the adjustable shelf's front
+EDGE_BAND_IN = 2 * H_C + 3 * W_I + 4 * SHELF_ADJ_W   # the sides' front edges, top/bottom/fixed shelf fronts, shelf fronts
 SHELF_SAG = 5 * (SHELF_LB / SHELF_ADJ_W) * SHELF_ADJ_W ** 4 / (384 * 1.2e6 * (SHELF_ADJ_D * PLY ** 3 / 12))
 
 # ---- assertions ------------------------------------------------------------------------------------------
@@ -304,7 +303,7 @@ for z in HINGE_Z:
     c = CUP_D_MM * MM / 2 + JOINT_CLEAR
     assert any(a + c <= z <= b - c for a, b in OPENINGS), f"the cup at {z} is in a rail-to-stile joint"
 PLATES = [z + REVEAL for z in HINGE_Z]       # up from the case's bottom edge
-for pin, (s0, s1) in zip(PIN_USE, SHELVES[N_FIXED:]):
+for pin, (s0, s1) in zip(PIN_USE, SHELVES[1:]):
     u = pin + 0.125                          # the shelf's underside on a 1/4 in pin
     assert pin in PIN_HOLES and abs(u - (s0 - PLINTH_H)) <= 1.0, "pin hole far from the drawn shelf"
     assert all(q <= u - PLATE_CLEAR or q >= u + PLY + PLATE_CLEAR for q in PLATES), f"the shelf on pin {pin} meets a hinge plate"
@@ -324,8 +323,8 @@ CUTS = [
     ("Side", 2, "¾″ ply", D_C, H_C, "¼″ × ⅜″ rabbet on the back inside edge"),
     ("Top", 1, "¾″ ply", W_I, D_C, "rabbeted on the back inside edge"),
     ("Bottom", 1, "¾″ ply", W_I, D_C, "rabbeted on the back inside edge"),
-    ("Fixed shelf", N_FIXED, "¾″ ply", SHELF_FIXED_W, SHELF_FIXED_D, "full depth; glued in with Dominos, tops at " + ", ".join(frac(b) for _, b in SHELVES[:N_FIXED]) + " above the floor"),
-    ("Adjustable shelf", N_SHELVES - N_FIXED, "¾″ ply", SHELF_ADJ_W, SHELF_ADJ_D, "the top shelf, on ¼″ pins; set back 1¼″ from the front"),
+    ("Fixed shelf", 1, "¾″ ply", SHELF_FIXED_W, SHELF_FIXED_D, f"top at {frac(SHELVES[0][1])} above the floor"),
+    ("Adjustable shelf", 4, "¾″ ply", SHELF_ADJ_W, SHELF_ADJ_D, "on ¼″ pins; set back 1¼″ from the front"),
     ("Nailer", 2, "¾″ ply", NAILER_W, W_I, "against the back panel, under the top and over the bottom"),
     ("Filler (scribe strip)", 1, "¾″ ply", FILLER_BLANK, H_C, f"blank {frac(FILLER_BLANK)}, planed to the wall to about {frac(FILLER)}"),
     ("Plinth rail", 2, "¾″ ply", PL_H, W_PL, "⅛″ short so it can be shimmed"),
@@ -343,10 +342,10 @@ BOM = [
     ("¾″ maple-veneer plywood, 4 × 8 sheet", 1, 90.00),
     ("¼″ plywood, 4 × 8 sheet (the back and both door panels)", 1, 38.00),
     ("4/4 poplar for the door frame, board feet", 6, 7.00),
-    ("Dominos: 6 × 40 for the door (14), 4 × 20 for the case (about 48)", 14 + 8 * (2 + N_FIXED), 0.25),
+    ("Dominos: 6 × 40 for the door (14), 4 × 20 for the case (about 24)", 38, 0.25),
     ("¼″ dowel and ⅜″ × 1″ hardwood strip for the organizer rails", 1, 10.00),
     ("¾″ iron-on edge banding, 50 ft roll (about 26 ft used)", 1, 14.00),
-    ("¼″ shelf pins (4 in use, 2 spare)", 6, 0.35),
+    ("¼″ shelf pins", 20, 0.35),
     ("#8 × 3″ structural screws (case to studs)", 8, 0.80),
     ("#8 × 1¼″ wood screws (plinth, nailers, filler)", 40, 0.12),
     ("#6 × 1″ pan-head screws (organizer rails)", 8, 0.12),
@@ -464,7 +463,7 @@ def front():
             d.rect(SIDE_L[1] + ox, V(PLINTH_H + PLY), SIDE_R[0] + ox, V(PLINTH_H), "ply")
             d.rect(SIDE_L[1] + ox, V(H_TOTAL), SIDE_R[0] + ox, V(H_TOTAL - PLY), "ply")
             for i, (a, b) in enumerate(SHELVES):
-                w0 = 0 if i < N_FIXED else SHELF_W_CLR
+                w0 = 0 if i == 0 else SHELF_W_CLR
                 d.rect(SIDE_L[1] + ox + w0, V(b), SIDE_R[0] + ox - w0, V(a), "ply")
             names = ["bags / backpacks", "bin bay (bins added later)", "folded clothes", "folded clothes", "folded clothes", "caps"]
             z = PLINTH_H + PLY
@@ -497,7 +496,7 @@ def section():
     d.rect(0, V(H_TOTAL), D_C, V(H_TOTAL - PLY), "ply")
     d.rect(0, V(H_TOTAL - PLY), BACK_T, V(PLINTH_H + PLY), "case")
     for i, (a, b) in enumerate(SHELVES):
-        d.rect(BACK_T, V(b), BACK_T + (SHELF_FIXED_D if i < N_FIXED else SHELF_ADJ_D), V(a), "ply")
+        d.rect(BACK_T, V(b), BACK_T + (SHELF_FIXED_D if i == 0 else SHELF_ADJ_D), V(a), "ply")
     d.rect(BACK_T, V(H_TOTAL - PLY), BACK_T + PLY, V(H_TOTAL - PLY - NAILER_W), "wood")
     d.rect(BACK_T, V(PLINTH_H + PLY + NAILER_W), BACK_T + PLY, V(PLINTH_H + PLY), "wood")
     zb, pm = PLINTH_H + REVEAL, (Y_DOOR_B + Y_DOOR_F) / 2
@@ -521,9 +520,9 @@ def section():
     d.text(tx, d.y(V(RAILS_Z[0])) + 4, f"organizer {frac(ORG_PROJ)} behind the frame;", "n", "start")
     d.text(tx, d.y(V(RAILS_Z[0])) + 18, f"{frac(ORG_GAP - ORG_PROJ)} clear of the shelf fronts", "n", "start")
     d.text(tx, d.y(V(zb + sum(Z_MID) / 2)) + 4, "door mid-rail; ¼″ panels above and below", "n", "start")
-    d.text(tx, d.y(V(SHELVES[0][1] + 2)), "fixed shelves (four), full depth", "n", "start")
-    d.text(tx, d.y(V(SHELVES[-1][1] + 2)), f"top shelf adjustable, {frac(SHELF_ADJ_D)} deep,", "n", "start")
-    d.text(tx, d.y(V(SHELVES[-1][1] + 2)) + 14, "set back 1¼″ from the front", "n", "start")
+    d.text(tx, d.y(V(SHELVES[0][1] + 2)), "fixed shelf, full depth", "n", "start")
+    d.text(tx, d.y(V(SHELVES[1][1] + 2)), f"adjustable shelves {frac(SHELF_ADJ_D)} deep,", "n", "start")
+    d.text(tx, d.y(V(SHELVES[1][1] + 2)) + 14, "set back 1¼″ from the front", "n", "start")
     d.text(d.x(0.9), d.y(V(H_TOTAL - PLY - NAILER_W - 4.0)), "back ¼″, in rabbets", "n", "start")
     d.text(d.x(BACK_T + PLY) + 6, d.y(V(H_TOTAL - PLY - 1.5)), "top nailer", "n", "start")
     d.text(tx, d.y(V(PLINTH_H + 3.0)), "small dark marks near the front:", "n", "start")
@@ -657,22 +656,22 @@ def cuts():
         return (nm, Y, X, Wd, L)          # drawn with the 96 in vertical
     PH = PL_H
     XC = W_I + k                          # second column starts here
-    SF = SHELF_FIXED_D + k
-    YB = 2 * D_C + FILLER_BLANK + 3 * k   # below the two sides and the filler
-    XR = H_C + k                          # the right-hand column, beside the 66 1/2 in parts
+    SH = SHELF_ADJ_D + k
     sheets = [
         ("¾″ sheet (case, filler, plinth)", 0, [
-            pc("side", 0.0, 0.0, H_C, D_C), pc("side", 0.0, D_C + k, H_C, D_C),
-            pc("filler", 0.0, 2 * D_C + 2 * k, H_C, FILLER_BLANK),
-            pc("fixed", 0.0, YB, SHELF_FIXED_W, SHELF_FIXED_D), pc("fixed", 0.0, YB + SF, SHELF_FIXED_W, SHELF_FIXED_D),
-            pc("fixed", XC, YB, SHELF_FIXED_W, SHELF_FIXED_D),
-            pc("shelf", XC, YB + SF, SHELF_ADJ_W, SHELF_ADJ_D),
-            pc("nailer", XC, YB + SF + SHELF_ADJ_D + k, W_I, NAILER_W)] +
-            [pc("cross", 2 * XC + (i % 2) * (CROSS_L + k), YB + (i // 2) * (PH + k), CROSS_L, PH) for i in range(3)] +
-            [pc("top", XR, 0.0, W_I, D_C), pc("bottom", XR, D_C + k, W_I, D_C),
-             pc("fixed", XR, 2 * D_C + 2 * k, SHELF_FIXED_W, SHELF_FIXED_D),
-             pc("plinth rail", XR, 2 * D_C + SF + 3 * k, W_PL, PH), pc("plinth rail", XR, 2 * D_C + SF + PH + 4 * k, W_PL, PH),
-             pc("nailer", XR, 2 * D_C + SF + 2 * PH + 5 * k, W_I, NAILER_W)]),
+            pc("side", 0.0, 0.0, H_C, D_C),
+            pc("plinth rail", H_C + k, 0.0, W_PL, PH), pc("plinth rail", H_C + k, PH + k, W_PL, PH),
+            pc("top", 0.0, D_C + k, W_I, D_C), pc("side", XC, D_C + k, H_C, D_C),
+            pc("nailer", 0.0, 2 * D_C + 2 * k, W_I, NAILER_W),
+            pc("bottom", 0.0, 2 * D_C + NAILER_W + 3 * k, W_I, D_C),
+            pc("fixed", 0.0, 3 * D_C + NAILER_W + 4 * k, SHELF_FIXED_W, SHELF_FIXED_D),
+            pc("filler", XC, 2 * D_C + 2 * k, H_C, FILLER_BLANK),
+            pc("shelf", XC, 2 * D_C + FILLER_BLANK + 3 * k, SHELF_ADJ_W, SHELF_ADJ_D),
+            pc("shelf", XC + SHELF_ADJ_W + k, 2 * D_C + FILLER_BLANK + 3 * k, SHELF_ADJ_W, SHELF_ADJ_D),
+            pc("shelf", XC, 2 * D_C + FILLER_BLANK + 3 * k + SH, SHELF_ADJ_W, SHELF_ADJ_D),
+            pc("shelf", XC + SHELF_ADJ_W + k, 2 * D_C + FILLER_BLANK + 3 * k + SH, SHELF_ADJ_W, SHELF_ADJ_D),
+            pc("nailer", XC, 2 * D_C + FILLER_BLANK + 3 * k + 2 * SH, W_I, NAILER_W)] +
+            [pc("cross", XC + 2 * (SHELF_ADJ_W + k) + i * (CROSS_L + k), 2 * D_C + FILLER_BLANK + 3 * k, CROSS_L, PH) for i in range(3)]),
         ("¼″ sheet", 1, [
             ("back", 0.0, 0.0, BACK_W, BACK_H),
             ("upper panel", BACK_W + k, 0.0, PANEL_W, PANEL_UP),
@@ -704,7 +703,7 @@ def cuts():
 def csvs():
     """OptiCutter imports: length runs along the grain. The door's frame is hardwood and is not here; its panels are on the 1/4 in sheet."""
     three_q = [("Side", 2, H_C, D_C), ("Top", 1, W_I, D_C), ("Bottom", 1, W_I, D_C),
-               ("Fixed shelf", N_FIXED, SHELF_FIXED_W, SHELF_FIXED_D), ("Adjustable shelf", N_SHELVES - N_FIXED, SHELF_ADJ_W, SHELF_ADJ_D),
+               ("Fixed shelf", 1, SHELF_FIXED_W, SHELF_FIXED_D), ("Adjustable shelf", 4, SHELF_ADJ_W, SHELF_ADJ_D),
                ("Nailer", 2, W_I, NAILER_W), ("Filler (scribe to wall)", 1, H_C, FILLER_BLANK),
                ("Plinth rail", 2, W_PL, PL_H), ("Plinth cross piece", 3, CROSS_L, PL_H)]
     write_csv(os.path.join(OUT, "closet-cabinet-opticutter-three-quarter-ply.csv"), "Closet cabinet 3/4 ply", "3/4 in maple plywood", 1, three_q)
@@ -730,7 +729,7 @@ def report():
         print(f"   {nm:10s} {h:6.2f}  bay floor {z:6.2f}" + (f"  shelf {sh[0]:.2f}..{sh[1]:.2f}" if sh else ""))
         z += h + PLY
     print(f"Organizer rails at {RAILS_Z[0]:.2f} and {RAILS_Z[1]:.2f}; projection {ORG_PROJ}; gap {ORG_GAP:.4f}; clear {ORG_GAP - ORG_PROJ:.4f}")
-    print(f"Shelves: {N_FIXED} fixed, {N_SHELVES - N_FIXED} adjustable (top); adjustable {SHELF_ADJ_W:.3f} x {SHELF_ADJ_D:.3f}, fixed {SHELF_FIXED_W:.3f} x {SHELF_FIXED_D:.3f}; sag at {SHELF_LB:g} lb {SHELF_SAG:.3f} in")
+    print(f"Shelves: adjustable {SHELF_ADJ_W:.3f} x {SHELF_ADJ_D:.3f}, fixed {SHELF_FIXED_W:.3f} x {SHELF_FIXED_D:.3f}; sag at {SHELF_LB:g} lb {SHELF_SAG:.3f} in")
     print(f"Hinges {HINGES} at {', '.join(f'{z:.3f}' for z in HINGE_Z)} (from the door bottom), {', '.join(f'{g:g}' for g in HINGE_GAPS)} apart; plates on the case at {', '.join(f'{z:.3f}' for z in PLATES)} above the case bottom")
     print(f"Door {DOOR_LB:.1f} lb (frame {FRAME_LB:.1f}, panels {PANELS_LB:.1f}) = {DOOR_KG:.1f} kg, {DOOR_KG_LOADED:.1f} kg with {DOOR_LOAD_LB:g} lb on it ({DOOR_LB / HINGES:.1f} lb a hinge)")
     print(f"Weights (est.): case {CASE_LB:.0f} lb, loaded {LOADED_LB:.0f} lb; unanchored a {TIP_FORCE_60:.1f} lb pull at 60 in tips it, {TIP_FORCE_60_OPEN:.1f} lb with the door open at 90 deg")
