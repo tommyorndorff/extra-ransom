@@ -7,7 +7,7 @@ sidebar:
 
 The four patterns, front (winding check) on the left. **Diameters** come from the source under each. **Where along the grip each diameter sits is estimated (est.)**, because no seller publishes it, and the half-inch tables are interpolated between those points. Treat them as a starting shape and adjust to your hand.
 
-Print the PDF at 100% and check the 1″ bar. Cut the gauge along the curve and hold it to the grip with the lathe stopped. The printable gauges are 3 mm plates with a notch every half inch.
+Print the PDF at 100% and check the 1″ bar. Cut the gauge along the curve and hold it to the grip with the lathe stopped. The printable gauges are 3 mm plates with a notch every half inch. To check the diameters in the tables without calipers, print the [cork grip caliper](/docs/rods-and-fishing/making/printable-rod-tools/#cork-grip-caliper).
 
 ## Ritz, 6.5″
 
