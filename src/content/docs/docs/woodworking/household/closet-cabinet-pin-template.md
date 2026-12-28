@@ -19,6 +19,24 @@ A T-square-style jig. A long blade lies on a side panel's inside face. A small f
 
 This holds whether you cut the sides 10¾″ deep (the case stays 11″ with the ¼″ back on) or 11″ deep (the case becomes 11¼″). The rows stay 1¾″ from each edge in both cases. The page's earlier "9¼″ from the front" for the back row holds only for 11″ sides.
 
+## Diagram
+
+[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261227)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261227)
+
+On the left, the template seen from above, as it lies on the panel (the fences are under the blade). On the right, the side panel's inside face. The holes sit at the same heights on both, so you can read across. Solid dots are each shelf's design position and open circles are the two others. Dashed lines are where the shelf's underside would be. The red boxes are hinge plates and the blue ticks are the door organizer's rails.
+
+**Clear height of each bay at the design positions (derived):**
+
+| Bay | Clear height | Cabinet page |
+|---|---:|---:|
+| Bins | 7.7″ | 7½″ |
+| Folded clothes 1 | 9.8″ | 10¼″ |
+| Folded clothes 2 | 11.3″ | 10¼″ |
+| Folded clothes 3 | 9.8″ | 10¼″ |
+| Caps | 9.0″ | 9¼″ |
+
+Shelf 3's design hole is its lowest allowed one, 45½″, because the hinge plate at 43½″ rules out 44″. That leaves folded clothes 2 about 1″ taller and folded clothes 3 about ½″ shorter than the cabinet page. Move shelf 3 up one step if you'd rather have them even. All the heights are within an inch of the page's, as it says.
+
 ## Hole positions
 
 Heights are up from the side's bottom edge. Each shelf gets three holes in each row, in each side.
@@ -74,4 +92,4 @@ If the fit is wrong, change the bit on the scrap, not on the cabinet sides.
 - **Hinge plate size.** The plate's real height and position are **(est.)**: the script takes them as 2″ tall at 7″, 25¼″, 43½″ and 61¾″. Read your hinges' sheet before you drill the template; a different plate size can change which positions are usable.
 - **Pin shank length.** ⅜″ is a guess **(est.)**; measure your pins.
 - **Plywood thickness.** 0.71″ is a guess **(est.)**; the fences must be lower than it.
-- **Drawing.** There isn't one yet. The numbers above are worked by hand and not asserted in a script.
+- **Drawing.** `tools/woodworking/closet_cabinet_pin_template_drawings.py` makes it. It reads the plywood thickness, plinth, reveal, hinge heights, pin heights and rail heights from the cabinet's own script, so they can't drift. It asserts that every hole is on the 1½″ grid, that no shelf position meets a hinge plate or a rail, and that the bins fit. Change a height there and re-run it. This page's tables are still updated by hand.

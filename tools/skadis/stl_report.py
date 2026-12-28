@@ -55,10 +55,12 @@ def report(t):
     return lo, hi
 
 
-def preview(t, lo, hi, path):
-    fig = plt.figure(figsize=(9, 3.6), dpi=110)
-    for i, (el, az, title) in enumerate([(28, -62, "three-quarter"), (90, -90, "plan")]):
-        ax = fig.add_subplot(1, 2, i + 1, projection="3d")
+def preview(t, lo, hi, path, views=None):
+    """Render the mesh from each (elevation, azimuth, title) view side by side; the plan view (elevation 90) is drawn flat."""
+    views = views or [(28, -62, "three-quarter"), (90, -90, "plan")]
+    fig = plt.figure(figsize=(4.5 * len(views), 3.6), dpi=110)
+    for i, (el, az, title) in enumerate(views):
+        ax = fig.add_subplot(1, len(views), i + 1, projection="3d")
         ax.add_collection3d(Poly3DCollection(t, facecolor="#c9b99a", edgecolor="#6b5f4a", linewidth=0.05))
         span = max(hi - lo)
         c = (hi + lo) / 2
@@ -66,7 +68,7 @@ def preview(t, lo, hi, path):
         ax.set_ylim(c[1] - span / 2, c[1] + span / 2)
         zmax = hi[2]
         ax.set_zlim(0, zmax)
-        ax.set_box_aspect((span, span, zmax * (1.0 if i == 0 else 0.01)))
+        ax.set_box_aspect((span, span, zmax * (0.01 if el == 90 else 1.0)))
         ax.view_init(el, az)
         ax.set_axis_off()
         ax.set_title(title, fontsize=9)
