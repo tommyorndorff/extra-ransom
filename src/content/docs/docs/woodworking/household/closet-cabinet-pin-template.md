@@ -13,17 +13,17 @@ Tags: **(stated)** is from you or a maker's sheet, **(derived)** is worked out f
 
 ## What it is
 
-A T-square-style jig. A long blade lies on a side panel's inside face. A small fence under its top end hooks the panel's **top** edge, and another under one long edge hooks a long edge. Every hole is measured from those two fence faces, so the heights are measured **down from the top edge**.
+A T-square-style jig. A long, narrow blade lies on a side panel's inside face, with **one column of holes down its middle**. A small fence under its top end hooks the panel's **top** edge, and a second, movable fence under one long edge hooks a long edge. Every hole is measured from those two fence faces, so the heights are measured **down from the top edge**.
 
-**One template drills both sides.** The two rows are 1¾″ in from each long edge, so the pattern is symmetric across the panel. With no rabbet the two sides are the same rectangle, so either edge can go against the fence. Keep each panel inside-face up, and don't flip the template.
+**One narrow blade drills all four rows.** The two pin rows are 1¾″ in from each long edge, so the pattern is symmetric across the panel. The blade's column is 1¾″ from the side fence's face on either side. With the side fence on the front edge, the column drills the front row, and with it moved to the back edge it drills the back row. The rows can't differ in height, because they come from the same holes. Both sides are the same rectangle, so the same blade does both, with each panel inside-face up.
 
 This holds whether you cut the sides 10¾″ deep (the case stays 11″ with the ¼″ back on) or 11″ deep (the case becomes 11¼″). The rows stay 1¾″ from each edge in both cases. The page's earlier "9¼″ from the front" for the back row holds only for 11″ sides.
 
 ## Diagram
 
-[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261228)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261228)
+[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261229)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261229)
 
-On the left, the template seen from above, as it lies on the panel (the fences are under the blade). On the right, the side panel's inside face. The holes sit at the same heights on both, so you can read across. Solid dots are each shelf's design position and open circles are the two others. Dashed lines are where the shelf's underside would be. The red boxes are hinge plates and the blue ticks are the door organizer's rails.
+On the left, the template seen from above, as it lies on the panel (the fences are under the blade). On the right, the side panel's inside face, with the blade's two positions in blue dashes: pass 1 on the front edge and pass 2 on the back edge. The holes sit at the same heights on both, so you can read across. Solid dots are each shelf's design position and open circles are the two others. Dashed lines are where the shelf's underside would be. The red boxes are hinge plates and the blue ticks are the door organizer's rails.
 
 **Clear height of each bay at the design positions (derived):**
 
@@ -39,7 +39,7 @@ Shelf 3's design hole is its lowest allowed one, 45½″, because the hinge plat
 
 ## Why the top edge
 
-The lowest hole is 21½″ up the panel and the highest is 57½″. Hooked over the bottom edge, the blade has to reach 57½″ up to the highest hole, so it is 60½″ long. Hooked over the top edge, it only has to reach 45″ down to the lowest, so it is **48½″** long. That is 12″ less MDF, and a blade that fits in a 4′ × 4′ offcut, weighs less and clamps more easily.
+The lowest hole is 21½″ up the panel and the highest is 57½″. Hooked over the bottom edge, the blade has to reach 57½″ up to the highest hole, so it is 60½″ long. Hooked over the top edge, it only has to reach 45″ down to the lowest, so it is **48½″** long. It is also only **4½″** wide, since it has one column, so it is 218 in² against 681 in² for a bottom-hooked, two-column blade. That fits in a 4′ × 4′ offcut, weighs less and clamps easily.
 
 **The trade-off:** the shelf heights are now measured from the top edge, so they depend on the panel being cut to its full length. A side cut 1⁄16″ long puts every hole 1⁄16″ higher above the floor, and one cut short puts them lower. Cut both sides at one stop and they match each other, so the shelves sit level, which is what matters. Check the real length of your sides against the cut list's 66½″ before you drill. The margins that matter **(derived)**: a long side eats shelf 1's clearance from the hinge plate at 25¼″, which is only about 0.17″, and a short side eats shelf 3's clearance from the plate at 43½″, about 0.88″. So keep the sides within 1⁄16″ of 66½″.
 
@@ -75,26 +75,28 @@ Count: 12 heights × 2 rows × 2 sides = **48 holes**. Sixteen pins are in use a
 
 ## Materials
 
-- **Blade:** ¾″ MDF or Baltic birch plywood, **11¼″ × 48½″**, cut from a factory edge.
-- **Two fences:** ½″ × ½″ hardwood, one **11¼″** and one **48½″** long. They must be lower than the panel is thick (about 0.71″ **(est.)**; measure yours), or the blade will rock.
-- Wood glue, 1″ brads, a steel rule, a sharp awl, and a **6.5 mm** drill bit.
-- A **¼″ brad-point or Forstner bit** (a Forstner leaves a flat-bottomed hole and the guide hole keeps it straight; set its depth from the rim, run it slowly and clear the chips often), a stop collar, and two clamps that reach across 11¼″.
+- **Blade:** ¾″ MDF or Baltic birch plywood, **4½″ × 48½″**, cut from a factory edge.
+- **Two fences:** ½″ × ½″ hardwood, one **4½″** long (the top fence, glued) and one **48½″** long (the side fence, screwed on so it can move). They must be lower than the panel is thick (about 0.71″ **(est.)**; measure yours), or the blade will rock.
+- Wood glue, 1″ brads, four #6 × 1¼″ screws, a steel rule, a sharp awl, and a **6.5 mm** drill bit.
+- A **¼″ brad-point or Forstner bit** (a Forstner leaves a flat-bottomed hole and the guide hole keeps it straight; set its depth from the rim, run it slowly and clear the chips often), a stop collar, and two clamps with a throat deep enough to reach the blade from the panel's edge (about 3″).
 
 ## Build the template
 
-1. **Scribe the datums** on the blade's underside: a line ½″ in from the **top** end, and another ½″ in from one long edge.
-2. **Glue the fences** on the outside of those lines, so each fence's inner face sits exactly on its line. Check them square to each other before the glue sets, and add brads every 8″, clear of the hole positions.
-3. **Lay out every hole from the two lines.** The columns are **1¾″** and **9″** in from the side-fence line, and the distances are those in the "down from the top edge" table, measured down from the top-fence line. Mark each from the rule, not from the last hole.
-4. **Awl each centre.** Check three of them a second way.
-5. **Drill with the 6.5 mm bit** (0.256″), so the ¼″ bit has 0.006″ of slack. Use a drill press, with the blade's far edge against a fence 1¾″ from the bit, then move the fence to 9″ for the second column.
-6. **Check the diagonals.** Measure from the top hole in one column to the bottom hole in the other, both ways. They are the same 36.72″ whichever edge you hook. Both should read **36.72″** (36 23/32″), within 1/64″.
+1. **Scribe the datums** on the blade's underside: a line ½″ in from the **top** end, and a line ½″ in from each long edge. The blade's centre line is 2¼″ from each edge.
+2. **Glue the top fence** on the outside of the top line, so its inner face sits exactly on that line. Keep it square to the blade's edges, and add brads, clear of the hole positions.
+3. **Make the side fence a loose strip.** Drill two screw holes through the blade's overhang on each side, clear of the hole column, so the strip's inner face sits exactly on a side line in either position. Pilot the strip with #6 × 1¼″ screws. Check that the strip's face is square to the top fence in both positions before you rely on it.
+4. **Lay out every hole on the centre line.** The distances are those in the "down from the top edge" table, measured down from the top-fence line. Mark each from the rule, not from the last hole.
+5. **Awl each centre.** Check three of them a second way.
+6. **Drill with the 6.5 mm bit** (0.256″), so the ¼″ bit has 0.006″ of slack. Use a drill press, with the blade's edge against a fence set 2¼″ from the bit.
+7. **Check it.** Put the side fence on each side in turn and measure from its inner face to the hole centre: it should read **1¾″** both times, within 1/64″. The top and bottom holes should be **36″** apart.
 
 ## Drill the panels
 
-1. Lay a panel on the bench, inside face up. Hang the top fence over the panel's top edge and push the side fence against a long edge. Clamp the blade in the gaps between holes, for example about 15″, 26″ and 41″ down from the top.
+1. Lay a panel on the bench, inside face up. Hang the top fence over the panel's top edge and push the side fence against the front edge, with the strip screwed on the left. Clamp the blade in the gaps between holes, for example about 15″, 26″ and 41″ down from the top.
 2. Set the stop collar so the bit sticks out of the blade's top by **¾″ plus the pin's shank plus 1/16″**. For a ⅜″ shank that is 1³⁄₁₆″. Keep the hole to ½″ or less, so at least ¼″ is left behind it.
 3. Drill each hole with the bit square to the face. Use a drill-guide block if you're drilling by hand.
-4. Do the other panel the same way.
+4. Do the other panel's front row the same way. That makes two passes.
+5. Move the side fence to the blade's other edge, and repeat the process on the **back** edge of each panel. That makes four passes in all. Every row is drilled from the same twelve holes, so the heights match.
 
 ## Test first
 
@@ -109,4 +111,4 @@ If the fit is wrong, change the bit on the scrap, not on the cabinet sides.
 - **Hinge plate size.** The plate's real height and position are **(est.)**: the script takes them as 2″ tall at 7″, 25¼″, 43½″ and 61¾″. Read your hinges' sheet before you drill the template; a different plate size can change which positions are usable.
 - **Pin shank length.** ⅜″ is a guess **(est.)**; measure your pins.
 - **Plywood thickness.** 0.71″ is a guess **(est.)**; the fences must be lower than it.
-- **Drawing.** `tools/woodworking/closet_cabinet_pin_template_drawings.py` makes it. It reads the plywood thickness, plinth, reveal, hinge heights, pin heights and rail heights from the cabinet's own script, so they can't drift. It asserts that every hole is on the 1½″ grid, that no shelf position meets a hinge plate or a rail, and that the bins fit. Change a height there and re-run it. This page's tables are still updated by hand.
+- **Drawing.** `tools/woodworking/closet_cabinet_pin_template_drawings.py` makes it. It reads the plywood thickness, plinth, reveal, hinge heights, pin heights and rail heights from the cabinet's own script, so they can't drift. It asserts that every hole is on the 1½″ grid, that the pin columns are symmetric (so one column serves both rows), that no shelf position meets a hinge plate or a rail, and that the bins fit. It also draws the blade's two positions on the panel. Change a height there and re-run it. This page's tables are still updated by hand.
