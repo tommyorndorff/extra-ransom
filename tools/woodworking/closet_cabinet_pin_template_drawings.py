@@ -4,16 +4,17 @@
 Standard library only. Usage:  python3 tools/woodworking/closet_cabinet_pin_template_drawings.py
 Writes public/static/woodworking/closet-cabinet-pin-template.svg (inches; a white background so it reads in dark mode).
 The template hooks the panel's TOP edge and one long edge, so the holes are measured DOWN from the top and the blade is only as
-long as the lowest hole needs (a bottom-hooked blade would have to reach 57 1/2 in up the panel).
+long as the lowest hole needs (a bottom-hooked blade would have to reach 57 1/2 in up the panel). The blade is narrow with ONE
+column of holes down its middle: the columns are 1 3/4 in from each long edge, so the same column drills the front row with the
+side fence on the front edge and the back row with the fence moved to the back edge.
 
 The cabinet's own numbers (plywood thickness, plinth, reveal, hinge heights, the shelf-pin heights the design uses) are
 READ from closet_cabinet_drawings.py, never repeated, so they cannot drift. Asserts that every template hole is on the
 1.5 in grid, that no shelf position (low, design, high) meets a hinge plate or a door-organizer rail, that the lowest
 position of shelf 1 leaves the bins their height, that neighbouring shelves can't collide in any combination, and that the
-top shelf stays under the top panel; prints the hole table and the diagonals.
+top shelf stays under the top panel; prints the hole table.
 """
 import ast
-import math
 import os
 import re
 
@@ -51,9 +52,12 @@ FENCE = 0.5                         # fence thickness = blade overhang
 flat = [h for row in HOLES for h in row]
 DOWN = [[SIDE_H - h for h in row] for row in HOLES]       # measured down from the panel's top edge, where the fence hooks
 MARGIN = 3.0                                              # blade left below the lowest hole
-BLADE_W = SIDE_D + FENCE
+assert abs(COLS[0] + COLS[1] - SIDE_D) < 1e-9, "the columns must be symmetric across the panel for one column to serve both rows"
+BLADE_W = 2 * COLS[0] + 2 * FENCE                          # 1 3/4 in either side of the column, plus the fence overhang on each edge
+WIDE_BLADE_W = SIDE_D + FENCE                              # the two-column blade this replaces
 BLADE_L = (SIDE_H - min(flat)) + MARGIN + FENCE
 OLD_BLADE_L = 60.0 + FENCE                                # what hooking the bottom edge needed
+assert abs(BLADE_W / 2 - FENCE - COLS[0]) < 1e-9, "the column is not 1 3/4 in from the fence face on either side"
 BIN_H = 5.75                        # a bin's height (cabinet page)
 FIXED_TOP = PLY + 14.0 + PLY        # fixed shelf: its underside is 14 in above the bottom panel's top (cabinet page)
 BOTTOM_TOP, TOP_UNDER = PLY, SIDE_H - PLY
@@ -74,12 +78,11 @@ assert HOLES[0][0] + PIN_R - FIXED_TOP >= BIN_H, "shelf 1's lowest position leav
 for a, b in zip(HOLES, HOLES[1:]):
     assert max(a) + PIN_R + PLY < min(b) + PIN_R - 1.0, "two shelves can collide"
 assert max(HOLES[3]) + PIN_R + PLY < TOP_UNDER, "top shelf reaches the top panel"
-diag = math.hypot(max(flat) - min(flat), COLS[1] - COLS[0])
 
 # ---- drawing ----
 S = 11.0                            # px per inch
-W, H = 1060, 960
-YB = 840.0                          # baseline: the side's bottom edge, height 0
+W, H = 1060, 976
+YB = 856.0                          # baseline: the side's bottom edge, height 0
 
 
 def Y(h):
@@ -104,44 +107,45 @@ add(f'<text class="b" x="30" y="30" font-size="18">Closet cabinet: shelf-pin tem
 add(f'<text class="s" x="30" y="48">Inches. Heights are up from the side panel\'s bottom edge. Hinge-plate heights are estimates. Drawn to scale, holes enlarged.</text>')
 
 # --- the template (left), hooked over the panel's top edge ---
-XB = 90.0
-xd = XB + FENCE * S                  # datum: the side fence's inner face
+XB = 150.0
+xd = XB + FENCE * S                  # datum: the side fence's inner face (left position)
+xc = XB + BLADE_W * S / 2            # the one column of holes, down the middle
 TOPH = SIDE_H + FENCE                # height of the blade's top end (it overhangs the panel's top by the fence)
 BOT = SIDE_H - (BLADE_L - FENCE)     # height of the blade's lower end
-add(f'<text class="b" x="{XB}" y="{Y(TOPH) - 26}">Template, from above</text>')
-add(f'<text class="s" x="{XB}" y="{Y(TOPH) - 10}">blade {frac(BLADE_W)} × {frac(BLADE_L)}, ¾″ MDF, fences ½″ × ½″ underneath</text>')
+add(f'<text class="b" x="{XB - 60}" y="{Y(TOPH) - 40}">Template, from above</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(TOPH) - 24}">blade {frac(BLADE_W)} × {frac(BLADE_L)}, ¾″ MDF, one column of holes</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(TOPH) - 10}">fences ½″ × ½″ under the blade; the side fence moves</text>')
 add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{BLADE_W * S}" height="{BLADE_L * S}" fill="#f3ead6" stroke="#6a5a3a" stroke-width="1.5"/>')
 add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{FENCE * S}" height="{BLADE_L * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
+add(f'<rect x="{XB + (BLADE_W - FENCE) * S}" y="{Y(TOPH)}" width="{FENCE * S}" height="{BLADE_L * S}" fill="none" stroke="#6a5a3a" stroke-dasharray="1 4"/>')
 add(f'<rect x="{XB}" y="{Y(TOPH)}" width="{BLADE_W * S}" height="{FENCE * S}" fill="#d8c79c" stroke="#6a5a3a" stroke-dasharray="4 3"/>')
-add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{xd + SIDE_D * S}" y2="{Y(SIDE_H)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
+add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{XB + (BLADE_W - FENCE) * S}" y2="{Y(SIDE_H)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
 add(f'<line x1="{xd}" y1="{Y(SIDE_H)}" x2="{xd}" y2="{Y(BOT)}" stroke="#b02020" stroke-width="1.5" stroke-dasharray="6 3"/>')
-add(f'<text class="s" x="{xd + 6}" y="{Y(SIDE_H) + 14}" fill="#b02020">top fence: hooks the panel\'s top edge</text>')
-add(f'<text class="s" x="{XB - 6}" y="{Y(SIDE_H - 20)}" transform="rotate(-90 {XB - 6} {Y(SIDE_H - 20)})" text-anchor="middle">side fence: hooks a long edge</text>')
+add(f'<line x1="{XB + (BLADE_W - FENCE) * S}" y1="{Y(SIDE_H)}" x2="{XB + (BLADE_W - FENCE) * S}" y2="{Y(BOT)}" stroke="#b02020" stroke-width="1" stroke-dasharray="1 4"/>')
+add(f'<text class="s" x="{XB - 4}" y="{Y(SIDE_H) + 16}" text-anchor="end" fill="#b02020">top fence</text>')
+add(f'<text class="s" x="{XB - 4}" y="{Y(SIDE_H) + 29}" text-anchor="end" fill="#b02020">(top edge)</text>')
+add(f'<text class="s" x="{XB - 8}" y="{Y(BOT)}" transform="rotate(-90 {XB - 8} {Y(BOT)})" fill="#6a5a3a">side fence here (solid): front-edge pass</text>')
+add(f'<text class="s" x="{XB + BLADE_W * S + 17}" y="{Y(BOT)}" transform="rotate(-90 {XB + BLADE_W * S + 17} {Y(BOT)})" fill="#6a5a3a">move it here (dotted): back-edge pass</text>')
 for hs in HOLES:
     for k, h in enumerate(hs):
-        for c in COLS:
-            cx = xd + c * S
-            add(f'<circle cx="{cx:.1f}" cy="{Y(h):.1f}" r="4" fill="{"#222" if h in PIN_USE else "#fff"}" stroke="#222" stroke-width="1.2"/>')
-        add(f'<text class="h" x="{xd + SIDE_D * S + 8:.1f}" y="{Y(h) + 4:.1f}">{frac(SIDE_H - h)} down <tspan fill="#777">({frac(h)} up)</tspan></text>')
-# diagonals
-lo_h, hi_h = min(flat), max(flat)
-for (c0, c1) in ((COLS[0], COLS[1]), (COLS[1], COLS[0])):
-    add(f'<line x1="{xd + c0 * S:.1f}" y1="{Y(lo_h):.1f}" x2="{xd + c1 * S:.1f}" y2="{Y(hi_h):.1f}" stroke="#b02020" stroke-width="0.8" stroke-dasharray="2 3"/>')
-add(f'<text class="s" x="{xd + 18}" y="{Y(39.5)}" fill="#b02020">both diagonals {diag:.2f}″</text>')
-add(f'<text class="s" x="{xd + 18}" y="{Y(39.5) + 13}" fill="#b02020">(corner to corner)</text>')
-add(f'<text class="s" x="{xd + COLS[0] * S - 12}" y="{Y(BOT) + 16}">{frac(COLS[0])}</text>')
-add(f'<text class="s" x="{xd + COLS[1] * S - 6}" y="{Y(BOT) + 16}">{frac(COLS[1])}</text>')
-add(f'<text class="s" x="{XB}" y="{Y(BOT) + 32}" fill="#3a6a3a">{frac(BLADE_L)} long, not {frac(OLD_BLADE_L)}: hooking the top edge saves {frac(OLD_BLADE_L - BLADE_L)}</text>')
+        add(f'<circle cx="{xc:.1f}" cy="{Y(h):.1f}" r="4" fill="{"#222" if h in PIN_USE else "#fff"}" stroke="#222" stroke-width="1.2"/>')
+        add(f'<text class="h" x="{XB + BLADE_W * S + 30:.1f}" y="{Y(h) + 4:.1f}">{frac(SIDE_H - h)} down <tspan fill="#777">({frac(h)} up)</tspan></text>')
+add(f'<text class="s" x="{xc:.1f}" y="{Y(BOT) + 16}" text-anchor="middle">{frac(COLS[0])} from each fence face</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 32}" fill="#3a6a3a">{frac(BLADE_W)} × {frac(BLADE_L)} = {BLADE_W * BLADE_L:.0f} in², against {WIDE_BLADE_W * BLADE_L:.0f} for the two-column blade</text>')
+add(f'<text class="s" x="{XB - 60}" y="{Y(BOT) + 45}" fill="#3a6a3a">and {WIDE_BLADE_W * OLD_BLADE_L:.0f} for a blade hooked over the bottom edge</text>')
 
 # --- guide lines across to the panel ---
 XP = 520.0
 for hs in HOLES:
     for h in hs:
-        add(f'<line x1="{xd + SIDE_D * S + 118:.1f}" y1="{Y(h):.1f}" x2="{XP - 34}" y2="{Y(h):.1f}" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>')
+        add(f'<line x1="{XB + BLADE_W * S + 112:.1f}" y1="{Y(h):.1f}" x2="{XP - 34}" y2="{Y(h):.1f}" stroke="#ccc" stroke-width="0.7" stroke-dasharray="2 3"/>')
 
 # --- the side panel (right) ---
-add(f'<text class="b" x="{XP - 30}" y="{Y(SIDE_H) - 34}">Side panel, inside face (either side)</text>')
+add(f'<text class="b" x="{XP - 30}" y="{Y(SIDE_H) - 44}">Side panel, inside face (either side)</text>')
 add(f'<rect x="{XP}" y="{Y(SIDE_H)}" width="{SIDE_D * S}" height="{SIDE_H * S}" fill="#fffdf6" stroke="#333" stroke-width="1.8"/>')
+for k, (xa, lab) in enumerate(((XP - FENCE * S, "pass 1: front row"), (XP + SIDE_D * S - (BLADE_W - FENCE) * S, "pass 2: back row"))):
+    add(f'<rect x="{xa:.1f}" y="{Y(TOPH):.1f}" width="{BLADE_W * S:.1f}" height="{BLADE_L * S:.1f}" fill="none" stroke="#2060a0" stroke-width="1" stroke-dasharray="3 3"/>')
+    add(f'<text class="s" x="{xa + BLADE_W * S / 2:.1f}" y="{Y(SIDE_H) - 24}" text-anchor="middle" fill="#2060a0">pass {k + 1}</text>')
 add(f'<text class="s" x="{XP}" y="{Y(SIDE_H) - 8}">FRONT</text>')
 add(f'<text class="s" x="{XP + SIDE_D * S}" y="{Y(SIDE_H) - 8}" text-anchor="end">BACK</text>')
 add(f'<rect x="{XP}" y="{Y(BOTTOM_TOP)}" width="{SIDE_D * S}" height="{PLY * S}" fill="#cfc2a0" stroke="#7a6a4a"/>')
@@ -193,7 +197,8 @@ add(f'<circle cx="40" cy="{ly}" r="4" fill="#222" stroke="#222"/><text class="s"
 add(f'<circle cx="260" cy="{ly}" r="4" fill="#fff" stroke="#222"/><text class="s" x="272" y="{ly + 4}">the shelf\'s other two positions</text>')
 add(f'<line x1="470" y1="{ly}" x2="500" y2="{ly}" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="{ly + 4}">shelf underside at those positions</text>')
 add(f'<rect x="760" y="{ly - 6}" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="{ly + 4}">hinge plate (2″ tall, est.)</text>')
-add(f'<text class="s" x="40" y="{ly + 22}">Blade ½″ longer and wider than the panel because the fences hook over its top edge and one long edge. Holes are 6.5 mm in the blade for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate.</text>')
+add(f'<rect x="900" y="{ly - 6}" width="16" height="12" fill="none" stroke="#2060a0" stroke-dasharray="3 3"/><text class="s" x="922" y="{ly + 4}">blade position</text>')
+add(f'<text class="s" x="40" y="{ly + 22}">Blade holes are 6.5 mm for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>')
 add('</svg>')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, "w", encoding="utf-8").write("\n".join(o))
@@ -202,11 +207,11 @@ print("hole heights (up from the side's bottom edge):")
 for i, hs in enumerate(HOLES):
     print(f"  shelf {i + 1}: " + ", ".join(frac(h) for h in hs) + f"   (design {frac(PIN_USE[i])})")
 print(f"holes: {len(flat)} heights x 2 columns x 2 sides = {len(flat) * 4}; pins in use {len(HOLES) * 4}")
-print(f"template hooks the TOP edge: blade {frac(BLADE_W)} x {frac(BLADE_L)} (bottom-hooked it was {frac(OLD_BLADE_L)}, saving {OLD_BLADE_L - BLADE_L:g} in); datum {FENCE:g} in from the top end and the fenced edge; columns {COLS[0]:g} and {COLS[1]:g}")
+print(f"template hooks the TOP edge: blade {frac(BLADE_W)} x {frac(BLADE_L)} = {BLADE_W * BLADE_L:.0f} sq in ({WIDE_BLADE_W * BLADE_L:.0f} for the two-column blade, {WIDE_BLADE_W * OLD_BLADE_L:.0f} bottom-hooked); datum {FENCE:g} in from the top end and the fenced edge; ONE column, {COLS[0]:g} in from the fence face either way; {len(flat)} holes in the blade")
 print("holes DOWN from the top edge:")
 for i, row in enumerate(DOWN):
     print(f"  shelf {i + 1}: " + ", ".join(frac(d) for d in row))
-print(f"diagonals {diag:.4f} in")
+print(f"span from the top hole to the bottom hole {max(flat) - min(flat):g} in")
 print(f"shelf 1 low leaves {HOLES[0][0] + PIN_R - FIXED_TOP:.2f} in above the fixed shelf (bins {BIN_H})")
 print("bays at the design positions: " + ", ".join(f"{n} {c:.2f}" for n, c in BAYS))
 print(f"hinge plates at {', '.join(f'{q:g}' for q in PLATES)}; rails at {', '.join(f'{r:g}' for r in RAILS)}")
