@@ -35,6 +35,8 @@ Sherline suspended new orders on 2026-10-19 while negotiating a sale ([notice](h
 2. Put the grip's **front** toward the tailstock and replace the platens with washers and nuts, snug against the end rings.
 3. Run slowly at first. Reported speeds are 700–800 rpm for roughing and 1400–2000 rpm for shaping and finishing.
 4. True to a cylinder about 1⅛″ with 60-grit on a flat board.
+
+   **With a printed [sanding block](/docs/rods-and-fishing/making/printable-rod-tools/#cork-sanding-block)**, true to the diameter in its table, sand to shape with the block, then skip to step 8.
 5. Stop the lathe. Mark the stations from the front end using the [template](/docs/rods-and-fishing/making/cork-grips/templates/) gauge's notches.
 6. At each station, sand a narrow groove to the table diameter plus 0.02″.
 7. Blend between grooves. Fold the paper for crisp wells.
