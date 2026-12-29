@@ -9,7 +9,7 @@ A rough beveler built round a spare trim router. A strip rides a 60° V groove, 
 
 It follows the Medved beveler (see the [survey](/docs/rods-and-fishing/making/power-rougher/machines-surveyed/)). If it proves too slow, the [twin-cutter upgrade](/docs/rods-and-fishing/making/power-rougher/upgrade/) cuts both bevels at once and feeds itself.
 
-[![Front view of the trim router rougher](/static/rod-tools/power-rougher/router-front.svg?v=20261226)](/static/rod-tools/power-rougher/router-front.svg?v=20261226)
+[![Front view of the trim router rougher](/static/rod-tools/power-rougher/router-front.svg?v=20261229)](/static/rod-tools/power-rougher/router-front.svg?v=20261229)
 
 ## What it is
 
@@ -23,7 +23,7 @@ It follows the Medved beveler (see the [survey](/docs/rods-and-fishing/making/po
 | Hold-downs | Two spring arms with V-rimmed wheels, about 1″ either side of the bit, pivoting on the guard sheet, which is screwed to the bed |
 | Hood | Clear polycarbonate on the bed: the guard sheet, a top strip with two notches and two end baffles with a strip slot each. Dust nozzles over the bit and low on the infeed side |
 | Feed | By hand, right to left, against the bit |
-| Squaring | A second bed with a 7/16″ square groove. The guard, hood and arms come across with it on the four guard screws (the beds carry threaded inserts at the same places), so there is no second set |
+| Squaring | A second bed with a 7/16″ square groove. The guard, hood and arms come across with it on the four ¼″-20 guard screws (the beds carry threaded inserts for wood at the same places), so there is no second set |
 
 The hold-down sheet goes on the **bed**, not the plate, so the wheels keep the same position over the groove at every height. A Medved builder reported trouble the other way round.
 
@@ -77,7 +77,7 @@ Six to eight trips a strip, a minute or two each. The twin-cutter upgrade does i
 
 ### Rest stops, trip by trip
 
-Each wheel's rest stop is a vertical M4 screw above its arm, in a small bracket on the guard (about 0.58 turn moves the wheel 0.05″). An empty wheel should rest **0.04″ below** the strip's top: the incoming top for the infeed wheel, the new cut face for the outfeed wheel. To set a stop, rest a strip of the right stage in the groove, turn the stop screw down until it just touches the arm, then back it out half a turn. After each trip, back each stop out another 0.58 turn, the infeed one a trip ahead. Worked example, butt strip, pass 1:
+Each wheel's rest stop is a vertical #8-32 screw above its arm, in a small bracket on the guard (about half a turn moves the wheel 0.05″). An empty wheel should rest **0.04″ below** the strip's top: the incoming top for the infeed wheel, the new cut face for the outfeed wheel. To set a stop, rest a strip of the right stage in the groove, turn the stop screw down until it just touches the arm, then back it out 0.4 turn. After each trip, back each stop out another half turn, the infeed one a trip ahead. Worked example, butt strip, pass 1:
 
 | Trip | Strip top, before → after | Infeed wheel rest | Outfeed wheel rest |
 |---:|---|---:|---:|
@@ -98,7 +98,7 @@ The bit's ¼″ shank never lies over the bed. The groove is ½″ from the plat
 
 [![Bed blank dimensions](/static/rod-tools/power-rougher/router-bed.svg?v=20261226)](/static/rod-tools/power-rougher/router-bed.svg?v=20261226)
 
-Cut the V on a table saw with the blade tipped 30° from upright, one pass from each side, on a wide board; then rip the bar from it. Or glue it up from two beveled strips. The square groove is a dado. The bed needs four threaded inserts for the guard screws, the ¼″ pivot hole 2¾″ from the infeed end and a 5/16″ plain hole for the lock bolt, 3.9″ outfeed of the middle and 1.075″ below the top face (0.425″ above the bottom). The groove floor is above the hole by 0.54″, so the hole misses it.
+Cut the V on a table saw with the blade tipped 30° from upright, one pass from each side, on a wide board; then rip the bar from it. Or glue it up from two beveled strips. The square groove is a dado. The bed needs four ¼″-20 threaded inserts (the kind for wood) for the guard screws, the ¼″ pivot hole 2¾″ from the infeed end and a 5/16″ plain hole for the lock bolt, 3.9″ outfeed of the middle and 1.075″ below the top face (0.425″ above the bottom). The groove floor is above the hole by 0.54″, so the hole misses it.
 
 ### The lock and its plate slot
 
@@ -125,8 +125,8 @@ Where the holes go in the guard, from its lower outfeed corner:
 
 | Hole | Position (right, up) |
 |---|---|
-| Guard screws (4, into the bed's inserts) | 0.75″, 3.25″, 5.75″ and 6.65″ right, all 0.40″ up |
-| Outfeed arm pivot (5 mm shoulder bolt) | 3.45″, 2.47″ |
+| Guard screws (4, ¼″-20, into the bed's inserts) | 0.75″, 3.25″, 5.75″ and 6.65″ right, all 0.40″ up |
+| Outfeed arm pivot (3/16″ shoulder bolt) | 3.45″, 2.47″ |
 | Infeed arm pivot | 5.65″, 2.47″ |
 | Outfeed spring anchor, rest-stop bracket | 4.20″, 3.97″; screw at 3.90″ right |
 | Infeed spring anchor, rest-stop bracket | 6.40″, 3.97″; screw at 6.10″ right |
@@ -136,10 +136,12 @@ The wheels sit 1.0″ from the bit with the tallest strip and move out to 1.24�
 
 ## Hold-downs, spring and stops
 
-- **Axle.** A 5 mm shoulder bolt (M4 thread) through a printed boss on the arm and through the wheel. The boss reaches the wheel, so the wheel is supported over 0.9″ of bolt and cannot wander off the groove's centre.
-- **Pivot.** Another 5 mm shoulder bolt through the arm, a 0.20″ spacer and the guard sheet, with a nylon lock nut behind. The pivot is fixed to the guard, so the arm's pose follows the strip's height, not the bed's setting.
-- **Spring.** An extension spring about ¼″ OD × 1″ with at least 1 lb initial tension, hooked on the M4 post screw in the arm's tail and on a second M4 screw in the guard directly above it. The tail is 0.90″ against 1.44″ from pivot to wheel, so 2 lb at the wheel (est.) is 3.2 lb at the spring post, which a printed PETG eye holds.
-- **Rest stop.** The vertical M4 screw above the tail, 0.30″ toward the pivot from the post, so it is 0.3″ off the spring line.
+Every screw you buy is an inch size (the router's own base screws keep whatever thread Bosch gave them), and none of the printed parts needs a heat-set insert.
+
+- **Axle.** A 3/16″ × 1″ shoulder bolt (#8-32 thread) through a printed boss on the arm and through the wheel. The boss reaches the wheel, so the wheel is supported over 0.9″ of bolt and cannot wander off the groove's centre. A 1½″ #10 socket-head cap screw is the hardware-store substitute: put its head at the wheel so the wheel turns on the plain shank, and stop the nylon lock nut just short of pinching. The holes are 0.195″, which fits either. A ¼″ shoulder bolt is too big for the arm.
+- **Pivot.** A 3/16″ × ¾″ shoulder bolt (or a 1¼″ #10 screw) through the arm, a 0.20″ spacer and the guard sheet, with a nylon lock nut behind and thin washers to take up the last 0.05″. The pivot is fixed to the guard, so the arm's pose follows the strip's height, not the bed's setting.
+- **Spring.** An extension spring about ¼″ OD × 1″ with at least 1 lb initial tension, hooked on the #8-32 post screw in the arm's tail and on a second #8-32 screw in the guard directly above it. The tail is 0.90″ against 1.44″ from pivot to wheel, so 2 lb at the wheel (est.) is 3.2 lb at the spring post, which a printed PETG eye holds.
+- **Rest stop.** The vertical #8-32 screw above the tail, 0.30″ toward the pivot from the post, so it is 0.3″ off the spring line.
 - **Clearances.** At the smallest strip the arm's eye clears the bed top by 0.045″ (below a finished height of about 0.095″ it rests on the bed, which is harmless). The infeed wheel stays 0.03″ or more from the nozzle and the infeed arm's tail 0.05″ from the baffle at every setting, which the clash checks in the STL script confirm.
 
 ## Numbers
@@ -162,7 +164,7 @@ The wheels sit 1.0″ from the bit with the tallest strip and move out to 1.24�
 
 ### Mounting and service
 
-Screw the router's base to a 6″ × 6″ × ¼″ aluminum sub-plate (tapped for its sub-base screws, with its own ¾″ hole). The sub-plate goes behind the main plate and is held to it from behind by four M5 screws at its corners, outside the router's base, in oversize holes so it can be nudged, with shims between the two. To square the bit to the bed, you shim from behind through the box opening: **the bed, guard and hood stay on.** To change the bit or take the router out, lift off the box's removable back panel, undo the four screws and slide the sub-plate and router back; the bit comes out through the plate hole.
+Screw the router's base to a 6″ × 6″ × ¼″ aluminum sub-plate (tapped for its sub-base screws, with its own ¾″ hole). The sub-plate goes behind the main plate and is held to it from behind by four ¼″-20 screws at its corners, outside the router's base, in oversize 5/16″ holes so it can be nudged, with shims between the two. To square the bit to the bed, you shim from behind through the box opening: **the bed, guard and hood stay on.** To change the bit or take the router out, lift off the box's removable back panel, undo the four screws and slide the sub-plate and router back; the bit comes out through the plate hole.
 
 ## Printed parts
 
@@ -176,7 +178,7 @@ Generated by `generate_router_rougher_stls.py`, which also clash-checks the nozz
 | [Low port (infeed side), 1″ taller](/static/rod-tools-3d/router_dust_port_low.stl) | 1 | PETG |
 | Gauge sticks: [tip p1](/static/rod-tools-3d/router_gauge_tip_p1.stl), [tip p2](/static/rod-tools-3d/router_gauge_tip_p2.stl), [mid p1](/static/rod-tools-3d/router_gauge_mid_p1.stl), [mid p2](/static/rod-tools-3d/router_gauge_mid_p2.stl), [butt p1](/static/rod-tools-3d/router_gauge_butt_p1.stl), [butt p2](/static/rod-tools-3d/router_gauge_butt_p2.stl) | 1 each | PETG, printed on the flat top |
 
-Print the arm boss up. The over-bit nozzle is 75 mm tall and the low port 100 mm; both outlets are 25 mm and pass up through the top strip's notches, with at least 0.5″ left above it for the hose. Join the two to your vac hose with a Y fitting, or close one with a blast gate. The [script](/static/rod-tools-3d/generate_router_rougher_stls.py) holds the dimensions.
+Print the arm boss up. The over-bit nozzle is 75 mm tall and the low port 100 mm; both outlets are 25 mm and pass up through the top strip's notches, with at least 0.5″ left above it for the hose. Each nozzle's flange takes two #8-32 screws. Join the two to your vac hose with a Y fitting, or close one with a blast gate. The [script](/static/rod-tools-3d/generate_router_rougher_stls.py) holds the dimensions.
 
 ## Bill of materials
 
@@ -191,7 +193,7 @@ Nothing here was priced. Router and shop vac are already on hand.
 | Plywood for base, box and back panel, quarter sheet | $25 | (est.) |
 | Polycarbonate, ¼″, for the guard, top strip and two baffles | $18 | (est.) |
 | Threaded rod and stud, wing knobs, inserts, pivot and lock bolts, T-nut, springs, spacers, screws | $28 | (est.) |
-| 5 mm shoulder bolts, M4 screws, nuts and two small brackets for the hold-downs and rest stops | $12 | (est.) |
+| 3/16″ shoulder bolts (two 1″, two ¾″) or #10 cap screws, #8-32 screws, nuts and two small brackets for the hold-downs and rest stops | $12 | (est.) |
 | Switched outlet or paddle switch | $18 | (est.) |
 | Y fitting for the two vac ports | $6 | (est.) |
 | Filament | $6 | (est.) |
@@ -202,10 +204,10 @@ That is **over the $100–150 goal.** From shop scrap plywood and hardwood (no p
 ## Build sequence
 
 1. Measure the router.
-2. Cut the plate to 12″ × 10″. Bore the ¾″ collet hole. Drill and tap four M5 holes at the sub-plate's corners. Cut the ⅜″ × 1.29″ lock slot 3.9″ outfeed of the bit.
-3. Make the sub-plate with its ¾″ hole, oversize M5 holes and tapped holes for the router's base screws; mount the router on it.
+2. Cut the plate to 12″ × 10″. Bore the ¾″ collet hole. Drill (#7) and tap four ¼″-20 holes at the sub-plate's corners. Cut the ⅜″ × 1.29″ lock slot 3.9″ outfeed of the bit.
+3. Make the sub-plate with its ¾″ hole, oversize 5/16″ corner holes and tapped holes for the router's base screws; mount the router on it.
 4. Build the box and base behind the plate with a removable back panel, open enough to reach the switch, speed dial, the sub-plate screws and the lock bolt's head, with vents for the motor.
-5. Make both beds. Rout the groove with its centre ½″ from the plate edge. Drill the ¼″ pivot hole 2¾″ from the infeed end and the 5/16″ lock hole; fit the four inserts.
+5. Make both beds. Rout the groove with its centre ½″ from the plate edge. Drill the ¼″ pivot hole 2¾″ from the infeed end and the 5/16″ lock hole; fit the four ¼″-20 inserts.
 6. Fit the pivot, the return spring and the two screws, 1.1″ from the plate. Check the bed lies against the plate and swings through its range without binding.
 7. **Square the bit to the bed.** Its axis must run parallel to the bed's width, with the bed at 0.30″; 0.005″ of error over ½″ is over half a degree on every bevel. Cut a test flat on a squared block, check it with a try square and shim the sub-plate from behind.
 8. Screw the guard sheet to the bed, then the top strip and the two end baffles, each 0.05″ above the bed top and 0.05″ clear of the plate.
