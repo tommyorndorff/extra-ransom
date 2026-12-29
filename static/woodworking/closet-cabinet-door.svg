@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 766" width="1000" height="766" role="img" aria-label="Elevation and joint details of the closet alcove cabinet door">
-<title>Elevation and joint details of the closet alcove cabinet door</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 766" width="1000" height="766" role="img" aria-label="Elevation and joint details of the closet alcove cabinet doors">
+<title>Elevation and joint details of the closet alcove cabinet doors</title>
 <style>
   .bg{fill:#fff}
   .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
@@ -41,34 +41,57 @@
   .warn{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#b03a2e}
   .ok{font:600 12px 'Helvetica Neue',Arial,sans-serif;fill:#2e7d32}
 </style><rect class="bg" width="1000" height="766"/>
-<text class="h" x="500.0" y="24.0" text-anchor="middle">The door from the front: ¾″ poplar frame, two ¼″ plywood panels</text>
-<rect class="door" x="150.00" y="90.00" width="236.25" height="596.25"/>
-<rect class="panel" x="177.00" y="441.00" width="182.25" height="198.00"/>
-<line class="shade" x1="178.6" y1="639.0" x2="178.6" y2="442.6"/>
-<line class="shade" x1="178.6" y1="442.6" x2="359.2" y2="442.6"/>
-<rect class="panel" x="177.00" y="117.00" width="182.25" height="297.00"/>
-<line class="shade" x1="178.6" y1="414.0" x2="178.6" y2="118.6"/>
-<line class="shade" x1="178.6" y1="118.6" x2="359.2" y2="118.6"/>
-<line class="shade" x1="177.0" y1="639.0" x2="359.2" y2="639.0"/>
-<line class="shade" x1="177.0" y1="441.0" x2="359.2" y2="441.0"/>
-<line class="shade" x1="177.0" y1="414.0" x2="359.2" y2="414.0"/>
-<line class="shade" x1="177.0" y1="117.0" x2="359.2" y2="117.0"/>
-<line x1="177.0" y1="90.0" x2="177.0" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
-<line x1="359.2" y1="90.0" x2="359.2" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
-<circle class="knob" cx="163.5" cy="427.5" r="5.6"/>
+<text class="h" x="500.0" y="24.0" text-anchor="middle">The doors from the front: each a ¾″ poplar frame with two ¼″ plywood panels</text>
+<rect class="door" x="150.00" y="90.00" width="117.56" height="596.25"/>
+<rect class="panel" x="172.50" y="441.00" width="72.56" height="198.00"/>
+<line class="shade" x1="174.1" y1="639.0" x2="174.1" y2="442.6"/>
+<line class="shade" x1="174.1" y1="442.6" x2="245.1" y2="442.6"/>
+<rect class="panel" x="172.50" y="117.00" width="72.56" height="297.00"/>
+<line class="shade" x1="174.1" y1="414.0" x2="174.1" y2="118.6"/>
+<line class="shade" x1="174.1" y1="118.6" x2="245.1" y2="118.6"/>
+<line class="shade" x1="172.5" y1="639.0" x2="245.1" y2="639.0"/>
+<line class="shade" x1="172.5" y1="441.0" x2="245.1" y2="441.0"/>
+<line class="shade" x1="172.5" y1="414.0" x2="245.1" y2="414.0"/>
+<line class="shade" x1="172.5" y1="117.0" x2="245.1" y2="117.0"/>
+<line x1="172.5" y1="90.0" x2="172.5" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
+<line x1="245.1" y1="90.0" x2="245.1" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
+<circle class="knob" cx="256.3" cy="427.5" r="5.6"/>
+<rect class="door" x="268.69" y="90.00" width="117.56" height="596.25"/>
+<rect class="panel" x="291.19" y="441.00" width="72.56" height="198.00"/>
+<line class="shade" x1="292.8" y1="639.0" x2="292.8" y2="442.6"/>
+<line class="shade" x1="292.8" y1="442.6" x2="363.8" y2="442.6"/>
+<rect class="panel" x="291.19" y="117.00" width="72.56" height="297.00"/>
+<line class="shade" x1="292.8" y1="414.0" x2="292.8" y2="118.6"/>
+<line class="shade" x1="292.8" y1="118.6" x2="363.8" y2="118.6"/>
+<line class="shade" x1="291.2" y1="639.0" x2="363.8" y2="639.0"/>
+<line class="shade" x1="291.2" y1="441.0" x2="363.8" y2="441.0"/>
+<line class="shade" x1="291.2" y1="414.0" x2="363.8" y2="414.0"/>
+<line class="shade" x1="291.2" y1="117.0" x2="363.8" y2="117.0"/>
+<line x1="291.2" y1="90.0" x2="291.2" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
+<line x1="363.8" y1="90.0" x2="363.8" y2="686.2" stroke="#4a3320" stroke-width="1.1"/>
+<circle class="knob" cx="279.9" cy="427.5" r="5.6"/>
 <line class="ext" x1="150.0" y1="54.0" x2="150.0" y2="88.0"/>
+<line class="ext" x1="267.6" y1="54.0" x2="267.6" y2="88.0"/>
+<line class="dim" x1="150.0" y1="54.0" x2="267.6" y2="54.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="208.8" y="49.0" text-anchor="middle">13 1/16″</text>
+<line class="ext" x1="172.5" y1="78.0" x2="172.5" y2="88.0"/>
+<line class="ext" x1="245.1" y1="78.0" x2="245.1" y2="88.0"/>
+<line class="dim" x1="172.5" y1="78.0" x2="245.1" y2="78.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="208.8" y="73.0" text-anchor="middle">8 1/16″</text>
+<line class="ext" x1="268.7" y1="54.0" x2="268.7" y2="88.0"/>
 <line class="ext" x1="386.2" y1="54.0" x2="386.2" y2="88.0"/>
-<line class="dim" x1="150.0" y1="54.0" x2="386.2" y2="54.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="268.1" y="49.0" text-anchor="middle">26 ¼″</text>
-<line class="ext" x1="177.0" y1="78.0" x2="177.0" y2="88.0"/>
-<line class="ext" x1="359.2" y1="78.0" x2="359.2" y2="88.0"/>
-<line class="dim" x1="177.0" y1="78.0" x2="359.2" y2="78.0" marker-start="url(#a)" marker-end="url(#a)"/>
-<text class="t" x="268.1" y="73.0" text-anchor="middle">rails 20 ¼″</text>
+<line class="dim" x1="268.7" y1="54.0" x2="386.2" y2="54.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="327.5" y="49.0" text-anchor="middle">13 1/16″</text>
+<line class="ext" x1="291.2" y1="78.0" x2="291.2" y2="88.0"/>
+<line class="ext" x1="363.8" y1="78.0" x2="363.8" y2="88.0"/>
+<line class="dim" x1="291.2" y1="78.0" x2="363.8" y2="78.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="327.5" y="73.0" text-anchor="middle">8 1/16″</text>
 <line class="ext" x1="150.0" y1="708.2" x2="150.0" y2="688.2"/>
-<line class="ext" x1="177.0" y1="708.2" x2="177.0" y2="688.2"/>
+<line class="ext" x1="172.5" y1="708.2" x2="172.5" y2="688.2"/>
 <line class="dim" x1="136.0" y1="708.2" x2="150.0" y2="708.2" marker-end="url(#a)"/>
-<line class="dim" x1="191.0" y1="708.2" x2="177.0" y2="708.2" marker-end="url(#a)"/>
-<text class="t" x="195.0" y="712.2" text-anchor="start">stiles 3″</text>
+<line class="dim" x1="186.5" y1="708.2" x2="172.5" y2="708.2" marker-end="url(#a)"/>
+<text class="t" x="190.5" y="712.2" text-anchor="start">stiles 2 ½″</text>
+<text class="n" x="278.7" y="712.2" text-anchor="start">⅛″ between the doors</text>
 <line class="ext" x1="74.0" y1="90.0" x2="148.0" y2="90.0"/>
 <line class="ext" x1="74.0" y1="686.2" x2="148.0" y2="686.2"/>
 <line class="dim" x1="74.0" y1="90.0" x2="74.0" y2="686.2" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -93,48 +116,56 @@
 <line class="ext" x1="134.0" y1="117.0" x2="148.0" y2="117.0"/>
 <line class="dim" x1="134.0" y1="90.0" x2="134.0" y2="117.0" marker-start="url(#a)" marker-end="url(#a)"/>
 <text class="t" x="129.0" y="107.5" text-anchor="end">3″</text>
-<text class="t" x="268.1" y="536.0" text-anchor="middle">panel 20 ⅞″ × 22 ⅝″</text>
-<text class="n" x="268.1" y="553.0" text-anchor="middle">opening 20 ¼″ × 22″</text>
-<text class="t" x="268.1" y="261.5" text-anchor="middle">panel 20 ⅞″ × 33 ⅝″</text>
-<text class="n" x="268.1" y="278.5" text-anchor="middle">opening 20 ¼″ × 33″</text>
+<text class="n" x="208.8" y="530.0" text-anchor="middle">panel</text>
+<text class="n" x="208.8" y="545.0" text-anchor="middle">8 11/16″ ×</text>
+<text class="n" x="208.8" y="560.0" text-anchor="middle">22 ⅝″</text>
+<text class="n" x="327.5" y="530.0" text-anchor="middle">opening</text>
+<text class="n" x="327.5" y="545.0" text-anchor="middle">8 1/16″ ×</text>
+<text class="n" x="327.5" y="560.0" text-anchor="middle">22″</text>
+<text class="n" x="208.8" y="255.5" text-anchor="middle">panel</text>
+<text class="n" x="208.8" y="270.5" text-anchor="middle">8 11/16″ ×</text>
+<text class="n" x="208.8" y="285.5" text-anchor="middle">33 ⅝″</text>
+<text class="n" x="327.5" y="255.5" text-anchor="middle">opening</text>
+<text class="n" x="327.5" y="270.5" text-anchor="middle">8 1/16″ ×</text>
+<text class="n" x="327.5" y="285.5" text-anchor="middle">33″</text>
+<circle class="hole" cx="158.0" cy="624.4" r="6.2"/>
 <circle class="hole" cx="378.3" cy="624.4" r="6.2"/>
 <line class="ext" x1="385.3" y1="624.4" x2="408.2" y2="624.4"/>
-<text class="n" x="411.2" y="628.4" text-anchor="start">cup 6 ⅞″ up</text>
-<circle class="hole" cx="378.3" cy="460.1" r="6.2"/>
-<line class="ext" x1="385.3" y1="460.1" x2="408.2" y2="460.1"/>
-<text class="n" x="411.2" y="464.1" text-anchor="start">cup 25 ⅛″ up</text>
-<circle class="hole" cx="378.3" cy="295.9" r="6.2"/>
-<line class="ext" x1="385.3" y1="295.9" x2="408.2" y2="295.9"/>
-<text class="n" x="411.2" y="299.9" text-anchor="start">cup 43 ⅜″ up</text>
+<text class="n" x="411.2" y="628.4" text-anchor="start">cups 6 ⅞″ up</text>
+<circle class="hole" cx="158.0" cy="352.1" r="6.2"/>
+<circle class="hole" cx="378.3" cy="352.1" r="6.2"/>
+<line class="ext" x1="385.3" y1="352.1" x2="408.2" y2="352.1"/>
+<text class="n" x="411.2" y="356.1" text-anchor="start">cups 37 ⅛″ up</text>
+<circle class="hole" cx="158.0" cy="131.6" r="6.2"/>
 <circle class="hole" cx="378.3" cy="131.6" r="6.2"/>
 <line class="ext" x1="385.3" y1="131.6" x2="408.2" y2="131.6"/>
-<text class="n" x="411.2" y="135.6" text-anchor="start">cup 61 ⅝″ up</text>
-<text class="n" x="268.1" y="730.2" text-anchor="middle">Dashed circles: hinge cups, bored from the back. All heights from the door's bottom edge.</text>
-<text class="n" x="268.1" y="746.2" text-anchor="middle">Knob: 1 ½″ in from the free edge, 28 ¾″ up.</text>
+<text class="n" x="411.2" y="135.6" text-anchor="start">cups 61 ⅝″ up</text>
+<text class="n" x="268.7" y="730.2" text-anchor="middle">Dashed circles: hinge cups, bored from the back. All heights from the doors' bottom edge.</text>
+<text class="n" x="268.7" y="746.2" text-anchor="middle">Knobs: 1 ¼″ in from each free edge, 28 ¾″ up.</text>
 <text class="t" x="580.0" y="98.0" text-anchor="start">Bottom rail joint, from the front (dashed = inside the wood)</text>
-<rect class="panel" x="670.00" y="116.00" width="108.00" height="64.50"/>
-<rect class="door" x="580.00" y="116.00" width="90.00" height="222.00"/>
-<rect class="door" x="670.00" y="180.50" width="108.00" height="157.50"/>
-<line class="hid" x1="658.8" y1="116.0" x2="658.8" y2="195.5"/>
-<line class="hid" x1="658.8" y1="195.5" x2="670.0" y2="195.5"/>
-<line class="hid" x1="670.0" y1="191.8" x2="778.0" y2="191.8"/>
-<rect class="dom" x="646.38" y="303.69" width="47.24" height="23.62"/>
-<rect class="dom" x="646.38" y="258.69" width="47.24" height="23.62"/>
-<rect class="dom" x="646.38" y="213.69" width="47.24" height="23.62"/>
-<text class="n" x="788.0" y="152.2" text-anchor="start">panel</text>
-<text class="n" x="788.0" y="193.8" text-anchor="start">rail groove ⅜″ deep,</text>
-<text class="n" x="788.0" y="207.8" text-anchor="start">runs out at the ends</text>
-<text class="n" x="788.0" y="274.5" text-anchor="start">6 × 40 Dominos,</text>
-<text class="n" x="788.0" y="288.5" text-anchor="start">20 mm into each side</text>
+<rect class="panel" x="655.00" y="116.00" width="108.00" height="64.50"/>
+<rect class="door" x="580.00" y="116.00" width="75.00" height="222.00"/>
+<rect class="door" x="655.00" y="180.50" width="108.00" height="157.50"/>
+<line class="hid" x1="643.8" y1="116.0" x2="643.8" y2="195.5"/>
+<line class="hid" x1="643.8" y1="195.5" x2="655.0" y2="195.5"/>
+<line class="hid" x1="655.0" y1="191.8" x2="763.0" y2="191.8"/>
+<rect class="dom" x="631.38" y="303.69" width="47.24" height="23.62"/>
+<rect class="dom" x="631.38" y="258.69" width="47.24" height="23.62"/>
+<rect class="dom" x="631.38" y="213.69" width="47.24" height="23.62"/>
+<text class="n" x="773.0" y="152.2" text-anchor="start">panel</text>
+<text class="n" x="773.0" y="193.8" text-anchor="start">rail groove ⅜″ deep,</text>
+<text class="n" x="773.0" y="207.8" text-anchor="start">runs out at the ends</text>
+<text class="n" x="773.0" y="274.5" text-anchor="start">6 × 40 Dominos,</text>
+<text class="n" x="773.0" y="288.5" text-anchor="start">20 mm into each side</text>
 <text class="n" x="580.0" y="358.0" text-anchor="start">Stile groove stops ½″ past the rail's edge, so the Dominos sit in solid wood.</text>
 <text class="n" x="580.0" y="373.0" text-anchor="start">Domino centres, bottom rail: ¾″, 2 ¼″, 3 ¾″ up from the door's bottom;</text>
 <text class="n" x="580.0" y="388.0" text-anchor="start">mid-rail: 1″, 2″ up from its lower edge;</text>
 <text class="n" x="580.0" y="403.0" text-anchor="start">top rail: ¾″, 1 ¾″ down from the door's top.</text>
-<text class="t" x="580.0" y="444.0" text-anchor="start">Section across the hinge stile at a cup (back face at the top)</text>
-<rect class="panel" x="741.25" y="473.00" width="138.75" height="15.00"/>
-<polygon class="door" points="580.0,458.0 760.0,458.0 760.0,473.0 737.5,473.0 737.5,488.0 760.0,488.0 760.0,503.0 580.0,503.0"/>
-<rect class="case" x="737.50" y="473.00" width="22.50" height="15.00"/>
-<rect class="panel" x="741.25" y="473.00" width="18.75" height="15.00"/>
+<text class="t" x="580.0" y="444.0" text-anchor="start">Section across a hinge stile at a cup (back face at the top)</text>
+<rect class="panel" x="711.25" y="473.00" width="168.75" height="15.00"/>
+<polygon class="door" points="580.0,458.0 730.0,458.0 730.0,473.0 707.5,473.0 707.5,488.0 730.0,488.0 730.0,503.0 580.0,503.0"/>
+<rect class="case" x="707.50" y="473.00" width="22.50" height="15.00"/>
+<rect class="panel" x="711.25" y="473.00" width="18.75" height="15.00"/>
 <rect class="case" x="591.81" y="458.00" width="82.68" height="29.53"/>
 <text class="n" x="633.1" y="474.8" text-anchor="middle">cup</text>
 <text class="n" x="820.0" y="504.0" text-anchor="middle">¼″ panel</text>
@@ -145,5 +176,5 @@
 <text class="t" x="692.5" y="525.0" text-anchor="start"></text>
 <text class="n" x="694.5" y="525.0" text-anchor="start">cup 5 to 40 mm from the hinge edge</text>
 <text class="n" x="580.0" y="545.0" text-anchor="start">Groove ¼″ wide × ⅜″ deep, centred; the panel stops 1/16″ short of its bottom.</text>
-<text class="n" x="580.0" y="563.0" text-anchor="start">The cup clears the groove by 1.05″ and the Domino mortises by 0.64″.</text>
+<text class="n" x="580.0" y="563.0" text-anchor="start">The cup clears the groove by 0.55″ and the Domino mortises by 0.14″.</text>
 </svg>

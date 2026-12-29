@@ -83,11 +83,15 @@
 <text class="t" x="344.0" y="52.0" text-anchor="middle">¼″ sheet</text>
 <rect class="ply" x="248.0" y="60.0" width="103.0" height="263.0"/>
 <text class="n" x="299.5" y="191.5" text-anchor="middle">back</text>
-<rect class="ply" x="351.5" y="60.0" width="83.5" height="134.5"/>
-<text class="n" x="393.2" y="127.2" text-anchor="middle">upper panel</text>
-<rect class="ply" x="351.5" y="195.0" width="83.5" height="90.5"/>
-<text class="n" x="393.2" y="240.2" text-anchor="middle">lower panel</text>
+<rect class="ply" x="351.5" y="60.0" width="34.8" height="134.5"/>
+<text class="n" x="368.9" y="127.2" text-anchor="middle">upper</text>
+<rect class="ply" x="351.5" y="195.0" width="34.8" height="90.5"/>
+<text class="n" x="368.9" y="240.2" text-anchor="middle">lower</text>
+<rect class="ply" x="386.8" y="60.0" width="34.8" height="134.5"/>
+<text class="n" x="404.1" y="127.2" text-anchor="middle">upper</text>
+<rect class="ply" x="386.8" y="195.0" width="34.8" height="90.5"/>
+<text class="n" x="404.1" y="240.2" text-anchor="middle">lower</text>
 <text class="n" x="248.0" y="462.0" text-anchor="start">back ×1: 25 ¾″ × 65 ¾″</text>
-<text class="n" x="248.0" y="476.0" text-anchor="start">upper panel ×1: 20 ⅞″ × 33 ⅝″</text>
-<text class="n" x="248.0" y="490.0" text-anchor="start">lower panel ×1: 20 ⅞″ × 22 ⅝″</text>
+<text class="n" x="248.0" y="476.0" text-anchor="start">upper ×2: 8 11/16″ × 33 ⅝″</text>
+<text class="n" x="248.0" y="490.0" text-anchor="start">lower ×2: 8 11/16″ × 22 ⅝″</text>
 </svg>
