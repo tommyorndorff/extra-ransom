@@ -109,6 +109,40 @@ Coin sizes are the legal or Mint figures ([31 U.S.C. § 5112](https://www.law.co
 
 **Why not something simpler?** A downloaded set of printed outside calipers was looked at for comparison; none of its geometry is used. It has two 3 mm arms on a 6 mm pin and no scale, so you would still need a ruler. Its pin and holes are both exactly 6 mm, with no clearance, and its arms are stacked, so the tips sit in different planes. A one-piece tapered V slot was also considered. At a 5° half-angle it spreads the scale well, but it wedges: it squeezes the cork with nearly six times the push (ignoring friction), and the contact point is hard to see.
 
+## Cork sanding block
+
+[![A Ritz sanding block, the block against the turning cork, and the faces of all four blocks](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20261228)](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20261228)
+
+**For:** sanding a cork grip to shape on the lathe. Designed, not printed or tested yet.
+
+One long face is the outline of the finished grip, with sandpaper stuck to it. Push it straight at the spinning cork and the cork takes that shape, with nothing to measure along the way. The back is flat, for truing the rings to a cylinder first. Print the block for the [pattern](/docs/rods-and-fishing/making/cork-grips/templates/) you want:
+
+| Block | Size | Paper, each face | True the cylinder to | Fattest at |
+|---|---|---|---|---|
+| [Ritz](/static/rod-tools-3d/cork_sanding_block_ritz.stl) | 7″ | 1⅛″ × 7″ | 1⅛″ | both ends |
+| [Full wells](/static/rod-tools-3d/cork_sanding_block_full_wells.stl) | 7½″ | 1⅛″ × 7½″ | 1.10″ | rear end |
+| [Snub-nose half wells](/static/rod-tools-3d/cork_sanding_block_snub_nose_half_wells.stl) | 7″ | 1⅛″ × 7″ | 1.06″ | rear end |
+| [Western](/static/rod-tools-3d/cork_sanding_block_western.stl) | 7½″ | 1⅛″ × 7½″ | 1.10″ | rear end |
+
+Source: [`generate_cork_sanding_block_stls.py`](/static/rod-tools-3d/generate_cork_sanding_block_stls.py)
+
+**Print.** PETG or ASA, 0.2 mm layers, 4 perimeters, 15% infill, no supports, lying on its side as supplied. Avoid PLA: it softens at about 60 °C (140 °F), PETG at about 80 °C and ASA at about 100 °C.
+
+**Heat.** Cork is an insulator, so the heat from sanding goes into the paper and the block. Light pressure, short passes and clean paper keep it down; clogged paper and leaning on it do the opposite. Touch the paper between passes, with the block off the cork. If it is too hot to keep a finger on, let it cool. The tape or glue will probably let go before PETG softens.
+
+**Paper.** Cut 1⅛″ strips across the 9″ width of a standard sheet. Stick one to each long face with spray adhesive or thin double-sided tape. Press it well into the hollows so it doesn't bridge them. Use 60 or 80 grit to shape and 150 to smooth; peel and replace, or print a second block for the finer grit.
+
+**Use.**
+
+1. True the cork to a cylinder with the flat back, down to the diameter in the table.
+2. Stop the lathe. Pencil a line round the cork at its fattest point (both ends for a Ritz) and a few more along its length.
+3. Hold the block by the finger grooves with **FRONT** at the front of the grip and the two engraved lines at the ends of the cork.
+4. Start the lathe at roughing speed and push the block straight at the grip with light, even pressure. Don't slide it along the cork; that smears the shape. Lift it off often to clear the dust and let the cork cool.
+5. The cork is cut first where the finished grip is thinnest. Stop when the pencil line at the fattest point just starts to go: the whole face is now touching and the grip is at size.
+6. Smooth with the finer grit in the same position, then finish with loose strips.
+
+The cork's end washers must be no bigger than ⅝″ across, so the block's ends can pass over them.
+
 ## Bodkin
 
 [![The needle lying in its pocket and cradle at the second pause, the finished bodkin, and cuts through the needle and a magnet](/static/rod-tools-3d/previews/bodkin_body.png)](/static/rod-tools-3d/previews/bodkin_body.png)
