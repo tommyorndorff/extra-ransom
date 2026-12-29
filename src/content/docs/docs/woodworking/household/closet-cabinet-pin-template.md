@@ -21,7 +21,7 @@ This holds whether you cut the sides 10¾″ deep (the case stays 11″ with the
 
 ## Diagram
 
-[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261229)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261229)
+[![The template beside a side panel, with the shelves at their design positions](/static/woodworking/closet-cabinet-pin-template.svg?v=20261231)](/static/woodworking/closet-cabinet-pin-template.svg?v=20261231)
 
 On the left, the template seen from above, as it lies on the panel (the fences are under the blade). On the right, the side panel's inside face, with the blade's two positions in blue dashes: pass 1 on the front edge and pass 2 on the back edge. The holes sit at the same heights on both, so you can read across. Solid dots are each shelf's design position and open circles are the two others. Dashed lines are where the shelf's underside would be. The red boxes are hinge plates and the blue ticks are the door organizer's rails.
 
@@ -35,13 +35,13 @@ On the left, the template seen from above, as it lies on the panel (the fences a
 | Folded clothes 3 | 9.8″ | 10¼″ |
 | Caps | 9.0″ | 9¼″ |
 
-Shelf 3's design hole is its lowest allowed one, 45½″, because the hinge plate at 43½″ rules out 44″. That leaves folded clothes 2 about 1″ taller and folded clothes 3 about ½″ shorter than the cabinet page. Move shelf 3 up one step if you'd rather have them even. All the heights are within an inch of the page's, as it says.
+Shelf 3's design hole, 45½″, is also its lowest **(chosen)**. That leaves folded clothes 2 about 1″ taller and folded clothes 3 about ½″ shorter than the cabinet page. Move shelf 3 up one step if you'd rather have them even. All the heights are within an inch of the page's, as it says.
 
 ## Why the top edge
 
 The lowest hole is 21½″ up the panel and the highest is 57½″. Hooked over the bottom edge, the blade has to reach 57½″ up to the highest hole, so it is 60½″ long. Hooked over the top edge, it only has to reach 45″ down to the lowest, so it is **48½″** long. It is also only **4½″** wide, since it has one column, so it is 218 in² against 681 in² for a bottom-hooked, two-column blade. That fits in a 4′ × 4′ offcut, weighs less and clamps easily.
 
-**The trade-off:** the shelf heights are now measured from the top edge, so they depend on the panel being cut to its full length. A side cut 1⁄16″ long puts every hole 1⁄16″ higher above the floor, and one cut short puts them lower. Cut both sides at one stop and they match each other, so the shelves sit level, which is what matters. Check the real length of your sides against the cut list's 66½″ before you drill. The margins that matter **(derived)**: a long side eats shelf 1's clearance from the hinge plate at 25¼″, which is only about 0.17″, and a short side eats shelf 3's clearance from the plate at 43½″, about 0.88″. So keep the sides within 1⁄16″ of 66½″.
+**The trade-off:** the shelf heights are now measured from the top edge, so they depend on the panel being cut to its full length. A side cut 1⁄16″ long puts every hole 1⁄16″ higher above the floor, and one cut short puts them lower. Cut both sides at one stop and they match each other, so the shelves sit level, which is what matters. Check the real length of your sides against the cut list's 66½″ before you drill. The margins that matter **(derived)**: a long side eats shelf 2's clearance from the hinge plate at 37¼″ when that shelf is in its high position, which is only about 0.17″. So keep the sides within 1⁄16″ of 66½″.
 
 Drill the pin rows before you cut the Domino mortises in the top edge. The fence then lands on a clean edge. It would still work with mortises, as the fence bridges them, but a clean edge is better.
 
@@ -51,9 +51,9 @@ Heights are up from the side's bottom edge. The template is measured **down from
 
 | Shelf | Low | Design | High | Why that range |
 |---|---:|---:|---:|---|
-| 1, above the bin bay | 21½″ | **23″** | 27½″ | 24½″ and 26″ meet the hinge plate at 25¼″. Lower than 21½″ squeezes the bin bay below the 5¾″ bins. |
-| 2 | 32″ | **33½″** | 35″ | |
-| 3 | none | **45½″** | 47″ and 48½″ | 44″ meets the plate at 43½″. This shelf only moves up. |
+| 1, above the bin bay | 21½″ | **23″** | 27½″ | The high position gives tall bins or a taller bin bay **(chosen)**. Lower than 21½″ squeezes the bin bay below the 5¾″ bins. |
+| 2 | 32″ | **33½″** | 35″ | 36½″ and 38″ meet the hinge plate at 37¼″. |
+| 3 | none | **45½″** | 47″ and 48½″ | This shelf only moves up **(chosen)**. 44″ is now free too: an earlier version had a hinge plate there. |
 | 4 | 54½″ | **56″** | 57½″ | 60½″ meets the plate at 61¾″. |
 
 **Measured down from the top edge, as the template is marked:**
@@ -67,7 +67,7 @@ Heights are up from the side's bottom edge. The template is measured **down from
 
 Here "low" and "high" mean the shelf's position, so the low hole is the one furthest down the panel. All twelve heights sit on the page's 1½″ grid **(chosen)**, and the down-from-top distances do too. 57½″ is one step past the grid's top hole at 56″.
 
-**How the heights were checked (derived).** A pin of ¼″ puts the shelf's underside ⅛″ above the hole's centre. The shelf is 0.71″ thick **(est.)**. A hinge plate's centre must be at least 1¼″ below the underside or 1¼″ above the shelf's top, the same rule the cabinet's script uses. The plates are at 7″, 25¼″, 43½″ and 61¾″ up from the case's bottom edge. The plates are on the right side only, but the shelf must be level, so both sides get the same heights. The door organizer's rails (39½″ and 50½″ up the door) clear every position.
+**How the heights were checked (derived).** A pin of ¼″ puts the shelf's underside ⅛″ above the hole's centre. The shelf is 0.71″ thick **(est.)**. A hinge plate's centre must be at least 1¼″ below the underside or 1¼″ above the shelf's top, the same rule the cabinet's script uses. The plates are at 7″, 37¼″ and 61¾″ up from the case's bottom edge. There is a door on each side, so both sides have plates, at the same heights. The door organizer's rails (39½″ and 50½″ up the door) clear every position.
 
 **Bin bay.** At 21½″ the bay is about 6.2″ clear above the fixed shelf, against 5¾″ for the bins **(derived)**.
 
@@ -108,7 +108,7 @@ If the fit is wrong, change the bit on the scrap, not on the cabinet sides.
 
 ## Open questions
 
-- **Hinge plate size.** The plate's real height and position are **(est.)**: the script takes them as 2″ tall at 7″, 25¼″, 43½″ and 61¾″. Read your hinges' sheet before you drill the template; a different plate size can change which positions are usable.
+- **Hinge plate size.** The plate's real height and position are **(est.)**: the script takes them as 2″ tall at 7″, 37¼″ and 61¾″. Read your hinges' sheet before you drill the template; a different plate size can change which positions are usable.
 - **Pin shank length.** ⅜″ is a guess **(est.)**; measure your pins.
 - **Plywood thickness.** 0.71″ is a guess **(est.)**; the fences must be lower than it.
 - **Drawing.** `tools/woodworking/closet_cabinet_pin_template_drawings.py` makes it. It reads the plywood thickness, plinth, reveal, hinge heights, pin heights and rail heights from the cabinet's own script, so they can't drift. It asserts that every hole is on the 1½″ grid, that the pin columns are symmetric (so one column serves both rows), that no shelf position meets a hinge plate or a rail, and that the bins fit. It also draws the blade's two positions on the panel. Change a height there and re-run it. This page's tables are still updated by hand.

@@ -175,10 +175,10 @@ for hs in HOLES:
 for q in PLATES:
     px = XP + PLATE_SETBACK * S
     add(f'<rect x="{px - 5:.1f}" y="{Y(q + 1.0):.1f}" width="10" height="{2.0 * S:.1f}" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>')
-add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(PLATES[3]) + 4}" fill="#b02020">hinge plates (est.), right side only</text>')
+add(f'<text class="s" x="{XP + SIDE_D * S + 8}" y="{Y(PLATES[-1]) + 4}" fill="#b02020">hinge plates (est.), both sides</text>')
 for r in RAILS:
     add(f'<line x1="{XP + SIDE_D * S}" y1="{Y(r):.1f}" x2="{XP + SIDE_D * S + 6}" y2="{Y(r):.1f}" stroke="#2060a0" stroke-width="2"/>')
-    add(f'<text class="s" x="{XP + SIDE_D * S + 10}" y="{Y(r) + 4:.1f}" fill="#2060a0">door organizer rail ({r:g}″)</text>')
+    add(f'<text class="s" x="{XP + SIDE_D * S + 10}" y="{Y(r) + 4:.1f}" fill="#2060a0">door organizer rails ({r:g}″)</text>')
 # clear height of each bay at the design positions
 tops = [FIXED_TOP] + [PIN_USE[i] + PIN_R + PLY for i in range(4)]
 unders = [PIN_USE[i] + PIN_R for i in range(4)] + [TOP_UNDER]
@@ -198,7 +198,7 @@ add(f'<circle cx="260" cy="{ly}" r="4" fill="#fff" stroke="#222"/><text class="s
 add(f'<line x1="470" y1="{ly}" x2="500" y2="{ly}" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="{ly + 4}">shelf underside at those positions</text>')
 add(f'<rect x="760" y="{ly - 6}" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="{ly + 4}">hinge plate (2″ tall, est.)</text>')
 add(f'<rect x="900" y="{ly - 6}" width="16" height="12" fill="none" stroke="#2060a0" stroke-dasharray="3 3"/><text class="s" x="922" y="{ly + 4}">blade position</text>')
-add(f'<text class="s" x="40" y="{ly + 22}">Blade holes are 6.5 mm for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>')
+add(f'<text class="s" x="40" y="{ly + 22}">Blade holes are 6.5 mm for a ¼″ bit. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>')
 add('</svg>')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, "w", encoding="utf-8").write("\n".join(o))
