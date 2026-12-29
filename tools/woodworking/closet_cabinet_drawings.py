@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Closet-alcove cabinet: a frameless plywood case and one right-hinged rail-and-panel door on Blum CLIP top BLUMOTION hinges.
+"""Closet-alcove cabinet: a frameless plywood case and a pair of equal rail-and-panel doors on Blum CLIP top BLUMOTION hinges.
 
 Usage: python3 tools/woodworking/closet_cabinet_drawings.py
 Writes public/static/woodworking/closet-cabinet-{plan,front,section,door,hinge,cuts}.svg and the two OptiCutter import files
@@ -10,9 +10,10 @@ Axes: x runs from the left wall (x = 0) to the right; y runs out from the back w
 of the case sits on); z is height above the floor. Heights on the door run up from the door's bottom edge.
 Geometry: the case is a frameless box with a separate plinth. A strip of plywood (the 'filler', blank 2 in,
 scribed to about 1 7/16 in) is Domino'd to the left side's outer face, flush with the case front, and closes the gap
-to the wall. The right side stands 1/8 in from the white unit's panel. One door covers the front edges of both
-sides (full overlay), hinges on the right and leaves the filler showing. Its frame is 3/4 in hardwood with two
-1/4 in plywood panels loose in grooves; 6 x 40 Dominos join the rails to the stiles.
+to the wall. The right side stands 1/8 in from the white unit's panel. Two equal doors meet in the middle with a 1/8 in gap,
+each hinged on its own side (full overlay), and leave the filler showing. The left one hinges beside the wall, so its knob
+decides how far it opens: it is held at STOP_L. Each frame is 3/4 in hardwood with two 1/4 in plywood panels loose in
+grooves; 6 x 40 Dominos join the rails to the stiles.
 Tags: (stated) from the owner, (est.) read off her photo, a retailer snippet or assumed, (chosen) a design
 decision, (derived) worked out from those.
 Cut sizes are the chosen, tape-friendly numbers. The plywood's real thickness is (est.), so whatever depends on it (the
@@ -74,7 +75,9 @@ GAP_R = 0.125           # clear of the white unit's panel (chosen)
 W_I = 25.0              # top, bottom, fixed shelf and nailers: the inside width (chosen by the owner)
 FILLER_BLANK = 2.0      # the filler as cut; its visible width is derived below
 D_C = 11.0              # case depth, back edge to front edge (chosen by the owner)
-DOOR_W = 26.25          # (chosen) the 25 in inside width plus 5/8 in of overlay on each side, 0.1 mm short of the hinge's 16 mm
+DOORS_W = 26.25         # (chosen) both doors and the gap: the 25 in inside width plus 5/8 in of overlay on each side, 0.1 mm short of the hinge's 16 mm
+CENTRE_GAP = 0.125      # between the doors (chosen)
+DOOR_W = (DOORS_W - CENTRE_GAP) / 2         # two equal doors: 13 1/16 in
 DOOR_T = 0.75
 DOOR_GAP = 1 / 16       # door back to the case front edge: the BLUMOTION bumper (est.)
 REVEAL = 0.125          # door to the case top and bottom
@@ -84,8 +87,8 @@ W_PL = 26.0             # plinth rail length (chosen)
 CROSS_L = 6.5           # plinth cross piece length (chosen)
 SHELF_SETBACK = 1.25    # adjustable shelves stop short of the case front so the door organizer clears
 SHELF_W_CLR = 0.125     # shelf width under the interior so it drops onto the pins
-# ---- the door: a hardwood frame with two loose plywood panels (all chosen) -----------------------------------
-STILE_W, TOP_RAIL_W, MID_RAIL_W, BOT_RAIL_W = 3.0, 3.0, 3.0, 5.25
+# ---- each door: a hardwood frame with two loose plywood panels (all chosen) -----------------------------------
+STILE_W, TOP_RAIL_W, MID_RAIL_W, BOT_RAIL_W = 2.5, 3.0, 3.0, 5.25
 OPEN_LO, OPEN_UP = 22.0, 33.0               # panel openings, lower and upper: 2 to 3
 PANEL_T = 0.25
 GROOVE_W, GROOVE_D, PANEL_CLR = 0.25, 0.375, 0.0625     # PANEL_CLR: panel edge to groove bottom, each edge
@@ -95,22 +98,24 @@ DOM_DEPTH_MM = 20.0     # mortise depth in each piece
 DOM_TOP = (0.75, 1.75)          # Domino centres down from the top rail's outside edge
 DOM_MID = (1.0, 2.0)            # up from the mid-rail's lower edge
 DOM_BOT = (0.75, 2.25, 3.75)    # up from the bottom rail's outside edge
-KNOB_X = 1.5            # knob centre from the free edge, i.e. mid-stile; level with the middle of the mid-rail
-HINGES = 4
-HINGE_Z = [6.875, 25.125, 43.375, 61.625]   # cup centres up from the door's bottom edge (chosen): the plates land on 7, 25 1/4, 43 1/2
-                        # and 61 3/4 in up the case side, clear of the shelves; every cup is clear of the rail joints
+KNOB_X = 1.25           # knob centre from the free edge, i.e. mid-stile; level with the middle of the mid-rail
+KNOB_D, KNOB_PROJ = 1.25, 1.0               # (est.)
+STOP_L = 86.0           # the left door is held here so its knob stays off the wall (chosen: Blum's 70T3553 clip)
+HINGES = 3              # on each door (chosen by the owner: 2 or 3)
+HINGE_Z = [6.875, 37.125, 61.625]   # cup centres up from the door's bottom edge (chosen): the plates land on 7, 37 1/4 and 61 3/4 in
+                        # up the case side. The middle one is as near halfway as the mid-rail joint, organizer rails and shelves allow
 JOINT_CLEAR = 0.25      # cup edge to the nearest rail-to-stile joint, at least
 HINGE_END_MAX = 7.0     # Blum's rule of thumb is about 80-100 mm (est.); the rails push these further in
 PLATE_CLEAR = 1.25      # plate centre to the nearest shelf face (est.: the plate is taken as about 2 in tall)
 PIN_HOLES = [15.5 + 1.5 * i for i in range(28)]     # shelf-pin holes up from the side's bottom edge
 PIN_USE = (23.0, 33.5, 45.5, 56.0)                  # the holes that suit the drawn bays
 ORG_RAIL_T, ORG_RAIL_W, PEG_PROUD = 0.375, 1.0, 0.625   # door organizer (chosen)
-ORG_RAIL_L = 23.75      # spans the panel opening and laps 1 3/4 in onto each stile
-ORG_SCREWS = (0.375, 1.125)  # screw positions in from each end
-ORG_PEGS, ORG_PEG_PITCH = 9, 2.25
+ORG_RAIL_L = 10.5       # two on each door: spans the panel opening and laps about 1 1/4 in onto each stile
+ORG_SCREWS = (0.5,)     # screw position in from each end
+ORG_PEGS, ORG_PEG_PITCH = 4, 2.25
 ORG_RAIL_UP = (39.5, 50.5)   # rail centres up from the door's bottom edge (chosen)
 POPLAR_LB_PER_IN3 = 0.0162   # about 28 lb a cubic foot (est.)
-DOOR_LOAD_LB = 5.0      # organizer, belts and ties (est.)
+DOOR_LOAD_LB = 2.5      # organizer, belts and ties, each door (est.)
 WASTE = 1.15
 LB_PER_IN3 = 0.0224     # maple-veneer plywood (est.)
 SHELF_LB = 35.0         # a loaded shelf (est.)
@@ -124,11 +129,12 @@ X_CASE_L = X_CASE_R - W_C                   # the left side's outside face
 FILLER = X_CASE_L                           # visible width of the left filler, after scribing
 SIDE_L = (X_CASE_L, X_CASE_L + PLY)
 SIDE_R = (X_CASE_R - PLY, X_CASE_R)
-OUT_REVEAL = (W_C - DOOR_W) / 2    # the door edge stands this far inside the side's outside face
+OUT_REVEAL = (W_C - DOORS_W) / 2   # the door edge stands this far inside the side's outside face
 OVERLAY = PLY - OUT_REVEAL                  # what the hinges are adjusted to; must stay close to OVERLAY_MM
 H_C = H_TOTAL - PLINTH_H
 DOOR_H = H_C - 2 * REVEAL
-X_D = (X_CASE_L + OUT_REVEAL, X_CASE_L + OUT_REVEAL + DOOR_W)     # free edge, hinge edge
+X_DL = (X_CASE_L + OUT_REVEAL, X_CASE_L + OUT_REVEAL + DOOR_W)    # left door: hinge edge, free edge
+X_DR = (X_DL[1] + CENTRE_GAP, X_DL[1] + CENTRE_GAP + DOOR_W)      # right door: free edge, hinge edge
 RAIL_L = DOOR_W - 2 * STILE_W               # rails are cut to the shoulder: Dominos, no tenons
 Z_MID = (BOT_RAIL_W + OPEN_LO, BOT_RAIL_W + OPEN_LO + MID_RAIL_W)   # up from the door's bottom edge
 Z_TOP = Z_MID[1] + OPEN_UP
@@ -175,13 +181,23 @@ RAILS_Z = [PLINTH_H + REVEAL + z for z in ORG_RAIL_UP]
 
 
 # ---- plan geometry ---------------------------------------------------------------------------------------
-def slab(theta):
-    """The open door's slab in plan (4 corners), hinged on its outer back corner at the right (est.)."""
+def place(side, theta, rel):
+    """Points on a door turned to its place in plan. rel: (from the hinge edge, out from the back face). Pivot: the hinge edge's back corner (est.)."""
     t = math.radians(theta)
     c, s = math.cos(t), math.sin(t)
-    px, py = X_D[1], Y_DOOR_B
-    rel = [(0, 0), (-DOOR_W, 0), (-DOOR_W, DOOR_T), (0, DOOR_T)]
-    return [(px + a * c + b * s, py - a * s + b * c) for a, b in rel]
+    px, k = (X_DL[0], 1) if side == "L" else (X_DR[1], -1)
+    return [(px + k * (a * c - b * s), Y_DOOR_B + a * s + b * c) for a, b in rel]
+
+
+def slab(side, theta):
+    """The open door's slab in plan (4 corners)."""
+    return place(side, theta, [(0, 0), (DOOR_W, 0), (DOOR_W, DOOR_T), (0, DOOR_T)])
+
+
+def knob(side, theta):
+    """The knob in plan, as its bounding box."""
+    a0, a1 = DOOR_W - KNOB_X - KNOB_D / 2, DOOR_W - KNOB_X + KNOB_D / 2
+    return place(side, theta, [(a0, DOOR_T), (a1, DOOR_T), (a1, DOOR_T + KNOB_PROJ), (a0, DOOR_T + KNOB_PROJ)])
 
 
 def overlap(poly, rect, eps=1e-9):
@@ -204,24 +220,37 @@ WALL = (-5.0, 0.0, 0.0, 40.0)
 SWITCH = (0.0, SWITCH_Y - SWITCH_W / 2, SWITCH_PROJ, SWITCH_Y + SWITCH_W / 2)
 CASING = (0.0, CASING_Y, CASING_PROJ, 40.0)
 PANEL = (G, 0.0, G + 6.0, PANEL_FRONT_Y)
-OBST = [("the left wall", WALL), ("the switch plate", SWITCH), ("the door casing", CASING), ("the white unit's panel", PANEL)]
+OBST = {"L": [("the left wall", WALL), ("the switch plate", SWITCH), ("the door casing", CASING)],
+        "R": [("the white unit's panel", PANEL)]}
 
 
-def free_angle(limit=HINGE_OPEN):
+def first_hit(side, angle, with_knob=True):
+    for nm, rc in OBST[side]:
+        if overlap(slab(side, angle), rc):
+            return f"the door meets {nm}"
+        if with_knob and overlap(knob(side, angle), rc):
+            return f"the knob meets {nm}"
+    return None
+
+
+def free_angle(side, with_knob=True, limit=HINGE_OPEN):
     a = 0.0
     while a + 0.1 <= limit + 1e-9:
-        if any(overlap(slab(a + 0.1), r) for _, r in OBST):
+        if first_hit(side, a + 0.1, with_knob):
             return round(a, 1)
         a += 0.1
     return limit
 
 
-THETA = free_angle()
-D90, D110 = slab(90.0), slab(HINGE_OPEN)
+THETA_L, THETA_L_BARE, THETA_R = free_angle("L"), free_angle("L", False), free_angle("R")
+HIT_L = first_hit("L", THETA_L + 0.1)
+KNOB_WALL = min(p[0] for p in knob("L", STOP_L))                              # knob to the left wall with the left door at its stop
+CASING_CLEAR = place("L", STOP_L, [(DOOR_W, DOOR_T)])[0][0] - CASING_PROJ     # the left door's free front corner to the casing's face, at its stop
+D90, D110 = slab("R", 90.0), slab("R", HINGE_OPEN)
 PANEL_CLEAR = min(p[1] for p in D110) - PANEL_FRONT_Y
-LEFTMOST = min(p[0] for a in range(int(HINGE_OPEN) + 1) for p in slab(a))     # nearest the door gets to the left wall
-OVER_90, OVER_110 = (max(p[0] for p in q) - G for q in (D90, D110))           # how far it stands in front of the white unit
-REACH = max(p[1] for a in range(int(HINGE_OPEN) + 1) for p in slab(a))        # furthest out from the back wall
+OVER_90, OVER_110 = (max(p[0] for p in q) - G for q in (D90, D110))           # how far the right door stands in front of the white unit
+REACH = max(p[1] for sd, top in (("L", STOP_L), ("R", HINGE_OPEN)) for a in range(int(top) + 1) for p in slab(sd, a) + knob(sd, a))   # furthest out, knobs included
+OPEN_W = X_DR[1] - max(p[0] for p in slab("L", STOP_L))                       # clear width between the doors, left at its stop, right at 90 or more
 
 # ---- weights and loads (est.) -------------------------------------------------------------------------
 PLY_PARTS = [
@@ -231,37 +260,39 @@ PLY_PARTS = [
     ("Plinth rail", 2, PL_H, W_PL), ("Plinth cross piece", 3, PL_H, CROSS_L),
 ]
 PLY_AREA = sum(q * a * b for _, q, a, b in PLY_PARTS)
-HARDWOOD = [("Door stile", 2, STILE_W, DOOR_H), ("Door top rail", 1, TOP_RAIL_W, RAIL_L),
-            ("Door mid-rail", 1, MID_RAIL_W, RAIL_L), ("Door bottom rail", 1, BOT_RAIL_W, RAIL_L)]
+HARDWOOD = [("Door stile", 4, STILE_W, DOOR_H), ("Door top rail", 2, TOP_RAIL_W, RAIL_L),
+            ("Door mid-rail", 2, MID_RAIL_W, RAIL_L), ("Door bottom rail", 2, BOT_RAIL_W, RAIL_L)]
+BOARD_W, BOARD_L, N_BOARDS = 7.0, 96.0, 2   # the boards to buy, surfaced two sides
 HW_AREA = sum(q * a * b for _, q, a, b in HARDWOOD)
 BOARD_FT = HW_AREA / 144.0                  # as 4/4 stock, before waste
-FRAME_LB = HW_AREA * DOOR_T * POPLAR_LB_PER_IN3
+FRAME_LB = HW_AREA / 2 * DOOR_T * POPLAR_LB_PER_IN3      # each door
 PANELS_LB = PANEL_W * (PANEL_LO + PANEL_UP) * PANEL_T * LB_PER_IN3
 DOOR_LB = FRAME_LB + PANELS_LB
 DOOR_KG, DOOR_KG_LOADED = DOOR_LB * 0.4536, (DOOR_LB + DOOR_LOAD_LB) * 0.4536
-N_DOMINOS = 2 * (len(DOM_TOP) + len(DOM_MID) + len(DOM_BOT))
+N_DOMINOS = 2 * 2 * (len(DOM_TOP) + len(DOM_MID) + len(DOM_BOT))
 BODY_LB = (PLY_AREA * PLY + BACK_W * BACK_H * BACK_T) * LB_PER_IN3
-CASE_LB = BODY_LB + DOOR_LB
+CASE_LB = BODY_LB + 2 * DOOR_LB
 LOADED_LB = CASE_LB + N_SHELVES * SHELF_LB
 CG_Y = 5.0
 TIP_FORCE_60 = CASE_LB * (PL_Y1 - CG_Y) / 60.0
 DOOR_ARM = Y_DOOR_B + DOOR_W / 2 - PL_Y1     # the open door's centre, this far in front of the plinth's front edge
-TIP_FORCE_60_OPEN = (BODY_LB * (PL_Y1 - CG_Y) - DOOR_LB * DOOR_ARM) / 60.0
+TIP_FORCE_60_OPEN = (BODY_LB * (PL_Y1 - CG_Y) - 2 * DOOR_LB * DOOR_ARM) / 60.0
 EDGE_BAND_IN = 2 * H_C + 3 * W_I + 4 * SHELF_ADJ_W   # the sides' front edges, top/bottom/fixed shelf fronts, shelf fronts
 SHELF_SAG = 5 * (SHELF_LB / SHELF_ADJ_W) * SHELF_ADJ_W ** 4 / (384 * 1.2e6 * (SHELF_ADJ_D * PLY ** 3 / 12))
 
 # ---- assertions ------------------------------------------------------------------------------------------
 assert abs(PLINTH_H + H_C - H_TOTAL) < 1e-9, "heights must sum to 72 in"
 assert Y_DOOR_F <= D_MAX + 1e-9, f"case + door is {Y_DOOR_F:.4f} in deep, over {D_MAX} in"
-assert abs(DOOR_W + 2 * OUT_REVEAL - W_C) < 1e-9, "door plus reveals equal the case width"
-assert X_D[0] > FILLER, "the door leaves the filler showing"
+assert abs(2 * DOOR_W + CENTRE_GAP + 2 * OUT_REVEAL - W_C) < 1e-9 and abs(X_CASE_R - OUT_REVEAL - X_DR[1]) < 1e-9, "doors, gap and reveals equal the case width"
+assert X_DL[0] > FILLER, "the doors leave the filler showing"
 assert abs(BOT_RAIL_W + OPEN_LO + MID_RAIL_W + OPEN_UP + TOP_RAIL_W - DOOR_H) < 1e-9, "rails and openings must sum to the door height"
-assert OPEN_LO < OPEN_UP and TOP_RAIL_W == STILE_W and BOT_RAIL_W > TOP_RAIL_W, "shorter panel and heavier rail at the bottom"
+assert OPEN_LO < OPEN_UP and TOP_RAIL_W >= STILE_W and BOT_RAIL_W > TOP_RAIL_W, "shorter panel and heavier rail at the bottom"
 # the groove, the Dominos and the hinge cups inside the 3/4 in frame
 MM = 1 / 25.4
 CUP_IN = (CUP_EDGE_MM + CUP_D_MM / 2) * MM                  # the cup's inner edge, from the hinge edge
 MORT_IN = STILE_W - DOM_DEPTH_MM * MM                       # how close a stile mortise comes to the hinge edge
-assert MORT_IN - CUP_IN >= 0.375 and STILE_W - GROOVE_D - CUP_IN >= 0.5, "a cup reaches a mortise or the panel groove"
+assert MORT_IN - CUP_IN >= 0.125 and STILE_W - GROOVE_D - CUP_IN >= 0.5, "a cup reaches a mortise or the panel groove"   # the cups are also clear of every rail in height, below
+assert RAIL_L - 2 * DOM_DEPTH_MM * MM >= 3.0, "the Dominos from a rail's two ends come too close"
 assert (DOOR_T - DOM_T_MM * MM) / 2 >= 0.25 and 2 * DOM_DEPTH_MM >= DOM_L_MM, "Domino in the 3/4 in stock"
 assert GROOVE_STOP >= GROOVE_D - PANEL_CLR + GROOVE_W / 2, "square panel corners must clear the round groove ends"
 for nm, w, cs, grooved in (("top", TOP_RAIL_W, DOM_TOP, 1), ("mid", MID_RAIL_W, DOM_MID, 2), ("bottom", BOT_RAIL_W, DOM_BOT, 1)):
@@ -291,8 +322,10 @@ assert all(OPENINGS[1][0] + 1 < z < OPENINGS[1][1] - 1 for z in ORG_RAIL_UP), "o
 assert ORG_GAP - ORG_PROJ >= 0.25, "organizer fouls the shelf fronts"
 for z in RAILS_Z:
     assert all(not (s0 - 0.5 < z < s1 + 0.5) for s0, s1 in SHELVES), "an organizer rail sits on a shelf"
-assert THETA >= HINGE_OPEN - 1e-9, f"the door stops at {THETA}"
-assert LEFTMOST >= X_D[0] - 1e-9 and LEFTMOST - max(SWITCH_PROJ, CASING_PROJ) > 0.5, "the free edge comes too close to the left wall's switch or casing"
+assert THETA_R >= HINGE_OPEN - 1e-9, f"the right door stops at {THETA_R}"
+assert STOP_L <= THETA_L - 2.0, f"the left door is free only to {THETA_L}: {HIT_L}"
+assert KNOB_WALL >= 0.5 and CASING_CLEAR >= 0.5, "at its stop the left door is too close to the wall or the casing"
+assert OPEN_W >= SHELF_ADJ_W, "a shelf must pass between the open doors"
 assert PANEL_CLEAR > 0.5, "the door at 110 deg is too close to the white unit's panel"
 SW_NEAR_CENTRED = SWITCH_Y - SWITCH_W / 2
 SW_CLEAR_CENTRED = SW_NEAR_CENTRED - Y_DOOR_F
@@ -314,9 +347,9 @@ for z in HINGE_Z:
     assert all(abs(zf - r) >= ORG_RAIL_W / 2 + CUP_D_MM / 25.4 / 2 + 0.25 for r in RAILS_Z), "an organizer rail meets a hinge cup"
 HINGE_GAPS = [b - a for a, b in zip(HINGE_Z, HINGE_Z[1:])]
 HINGE_SPAN = HINGE_Z[-1] - HINGE_Z[0]
-assert max(HINGE_GAPS) <= 22.0 and HINGE_SPAN >= 2 * DOOR_W, "hinge spacing: top to bottom at least twice the door's width, no gap over 22 in"
+assert max(HINGE_GAPS) <= 32.0 and HINGE_SPAN >= 2 * DOOR_W, "hinge spacing: top to bottom at least twice the door's width, no gap over 32 in"
 assert DOOR_LB / HINGES <= 4.0, "over 4 lb a hinge"
-assert 6.0 <= DOOR_KG and DOOR_KG_LOADED <= 12.0, "outside Blum's 3-hinge weight band (one is added for the height)"
+assert DOOR_KG_LOADED <= 6.0, "outside Blum's 2-hinge weight band (one is added for the height)"
 assert abs(CUP_D_MM / 25.4 - 1.378) < 0.001
 
 CUTS = [
@@ -330,32 +363,38 @@ CUTS = [
     ("Plinth rail", 2, "¾″ ply", PL_H, W_PL, "⅛″ short so it can be shimmed"),
     ("Plinth cross piece", 3, "¾″ ply", PL_H, CROSS_L, ""),
     ("Back", 1, "¼″ ply", BACK_W, BACK_H, "sits in the rabbets; flush with the sides' back edges"),
-    ("Door panel, upper", 1, "¼″ ply", PANEL_W, PANEL_UP, "loose in the grooves"),
-    ("Door panel, lower", 1, "¼″ ply", PANEL_W, PANEL_LO, "loose in the grooves"),
-    ("Door stile", 2, "¾″ poplar", STILE_W, DOOR_H, "stopped groove on the inside edge; four 35 mm cups in the right one"),
-    ("Door top rail", 1, "¾″ poplar", TOP_RAIL_W, RAIL_L, "finished length; 2 Dominos each end"),
-    ("Door mid-rail", 1, "¾″ poplar", MID_RAIL_W, RAIL_L, "finished length; grooved both edges; 2 Dominos each end"),
-    ("Door bottom rail", 1, "¾″ poplar", BOT_RAIL_W, RAIL_L, "finished length; 3 Dominos each end"),
-    ("Organizer rail", 2, "⅜″ hardwood", ORG_RAIL_W, ORG_RAIL_L, f"{ORG_PEGS} pegs each, ¼″ dowel glued in"),
+    ("Door panel, upper", 2, "¼″ ply", PANEL_W, PANEL_UP, "loose in the grooves"),
+    ("Door panel, lower", 2, "¼″ ply", PANEL_W, PANEL_LO, "loose in the grooves"),
+    ("Door stile", 4, "¾″ poplar", STILE_W, DOOR_H, "stopped groove on the inside edge; three 35 mm cups in each hinge stile"),
+    ("Door top rail", 2, "¾″ poplar", TOP_RAIL_W, RAIL_L, "finished length; 2 Dominos each end"),
+    ("Door mid-rail", 2, "¾″ poplar", MID_RAIL_W, RAIL_L, "finished length; grooved both edges; 2 Dominos each end"),
+    ("Door bottom rail", 2, "¾″ poplar", BOT_RAIL_W, RAIL_L, "finished length; 3 Dominos each end"),
+    ("Organizer rail", 4, "⅜″ hardwood", ORG_RAIL_W, ORG_RAIL_L, f"{ORG_PEGS} pegs each, ¼″ dowel glued in"),
 ]
 BOM = [
     ("¾″ maple-veneer plywood, 4 × 8 sheet", 1, 90.00),
-    ("¼″ plywood, 4 × 8 sheet (the back and both door panels)", 1, 38.00),
-    ("4/4 poplar for the door frame, board feet", 6, 7.00),
-    ("Dominos: 6 × 40 for the door (14), 4 × 20 for the case (about 24)", 38, 0.25),
+    ("¼″ plywood, 4 × 8 sheet (the back and the four door panels)", 1, 38.00),
+    ("4/4 poplar for the door frames, board feet (two 7″ × 8′ boards are 9.3)", 10, 7.00),
+    ("Dominos: 6 × 40 for the doors (28), 4 × 20 for the case (about 24)", 52, 0.25),
     ("¼″ dowel and ⅜″ × 1″ hardwood strip for the organizer rails", 1, 10.00),
     ("¾″ iron-on edge banding, 50 ft roll (about 26 ft used)", 1, 14.00),
     ("¼″ shelf pins", 20, 0.35),
     ("#8 × 3″ structural screws (case to studs)", 8, 0.80),
     ("#8 × 1¼″ wood screws (plinth, nailers, filler)", 40, 0.12),
     ("#6 × 1″ pan-head screws (organizer rails)", 8, 0.12),
-    ("Knob, about 1¼″", 1, 6.00),
+    ("Knob, about 1¼″", 2, 6.00),
+    ("Blum 70T3553 86° opening-angle stops, left door", 2, 2.00),
+    ("Self-adhesive felt bumpers", 1, 5.00),
     ("Stain-blocking primer, quart", 1, 17.00),
     ("White paint to match, quart", 1, 28.00),
     ("Glue, sandpaper, rags", 1, 14.00),
 ]
 BOM_TOTAL = sum(q * c for _, q, c in BOM)
-assert BOARD_FT * WASTE <= 6.0 and N_DOMINOS == 14 and EDGE_BAND_IN / 12 <= 45, "update the bill of materials"
+assert BOARD_FT * WASTE <= N_BOARDS * BOARD_W * BOARD_L / 144 <= 10.0 and N_DOMINOS == 28 and EDGE_BAND_IN / 12 <= 45, "update the bill of materials"
+
+# the poplar: two stiles side by side in each board, then the rails crosswise in pairs after them
+assert 2 * STILE_W + 0.25 <= BOARD_W and 2 * TOP_RAIL_W + 0.25 <= BOARD_W and BOT_RAIL_W <= BOARD_W
+assert DOOR_H + 3 * (RAIL_L + 0.25) + 0.5 <= BOARD_L, "a board must hold two stiles and three rows of rails"
 
 EXTRA = """<style>
   .grey{fill:#d6d6d6;stroke:#666;stroke-width:1.2}
@@ -378,8 +417,8 @@ EXTRA = """<style>
 </style>"""
 
 
-def draw_door(d, x0, yb, knob=True):
-    """The door's front (or back) elevation: x0 is its left edge, yb its bottom edge in drawing inches (y down)."""
+def draw_door(d, x0, yb, knob_at="left"):
+    """One door's front (or back) elevation; knob_at is 'left', 'right' or None. x0 is its left edge, yb its bottom edge in drawing inches (y down)."""
     d.rect(x0, yb - DOOR_H, x0 + DOOR_W, yb, "door")
     a, b = x0 + STILE_W, x0 + DOOR_W - STILE_W
     for lo, hi in OPENINGS:
@@ -390,16 +429,17 @@ def draw_door(d, x0, yb, knob=True):
         d.line(a, yb - z, b, yb - z, "shade")
     for x in (a, b):
         d.add(f'<line x1="{d.x(x):.1f}" y1="{d.y(yb - DOOR_H):.1f}" x2="{d.x(x):.1f}" y2="{d.y(yb):.1f}" stroke="#4a3320" stroke-width="1.1"/>')
-    if knob:
-        d.add(f'<circle class="knob" cx="{d.x(x0 + KNOB_X):.1f}" cy="{d.y(yb - sum(Z_MID) / 2):.1f}" r="{0.625 * d.s:.1f}"/>')
+    if knob_at:
+        kx = x0 + (KNOB_X if knob_at == "left" else DOOR_W - KNOB_X)
+        d.add(f'<circle class="knob" cx="{d.x(kx):.1f}" cy="{d.y(yb - sum(Z_MID) / 2):.1f}" r="{KNOB_D / 2 * d.s:.1f}"/>')
 
 
 def plan():
-    s = 20
-    xmax, ymax = 42.0, 40.0
-    d = Drawing(int((xmax + 4) * s), int((ymax + 11) * s), 50, 80, s=s)
-    d.text(d.w / 2, 26, "Plan: the cabinet, its door and what it swings past (seen from above)", "h")
-    d.text(d.w / 2, 46, "back wall at the top, the room below; door solid when closed, dashed when open", "n")
+    s = 22
+    xmax, ymax = 40.0, 29.0
+    d = Drawing(int((xmax + 1.5) * s) + 190, int((ymax + 11) * s), 190, 80, s=s)
+    d.text(d.w / 2, 26, "Plan: the cabinet, its doors and what they swing past (seen from above)", "h")
+    d.text(d.w / 2, 46, "back wall at the top, the room below; doors solid when closed, dashed when open", "n")
     d.rect(-1.0, -1.0, xmax, 0, "grey")
     d.rect(-1.0, 0, 0, ymax, "grey")
     d.text(d.x(-0.5) - 6, d.y(ymax) + 18, "left wall", "n", "start")
@@ -407,8 +447,9 @@ def plan():
     d.rect(0, 0, xmax, BASEBOARD_T, "wood")
     d.rect(*SWITCH, "sw")
     d.rect(CASING[0], CASING[1], CASING[2], ymax, "wood")
-    d.text(d.x(BASEBOARD_T) + 8, d.y(SWITCH_Y + 2.6) + 4, f"switch plate, {SWITCH_Y:g}″ out (centre)", "n", "start")
-    d.text(d.x(CASING_PROJ) + 8, d.y(CASING_Y + 9.0), f"casing from {CASING_Y:g}″ out", "n", "start")
+    d.text(d.x(-1.0) - 8, d.y(SWITCH_Y), "switch plate,", "n", "end")
+    d.text(d.x(-1.0) - 8, d.y(SWITCH_Y) + 14, f"{SWITCH_Y:g}″ out (centre)", "n", "end")
+    d.text(d.x(-1.0) - 8, d.y(CASING_Y + 1.5), f"casing from {CASING_Y:g}″ out", "n", "end")
     d.rect(G, 0, G + 12.0, PANEL_FRONT_Y, "white")
     d.text(d.x(G + 6.0), d.y(PANEL_FRONT_Y / 2), "white unit", "n")
     d.text(d.x(G + 6.0), d.y(PANEL_FRONT_Y / 2) + 14, f"panel front {PANEL_FRONT_Y:g}″ out", "n")
@@ -419,25 +460,30 @@ def plan():
     d.text(d.x(SIDE_L[1] + 1.0), d.y(3.0), "case interior (shelves)", "n", "start")
     d.leader(d.x(FILLER / 2), d.y(D_C - PLY / 2), d.x(SIDE_L[1] + 1.0), d.y(D_C - 2.4), f"filler, {frac(FILLER)} showing")
     pm = (Y_DOOR_B + Y_DOOR_F) / 2
-    d.rect(X_D[0] + STILE_W - GROOVE_D + PANEL_CLR, pm - PANEL_T / 2, X_D[1] - STILE_W + GROOVE_D - PANEL_CLR, pm + PANEL_T / 2, "panel")
-    d.rect(X_D[0], Y_DOOR_B, X_D[0] + STILE_W, Y_DOOR_F, "door")
-    d.rect(X_D[1] - STILE_W, Y_DOOR_B, X_D[1], Y_DOOR_F, "door")
-    for a in (45.0, 90.0, HINGE_OPEN):
-        d.poly(slab(a), "doorg")
-        t = math.radians(a)
-        d.text(d.x(X_D[1] - (DOOR_W + 1.3) * math.cos(t)), d.y(Y_DOOR_B + (DOOR_W + 1.3) * math.sin(t)) + 4, f"{a:.0f}°", "n")
-    q = math.radians(HINGE_OPEN)
-    d.add(f'<path class="arc" d="M{d.x(X_D[0]):.1f},{d.y(Y_DOOR_B):.1f} A{DOOR_W * s:.1f},{DOOR_W * s:.1f} 0 0 0 '
-          f'{d.x(X_D[1] - DOOR_W * math.cos(q)):.1f},{d.y(Y_DOOR_B + DOOR_W * math.sin(q)):.1f}"/>')
-    d.text(d.x(X_D[1] - 1.2), d.y(Y_DOOR_B + 17.0), f"opens the full {HINGE_OPEN:.0f}°, clear of the panel", "ok", "end")
-    d.text(d.x(X_D[1] - 1.2), d.y(Y_DOOR_B + 17.0) + 16, "and away from the switch and casing", "ok", "end")
-    d.dim_h(X_D[0], X_D[1], d.y(Y_DOOR_F + 1.3), f"one door, {frac(DOOR_W)}, hinged on the right", d.y(Y_DOOR_F), below=True)
-    d.dim_v(0, Y_DOOR_F, d.x(xmax - 0.4), f"{frac(Y_DOOR_F)} to the door front (limit {D_MAX:g}″)", d.x(X_D[1]), left=True)
+    for side, (x0, x1) in (("L", X_DL), ("R", X_DR)):
+        d.rect(x0 + STILE_W - GROOVE_D + PANEL_CLR, pm - PANEL_T / 2, x1 - STILE_W + GROOVE_D - PANEL_CLR, pm + PANEL_T / 2, "panel")
+        d.rect(x0, Y_DOOR_B, x0 + STILE_W, Y_DOOR_F, "door")
+        d.rect(x1 - STILE_W, Y_DOOR_B, x1, Y_DOOR_F, "door")
+        d.poly(knob(side, 0.0), "knob")
+        last = STOP_L if side == "L" else HINGE_OPEN
+        for a in (45.0, last) if side == "L" else (45.0, 90.0, last):
+            d.poly(slab(side, a), "doorg")
+            d.poly(knob(side, a), "doorg")
+            (tx, ty), = place(side, a, [(DOOR_W + 1.0, DOOR_T / 2)])
+            d.text(d.x(tx), d.y(ty) + 4, f"{a:.0f}°", "n")
+        (ax, ay), (bx, by) = place(side, 0.0, [(DOOR_W, 0)])[0], place(side, last, [(DOOR_W, 0)])[0]
+        d.add(f'<path class="arc" d="M{d.x(ax):.1f},{d.y(ay):.1f} A{DOOR_W * s:.1f},{DOOR_W * s:.1f} 0 0 {1 if side == "L" else 0} {d.x(bx):.1f},{d.y(by):.1f}"/>')
+    xm = d.x((X_DL[1] + X_DR[0]) / 2)
+    d.text(xm, d.y(26.0), f"left door: held at {STOP_L:.0f}° (its knob would meet the wall at {THETA_L:.0f}°)", "warn")
+    d.text(xm, d.y(26.0) + 17, f"right door: opens the full {HINGE_OPEN:.0f}°, clear of the panel", "ok")
+    d.dim_h(*X_DL, d.y(Y_DOOR_F + 2.0), f"{frac(DOOR_W)}", d.y(Y_DOOR_F), below=True)
+    d.dim_h(*X_DR, d.y(Y_DOOR_F + 2.0), f"{frac(DOOR_W)}", d.y(Y_DOOR_F), below=True)
+    d.dim_v(0, Y_DOOR_F, d.x(xmax - 0.4), f"{frac(Y_DOOR_F)} to the door fronts (limit {D_MAX:g}″)", d.x(X_DR[1]), left=True)
     d.dim_h(0, G, d.y(ymax + 2.6), f"gap {G:g}″ at the back: filler {frac(FILLER)} + case {frac(W_C)} + ⅛″", d.y(ymax))
-    d.text(d.w / 2, d.h - 62, f"Door front to the switch plate: {SW_CLEAR_CENTRED:.2f}″ if the plate is centred on 14″, {SW_CLEAR_EDGE:.2f}″ if 14″ is its near edge.", "n")
-    d.text(d.w / 2, d.h - 44, f"At {HINGE_OPEN:.0f}° the door clears the panel by {PANEL_CLEAR:.2f}″ and stands in front of the first {OVER_110:.1f}″ of the white unit; at 90°, {OVER_90:.2f}″.", "n")
-    d.text(d.w / 2, d.h - 26, f"It sweeps out to {REACH:.1f}″ from the back wall. The pivot point is (est.).", "n")
-    d.save(os.path.join(OUT, "closet-cabinet-plan.svg"), "Plan of the closet alcove cabinet with the door's swing", EXTRA)
+    d.text(d.w / 2, d.h - 62, f"Door fronts to the switch plate: {SW_CLEAR_CENTRED:.2f}″ if the plate is centred on 14″, {SW_CLEAR_EDGE:.2f}″ if 14″ is its near edge.", "n")
+    d.text(d.w / 2, d.h - 44, f"At {STOP_L:.0f}° the left knob is {KNOB_WALL:.2f}″ off the wall. At {HINGE_OPEN:.0f}° the right door clears the panel by {PANEL_CLEAR:.2f}″ and covers the first {OVER_110:.1f}″ of the white unit; at 90°, {OVER_90:.2f}″.", "n")
+    d.text(d.w / 2, d.h - 26, f"The doors sweep out to {REACH:.1f}″ from the back wall, knobs included. The pivot points and the knobs' size are (est.).", "n")
+    d.save(os.path.join(OUT, "closet-cabinet-plan.svg"), "Plan of the closet alcove cabinet with the doors' swing", EXTRA)
 
 
 def V(z):
@@ -447,17 +493,19 @@ def V(z):
 def front():
     s = 8.5
     d = Drawing(int(2 * (G + 11) * s) + 120, int(H_TOTAL * s) + 160, 70, 60, s=s)
-    d.text(d.w / 2, 24, "Front: door closed (left), door off to show the inside (right)", "h")
+    d.text(d.w / 2, 24, "Front: doors closed (left), doors off to show the inside (right)", "h")
     for k, ox in enumerate((0.0, G + 10.0)):
         d.rect(PL_X0 + ox, V(PLINTH_H), PL_X1 + ox, V(0), "spacer")
         d.rect(X_CASE_L + ox, V(H_TOTAL), X_CASE_R + ox, V(PLINTH_H), "case" if k == 1 else "ply")
         d.rect(0 + ox, V(H_TOTAL), FILLER + ox, V(PLINTH_H), "fill")
         if k == 0:
-            draw_door(d, X_D[0], V(PLINTH_H + REVEAL))
+            draw_door(d, X_DL[0], V(PLINTH_H + REVEAL), "right")
+            draw_door(d, X_DR[0], V(PLINTH_H + REVEAL), "left")
             d.dim_v(V(H_TOTAL), V(PLINTH_H), d.x(-3.0), f"case {frac(H_C)}", d.x(0))
             d.dim_v(V(PLINTH_H), V(0), d.x(-3.0), f"plinth {frac(PLINTH_H)}", d.x(0))
-            d.dim_v(V(PLINTH_H + REVEAL + DOOR_H), V(PLINTH_H + REVEAL), d.x(G + 2.0), f"door {frac(DOOR_H)}, hinged this side", d.x(X_D[1]), left=False)
-            d.dim_h(X_D[0], X_D[1], d.y(V(0)) + 24, f"door {frac(DOOR_W)}", d.y(V(PLINTH_H)), below=True)
+            d.dim_v(V(PLINTH_H + REVEAL + DOOR_H), V(PLINTH_H + REVEAL), d.x(G + 2.0), f"doors {frac(DOOR_H)}", d.x(X_DR[1]), left=False)
+            for x0, x1 in (X_DL, X_DR):
+                d.dim_h(x0, x1, d.y(V(0)) + 24, f"{frac(DOOR_W)}", d.y(V(PLINTH_H)), below=True)
             d.dim_h(0, G, d.y(V(0)) + 54, f"{frac(G)} gap: filler {frac(FILLER)} + case {frac(W_C)} + ⅛″ to the panel", d.y(V(PLINTH_H)), below=True)
         else:
             d.rect(SIDE_L[1] + ox, V(PLINTH_H + PLY), SIDE_R[0] + ox, V(PLINTH_H), "ply")
@@ -534,11 +582,11 @@ def section():
 def hinge():
     s = 6.0
     d = Drawing(1060, int(DOOR_H * s) + 150, 60, 76, s=s)
-    d.text(d.w / 2, 24, "Hinge boring: the door seen from the back, so the hinge edge is at the left", "h")
-    draw_door(d, 0, DOOR_H, knob=False)
+    d.text(d.w / 2, 24, "Hinge boring: the right door from the back, hinge edge at the left; the left door is its mirror image", "h")
+    draw_door(d, 0, DOOR_H, None)
     for z in ORG_RAIL_UP:
         d.rect(ORG_X0, DOOR_H - z - ORG_RAIL_W / 2, ORG_X0 + ORG_RAIL_L, DOOR_H - z + ORG_RAIL_W / 2, "wood")
-        d.text(d.x(DOOR_W / 2), d.y(DOOR_H - z + ORG_RAIL_W / 2) + 14, f"rail centre {frac(z)} up", "n")
+        d.text(d.x(DOOR_W) + 44, d.y(DOOR_H - z) + 4, f"organizer rail centre {frac(z)} up", "n", "start")
     inch = CUP_D_MM / 25.4
     cx = CUP_EDGE_MM / 25.4
     for z in HINGE_Z:
@@ -560,45 +608,50 @@ def hinge():
     d.text(bx, Y(5.8), f"leaves {DOOR_T - BORE_MM / 25.4:.2f}″ of the ¾″ stile; Blum's minimum door is 16 mm (⅝″)", "n", "start")
     d.text(bx, Y(6.7), f"edge of the hole to the door edge: {mm(TAB_MM)} (Blum allows 3 to 6 mm) (est.)", "n", "start")
     d.text(bx, Y(8.1), f"Plates: 0 mm cruciform plate, screw line {mm(PLATE_SETBACK_MM)}", "n", "start")
-    d.text(bx, Y(9.0), "back from the case's front edge, level with its cup (est.).", "n", "start")
-    d.text(bx, Y(10.4), "Plate heights up the case side, from the case's bottom edge", "n", "start")
-    d.text(bx, Y(11.3), f"({frac(PLINTH_H)} above the floor); door sits ⅛″ higher:", "n", "start")
+    d.text(bx, Y(9.0), "back from the case's front edge, level with its cup (est.), on both sides.", "n", "start")
+    d.text(bx, Y(10.4), "Plate heights up both case sides, from the case's bottom edge", "n", "start")
+    d.text(bx, Y(11.3), f"({frac(PLINTH_H)} above the floor); the doors sit ⅛″ higher:", "n", "start")
     for i, z in enumerate(HINGE_Z):
         d.text(bx, Y(12.4 + i * 0.95), f"hinge {i + 1}: {frac(z + REVEAL)}", "n", "start")
     d.text(bx, Y(16.8), f"The cup stops {MORT_IN - CUP_IN:.2f}″ short of the Domino mortises and {STILE_W - GROOVE_D - CUP_IN:.2f}″ short", "n", "start")
     d.text(bx, Y(17.7), "of the panel groove, and no cup is beside a rail joint.", "n", "start")
     d.text(bx, Y(19.2), "Every hinge figure here is (est.) until read from her hinge sheet.", "warn", "start")
-    d.save(os.path.join(OUT, "closet-cabinet-hinge.svg"), "Hinge boring detail for the closet alcove cabinet door", EXTRA)
+    d.save(os.path.join(OUT, "closet-cabinet-hinge.svg"), "Hinge boring detail for the closet alcove cabinet doors", EXTRA)
 
 
 def door():
     s = 9.0
     d = Drawing(1000, int(DOOR_H * s) + 170, 150, 90, s=s)
-    d.text(d.w / 2, 24, "The door from the front: ¾″ poplar frame, two ¼″ plywood panels", "h")
-    draw_door(d, 0, DOOR_H)
+    d.text(d.w / 2, 24, "The doors from the front: each a ¾″ poplar frame with two ¼″ plywood panels", "h")
+    xr = DOOR_W + CENTRE_GAP
+    draw_door(d, 0, DOOR_H, "right")
+    draw_door(d, xr, DOOR_H, "left")
     top, bot = d.y(0), d.y(DOOR_H)
-    d.dim_h(0, DOOR_W, top - 36, frac(DOOR_W), top - 2)
-    d.dim_h(STILE_W, DOOR_W - STILE_W, top - 12, f"rails {frac(RAIL_L)}", top - 2)
+    for x0 in (0, xr):
+        d.dim_h(x0, x0 + DOOR_W, top - 36, frac(DOOR_W), top - 2)
+        d.dim_h(x0 + STILE_W, x0 + DOOR_W - STILE_W, top - 12, f"{frac(RAIL_L)}", top - 2)
     d.dim_h_small(0, STILE_W, bot + 22, f"stiles {frac(STILE_W)}", bot + 2)
+    d.text(d.x(xr) + 10, bot + 26, f"{frac(CENTRE_GAP)} between the doors", "n", "start")
     d.dim_v(0, DOOR_H, d.x(0) - 76, frac(DOOR_H), d.x(0) - 2)
     marks = [(0, BOT_RAIL_W), OPENINGS[0], Z_MID, OPENINGS[1], (Z_TOP, DOOR_H)]
     for lo, hi in marks:
         d.dim_v_text(DOOR_H - hi, DOOR_H - lo, d.x(0) - 16, frac(hi - lo), d.x(0) - 2, side="left")
     for (lo, hi), h in zip(OPENINGS, (PANEL_LO, PANEL_UP)):
-        d.text(d.x(DOOR_W / 2), d.y(DOOR_H - (lo + hi) / 2) - 4, f"panel {frac(PANEL_W)} × {frac(h)}", "t")
-        d.text(d.x(DOOR_W / 2), d.y(DOOR_H - (lo + hi) / 2) + 13, f"opening {frac(RAIL_L)} × {frac(hi - lo)}", "n")
-    cx = DOOR_W - CUP_EDGE_MM * MM
+        for x0, lines in ((0, ("panel", f"{frac(PANEL_W)} ×", frac(h))), (xr, ("opening", f"{frac(RAIL_L)} ×", frac(hi - lo)))):
+            for i, line in enumerate(lines):
+                d.text(d.x(x0 + DOOR_W / 2), d.y(DOOR_H - (lo + hi) / 2) - 10 + 15 * i, line, "n")
     for z in HINGE_Z:
-        d.add(f'<circle class="hole" cx="{d.x(cx):.1f}" cy="{d.y(DOOR_H - z):.1f}" r="{CUP_D_MM * MM / 2 * s:.1f}"/>')
-        d.leader(d.x(cx) + 7, d.y(DOOR_H - z), d.x(DOOR_W) + 22, d.y(DOOR_H - z), f"cup {frac(z)} up")
-    d.text(d.x(DOOR_W / 2), bot + 44, "Dashed circles: hinge cups, bored from the back. All heights from the door's bottom edge.", "n")
-    d.text(d.x(DOOR_W / 2), bot + 60, f"Knob: {frac(KNOB_X)} in from the free edge, {frac(sum(Z_MID) / 2)} up.", "n")
+        for cx in (CUP_EDGE_MM * MM, xr + DOOR_W - CUP_EDGE_MM * MM):
+            d.add(f'<circle class="hole" cx="{d.x(cx):.1f}" cy="{d.y(DOOR_H - z):.1f}" r="{CUP_D_MM * MM / 2 * s:.1f}"/>')
+        d.leader(d.x(cx) + 7, d.y(DOOR_H - z), d.x(xr + DOOR_W) + 22, d.y(DOOR_H - z), f"cups {frac(z)} up")
+    d.text(d.x(xr), bot + 44, "Dashed circles: hinge cups, bored from the back. All heights from the doors' bottom edge.", "n")
+    d.text(d.x(xr), bot + 60, f"Knobs: {frac(KNOB_X)} in from each free edge, {frac(sum(Z_MID) / 2)} up.", "n")
 
     def detail(ox, oy, k):
         e = Drawing(0, 0, ox, oy, s=k)
         e.p = d.p
         return e
-    # bottom rail joint, seen from the front, free-edge side
+    # bottom rail joint, seen from the front, at a left-hand stile
     h, g = 7.4, detail(580, 116, 30.0)
     dep = DOM_DEPTH_MM * MM
     d.text(580, 98, "Bottom rail joint, from the front (dashed = inside the wood)", "t", "start")
@@ -627,7 +680,7 @@ def door():
         y += 15
     # section across the hinge stile at a cup
     y += 26
-    d.text(580, y, "Section across the hinge stile at a cup (back face at the top)", "t", "start")
+    d.text(580, y, "Section across a hinge stile at a cup (back face at the top)", "t", "start")
     g = detail(580, y + 14, 60.0)
     g.rect(STILE_W - GROOVE_D + PANEL_CLR, 0.25, 5.0, 0.5, "panel")
     g.poly([(0, 0), (STILE_W, 0), (STILE_W, 0.25), (STILE_W - GROOVE_D, 0.25), (STILE_W - GROOVE_D, 0.5), (STILE_W, 0.5), (STILE_W, DOOR_T), (0, DOOR_T)], "door")
@@ -643,7 +696,7 @@ def door():
                  f"The cup clears the groove by {STILE_W - GROOVE_D - CUP_IN:.2f}″ and the Domino mortises by {MORT_IN - CUP_IN:.2f}″."):
         by += 18
         d.text(580, by + 24, line, "n", "start")
-    d.save(os.path.join(OUT, "closet-cabinet-door.svg"), "Elevation and joint details of the closet alcove cabinet door", EXTRA)
+    d.save(os.path.join(OUT, "closet-cabinet-door.svg"), "Elevation and joint details of the closet alcove cabinet doors", EXTRA)
 
 
 def cuts():
@@ -674,8 +727,8 @@ def cuts():
             [pc("cross", XC + 2 * (SHELF_ADJ_W + k) + i * (CROSS_L + k), 2 * D_C + FILLER_BLANK + 3 * k, CROSS_L, PH) for i in range(3)]),
         ("¼″ sheet", 1, [
             ("back", 0.0, 0.0, BACK_W, BACK_H),
-            ("upper panel", BACK_W + k, 0.0, PANEL_W, PANEL_UP),
-            ("lower panel", BACK_W + k, PANEL_UP + k, PANEL_W, PANEL_LO)]),
+            *[(nm, BACK_W + k + i * (PANEL_W + k), y, PANEL_W, h) for i in range(2)
+              for nm, y, h in (("upper", 0.0, PANEL_UP), ("lower", PANEL_UP + k, PANEL_LO))]]),
     ]
     used = {}
     for title, idx, pcs in sheets:
@@ -688,7 +741,7 @@ def cuts():
             for nm2, x2, y2_, w2, h2 in pcs[:i]:
                 assert x + w <= x2 + 1e-9 or x2 + w2 <= x + 1e-9 or y + h <= y2_ + 1e-9 or y2_ + h2 <= y + 1e-9, f"{nm} overlaps {nm2} on {title}"
             d.add(f'<rect class="ply" x="{d.x(ox + x):.1f}" y="{d.y(y):.1f}" width="{w * s:.1f}" height="{h * s:.1f}"/>')
-            if w * s >= 36 and h * s >= 36:
+            if w * s >= 34 and h * s >= 36:
                 d.text(d.x(ox + x + w / 2), d.y(y + h / 2), nm, "n")
         seen = {}
         for nm, x, y, w, h in pcs:
@@ -701,27 +754,28 @@ def cuts():
 
 
 def csvs():
-    """OptiCutter imports: length runs along the grain. The door's frame is hardwood and is not here; its panels are on the 1/4 in sheet."""
+    """OptiCutter imports: length runs along the grain. The doors' frames are hardwood and are not here; their panels are on the 1/4 in sheet."""
     three_q = [("Side", 2, H_C, D_C), ("Top", 1, W_I, D_C), ("Bottom", 1, W_I, D_C),
                ("Fixed shelf", 1, SHELF_FIXED_W, SHELF_FIXED_D), ("Adjustable shelf", 4, SHELF_ADJ_W, SHELF_ADJ_D),
                ("Nailer", 2, W_I, NAILER_W), ("Filler (scribe to wall)", 1, H_C, FILLER_BLANK),
                ("Plinth rail", 2, W_PL, PL_H), ("Plinth cross piece", 3, CROSS_L, PL_H)]
     write_csv(os.path.join(OUT, "closet-cabinet-opticutter-three-quarter-ply.csv"), "Closet cabinet 3/4 ply", "3/4 in maple plywood", 1, three_q)
     write_csv(os.path.join(OUT, "closet-cabinet-opticutter-quarter-ply.csv"), "Closet cabinet 1/4 ply", "1/4 in plywood", 1,
-              [("Back", 1, BACK_H, BACK_W), ("Door panel upper", 1, PANEL_UP, PANEL_W), ("Door panel lower", 1, PANEL_LO, PANEL_W)])
+              [("Back", 1, BACK_H, BACK_W), ("Door panel upper", 2, PANEL_UP, PANEL_W), ("Door panel lower", 2, PANEL_LO, PANEL_W)])
 
 
 def report():
     print(f"Gap {G:g}: filler {FILLER:.3f} + case {W_C:.3f} + {GAP_R} to the panel; case x {X_CASE_L:.3f}..{X_CASE_R}")
     print(f"Case outside {W_C:.3f} wide x {D_C} deep x {H_C} tall; inside {W_I:.3f} x {D_C - BACK_T:.3f} x {H_I:.2f}")
     print(f"Hinge: cup {mm(CUP_D_MM)}, centre {mm(CUP_EDGE_MM)} from the door edge, bore {mm(BORE_MM)} deep, overlay {mm(OVERLAY_MM)}, plate line {mm(PLATE_SETBACK_MM)}")
-    print(f"Door {DOOR_W} x {DOOR_H}; free edge at {X_D[0]:.3f}, hinge edge at {X_D[1]:.3f}; outside reveal {OUT_REVEAL:.3f}; overlay {OVERLAY:.3f} in = {OVERLAY * 25.4:.1f} mm")
+    print(f"Doors {DOOR_W} x {DOOR_H} each; left {X_DL[0]:.3f}..{X_DL[1]:.3f}, right {X_DR[0]:.3f}..{X_DR[1]:.3f}; outside reveal {OUT_REVEAL:.3f}; overlay {OVERLAY:.3f} in = {OVERLAY * 25.4:.1f} mm")
     print(f"   stiles {STILE_W}, rails top {TOP_RAIL_W} mid {MID_RAIL_W} bottom {BOT_RAIL_W}, all {RAIL_L} long; openings {RAIL_L} x {OPEN_LO} and {OPEN_UP}; mid-rail {Z_MID[0]}..{Z_MID[1]} up")
     print(f"   panels {PANEL_W} x {PANEL_LO} and {PANEL_UP}; {N_DOMINOS} Dominos; cup clears the mortises by {MORT_IN - CUP_IN:.3f} and the groove by {STILE_W - GROOVE_D - CUP_IN:.3f}")
     print(f"Depth: case {D_C} + {DOOR_GAP:.4f} + door {DOOR_T} = {Y_DOOR_F:.4f} (limit {D_MAX})")
     print(f"Switch: plate centred on {SWITCH_Y}: near edge {SW_NEAR_CENTRED:.3f}, clearance to the door front {SW_CLEAR_CENTRED:.3f}; if 14 is the near edge: {SW_CLEAR_EDGE:.3f}")
-    print(f"Door free to {THETA:.1f} deg (hinge {HINGE_OPEN:g}); at {HINGE_OPEN:g} its lowest corner is {PANEL_CLEAR:.3f} in front of the panel's front; nearest to the left wall at any angle {LEFTMOST:.3f}")
-    print(f"   stands {OVER_90:.2f} in front of the white unit at 90 deg, {OVER_110:.2f} at {HINGE_OPEN:g}; sweeps out to {REACH:.2f} from the back wall")
+    print(f"Left door: free to {THETA_L:.1f} deg, then {HIT_L} (without a knob {THETA_L_BARE:.1f}); held at {STOP_L:g}: knob {KNOB_WALL:.3f} off the wall, door face {CASING_CLEAR:.3f} clear of the casing")
+    print(f"Right door: free to {THETA_R:.1f} deg (hinge {HINGE_OPEN:g}); at {HINGE_OPEN:g} its lowest corner is {PANEL_CLEAR:.3f} in front of the panel's front")
+    print(f"   stands {OVER_90:.2f} in front of the white unit at 90 deg, {OVER_110:.2f} at {HINGE_OPEN:g}; the doors sweep out to {REACH:.2f} from the back wall, knobs included; {OPEN_W:.2f} clear between the open doors")
     print(f"Plinth {W_PL:.3f} wide x {PL_DEPTH:.3f} deep, x {PL_X0:.3f}..{PL_X1:.3f}, y {PL_Y0:.3f}..{PL_Y1:.3f}")
     print("Bays and shelf tops above the floor:")
     z = PLINTH_H + PLY
@@ -730,11 +784,11 @@ def report():
         z += h + PLY
     print(f"Organizer rails at {RAILS_Z[0]:.2f} and {RAILS_Z[1]:.2f}; projection {ORG_PROJ}; gap {ORG_GAP:.4f}; clear {ORG_GAP - ORG_PROJ:.4f}")
     print(f"Shelves: adjustable {SHELF_ADJ_W:.3f} x {SHELF_ADJ_D:.3f}, fixed {SHELF_FIXED_W:.3f} x {SHELF_FIXED_D:.3f}; sag at {SHELF_LB:g} lb {SHELF_SAG:.3f} in")
-    print(f"Hinges {HINGES} at {', '.join(f'{z:.3f}' for z in HINGE_Z)} (from the door bottom), {', '.join(f'{g:g}' for g in HINGE_GAPS)} apart; plates on the case at {', '.join(f'{z:.3f}' for z in PLATES)} above the case bottom")
-    print(f"Door {DOOR_LB:.1f} lb (frame {FRAME_LB:.1f}, panels {PANELS_LB:.1f}) = {DOOR_KG:.1f} kg, {DOOR_KG_LOADED:.1f} kg with {DOOR_LOAD_LB:g} lb on it ({DOOR_LB / HINGES:.1f} lb a hinge)")
-    print(f"Weights (est.): case {CASE_LB:.0f} lb, loaded {LOADED_LB:.0f} lb; unanchored a {TIP_FORCE_60:.1f} lb pull at 60 in tips it, {TIP_FORCE_60_OPEN:.1f} lb with the door open at 90 deg")
+    print(f"Hinges {HINGES} a door at {', '.join(f'{z:.3f}' for z in HINGE_Z)} (from the door bottom), {', '.join(f'{g:g}' for g in HINGE_GAPS)} apart; plates on the case at {', '.join(f'{z:.3f}' for z in PLATES)} above the case bottom")
+    print(f"Each door {DOOR_LB:.1f} lb (frame {FRAME_LB:.1f}, panels {PANELS_LB:.1f}) = {DOOR_KG:.1f} kg, {DOOR_KG_LOADED:.1f} kg with {DOOR_LOAD_LB:g} lb on it ({DOOR_LB / HINGES:.1f} lb a hinge)")
+    print(f"Weights (est.): case {CASE_LB:.0f} lb, loaded {LOADED_LB:.0f} lb; unanchored a {TIP_FORCE_60:.1f} lb pull at 60 in tips it, {TIP_FORCE_60_OPEN:.1f} lb with both doors open at 90 deg")
     print(f"Plywood 3/4 area {PLY_AREA:.0f} sq in = {PLY_AREA / 144:.1f} sq ft; edge banding {EDGE_BAND_IN:.0f} in = {EDGE_BAND_IN / 12:.0f} ft")
-    print(f"Door frame hardwood {HW_AREA:.0f} sq in = {BOARD_FT:.2f} board feet, {BOARD_FT * WASTE:.1f} with 15% waste")
+    print(f"Door frames hardwood {HW_AREA:.0f} sq in = {BOARD_FT:.2f} board feet, {BOARD_FT * WASTE:.1f} with 15% waste")
     print("Cut list:")
     for c in CUTS:
         print(f"   {c[0]:24s} x{c[1]}  {c[2]:12s} {c[3]:.3f} x {c[4]:.3f}  {c[5]}")

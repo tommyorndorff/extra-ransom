@@ -115,14 +115,13 @@
 <circle cx="539.2" cy="223.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
 <circle cx="619.0" cy="223.5" r="3.3" fill="#fff" stroke="#222" stroke-width="1.1"/>
 <rect x="531.0" y="768.0" width="10" height="22.0" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>
-<rect x="531.0" y="567.2" width="10" height="22.0" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>
-<rect x="531.0" y="366.5" width="10" height="22.0" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>
+<rect x="531.0" y="435.2" width="10" height="22.0" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>
 <rect x="531.0" y="165.8" width="10" height="22.0" fill="#e9b0b0" fill-opacity="0.7" stroke="#b02020" stroke-width="1"/>
-<text class="s" x="646.25" y="180.75" fill="#b02020">hinge plates (est.), right side only</text>
+<text class="s" x="646.25" y="180.75" fill="#b02020">hinge plates (est.), both sides</text>
 <line x1="638.25" y1="420.1" x2="644.25" y2="420.1" stroke="#2060a0" stroke-width="2"/>
-<text class="s" x="648.25" y="424.1" fill="#2060a0">door organizer rail (39.625″)</text>
+<text class="s" x="648.25" y="424.1" fill="#2060a0">door organizer rails (39.625″)</text>
 <line x1="638.25" y1="299.1" x2="644.25" y2="299.1" stroke="#2060a0" stroke-width="2"/>
-<text class="s" x="648.25" y="303.1" fill="#2060a0">door organizer rail (50.625″)</text>
+<text class="s" x="648.25" y="303.1" fill="#2060a0">door organizer rails (50.625″)</text>
 <text class="s" x="549.7" y="648.0" fill="#3a6a3a">bin bay · 7.7″</text>
 <text class="s" x="549.7" y="544.0" fill="#3a6a3a">folded 1 · 9.8″</text>
 <text class="s" x="549.7" y="420.2" fill="#3a6a3a">folded 2 · 11.3″</text>
@@ -142,5 +141,5 @@
 <line x1="470" y1="921" x2="500" y2="921" stroke="#8a7a50" stroke-dasharray="5 3"/><text class="s" x="506" y="925">shelf underside at those positions</text>
 <rect x="760" y="915" width="10" height="12" fill="#e9b0b0" stroke="#b02020"/><text class="s" x="776" y="925">hinge plate (2″ tall, est.)</text>
 <rect x="900" y="915" width="16" height="12" fill="none" stroke="#2060a0" stroke-dasharray="3 3"/><text class="s" x="922" y="925">blade position</text>
-<text class="s" x="40" y="943">Blade holes are 6.5 mm for a ¼″ bit. Shelf 3 only moves up: 44″ would meet a hinge plate. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>
+<text class="s" x="40" y="943">Blade holes are 6.5 mm for a ¼″ bit. Four passes: the front row of both panels, then move the fence, then the back row of both.</text>
 </svg>

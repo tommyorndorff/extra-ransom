@@ -21,7 +21,7 @@ PAGE = os.path.join(ROOT, "src/content/docs/docs/woodworking/household/closet-al
 PUBLIC = os.path.join(ROOT, "public")
 OUT = os.path.join(PUBLIC, "static/woodworking/closet-cabinet-bench.pdf")
 
-ORDER = ["Cut list", "Build order", "The door", "Hinges (Blum CLIP top BLUMOTION, 110°, full overlay)", "Inside",
+ORDER = ["Cut list", "Build order", "The doors", "Hinges (Blum CLIP top BLUMOTION, 110°, full overlay)", "Inside",
          "Case and plinth", "Numbers", "Door swing and what is near", "Anchoring, tip-over and load",
          "Hardware and cost", "Safety", "Open questions"]
 TITLES = {"Hinges (Blum CLIP top BLUMOTION, 110°, full overlay)": "Hinges and door boring"}
@@ -75,7 +75,7 @@ def main():
     secs = sections(open(PAGE, encoding="utf-8").read())
     html = ["<h1>Closet Alcove Cabinet</h1>",
             "<p class='lead'>Bench sheet. Frameless &frac34;&Prime; ply case 25&Prime; wide inside &times; 11&Prime; deep &times; 66&frac12;&Prime; tall "
-            "on a 5&frac12;&Prime; plinth, one right-hinged frame-and-panel door, filler scribed to about 1&#8239;7&frasl;16&Prime;. Tags: <b>(stated)</b> from the owner, "
+            "on a 5&frac12;&Prime; plinth, two equal frame-and-panel doors, filler scribed to about 1&#8239;7&frasl;16&Prime;. Tags: <b>(stated)</b> from the owner, "
             "<b>(chosen)</b> a design decision, <b>(derived)</b> worked out, <b>(est.)</b> measure or confirm before cutting. "
             "Designed, not built: measure the alcove first (build order step 1).</p>"]
     for name in ORDER:
