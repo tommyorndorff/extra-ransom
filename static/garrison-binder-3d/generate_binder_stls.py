@@ -4,9 +4,9 @@ Parametric STL generator for a 3D-printed Garrison-style rod binder.
 
 Architecture follows E. Garrison's binder as documented in Chris Bogart's
 "Unlocking the Mysteries of the Garrison Binder" (see garrison-binder page):
-a vertical face board, cradle on the top edge with a gap for the drive belt,
-guide wheels + drive wheel on the face, a weight riding the belt's slack
-loop, and a disc-drag cord tensioner.
+a vertical face board hung from a 1x4 rail on the front edge of the bench, a
+cradle with a gap for the drive belt, guide wheels + drive wheel on the face,
+a weight riding the belt's slack loop, and a disc-drag cord tensioner.
 
 Every rotating part takes two 608 bearings (8 x 22 x 7 mm skateboard
 bearings). All mounting holes, counterbores, hex pockets, and adjustment
@@ -14,9 +14,10 @@ slots are printed in place - no post-print drilling.
 
 Requirements:  pip install manifold3d trimesh numpy matplotlib
 Usage:         python3 generate_binder_stls.py
+               python3 generate_binder_assembly.py   (clash checks + views)
 Output:        ./<part>.stl + ./previews/<part>.png next to this script.
 
-Tune the PARAMETERS block for your hardware (board thickness, bearing fit)
+Tune the PARAMETERS block for your hardware (bearing fit, trough, belt)
 and re-run.
 """
 import math
@@ -36,7 +37,6 @@ SEG_SM = 64        # circular segments for small features
 # ──────────────────────────────────────────────────────────────────────────
 
 BOARD_T = 18.0          # face board thickness (3/4" ply = 18-19; measure yours)
-BOARD_FIT = 0.35        # clearance added to board channels/slots
 
 # 608 bearing (8 x 22 x 7). POCKET_D is a light press fit for a well-tuned
 # FDM printer; if bearings fall out, reduce to 22.05; if they won't seat,
@@ -55,8 +55,10 @@ CB_M5 = 12.0            # counterbore for M5 head (fits an 8 mm socket too)
 CRANK_BCD_R = 17.5      # crank bolt circle radius on the drive wheel face
 HEX_M5_AF = 8.3         # across-flats pocket for M5 nut / hex head (8.0 nominal)
 
-# Belt: 3/16" (4.8 mm) braided mason line, spliced into a loop
-BELT_D = 4.8
+# Belt: 1/8" (3.2 mm) hollow-braid line, spliced into a loop. A full turn round
+# the rod puts two strands side by side in the cradle gap, so a fatter belt
+# needs a wider gap (generate_binder_assembly.py checks it).
+BELT_D = 3.2
 GROOVE_DEPTH = 7.5      # deep groove per the Garrison article
 GROOVE_ROOT_W = 2.0     # flat at groove root
 GROOVE_HALF_ANGLE = 45  # 90 deg included V: flanks print support-free at 45 deg
@@ -66,21 +68,19 @@ DRIVE_OD = 64.0
 IDLER_OD = 40.0
 WHEEL_W = 20.0
 
-# Cradle (per the article: ~1" trough, 3/16-1/4" gap between halves)
+# Cradle (~1" trough per the article)
 TROUGH_R = 12.7          # 1" diameter rod trough
 CRADLE_LEN = 30.0        # each block's length along the rod axis
-CRADLE_GAP = 5.0         # belt gap between the two blocks (set at assembly)
-CHANNEL_DEPTH = 15.0     # how far the cradle straddles down over the board
+CRADLE_GAP = 11.0        # starting belt gap between the blocks (set at assembly)
+CRADLE_LAND = 2.0        # slab left under the trough at the gap face
 # Belt plane offset: wheels stand off the board front face by a washer
 # (2 mm), so the groove centre sits WASHER + WHEEL_W/2 in front of the face.
 WASHER_T = 2.0
 BELT_PLANE = WASHER_T + WHEEL_W / 2      # 12.0 mm in front of board face
-TROUGH_ABOVE_EDGE = 19.3                 # trough bottom above board top edge
+TROUGH_Z = -14.0                         # trough bottom, below the bench top (z = 0)
 
-# Feed supports (article: 1-3/4" trough, bottoms level with cradle trough)
+# Feed brackets (article: 1-3/4" trough, bottoms level with cradle trough)
 FEED_TROUGH_R = 22.25    # 1.75" diameter
-DOWEL_D = 25.4           # 1" hardwood dowel posts
-DOWEL_FIT = 0.35
 
 # ──────────────────────────────────────────────────────────────────────────
 # Helpers
@@ -115,21 +115,12 @@ def slot_y(x0, x1, z_c, hole_d, y0, y1):
     mid = box(x0, x1, y0, y1, z_c - hole_d / 2, z_c + hole_d / 2)
     return a + b + mid
 
-def hex_track_y(x0, x1, af, z_c, y0, y1):
-    """Elongated hex-nut track: nut slides along X, flats at top/bottom."""
-    l = y1 - y0
-    a = hex_pocket_y(l, af, 0).translate((x0, y0, z_c))
-    b = hex_pocket_y(l, af, 0).translate((x1, y0, z_c))
-    mid = box(x0, x1, y0, y1, z_c - af / 2, z_c + af / 2)
-    return a + b + mid
-
-
 # ──────────────────────────────────────────────────────────────────────────
 # Wheels
 # ──────────────────────────────────────────────────────────────────────────
 
 def belt_groove_cutter(rim_r, z_center):
-    """Revolved V-groove cutter: 60 deg included, flat root, deep flanges."""
+    """Revolved V-groove cutter: 90 deg included, flat root, deep flanges."""
     t = math.tan(math.radians(GROOVE_HALF_ANGLE))
     root_r = rim_r - GROOVE_DEPTH
     over = 2.0                       # cutter extends past the rim
@@ -185,84 +176,66 @@ def part_bearing_spacer():
 
 
 # ──────────────────────────────────────────────────────────────────────────
-# Cradle block (print 2) - straddles the board top edge, M5 clamp bolt in
-# slotted holes so the pair slides to set the belt gap. Trough axis sits
-# BELT_PLANE (12 mm) in front of the board face so the rod is centred in
-# the belt plane. The gap-facing bottom edges of the trough slab carry 45
-# degree relief chamfers so the belt can depart at less than 170 degrees
-# of rod wrap without scraping the slab (the article's first-wheel rule).
+# Cradle block (print 2): screwed flat to the face board with two #8 wood
+# screws in slots, so the pair slides to set the belt gap. Trough axis sits
+# BELT_PLANE (12 mm) in front of the board so the rod is centred in the belt
+# plane; the board itself closes the top of the trough's back wall. Forward of
+# the back plate, both ends are cut back at 45 degrees to a thin land under
+# the trough, so the front belt strand can lean away from vertical (the
+# article's first-wheel rule) without scraping.
 #
-# Part frame: X = rod axis (0..CRADLE_LEN), Y = 0 at board FRONT face
-# (channel behind at -BOARD_T-fit..0), Z = 0 at part bottom; board top edge
-# at Z = CHANNEL_DEPTH.
+# Part frame: X = rod axis (0..CRADLE_LEN), Y = 0 at the board's front face,
+# Z = 0 at the trough bottom.
 # ──────────────────────────────────────────────────────────────────────────
+
+CRADLE_BACK = 10.0                    # back plate thickness
+CRADLE_DROP = 48.0                    # back plate below the trough bottom
+CRADLE_SCREWS = (-22.0, -38.0)        # screw heights
+CRADLE_SLIDE = 4.5                    # slot travel each way
 
 def part_cradle_block():
-    ch_w = BOARD_T + BOARD_FIT
-    back = -ch_w - 8.0               # 8 mm back cheek
-    clamp_top = CHANNEL_DEPTH + 5.0
-    trough_y = BELT_PLANE            # trough axis fwd of board face
-    trough_bot = CHANNEL_DEPTH + TROUGH_ABOVE_EDGE
-    top = trough_bot + TROUGH_R      # trough axis height = slab top
-    front = trough_y + TROUGH_R + 4.3
-
-    clamp = box(0, CRADLE_LEN, back, 10.0, 0, clamp_top)
-    slab = box(0, CRADLE_LEN, back, front, clamp_top, top)
-    m = clamp + slab
-
-    # board channel
-    m -= box(-1, CRADLE_LEN + 1, -ch_w, 0, -1, CHANNEL_DEPTH)
-    # rod trough
-    m -= cyl_x(CRADLE_LEN + 4, TROUGH_R * 2, SEG) \
-        .translate((-2, trough_y, top))
-    # 45 deg belt-relief chamfers on the slab's gap-facing bottom edges:
-    # a diamond prism (square rotated 45 about Y) centred on each edge cuts
-    # a chamfer with ~9 mm legs so the departing belt clears the slab.
-    ch = 6.5
-    wedge = box(-ch, ch, -(front - back) / 2 - 1, (front - back) / 2 + 1,
-                -ch, ch).rotate((0, 45, 0)) \
-        .translate((0, (back + front) / 2, 0))
-    m -= wedge.translate((0, 0, clamp_top))
-    m -= wedge.translate((CRADLE_LEN, 0, clamp_top))
-    # clamp bolt: slotted through both cheeks (block slides +/-4.5 mm),
-    # counterbore on the front face, captive-nut track on the back face
-    zc = CHANNEL_DEPTH / 2
-    xs0, xs1 = CRADLE_LEN / 2 - 4.5, CRADLE_LEN / 2 + 4.5
-    m -= slot_y(xs0, xs1, zc, HOLE_M5, back - 1, 11)
-    m -= slot_y(xs0, xs1, zc, CB_M5, 6.0, 11)                 # front cb, 4 mm web
-    m -= hex_track_y(xs0, xs1, HEX_M5_AF, zc, back - 0.01, back + 4.5)
+    front = BELT_PLANE + TROUGH_R + 4.3
+    leg = CRADLE_LEN / 2 - 2.7        # leaves a 5.4 mm foot between the reliefs
+    m = box(0, CRADLE_LEN, 0, CRADLE_BACK, -CRADLE_DROP, TROUGH_R - 6)
+    m += box(0, CRADLE_LEN, 0, front, -CRADLE_LAND - leg, TROUGH_R - 6)
+    m += box(0, CRADLE_LEN, BELT_PLANE, front, 0, TROUGH_R)
+    m -= cyl_x(CRADLE_LEN + 4, TROUGH_R * 2, SEG).translate((-2, BELT_PLANE, TROUGH_R))
+    tri = CrossSection([[(-1, -CRADLE_LAND + 1), (-1, -CRADLE_LAND - leg - 1),
+                         (leg + 1, -CRADLE_LAND - leg - 1)]])
+    relief = tri.extrude(front - CRADLE_BACK + 1).rotate((90, 0, 0)) \
+        .translate((0, front + 1, 0))
+    m -= relief
+    m -= relief.mirror((1, 0, 0)).translate((CRADLE_LEN, 0, 0))
+    x0, x1 = CRADLE_LEN / 2 - CRADLE_SLIDE, CRADLE_LEN / 2 + CRADLE_SLIDE
+    for z in CRADLE_SCREWS:
+        m -= slot_y(x0, x1, z, HOLE_M4, -1, CRADLE_BACK + 1)
+        m -= slot_y(x0, x1, z, CB_M4, CRADLE_BACK - 4, CRADLE_BACK + 1)
     return m
-
 
 # ──────────────────────────────────────────────────────────────────────────
-# Feed supports: printed head + printed base, joined by a user-cut 1" dowel
-# so the trough height can match any bench/board setup.
+# Feed bracket (print 4): screwed to the front of the rail, trough bottom
+# level with the cradle's. Upright slots give +/-2.5 mm for lining up.
+# Part frame: X = rod axis, Y = 0 at the rail's front face, Z = 0 bench top.
 # ──────────────────────────────────────────────────────────────────────────
 
-def part_feed_head():
-    W, D, H = 40.0, 56.0, 50.0
-    sock_d = DOWEL_D + DOWEL_FIT
-    m = box(-W / 2, W / 2, -D / 2, D / 2, 0, H)
-    m -= cyl_x(W + 4, FEED_TROUGH_R * 2, SEG).translate((-W / 2 - 2, 0, H))
-    m -= cyl_z(16.0, sock_d, SEG).translate((0, 0, -0.01))
-    # pinch screw: counterbored so a stock M4 x 10 reaches the dowel
-    m -= cyl_y(D, HOLE_M4_TAP).translate((0, 0, 8.0))
-    m -= cyl_y(11, CB_M4).translate((0, D / 2 - 10, 8.0))
-    return m
+FEED_W = 30.0
+FEED_H = 84.0
+FEED_PLATE = 8.0
+FEED_Y = BOARD_T + BELT_PLANE         # rod axis in front of the rail
+FEED_SCREWS = ((FEED_W / 2, -44.0), (8.0, -74.0), (FEED_W - 8.0, -74.0))
 
-def part_feed_base():
-    sock_d = DOWEL_D + DOWEL_FIT
-    m = cyl_z(8.0, 70.0, SEG)                                   # flange
-    m += cyl_z(28.0, 36.0, SEG)                                 # boss
-    m -= cyl_z(16.5, sock_d, SEG).translate((0, 0, 12.0))       # socket
-    m -= cyl_y(40, HOLE_M4_TAP).translate((0, -20, 20.0))       # pinch screw
-    for i in range(3):
-        a = math.radians(120 * i + 60)
-        x, y = 28 * math.cos(a), 28 * math.sin(a)
-        m -= cyl_z(10, HOLE_M4).translate((x, y, -1))
-        m -= cyl_z(6, CB_M4).translate((x, y, 4.0))
+def part_feed_bracket():
+    front = FEED_Y + FEED_TROUGH_R + 3.0
+    zt = TROUGH_Z
+    prof = CrossSection([[(0, -FEED_H), (FEED_PLATE, -FEED_H), (FEED_PLATE, zt - 48),
+                          (front, zt - 6), (front, 0), (0, 0)]])
+    m = prof.extrude(FEED_W).rotate((90, 0, 90))
+    m -= cyl_x(FEED_W + 4, FEED_TROUGH_R * 2, SEG).translate((-2, FEED_Y, zt + FEED_TROUGH_R))
+    for x, z in FEED_SCREWS:
+        for d, y0 in ((HOLE_M4, -1), (9.5, 4.0)):         # wide part reaches the front
+            m -= Manifold.batch_hull([cyl_y(front + 2 - y0, d).translate((x, y0, z + dz))
+                                      for dz in (-2.5, 2.5)])
     return m
-
 
 # ──────────────────────────────────────────────────────────────────────────
 # Crank: arm bolts to the drive wheel face (2 of the 4 M4 holes), free-
@@ -288,22 +261,30 @@ def part_crank_grip():
 
 
 # ──────────────────────────────────────────────────────────────────────────
-# Weight hanger: single plate, idler wheel bolted cantilever (M8 + nyloc),
-# open hook below for the weight jar. Rides the belt's slack loop.
+# Weight hanger: two identical plates make a fork round the weight pulley
+# (M8 axle on top, M5 cross bolt below). The jar hangs from the waisted
+# spacer on the cross bolt, in the belt plane, so the pulley hangs square.
 # ──────────────────────────────────────────────────────────────────────────
 
+HANGER_T = 6.0
+HANGER_L = 62.0                                   # axle to cross bolt
+HANGER_IN = WHEEL_W + 2 * WASHER_T                # between the plates
+
 def part_weight_hanger():
-    T = 10.0
-    plate = box(-14, 14, 0, T, 0, 70)
-    plate += cyl_y(T, 28.0, SEG_SM).translate((0, 0, 70))       # rounded top
-    ring = (cyl_y(T, 30.0, SEG_SM) - cyl_y(T + 2, 15.0, SEG_SM).translate((0, -1, 0))) \
-        .translate((0, 0, -8))
-    gate = box(0, 20, -1, T + 1, -8, 8).rotate((0, -40, 0)).translate((0, 0, -8))
-    hook = ring - gate                                          # C-hook, gate up-right
-    m = plate + hook
-    m -= cyl_y(T + 2, HOLE_M8).translate((0, -1, 70))           # axle hole
+    T = HANGER_T
+    m = box(-10, 10, 0, T, 0, HANGER_L)
+    m += cyl_y(T, 28.0, SEG_SM).translate((0, 0, HANGER_L))
+    m += cyl_y(T, 20.0, SEG_SM)
+    m -= cyl_y(T + 2, HOLE_M8).translate((0, -1, HANGER_L))
+    m -= cyl_y(T + 2, HOLE_M5).translate((0, -1, 0))
     return m
 
+def part_hanger_spacer():
+    h, r_end, r_mid = HANGER_IN, 9.0, 5.0
+    c = r_end - r_mid                             # 45 deg flanks, no supports
+    prof = CrossSection([[(0, 0), (r_end, 0), (r_end, 3), (r_mid, 3 + c),
+                          (r_mid, h - 3 - c), (r_end, h - 3), (r_end, h), (0, h)]])
+    return prof.revolve(SEG) - cyl_z(h + 2, HOLE_M5).translate((0, 0, -1))
 
 # ──────────────────────────────────────────────────────────────────────────
 # Cord tensioner: disc drag. M5 bolt captive in the base, cord runs between
@@ -337,57 +318,49 @@ def part_tensioner_knob():
 
 
 # ──────────────────────────────────────────────────────────────────────────
-# Cord guide post (print 2): flat plate screwed to the board face, post
-# rises past the top edge, 6 mm eye aligned with the cord run.
+# Cord eye (print 2): a post on a foot, screwed down to the cord deck. The
+# eye is flared both ends because the cord enters and leaves at an angle.
 # ──────────────────────────────────────────────────────────────────────────
 
-def part_cord_guide():
-    T = 10.0
-    plate = box(-16, 16, 0, T, 0, 30)                           # flange
-    post = box(-6, 6, 0, T, 0, 66)
-    post += cyl_y(T, 12.0, SEG_SM).translate((0, 0, 66))        # rounded tip
-    m = plate + post
-    m -= cyl_x(14, 6.0, SEG_SM).translate((-7, T / 2, 58))      # eye, along cord
-    for z in (10, 22):
-        m -= cyl_y(T + 2, HOLE_M4).translate((-10 if z == 10 else 10, -1, z))
-        m -= cyl_y(5, CB_M4).translate((-10 if z == 10 else 10, T - 4, z))
+EYE_T = 14.0
+EYE_Z = 28.0                                      # eye above the deck
+
+def part_cord_eye():
+    m = box(-20, 20, 0, EYE_T, 0, 7)
+    m += box(-7, 7, 0, EYE_T, 0, EYE_Z)
+    m += cyl_y(EYE_T, 14.0, SEG_SM).translate((0, 0, EYE_Z))
+    m -= cyl_x(16, 4.0, SEG_SM).translate((-8, EYE_T / 2, EYE_Z))
+    flare = Manifold.cylinder(3.01, 2.0, 5.0, SEG_SM).rotate((0, 90, 0))
+    m -= flare.translate((4, EYE_T / 2, EYE_Z))
+    m -= flare.mirror((1, 0, 0)).translate((-4, EYE_T / 2, EYE_Z))
+    for x in (-13.5, 13.5):
+        m -= cyl_z(9, HOLE_M4).translate((x, EYE_T / 2, -1))
+        m -= cyl_z(5, CB_M4).translate((x, EYE_T / 2, 4))
     return m
 
-
 # ──────────────────────────────────────────────────────────────────────────
-# Spool bracket (print 2): open U-slot for an M8 spool axle; gravity holds
-# it, draw friction gives light take-off tension.
+# Spool base: screwed to the cord deck. An M8 x 80 bolt, head captive
+# underneath, is the peg; the spool stands still and the cord comes off over
+# its end, up to a loop bent in a 1/8" brass rod that stands in the side boss.
 # ──────────────────────────────────────────────────────────────────────────
 
-def part_spool_bracket():
-    T = 10.0
-    m = box(0, 40, 0, T, 0, 70)
-    slot = cyl_y(T + 2, 8.6).translate((20, -1, 48))
-    slot += box(20 - 4.3, 20 + 4.3, -1, T + 1, 48, 71)
-    m -= slot
-    for z in (12, 32):
-        m -= cyl_y(T + 2, HOLE_M4).translate((20, -1, z))
-        m -= cyl_y(5, CB_M4).translate((20, T - 4, z))
+HEX_M8_AF = 13.4                                  # M8 hex head (13.0 nominal)
+ROD_BOSS_R = 44.0                                 # brass rod from the peg
+BRASS_D = 3.2
+
+def part_spool_base():
+    m = cyl_z(12.0, 70.0, SEG)
+    m += box(-ROD_BOSS_R, 0, -7, 7, 0, 12) + cyl_z(30.0, 14.0).translate((-ROD_BOSS_R, 0, 0))
+    m -= cyl_z(28, BRASS_D + 0.2).translate((-ROD_BOSS_R, 0, 5))
+    m -= cyl_z(14, HOLE_M8).translate((0, 0, -1))
+    hexr = HEX_M8_AF / 2 / math.cos(math.radians(30))
+    m -= Manifold.cylinder(6.01, hexr, hexr, 6).translate((0, 0, -0.01))
+    for i in range(3):
+        a = math.radians(120 * i)
+        x, y = 26 * math.cos(a), 26 * math.sin(a)
+        m -= cyl_z(14, HOLE_M4).translate((x, y, -1))
+        m -= cyl_z(6, CB_M4).translate((x, y, 7.0))
     return m
-
-
-# ──────────────────────────────────────────────────────────────────────────
-# Board feet (print 2): the face board drops into the slot; screw the feet
-# to the bench or a plank. One pinch screw locks the board.
-# ──────────────────────────────────────────────────────────────────────────
-
-def part_board_foot():
-    m = box(0, 60, -30, 30, 0, 30)
-    ch = BOARD_T + BOARD_FIT
-    m -= box(-1, 61, -ch / 2, ch / 2, 8, 31)                    # board slot
-    for y in (-19.6, 19.6):
-        m -= cyl_z(32, HOLE_M4).translate((30, y, -1))
-        m -= cyl_z(24, 9.5).translate((30, y, 8.0))             # deep cb
-    # pinch screw: counterbored so a stock M4 x 10 reaches the board
-    m -= cyl_y(32, HOLE_M4_TAP).translate((30, -31, 19))
-    m -= cyl_y(16, CB_M4).translate((30, -31, 19))
-    return m
-
 
 # ──────────────────────────────────────────────────────────────────────────
 # Build, validate, export
@@ -398,31 +371,28 @@ PARTS = {
     "idler_wheel":     (part_idler_wheel,     4),
     "bearing_spacer":  (part_bearing_spacer,  5),
     "cradle_block":    (part_cradle_block,    2),
-    "feed_head":       (part_feed_head,       2),
-    "feed_base":       (part_feed_base,       2),
+    "feed_bracket":    (part_feed_bracket,    4),
     "crank_arm":       (part_crank_arm,       1),
     "crank_grip":      (part_crank_grip,      1),
-    "weight_hanger":   (part_weight_hanger,   1),
+    "weight_hanger":   (part_weight_hanger,   2),
+    "hanger_spacer":   (part_hanger_spacer,   1),
     "tensioner_base":  (part_tensioner_base,  1),
     "tensioner_disc":  (part_tensioner_disc,  2),
     "tensioner_knob":  (part_tensioner_knob,  1),
-    "cord_guide":      (part_cord_guide,      2),
-    "spool_bracket":   (part_spool_bracket,   2),
-    "board_foot":      (part_board_foot,      2),
+    "cord_eye":        (part_cord_eye,        2),
+    "spool_base":      (part_spool_base,      1),
 }
 
 # STLs are exported pre-rotated into print orientation: import and slice,
 # no manual rotation and no supports needed.
 #   cradle_block -> lies on its flat side face
-#   feed_head    -> prints upright: the trough is an upward concave (fine)
-#                   and the dowel socket a vertical bore whose flat ceiling
-#                   bridges onto the non-critical dowel end face
-#   plate parts (hanger, guides, brackets, tensioner base) -> lie flat
+#   feed_bracket -> lies on its side, so the layers run along the arm
+#   plate parts (hanger, cord eye) -> lie flat
 PRINT_ORIENT = {
     "cradle_block":   (0, 90, 0),
     "weight_hanger":  (-90, 0, 0),
-    "cord_guide":     (-90, 0, 0),
-    "spool_bracket":  (-90, 0, 0),
+    "cord_eye":       (-90, 0, 0),
+    "feed_bracket":   (0, 90, 0),
     "tensioner_base": (-90, 0, 0),
 }
 
