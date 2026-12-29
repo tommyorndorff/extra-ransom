@@ -24,8 +24,8 @@ import generate_rod_tools_stls as R                              # noqa: E402
 
 IN = 25.4
 SEG = 128
-BOLT = 4.3                    # M4 screw clearance (spring post, nozzle flange)
-SHOULDER = 5.1                # 5 mm shoulder bolts (M4 thread): wheel axle and arm pivot
+BOLT = 4.5                    # #8 screw clearance (spring post, nozzle flange)
+SHOULDER = D.SHOULDER_D * IN  # 3/16″ shoulder bolts (#8-32 thread) or #10 screws: wheel axle and arm pivot
 NOZZLE_OD = D.NOZZLE_OD * IN
 WALL = 1.6
 GAUGE_L = 200.0               # long enough to lie from the infeed baffle's slot to under the bit

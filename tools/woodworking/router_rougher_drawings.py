@@ -88,11 +88,11 @@ ARM_Y0, ARM_Y1 = 1.05, 1.30
 WHEEL_BOSS_L = ARM_Y0 - (GROOVE_Y + WHEEL_T / 2)   # axle boss from the arm to the wheel hub
 PIVOT_SPACER = BED_W - ARM_Y1                  # spacer between the arm and the guard sheet
 PORT_Y1 = 1.0                                  # dust nozzle stays behind the arms
-SHOULDER_D = 5.1 / 25.4                        # 5 mm shoulder bolts (M4 thread)
+SHOULDER_D = 0.195                             # hole for a 3/16″ shoulder bolt (#8-32 thread) or a #10 screw's plain shank (0.190″)
 WHEEL_LB = 2.0                                 # hold-down force at each wheel (est.)
 REST_LIFT = -0.04                              # an empty wheel rests this far below the strip's top
-STOP_R, STOP_OFF = 0.08, 0.30                  # vertical M4 rest-stop screw, this far toward the pivot from the spring post
-M4_PITCH = 0.7 / 25.4
+STOP_R, STOP_OFF = 0.082, 0.30                 # vertical #8-32 rest-stop screw, this far toward the pivot from the spring post
+STOP_PITCH = 1 / 32                            # #8-32
 
 TAN30 = math.tan(math.radians(30))
 COS30 = math.cos(math.radians(30))
@@ -313,7 +313,7 @@ ARM_L = ARM_R
 SPRING_AT_TAIL_LB = WHEEL_LB * ARM_L / TAIL_L    # spring pull for WHEEL_LB at the wheel
 assert SPRING_AT_TAIL_LB < 4.0, "tail pull too big for a printed eye"
 # The spring pulls straight up from the post to an anchor on the guard. The rest stop is a vertical
-# M4 screw above the tail, toward the pivot, so it stays off the spring line; the post screw's head
+# #8-32 screw above the tail, toward the pivot, so it stays off the spring line; the post screw's head
 # sticks out through a slot in the guard and doubles as the lift handle.
 SPRING_DX, SPRING_DZ = 0.0, 1.0
 def stop_pos(pivot_x, bottom):
@@ -351,11 +351,11 @@ def trips(depth):
 TIP_FPM = math.pi * BIT_D * ROUTER_RPM / 12
 CHIP_MM = FEED_IPS * 60 / (ROUTER_RPM * FLUTES) * 25.4
 def stop_turn_at_wheel(pivot_x=PIVOT_X_IN, bottom=0.2):
-    """Wheel drop per turn of the vertical M4 rest-stop screw: the screw pushes the arm's top edge
+    """Wheel drop per turn of the vertical #8-32 rest-stop screw: the screw pushes the arm's top edge
     down by one pitch, the wheel moves ARM_R / (stop's lever arm) times as far."""
     _, (px, pz), (tx, tz) = arm_pose(pivot_x, bottom)
     xs, _ = stop_pos(pivot_x, bottom)
-    return M4_PITCH * ARM_R / (xs - px)
+    return STOP_PITCH * ARM_R / (xs - px)
 STOP_TURN_AT_WHEEL = stop_turn_at_wheel()
 
 # ── drawings ─────────────────────────────────────────────────────────────
@@ -495,7 +495,7 @@ def draw_front():
     d.leader(d.x(SPRING_X), d.y(2.0), d.x(-8.6), d.y(2.6), "spring pulls bed up", "start")
     d.leader(d.x(PIVOT_X), d.y(-0.4), d.x(PIVOT_X + 1), d.y(-2.0), "pivot bolt", "start")
     name, px, pz, sx, sz, stx, stz = anchors[1]
-    d.leader(d.x(stx), d.y(stz + 0.9), d.x(5.0), d.y(4.2), "rest stop: vertical M4 screw in a bracket on the guard", "start")
+    d.leader(d.x(stx), d.y(stz + 0.9), d.x(5.0), d.y(4.2), "rest stop: vertical #8-32 screw in a bracket on the guard", "start")
     d.leader(d.x(sx), d.y(sz), d.x(5.0), d.y(4.8), "spring pulls straight up; post screw = lift handle", "start")
     d.leader(d.x(2.0), d.y(h + 0.2), d.x(5.0), d.y(3.6), "spring hold-down, V-rimmed wheel", "start")
     d.leader(d.x(px), d.y(pz), d.x(5.0), d.y(2.9), "arm pivot: shoulder bolt through the guard", "start")
@@ -663,7 +663,7 @@ def main():
     print(f"lock: bed travels {LOCK_TRAVEL:.2f}″ past the bolt, plate slot {LOCK_SLOT_L:.2f}″ × {LOCK_SLOT_W}″, arc sag {LOCK_ARC_SAG:.3f}″; slot spans plate-frame z {LOCK_SLOT_ZBOT:.2f}…{LOCK_SLOT_ZTOP:.2f} (bed frame at h={H_DRAW}); bolt centre z {lock_slot_zp(LOCK_MID_H):.2f} at h={LOCK_MID_H:.2f}")
     print(f"bed weighs about {BED_LB:.2f} lb; spring must exceed {SPRING_MIN_LB:.2f} lb, use about {SPRING_LB:g} lb")
     print(f"hold-down: arm {ARM_L:.2f}″ + tail {TAIL_L:.2f}″; {WHEEL_LB:g} lb at the wheel is {SPRING_AT_TAIL_LB:.1f} lb at the spring post; axle boss {WHEEL_BOSS_L:.3f}″, pivot spacer {PIVOT_SPACER:.2f}″")
-    print(f"rest stop: one turn of a vertical M4 stop screw moves the wheel about {STOP_TURN_AT_WHEEL:.3f}″, so {ROUGH_TRIP / STOP_TURN_AT_WHEEL:.2f} turns per {ROUGH_TRIP}″ trip")
+    print(f"rest stop: one turn of a vertical #8-32 stop screw moves the wheel about {STOP_TURN_AT_WHEEL:.3f}″, so {ROUGH_TRIP / STOP_TURN_AT_WHEEL:.2f} turns per {ROUGH_TRIP}″ trip")
     for px_, nm in ((PIVOT_X_OUT, "outfeed"), (PIVOT_X_IN, "infeed")):
         x0, x1, z0, z1 = LIFT_SLOT[px_]
         print(f"lift-handle slot, {nm}: x {x0 - GUARD_X0:.2f}…{x1 - GUARD_X0:.2f}, z {z0 - GUARD_Z0:.2f}…{z1 - GUARD_Z0:.2f} from the guard's lower outfeed corner (box {x1 - x0:.2f} × {z1 - z0:.2f})")
