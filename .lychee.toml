@@ -47,10 +47,10 @@ exclude = [
   # from the swing-arm plant hanger shopping list (SPAX wall screws).
   '^https://www\.tractorsupply\.com',
   # rockler.com fails from the Actions runner with an HTTP/2 protocol error
-  # (Dec 2026). Linked from woodworking pages.
+  # (Dec 2026). Linked from the outfeed-table and pickleball-paddle pages.
   '^https://(www\.)?rockler\.com',
   # usplastic.com fails TLS verification from the Actions runner
-  # (UnknownIssuer, Dec 2026). Linked from hydroponics pages.
+  # (UnknownIssuer, Dec 2026). Linked from the fluid-bed roaster page.
   '^https://www\.usplastic\.com',
 ]
 
