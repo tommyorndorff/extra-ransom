@@ -46,6 +46,12 @@ exclude = [
   # error (loads fine in a browser and from local curl, Nov 2026). Linked
   # from the swing-arm plant hanger shopping list (SPAX wall screws).
   '^https://www\.tractorsupply\.com',
+  # rockler.com fails from the Actions runner with an HTTP/2 protocol error
+  # (Dec 2026). Linked from woodworking pages.
+  '^https://(www\.)?rockler\.com',
+  # usplastic.com fails TLS verification from the Actions runner
+  # (UnknownIssuer, Dec 2026). Linked from hydroponics pages.
+  '^https://www\.usplastic\.com',
 ]
 
 # Skip links that passed recently. Six days, not seven, so that a weekly run
