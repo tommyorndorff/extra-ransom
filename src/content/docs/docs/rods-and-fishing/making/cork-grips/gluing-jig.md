@@ -47,5 +47,5 @@ For an uplocking hooded seat, glue the rear two rings separately and inlet them 
 
 - [Global FlyFisher: threaded-rod clamping](https://globalflyfisher.com/rod-building/making-grips-ii) ([archive](https://web.archive.org/web/2024/https://globalflyfisher.com/rod-building/making-grips-ii))
 - [Rodmakers' tips: gluing](https://www.bamboorodmaking.com/Tips-files/Grips-files/Gluing.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Grips-files/Gluing.html))
-- [J. Shafer: cork ring glue-up](https://www.slideshare.net/slideshow/cork-ring-glue-up-by-jeffrey-shafer/55054672) ([archive](https://web.archive.org/web/2024/https://www.slideshare.net/slideshow/cork-ring-glue-up-by-jeffrey-shafer/55054672))
+- [J. Shafer: cork ring glue-up](https://www.slideshare.net/slideshow/cork-ring-glue-up-by-jeffrey-shafer/55054672)
 - [In-Fisherman: custom cork grips](https://www.in-fisherman.com/editorial/7-reminders-for-building-custom-cork-grips/154570) ([archive](https://web.archive.org/web/2024/https://www.in-fisherman.com/editorial/7-reminders-for-building-custom-cork-grips/154570))

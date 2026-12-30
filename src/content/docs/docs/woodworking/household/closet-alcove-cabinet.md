@@ -85,7 +85,7 @@ These are metric by nature, so millimetres come first with inches after. **I cou
 | Item | Value | Where it comes from |
 |---|---|---|
 | Opening angle | **110°** | **(stated)** on her package |
-| Cup bore | **35 mm (1.378″)**; a 1⅜″ bit is 34.9 mm | the [71B3550 listing](https://www.cabinetparts.com/p/blum-standard-european-cabinet-hinges-BH71B3550-p6655) ([archive](https://web.archive.org/web/2024/https://www.cabinetparts.com/p/blum-standard-european-cabinet-hinges-BH71B3550-p6655)), read as a search result |
+| Cup bore | **35 mm (1.378″)**; a 1⅜″ bit is 34.9 mm | the [71B3550 listing](https://www.cabinetparts.com/p/blum-standard-european-cabinet-hinges-BH71B3550-p6655), read as a search result |
 | Cup depth | 13 mm (0.512″); bore **12.5 mm (0.492″)** deep **(est.)** | the same listing; the bore depth is my choice |
 | Minimum door thickness | 16 mm (⅝″); the ¾″ stile is 19 mm, leaving 6.5 mm behind the cup | the same listing |
 | Edge of the hole to the door edge | **5 mm (0.197″)**, so the **cup centre is 22.5 mm (0.886″)** from the door edge; Blum allows 3 to 6 mm **(est.)** | a "5 mm tab" on the listing |
@@ -118,7 +118,7 @@ Both doors swing outward into the room. The left one hinges beside the wall and 
 
 The pivots are taken at each door's back corner on the hinge side, which is an estimate; the real hinges move the doors a little as they open.
 
-**The left door needs a stop.** Without one its knob hits the wall. Blum makes a clip that limits a 110° CLIP top hinge to **86°**, [Blum 70T3553](https://www.cabinetparts.com/p/blum-hinges-european-cabinet-hinges-BH70T3553-p6642) ([archive](https://web.archive.org/web/2024/https://www.cabinetparts.com/p/blum-hinges-european-cabinet-hinges-BH70T3553-p6642)), read as search results; one listing says it can go on after the hinge is installed. Sellers disagree about exactly which CLIP top hinges it fits, so match it to yours. The plan buys two, for the top and bottom hinges **(chosen)**. Put a felt bumper on the wall where the knob would land as a backup. Even with neither, the knob meets the wall before the door meets the casing. If you'd rather have no stop, leave the knobs off and use a finger pull in the edge; the bare door then opens to about 90°, where it meets the casing.
+**The left door needs a stop.** Without one its knob hits the wall. Blum makes a clip that limits a 110° CLIP top hinge to **86°**, [Blum 70T3553](https://www.cabinetparts.com/p/blum-hinges-european-cabinet-hinges-BH70T3553-p6642), read as search results; one listing says it can go on after the hinge is installed. Sellers disagree about exactly which CLIP top hinges it fits, so match it to yours. The plan buys two, for the top and bottom hinges **(chosen)**. Put a felt bumper on the wall where the knob would land as a backup. Even with neither, the knob meets the wall before the door meets the casing. If you'd rather have no stop, leave the knobs off and use a finger pull in the edge; the bare door then opens to about 90°, where it meets the casing.
 
 **At 86° the shelves still go in**, with 25.3″ clear between the open doors for a 24¾″ shelf. At the height of the left door's pegs the gap is about 1″ narrower, so angle the shelf in, or unclip that door.
 

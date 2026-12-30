@@ -28,7 +28,7 @@ Click any drawing to open it full size. Regenerate with `python3 tools/woodworki
 
 - **Long and low.** 30″ high instead of the cherry console's 34″, on the same 42″ × 14″ footprint.
 - **Tapered legs.** Square at the top where the aprons join, then tapered on the two inside faces to a ⅞″ foot. The outer faces stay plumb, so the taper shows as the legs leaning in toward each other. Fine Woodworking's taper article gives the same two rules: taper the two inside faces, and start "where the bottom of the apron or rail intersects the leg" ([article](https://www.finewoodworking.com/2012/09/27/perfect-tapers-on-the-tablesaw), [archive](https://web.archive.org/web/2024/https://www.finewoodworking.com/2012/09/27/perfect-tapers-on-the-tablesaw)).
-- **A top that looks thinner than it is.** ¾″ thick, underbevelled to a ⅜″ edge. Thos. Moser describes the Wing Hall Table the same way: "flared legs, a lower shelf, and a top that tapers gracefully at the edges" ([page](https://www.thosmoser.com/?p=923451), [archive](https://web.archive.org/web/2024/https://www.thosmoser.com/?p=923451)).
+- **A top that looks thinner than it is.** ¾″ thick, underbevelled to a ⅜″ edge. Thos. Moser describes the Wing Hall Table the same way: "flared legs, a lower shelf, and a top that tapers gracefully at the edges" ([page](https://www.thosmoser.com/?p=923451)).
 - **A floating top.** The aprons stop ¼″ short of the leg tops, so the top rests on the four legs with a shadow line above the aprons.
 - **Legs set in.** 3″ in from each end, 1″ front and back.
 - **Set-back aprons.** 3⁄16″ behind the leg faces, which also gives the joints a thicker wall.

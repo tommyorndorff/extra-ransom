@@ -30,7 +30,7 @@ The cell size comes from the biggest reel the case has to take. These are catalo
 | Ross Animas 4/5, 5/6, 7/8 | 3.25 / 3.50 / 3.88″ | 0.98–1.02″ | 4.1–4.74 oz | [Feather-Craft](https://feather-craft.com/products/ross-animas-fly-reels) |
 | Galvan Torque 4, 5 | 3.25 / 3.50″ | 0.85 / 0.90″ | 4.5 / 4.8 oz | [The Fly Shop](https://catalog.theflyshop.com/galvan-torque-fly-reels/), [Fin & Fire](https://www.finandfire.com/products/galvan-torque-fly-reel) |
 | Galvan Torque 8, 10 | 4.00 / 4.25″ | 1.25 / 1.35″ | 7.6 / 8.2 oz | [AvidMax](https://avidmax.com/galvan-torque-fly-reel) |
-| Orvis Hydros I–V | 3.1–4.25″ | not found | about 4.7–7.7 oz | [Orvis](https://www.orvis.com/p/hydros-sl-fly-reels/2fbt) (another retailer lists different diameters) |
+| Orvis Hydros I–V | 3.1–4.25″ | not found | about 4.7–7.7 oz | Orvis product page, since removed (another retailer lists different diameters) |
 | Nautilus CCF-X2 6/8 | 4.00″ | 1.00″ | 7.6–7.8 oz | [Yellow Dog](https://www.yellowdogflyfishing.com/products/nautilus-ccf-x2) |
 | **Sage Spectrum 9/10** | **4⅜″** | **1½″** | 7⅝ oz | [Far Bank](https://farbank.com/products/sage-spectrum-910-spool) |
 

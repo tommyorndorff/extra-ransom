@@ -23,8 +23,8 @@ Every grip dimension found, in inches, listed front to rear. None of these sourc
 | Grip | Length | Diameter | Source |
 |---|---|---|---|
 | American Tackle cigar C65S-225 | 6.50 | 1.00 OD | [listing](https://www.americantackle.us/product-page/cigar-fly-grips-c65s-225) ([archive](https://web.archive.org/web/2024/https://www.americantackle.us/product-page/cigar-fly-grips-c65s-225)) |
-| Batson cigar CG65S-196 | 6.5 | 1.022 OD | [catalog](https://storage.westernbass.com/brochures/2015_batson/page242/index.html) ([archive](https://web.archive.org/web/2024/https://storage.westernbass.com/brochures/2015_batson/page242/index.html)) |
-| Batson reverse half wells FRHW7 | 7.00 | 1.00 OD | [catalog](https://storage.westernbass.com/brochures/2015_batson/page242/index.html) ([archive](https://web.archive.org/web/2024/https://storage.westernbass.com/brochures/2015_batson/page242/index.html)) |
+| Batson cigar CG65S-196 | 6.5 | 1.022 OD | [catalog](https://storage.westernbass.com/brochures/2015_batson/page242/index.html) |
+| Batson reverse half wells FRHW7 | 7.00 | 1.00 OD | [catalog](https://storage.westernbass.com/brochures/2015_batson/page242/index.html) |
 | Struble cigar | 7 | butt 0.80–0.875, 5/16 bore | [listing](https://strublemfg.com/cigar-cork-grip/) ([archive](https://web.archive.org/web/2024/https://strublemfg.com/cigar-cork-grip/)) |
 | Struble modified wells | 7 | butt 0.875 | [listing](https://strublemfg.com/modified-wells-cork-grip/) ([archive](https://web.archive.org/web/2024/https://strublemfg.com/modified-wells-cork-grip/)) |
 | Modified cigar, Banty build | 5⅛ | just over 1 max | [tips](https://www.bamboorodmaking.com/Tips-files/Grips-files/Size.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Grips-files/Size.html)) |
@@ -54,8 +54,8 @@ Measured off a 1920s original by S. Bearden ([grip shapes](https://www.bamboorod
 | Set | Fore grip | Rear grip | Source |
 |---|---|---|---|
 | Pacific Bay switch | 11½″; 0.72 tip, 1.00, 1.05, 1.13 rear | 4⅛″; 1.00 front, 1.35 butt | [drawing](https://www.flyrodcrafters.com/switch-fly-rod-grip-set/) ([archive](https://web.archive.org/web/2024/https://www.flyrodcrafters.com/switch-fly-rod-grip-set/)) |
-| Batson switch/spey | 1.00 tip, 1.03 mid, 1.12 rear | 1.07 front, 1.43 knob | [drawing](https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/241/6303/Batson_Spey_Switch_Grip_Drawing__58636.1737692067.jpg) ([archive](https://web.archive.org/web/2024/https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/241/6303/Batson_Spey_Switch_Grip_Drawing__58636.1737692067.jpg)) |
-| Spey 13″ | 1.10 tip, 1.18 mid, 1.16 rear | 1.18 front, 1.30 butt | [drawing](https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/1182/6301/Spey_13_Drawing__82955.1745529934.jpg) ([archive](https://web.archive.org/web/2024/https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/1182/6301/Spey_13_Drawing__82955.1745529934.jpg)) |
+| Batson switch/spey | 1.00 tip, 1.03 mid, 1.12 rear | 1.07 front, 1.43 knob | [drawing](https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/241/6303/Batson_Spey_Switch_Grip_Drawing__58636.1737692067.jpg) |
+| Spey 13″ | 1.10 tip, 1.18 mid, 1.16 rear | 1.18 front, 1.30 butt | [drawing](https://cdn11.bigcommerce.com/s-sldj0ffx/images/stencil/1280x1280/products/1182/6301/Spey_13_Drawing__82955.1745529934.jpg) |
 | Bloke switch | 280 mm; 25 large, 19 small | 100 mm | [listing](https://www.blokerodblanks.co.uk/product-page/switch-rod-grips) ([archive](https://web.archive.org/web/2024/https://www.blokerodblanks.co.uk/product-page/switch-rod-grips)) |
 | Fortitude trout spey | 11″; flare about 29 mm | 4¾″ | [listing](https://www.fortitude-rod.co.uk/trout-spey-switch-cork-fly-rod-grip-11-475) ([archive](https://web.archive.org/web/2024/https://www.fortitude-rod.co.uk/trout-spey-switch-cork-fly-rod-grip-11-475)) |
 
