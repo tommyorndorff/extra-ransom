@@ -5,8 +5,9 @@ sidebar:
   order: 20
 ---
 
-Two leaders tied from Maxima Chameleon: a [tight-line (Euro-nymphing) leader](#tight-line-euro-nymphing-leader)
-and a [9 ft 5X tapered leader](#9-ft-5x-tapered-nymph-leader) for regular nymphing.
+Leaders tied from Maxima Chameleon: [tight-line (Euro-nymphing) leaders](#tight-line-euro-nymphing-leader),
+a [9 ft 5X tapered leader](#9-ft-5x-tapered-nymph-leader) for regular nymphing
+and a [winter wet-fly leader](#winter-wet-fly-leader) for slow, cold water.
 
 > **Not tied or fished yet.** Tags: **(published)** is from the linked recipe;
 > **(adapted)** is a published recipe changed to fit Chameleon's sizes;
@@ -71,7 +72,6 @@ Set the 4X length by the water: 3 ft for shallow runs, 6 ft for deep ones.
 This one is long enough that the fly line stays on the reel at normal
 range, so there is less sag between rod tip and flies. It follows the
 [Troutbitten Tight Line](https://globalflyfisher.com/leadercalc/leader/troutbitten_std)
-([archive](https://web.archive.org/web/2024/https://globalflyfisher.com/leadercalc/leader/troutbitten_std))
 formula **(adapted)**: the 12 lb section was Maxima HV of the same diameter.
 
 | # | Section | Material | Diameter | Length |
@@ -155,14 +155,60 @@ Cut lengths allow 3″ for each knotted end and 4″ for the butt loop.
 - **Deeper water:** lengthen the 5X, not the butt. Thin tippet sinks faster.
 
 For fishing mostly under an indicator, Troutbitten has a
-[purpose-built formula](https://troutbitten.com/2019/04/12/three-parts-of-an-ideal-indicator-leader-2/)
-([archive](https://web.archive.org/web/2024/https://troutbitten.com/2019/04/12/three-parts-of-an-ideal-indicator-leader-2/))
+[purpose-built formula](https://troutbitten.com/2018/04/25/three-parts-of-an-ideal-indicator-leader/)
 **(published)**: 24–48″ of 20 lb Chameleon, 18″ of 15 lb, 18″ of 12 lb, 12″ of
 10 lb Gold Stren, a 2 mm tippet ring, 24″ of 3X fluorocarbon (the indicator
 goes here), then 24–48″ of 4X or 5X.
 
+## Winter wet-fly leader
+
+For two wet flies or soft hackles in slow, cold water, cast across or up and
+across and dead-drifted. The taper is light and even, so it lands with some
+slack and doesn't pull the flies. The last two sections are fluorocarbon,
+which sinks better than nylon. It is LeaderCalc's 10 ft
+[Wet Fly](https://globalflyfisher.com/leadercalc/similar/wet_fly/4X/10)
+formula for 3- to 5-weight lines **(adapted)**: the lengths are unchanged,
+and two diameters moved by 0.001″.
+
+| # | Section | Material | Diameter | Finished length | Cut length (est.) |
+|---:|---|---|---:|---:|---:|
+| 1 | Butt | Chameleon 20 lb | 0.017″ | **12″** | 19″ |
+| 2 | Taper | Chameleon 15 lb | 0.015″ | **22″** | 28″ |
+| 3 | Taper | Chameleon 12 lb | 0.013″ | **22″** | 28″ |
+| 4 | Taper | Chameleon 8 lb | 0.010″ | **22″** | 28″ |
+| 5 | Upper tippet | 3X fluorocarbon | 0.008″ | **22″** | 34″ |
+| 6 | Point tippet | 4X fluorocarbon | 0.007″ | **22″** | 25″ |
+| | **Total** | | | **122″ (10 ft 2″)** | 162″ |
+
+1. Tie a perfection loop in the 20 lb end, then join sections 1 to 5 with
+   blood knots.
+2. Join the 4X with a triple surgeon's knot. Leave the 3X tag that points
+   toward the flies **4–6″** long: that is the dropper. The 3X cut length
+   includes it.
+3. Tie an unweighted soft hackle on the dropper and a slightly larger,
+   weighted fly on the point. The weighted fly takes both down.
+
+The 22″ between flies and the 4–6″ tag fit
+[MidCurrent's soft-hackle advice](https://midcurrent.com/techniques/how-to-fish-soft-hackles/)
+([archive](https://web.archive.org/web/2024/https://midcurrent.com/techniques/how-to-fish-soft-hackles/))
+of 18–24″ and 4–6″ **(published)**. It also suggests a heavy point fly for
+deep, slow water.
+
+**Fishing it (est.):**
+
+- Cast 15–20 ft, straight across or up to 45° upstream, far enough above the
+  fish for the flies to sink.
+- Mend upstream as soon as the flies land, then again whenever the line
+  starts to belly. Follow the drift with the rod tip and leave a little slack.
+- Winter fish seldom move far or hit hard. Watch the end of the fly line and
+  lift gently if it stops, twitches or slides.
+- Let the flies swing up below you before you recast.
+- **Not touching bottom now and then?** Use a heavier point fly first, then
+  lengthen the 4X to 30–36″.
+- **Clear, low water:** use 4X for section 5 and 5X for section 6.
+
 ## What to buy
 
 Chameleon in **25, 20, 15, 12, 8, 5 and 4 lb** covers every table here. The
-rest is sighter mono, 2 mm tippet rings, and 4X and 5X fluorocarbon. The
-long mono rig also takes red Amnesia and Gold Stren.
+rest is sighter mono, 2 mm tippet rings, and 4X and 5X
+fluorocarbon, plus 3X for the wet-fly leader. The long mono rig also takes red Amnesia and Gold Stren.
