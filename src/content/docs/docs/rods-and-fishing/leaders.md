@@ -13,23 +13,39 @@ and a [winter wet-fly leader](#winter-wet-fly-leader) for slow, cold water.
 > **(adapted)** is a published recipe changed to fit Chameleon's sizes;
 > **(est.)** is my estimate.
 
-## Chameleon sizes
+## Diameter to Maxima size
 
-Leader recipes go by diameter, and spools are sold by pound test. These are
+Leader recipes go by diameter, and spools are sold by pound test. Find the
+recipe's diameter, then use that Chameleon. Sizes marked exact are
 [FishUSA's listed figures](https://www.fishusa.com/Maxima-LeaderTippet-Spools/).
 
-| Test | Diameter | X size |
-|---:|---:|---|
-| 25 lb | 0.020″ | |
-| 20 lb | 0.017″ | |
-| 15 lb | 0.015″ | |
-| 12 lb | 0.013″ | |
-| 10 lb | 0.012″ | |
-| 8 lb | 0.010″ | 1X |
-| 6 lb | 0.009″ | 2X |
-| 5 lb | 0.008″ | 3X |
-| 4 lb | 0.007″ | 4X |
-| 3 lb | 0.006″ | 5X |
+| Recipe diameter | Metric | X size | Maxima Chameleon | Match |
+|---:|---:|---|---|---|
+| 0.024″ | 0.61 mm |  | **40 lb** | exact |
+| 0.023″ | 0.58 mm |  | 40 lb (0.024″) or 30 lb (0.022″) | nearest |
+| 0.022″ | 0.56 mm |  | **30 lb** | exact |
+| 0.021″ | 0.53 mm |  | 30 lb (0.022″) or 25 lb (0.020″) | nearest |
+| 0.020″ | 0.51 mm |  | **25 lb** | exact |
+| 0.019″ | 0.48 mm |  | 25 lb (0.020″) | nearest |
+| 0.018″ | 0.46 mm |  | 20 lb (0.017″) | nearest |
+| 0.017″ | 0.43 mm |  | **20 lb** | exact |
+| 0.016″ | 0.41 mm |  | 20 lb (0.017″) or 15 lb (0.015″) | nearest |
+| 0.015″ | 0.38 mm |  | **15 lb** | exact |
+| 0.014″ | 0.36 mm |  | 15 lb (0.015″) or 12 lb (0.013″) | nearest |
+| 0.013″ | 0.33 mm |  | **12 lb** | exact |
+| 0.012″ | 0.30 mm |  | **10 lb** | exact |
+| 0.011″ | 0.28 mm | 0X | 10 lb (0.012″) or 8 lb (0.010″) | nearest |
+| 0.010″ | 0.25 mm | 1X | **8 lb** | exact |
+| 0.009″ | 0.23 mm | 2X | **6 lb** | exact |
+| 0.008″ | 0.20 mm | 3X | **5 lb** | exact |
+| 0.007″ | 0.18 mm | 4X | **4 lb** | exact |
+| 0.006″ | 0.15 mm | 5X | **3 lb** | exact |
+| 0.005″ | 0.13 mm | 6X | **2 lb** | exact |
+
+Where two sizes are equally close, take the thicker one in the butt and the
+thinner one near the tippet. Pound test only converts this way for
+Chameleon: other brands, and fluorocarbon tippet, are usually stronger for
+their diameter, so match those by diameter.
 
 ## Tight-line (Euro-nymphing) leader
 
@@ -66,6 +82,40 @@ With mid-range lengths it finishes at about 16 ft **(est.)**.
    the 5X.
 
 Set the 4X length by the water: 3 ft for shallow runs, 6 ft for deep ones.
+
+This is close to "Lance's Euro Leader", which
+[Fly Fish Food](https://www.flyfishfood.com/blogs/fly-tying-tutorials/how-to-build-a-euro-leader)
+teaches with 20 and 15 lb Chameleon but without lengths in the text.
+[LeaderCalc's version](https://globalflyfisher.com/leadercalc/leader/lances)
+is 42″ each of 0.016″, 0.014″ and 0.012″, then 18″ of 3X sighter and 18″ of
+tippet **(published)**.
+
+### Short: Devin's formula
+
+About 13 ft, with only two butt sections. It is LeaderCalc's
+[Devin's Formula](https://globalflyfisher.com/leadercalc/leader/devins)
+**(adapted)**: the lengths are unchanged, and 0.016″ and 0.014″ became the
+nearest thicker Chameleon. LeaderCalc gives only the first name. It is
+probably Devin Olsen of Tactical Fly Fisher, but I couldn't confirm that.
+
+| # | Section | Material | Diameter | Length |
+|---:|---|---|---:|---:|
+| 1 | Butt | Chameleon 20 lb | 0.017″ | **86″** |
+| 2 | Taper | Chameleon 15 lb | 0.015″ | **33″** |
+| 3 | Sighter | 3X two-color sighter mono | 0.008″ | **16″** |
+| 4 | Tippet | 5X fluorocarbon (3X to 7X) | 0.006″ | **22″** (24–48″ in deeper water) |
+| | **Total** | | | **157″ (13 ft 1″)** |
+
+- **Section 2 can be colored mono.** The original uses green or yellow Sufix
+  Elite there, which makes it a second, higher sighter.
+- **The step from 15 lb to 3X is big.** Test that knot hard. If it slips, put
+  6″ of 8 lb Chameleon between them **(est.)**.
+
+**Quick-change option, for any of these leaders:** put **12″ of 3X** tippet
+between the sighter and the tippet ring. You can then change between nymphs,
+a dry-dropper and streamers at the ring without rebuilding the leader
+**(published)**, from
+[Tactical Fly Fisher](https://tacticalflyfisher.com/blogs/default-blog/blogcreating-a-modular-euronymphing-leader).
 
 ### Long: a mono rig
 
@@ -122,7 +172,8 @@ This is a knotted stand-in for a store-bought 9 ft 5X: a stiff butt, a quick
 taper and a long 5X end. It is LeaderCalc's
 [Lite Line Medium](https://globalflyfisher.com/leadercalc/similar/rio_medium/5X/9/0/6)
 formula **(adapted)**: the lengths are unchanged, and three diameters moved
-by 0.001″ to match Chameleon spools.
+by 0.001″. Chameleon has no 0.019″ or 0.011″, and 5 lb in place of the 0.009″
+keeps the steps even.
 
 | # | Section | Material | Diameter | Finished length | Cut length (est.) |
 |---:|---|---|---:|---:|---:|
