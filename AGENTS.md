@@ -137,7 +137,7 @@ There is no manual deploy path any more (the old `hugo deploy` flow is gone): de
 6. `aws cloudfront create-invalidation … --paths "/*"`.
 7. Deploy `./dist` to the `gh-pages` branch via `peaceiris/actions-gh-pages` with `cname: extra-ransom.net`.
 
-`pr-checks.yml` (build + lychee offline internal-link check on `dist/`) and `link-check.yml` (lychee external link check, config in `.lychee.toml`) also build with that Node and check `./dist`.
+`pr-checks.yml` (build + lychee offline internal-link check on `dist/`) runs on every PR. `link-check.yml` (lychee external link check, config in `.lychee.toml`) runs weekly on Mondays and on demand (`gh workflow run link-check.yml`), not on PRs; links that passed in the last 6 days are skipped using a saved cache, and rate-limited (429) links don't count as broken. Both build with that Node and check `./dist`.
 
 Auth: GitHub OIDC (IAM role trust), not access-key secrets. See `README.md` and `docs/aws-oidc-setup.md`.
 

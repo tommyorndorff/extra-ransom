@@ -116,3 +116,6 @@ __pycache__/
 
 # salamander photo tooling scratch
 .salamander-photos/
+
+# lychee link-check cache
+.lycheecache
