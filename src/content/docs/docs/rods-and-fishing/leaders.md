@@ -72,7 +72,6 @@ Set the 4X length by the water: 3 ft for shallow runs, 6 ft for deep ones.
 This one is long enough that the fly line stays on the reel at normal
 range, so there is less sag between rod tip and flies. It follows the
 [Troutbitten Tight Line](https://globalflyfisher.com/leadercalc/leader/troutbitten_std)
-([archive](https://web.archive.org/web/2024/https://globalflyfisher.com/leadercalc/leader/troutbitten_std))
 formula **(adapted)**: the 12 lb section was Maxima HV of the same diameter.
 
 | # | Section | Material | Diameter | Length |
@@ -156,8 +155,7 @@ Cut lengths allow 3″ for each knotted end and 4″ for the butt loop.
 - **Deeper water:** lengthen the 5X, not the butt. Thin tippet sinks faster.
 
 For fishing mostly under an indicator, Troutbitten has a
-[purpose-built formula](https://troutbitten.com/2019/04/12/three-parts-of-an-ideal-indicator-leader-2/)
-([archive](https://web.archive.org/web/2024/https://troutbitten.com/2019/04/12/three-parts-of-an-ideal-indicator-leader-2/))
+[purpose-built formula](https://troutbitten.com/2018/04/25/three-parts-of-an-ideal-indicator-leader/)
 **(published)**: 24–48″ of 20 lb Chameleon, 18″ of 15 lb, 18″ of 12 lb, 12″ of
 10 lb Gold Stren, a 2 mm tippet ring, 24″ of 3X fluorocarbon (the indicator
 goes here), then 24–48″ of 4X or 5X.
