@@ -1,14 +1,22 @@
 name: Link Check
 
+# External links rot on their own schedule, not per PR, so this runs weekly.
+# Internal links are still checked on every PR (pr-checks.yml).
 on:
-  pull_request:
-    branches: [main]
+  schedule:
+    - cron: '17 9 * * 1' # Mondays, 09:17 UTC
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
 
 jobs:
   link-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -25,6 +33,15 @@ jobs:
       - name: Build
         run: npm run build
 
+      # Links that passed recently are skipped (max_cache_age in .lychee.toml),
+      # so a manual re-run after fixing something only checks what is left.
+      - name: Restore link cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lychee-
+
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
@@ -33,3 +50,10 @@ jobs:
             --root-dir ${{ github.workspace }}/dist
             ./dist
           fail: true
+
+      - name: Save link cache
+        if: ${{ !cancelled() && hashFiles('.lycheecache') != '' }}
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}

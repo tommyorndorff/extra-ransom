@@ -1,6 +1,10 @@
-# Config for the pre-merge link check (.github/workflows/link-check.yml).
+# Config for the weekly external link check (.github/workflows/link-check.yml).
 
 exclude = [
+  # This site's own pages (canonical URLs) and its own repo (edit links and
+  # changelog commits): about 650 links, none of them external.
+  '^https://www\.extra-ransom\.net/',
+  '^https://github\.com/tommyorndorff/extra-ransom/',
   # makerworld.com refuses automated clients (HTTP 403); loads fine in a browser.
   # Linked from electronics/solar-meshtastic-repeater.md.
   '^https://makerworld\.com',
@@ -44,7 +48,18 @@ exclude = [
   '^https://www\.tractorsupply\.com',
 ]
 
-max_retries = 3
+# Skip links that passed recently. Six days, not seven, so that a weekly run
+# starting a few minutes early still rechecks everything. Failures and
+# rate-limited links are never cached.
+cache = true
+max_cache_age = "6d"
+cache_exclude_status = "400.."
+
+# Few requests at a time to any one site, to stay under rate limits.
+host_concurrency = 2
+host_request_interval = "500ms"
+
+max_retries = 2
 retry_wait_time = 5
 timeout = 20
 
@@ -53,4 +68,10 @@ timeout = 20
 # though the page is fine in a real browser - without this, those read
 # as false-positive breakage on every run. 403 covers sites like Lowe's;
 # 503 covers Amazon search-result links (used in purchase-list pages).
-accept = [200, 201, 202, 203, 204, 206, 301, 302, 303, 307, 308, 403, 503]
+# 429 means the site is rate-limiting us, not that the page is gone.
+accept = [200, 201, 202, 203, 204, 206, 301, 302, 303, 307, 308, 403, 429, 503]
+
+# The Wayback Machine (about 250 links) blocks clients that go any faster.
+[hosts."web.archive.org"]
+concurrency = 1
+request_interval = "3s"
