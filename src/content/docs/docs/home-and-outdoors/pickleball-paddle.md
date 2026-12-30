@@ -90,7 +90,7 @@ To take weight out: use a lighter handle wood, widen the slot to ⅞″, thin th
 
 Two cores, six coupons and the jigs come to about **330 g** of ASA before brims **(derived)**, so one 1 kg spool covers them.
 
-**Why ASA.** A paddle left in a car gets hot. Bambu's data sheet gives ASA a heat-deflection temperature of **100 °C** at 0.45 MPa **(stated)** ([data sheet](https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf), [archive](https://web.archive.org/web/2024/https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf)). PLA softens far below that, PETG is marginal, and polypropylene, which commercial cores use, bonds poorly with epoxy and has no Bambu profile.
+**Why ASA.** A paddle left in a car gets hot. Bambu's data sheet gives ASA a heat-deflection temperature of **100 °C** at 0.45 MPa **(stated)** ([data sheet](https://www.additive-x.com/shop/mpattachments/file/viewonline/id/612/product_id/2399)). PLA softens far below that, PETG is marginal, and polypropylene, which commercial cores use, bonds poorly with epoxy and has no Bambu profile.
 
 **Print settings (est.; nothing printed yet).** 0.4 mm nozzle, 0.2 mm layers, the textured plate, a 5 mm brim, door and lid closed, and let the part cool in the chamber before lifting it. The model is nothing but walls, so infill and top and bottom layers do not matter, but the wall generator does: use **Arachne**, and check in the slice preview that every cell wall is one unbroken line from bottom to top and the flared layers are two. If walls go missing, raise `WALL` to your line width and regenerate. Put the long side of the upper piece along the plate's back edge: the front-left corner of a P1S plate is kept clear for the filament cutter.
 
@@ -145,7 +145,7 @@ A **food vacuum sealer** can press a skin onto its plate: an 11″ bag roll take
 
 Do these before cutting good veneer. Each uses one printed coupon and an offcut of veneer and cloth.
 
-1. **Bond strength.** Sand the coupon's faces on 80-grit stuck to a flat plate, wipe with alcohol, and bond a cured skin to it as in the build sequence. After three days, pry the skin off with a chisel. A good bond tears wood or glass, or breaks cell walls; a bad one lifts the epoxy cleanly off the plastic. One 2025 study of adhesives on printed parts found ASA gave the weakest joints of the filaments it tested, and that abrading helped ([Springer](https://link.springer.com/article/10.1007/s40194-025-02048-9), [archive](https://web.archive.org/web/2024/https://link.springer.com/article/10.1007/s40194-025-02048-9)), so this is the test that matters most. If the bond is poor, raise the flare width (`FLARE`) for more glue area and try again.
+1. **Bond strength.** Sand the coupon's faces on 80-grit stuck to a flat plate, wipe with alcohol, and bond a cured skin to it as in the build sequence. After three days, pry the skin off with a chisel. A good bond tears wood or glass, or breaks cell walls; a bad one lifts the epoxy cleanly off the plastic. One 2025 study of adhesives on printed parts found ASA gave the weakest joints of the filaments it tested, and that abrading helped ([Springer](https://link.springer.com/article/10.1007/s40194-025-02048-9)), so this is the test that matters most. If the bond is poor, raise the flare width (`FLARE`) for more glue area and try again.
 2. **Bleed-through.** Lay up one skin under a caul and one in the vacuum sealer. When cured, wipe the show faces with mineral spirits: resin that came through shows as dark blotches.
 3. **Dye and varnish.** On a cured skin, try the varnish alone on one half of the bare show face, and dye followed by varnish on the other. If resin did come through, dye will take unevenly; the alternative is to dye the veneer before the layup and let it dry overnight. Try that on a coupon too. Keep oil-based stains and oils off the veneer: epoxy does not bond well over them.
 4. **Drop a ball on it.** A finished coupon tells you how the face sounds and whether a hard hit dents it between cell walls.
@@ -207,7 +207,7 @@ provenance:
     - revision 2026-12-11: veneer 1/42 in to 1/32 in, spar varnish to wiping urethane varnish, edge tape made standard
     - brief: four non-certified gift paddles; Bambu P1S honeycomb core, curly maple veneer, varnish, hand-built wooden handle from offcuts with a leather wrap (2026-12-11)
     - size rule (2.E.3, 2.E.4): https://playpickleball.com/2025-usa-pickleball-rules-section-2-court-and-equipment
-    - Bambu ASA data sheet (density 1.05, HDT 100 C at 0.45 MPa): https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf
+    - Bambu ASA data sheet (density 1.05, HDT 100 C at 0.45 MPa): https://www.additive-x.com/shop/mpattachments/file/viewonline/id/612/product_id/2399
     - West System 206 pot life, working time, minimum temperature: https://www.westsystem.com/206-slow-hardener/
     - amine blush, wash before sanding: https://eu.westsystem.com/instruction/epoxy-basics/final-epoxy-surface/
     - adhesive joints on printed PLA, PETG, ABS, ASA: https://link.springer.com/article/10.1007/s40194-025-02048-9

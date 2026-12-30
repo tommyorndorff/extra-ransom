@@ -104,7 +104,7 @@ The 5″ leg covers both Crisscross versions. With the mortise 1″ off the floo
 
 **Rails at the vise leg.** The front stretcher's tenon stops beside the Crisscross mortise, and its bolt passes behind it with ⅞″ of wood between them (9/16″ hole), which is why the stretcher sits against the leg's inside face. The end-rail tenons enter from the rear face, beside the mortise, with 7/16″ of wood between. Benchcrafted's own drawing also uses a short tenon (¾″) and a bolt for the stretcher.
 
-Sources: [Classic Leg Vise instructions](https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf) ([archive](https://web.archive.org/web/2024/https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf)); [Benchcrafted Classic product page](https://benchcrafted.com/products/classic).
+Sources: [Classic Leg Vise instructions](https://benchcrafted.com/cdn/shop/files/file-classic_leg_vise-instructions.pdf); [Benchcrafted Classic product page](https://benchcrafted.com/products/classic).
 
 ## Tail vise, later
 

@@ -105,7 +105,7 @@ All four together come to about **8.5 oz (241 g)**.
 
 Two paddles and the test pieces come to about **630 g of ASA** and **80 g of TPU** before brims and failures **(derived)**: one 1 kg spool of each, with about a third of the ASA left for brims, a failed print and the slurry. Failed prints and brims go into the slurry jar.
 
-**Why ASA.** It is the same reason as for the maple paddle's core: a paddle left in a car gets hot, and Bambu's data sheet gives ASA a heat-deflection temperature of **100 °C** at 0.45 MPa **(stated)** ([data sheet](https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf), [archive](https://web.archive.org/web/2024/https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf)). It also dissolves in acetone, so it can be welded to itself and the joint is the same material: Prusa's guide to ASA says it can be glued with acetone and smoothed with acetone vapour **(stated)** ([Prusa](https://blog.prusa3d.com/asa-prusament-is-here-learn-everything-about-the-successor-to-abs_30636/), [archive](https://web.archive.org/web/2024/https://blog.prusa3d.com/asa-prusament-is-here-learn-everything-about-the-successor-to-abs_30636/)). PLA softens far below that temperature. PETG is marginal for heat and will not weld with acetone, but it makes a fine practice paddle: see [PETG version](#petg-version-for-fun-and-practice).
+**Why ASA.** It is the same reason as for the maple paddle's core: a paddle left in a car gets hot, and Bambu's data sheet gives ASA a heat-deflection temperature of **100 °C** at 0.45 MPa **(stated)** ([data sheet](https://www.additive-x.com/shop/mpattachments/file/viewonline/id/612/product_id/2399)). It also dissolves in acetone, so it can be welded to itself and the joint is the same material: Prusa's guide to ASA says it can be glued with acetone and smoothed with acetone vapour **(stated)** ([Prusa](https://blog.prusa3d.com/asa-prusament-is-here-learn-everything-about-the-successor-to-abs_30636/), [archive](https://web.archive.org/web/2024/https://blog.prusa3d.com/asa-prusament-is-here-learn-everything-about-the-successor-to-abs_30636/)). PLA softens far below that temperature. PETG is marginal for heat and will not weld with acetone, but it makes a fine practice paddle: see [PETG version](#petg-version-for-fun-and-practice).
 
 **Why TPU.** The grip and the guard have to stretch over the ASA, and TPU 95A is a Shore 95A elastomer **(stated)** ([Bambu TPU 95A data sheet](https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_TPU_95A_Technical_Data_Sheet.pdf), [archive](https://web.archive.org/web/2024/https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_TPU_95A_Technical_Data_Sheet.pdf)). Acetone does not weld it to ASA, so both TPU parts are held by their fit: the sleeve by its squeeze and the cap, the guard by the chamfers.
 
@@ -184,7 +184,7 @@ Do these before printing four shells.
 
 The same STLs print in **Bambu PETG HF**. It is easier to print than ASA: it gives off no styrene, a 241 mm shell is less likely to lift at the corners, and the spool costs less. Three things change.
 
-- **Heat.** PETG HF's heat-deflection temperature is **69 °C** at 0.45 MPa **(stated)** ([Bambu store](https://eu.store.bambulab.com/en-ro/products/petg-hf), [archive](https://web.archive.org/web/2024/https://eu.store.bambulab.com/en-ro/products/petg-hf)), against ASA's 100 °C. A car in the sun gets hotter than that, so keep this one out of cars and out of direct sun.
+- **Heat.** PETG HF's heat-deflection temperature is **69 °C** at 0.45 MPa **(stated)** ([Core Electronics](https://core-electronics.com.au/bambu-lab-white-petg-hf-filament-with-spool-1kg.html)), against ASA's 100 °C. A car in the sun gets hotter than that, so keep this one out of cars and out of direct sun.
 - **Joints.** Acetone does not dissolve PETG, so the slurry weld is out. The only solvent that does weld it is methylene chloride, which I would not use at home. The joints are **slow epoxy** instead: West System 105 resin with 206 hardener, the same kit as on the maple paddle's list. That makes this version printed parts held together by about 8 g of epoxy, not all-printed. Epoxy also gives more time: 20 to 25 minutes in the cup and 90 to 110 minutes as a thin film at 72 °F **(stated)** ([West System](https://www.westsystem.com/206-slow-hardener/), [archive](https://web.archive.org/web/2024/https://www.westsystem.com/206-slow-hardener/)), so the head can go together without hurrying.
 - **Weight.** PETG HF is **1.28 g/cm³** **(stated)**, same source, against ASA's 1.05, so every rigid part weighs 22 % more. The paddle comes to about **12.5 oz (355 g)**, or **13.1 oz** with the guard: heavy for play, closer to a training paddle. Thinner skins, 12 mm cells and the lighter neck modifier from the [weight budget](#weight-budget) bring it to about **11.0 oz (313 g)**.
 
@@ -268,13 +268,13 @@ provenance:
     - brief: a paddle like the curly maple one but using only 3D-printed materials (2026-12-11). Read as: every part of
       the finished paddle is printed ASA or TPU; joints are ASA dissolved in acetone and dowels cut from ASA filament
     - size rule (2.E.3, 2.E.4): https://playpickleball.com/2025-usa-pickleball-rules-section-2-court-and-equipment
-    - Bambu ASA data sheet (density 1.05, HDT 100 C at 0.45 MPa): https://polyalkemi.no/wp-content/uploads/2024/01/Bambu_ASA_Technical_Data_Sheet.pdf
+    - Bambu ASA data sheet (density 1.05, HDT 100 C at 0.45 MPa): https://www.additive-x.com/shop/mpattachments/file/viewonline/id/612/product_id/2399
     - ASA glued and vapour-smoothed with acetone: https://blog.prusa3d.com/asa-prusament-is-here-learn-everything-about-the-successor-to-abs_30636/
     - Bambu TPU 95A data sheet (density 1.20, Shore 95A; the HF grade's sheet did not load): https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_TPU_95A_Technical_Data_Sheet.pdf
     - commercial paddles 6.5-9.5 oz: retailer and maker guides (Dec 2026), as on the maple paddle page
     - revision 2026-12-11: plan cut from four paddles to two
     - revision 2026-12-11: PETG version added for fun/practice, same STLs, glued with West System 105/206 (PETG does not weld with acetone)
-    - Bambu PETG HF (density 1.28, HDT 69 C at 0.45 MPa): https://eu.store.bambulab.com/en-ro/products/petg-hf
+    - Bambu PETG HF (density 1.28, HDT 69 C at 0.45 MPa): https://core-electronics.com.au/bambu-lab-white-petg-hf-filament-with-spool-1kg.html
     - West System 206 pot life, working time, minimum temperature; amine blush; epoxy health effects: westsystem.com pages linked in the text
     - prices: search results, 2026-12-11; every row carries a dagger (ASA price from the maple paddle's check)
   notes: |

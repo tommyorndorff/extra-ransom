@@ -54,5 +54,5 @@ Sanding is what most people report; lathe tools can tear chunks out of cork.
 ## Sources
 
 - [Sherline lathe comparison](https://www.sherline.com/compare-lathes/) ([archive](https://web.archive.org/web/2024/https://www.sherline.com/compare-lathes/))
-- [Rodmakers on the Sherline](https://www.bamboorodmaking.com/Tips-files/Machines-files/Lathes-files/Sherline.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Machines-files/Lathes-files/Sherline.html))
-- [Rodmakers' tips: grips on a lathe](https://www.bamboorodmaking.com/Tips-files/Grips-files/Shaping-files/Lathe.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Grips-files/Shaping-files/Lathe.html))
+- [Rodmakers on the Sherline](https://www.bamboorodmaking.com/Tips-files/Machines-files/Lathes-files/Sherline.html)
+- [Rodmakers' tips: grips on a lathe](https://www.bamboorodmaking.com/Tips-files/Grips-files/Shaping-files/Lathe.html)

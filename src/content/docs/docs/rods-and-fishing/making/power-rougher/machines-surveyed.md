@@ -63,7 +63,7 @@ Mike McGuire built one on one end of a 6″ Harbor Freight bench grinder.[^mcgui
 
 [^mcguire]: [Mike McGuire, "Baginski Beveler"](http://mmcgr.users.sonic.net/Beveler/BaginskiBeveler.html) ([archive](https://web.archive.org/web/2024/http://mmcgr.users.sonic.net/Beveler/BaginskiBeveler.html)). Plain HTTP only. It links photos and Anderson's article as a PDF, not read here.
 
-[^pf36]: [Power Fibers issue 36, July 2009](https://web.archive.org/web/20190911123058/http://www.powerfibers.com/html/july__2009_-_issue_36.html), for later: not read, and the archived page did not load when tried.
+[^pf36]: Power Fibers issue 36, July 2009, for later: not read. Its own page is gone, but the [back issue index](https://www.powerfibers.com/Backissue_Index.html) lists its articles.
 
 ## The JW Beveler
 

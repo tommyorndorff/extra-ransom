@@ -41,5 +41,5 @@ This procedure is a suggestion, not taken from a source.
 - [Global FlyFisher: making grips](https://globalflyfisher.com/rod-building/making-grips-ii) ([archive](https://web.archive.org/web/2024/https://globalflyfisher.com/rod-building/making-grips-ii))
 - [Rodmakers' tips: cork rings](https://www.bamboorodmaking.com/Tips-files/Grips-files/Cork_Rings.html) ([archive](https://web.archive.org/web/2024/https://www.bamboorodmaking.com/Tips-files/Grips-files/Cork_Rings.html))
 - [Rodmakers' tips: reaming](https://bamboorodmaking.com/Tips-files/Grips-files/Reaming.html) ([archive](https://web.archive.org/web/2024/https://bamboorodmaking.com/Tips-files/Grips-files/Reaming.html))
-- [Cork grades discussion](https://www.flyanglersonline.com/t/cork-grades-faol-archive/11094) ([archive](https://web.archive.org/web/2024/https://www.flyanglersonline.com/t/cork-grades-faol-archive/11094))
+- [Cork grades discussion](https://www.flyanglersonline.com/t/cork-grades-faol-archive/11094)
 - [Inletting custom grips](https://mudhole.com/blogs/tips-tricks/inletting-custom-grips) ([archive](https://web.archive.org/web/2024/https://mudhole.com/blogs/tips-tricks/inletting-custom-grips))

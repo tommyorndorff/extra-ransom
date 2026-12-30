@@ -247,7 +247,7 @@ The servo only tilts the slats. Raising and lowering stays manual, so leave the 
 
 - Servo torque (19 kg·cm at 5 V) and body size (40 × 20 × 40.5 mm): retail listings for the DS3218, read as search results on 2026-12-23. No datasheet was found, and none of the listings gave a stall current, so the 4 A supply is a guess with room to spare.
 - Sunrise and sunset: NOAA's general solar position equations.
-- Blinds with a servo or motor on the tilt rod: [a Printables headrail mount](https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo) ([archive](https://web.archive.org/web/2024/https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo)), [TiltForge, an ESP32 retrofit](https://www.hackster.io/thejoehill/tiltforge-hidden-matter-blind-tilt-retrofit-cb8b9d) ([archive](https://web.archive.org/web/2024/https://www.hackster.io/thejoehill/tiltforge-hidden-matter-blind-tilt-retrofit-cb8b9d)), and the two forum threads linked above. These and the blind listings were read as search results on 2026-12-23, not in full.
+- Blinds with a servo or motor on the tilt rod: [a Printables headrail mount](https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo) ([archive](https://web.archive.org/web/2024/https://www.printables.com/model/931055-automated-tilt-venetian-blinds-internal-stepper-mo)), [TiltForge, an ESP32 retrofit](https://www.hackster.io/thejoehill/tiltforge-hidden-matter-blind-tilt-retrofit-cb8b9d), and the two forum threads linked above. These and the blind listings were read as search results on 2026-12-23, not in full.
 - Everything about the shutter itself is my own design and arithmetic.
 
 ## Build log
