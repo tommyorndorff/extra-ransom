@@ -18,7 +18,7 @@ extra-ransom/
 │       ├── index.mdx         # home page (splash)
 │       └── docs/             # all content, served at /docs/...
 │           ├── equipment.md  # draft
-│           ├── rods-and-fishing/
+│           ├── rods-and-fishing/  # leaders.md (hand-tied leader recipes), drift-boat-build.md
 │           │   ├── making/   # rod making: tapers, Morgan Hand Mill, printable tools, binders/, builds/
 │           │   └── trips/    # fishing trip dossiers
 │           ├── woodworking/  # furniture-plans/ (dimensioned plans), shop/ (benches, kiln, jigs, printed tools), household/ (plant hangers, filter stands, yard builds), kitchen/, vernacular-furniture/

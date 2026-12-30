@@ -46,6 +46,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             'docs/rods-and-fishing',
+            'docs/rods-and-fishing/leaders',
             'docs/rods-and-fishing/drift-boat-build',
             section('Making rods', 'rods-and-fishing/making', [
               sub('Accessories', 'rods-and-fishing/making/accessories'),
