@@ -7,7 +7,7 @@ sidebar:
 
 Small shop tools for the bamboo build process. The blank-making tools tie to steps of the [Morgan Hand Mill workflow](/docs/rods-and-fishing/making/morgan-hand-mill/); the grip, ferrule, and finishing tools serve the later stages the class notes stop short of. All are FDM-printable in PETG or PLA, generated parametrically, and validated watertight. STLs export in print orientation.
 
-**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper and the bodkin have their own scripts, linked in their sections.
+**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper, the bodkin and the tippet spool hub have their own scripts, linked in their sections.
 
 ---
 
@@ -231,6 +231,49 @@ A collar that slips over the ferrule with six 0.7 mm saw-guide slots. The slots 
 Caps the tube; the Ø10 centre hole passes the hanging wire so the freshly dipped section can drip and dry inside, sealed from shop dust. It prints pocket-up with zero overhang — flip it over to fit the tube. Regenerate `PVC_OD` if your tube measures differently.
 
 [`dip_cap.stl`](/static/rod-tools-3d/dip_cap.stl) · print 1
+
+## Tippet spool hub
+
+[![The hub and cap, and a cut through the locked cap with three spools and two spacers on the sleeve](/static/rod-tools-3d/previews/tippet_hub.png)](/static/rod-tools-3d/previews/tippet_hub.png)
+
+**For:** carrying large-arbor TroutHunter tippet spools, with their 24.5 mm hole, on a holder with a thin post such as the Fishpond Headgate (9.5 mm). A one-off on this page: it's for fishing, not rodmaking. The sleeve is smooth, so each spool turns by itself. **The two-spool hub is printed and works well**, with its cap and spacer. The three-spool hub is the same part with a longer sleeve, and hasn't been printed yet.
+
+| | |
+|---|---|
+| Spools | 3, or 2 on the shorter hub; each with a 24.5 mm hole; 8.5 mm tall with the snap ring (measured) |
+| Snap ring | 27.5 mm across; the recess it clicks into is 27.0 mm (measured) |
+| Bore | 10.0 mm, for a 9.5 mm post |
+| Sleeve | 24.1 mm across, 0.4 mm under the spool's hole |
+| Spacers | loose rings, 0.8 mm thick: 2 for three spools, 1 for two |
+| Room above the stack | 0.4 mm with the cap pushed down, about 0.75 mm with it pulled up |
+| Flange, cap and spacers | 29 mm across, too wide to drop into a recess |
+| Lock | 3 tabs, about a 30° clockwise turn, past a small bump to an end stop |
+| Height with the cap on | 34.6 mm for three spools, 25.3 mm for two |
+
+The cap stops on the hub, not on the spools, so it can't clamp them. The bump is there because a turning spool can rub the cap toward unlocked.
+
+**Why spacers.** These spools click together, a ring on one into a recess in the next, and snapped together they turn as one. Put a spacer between each pair, so the rings can't click in: spool, spacer, spool, spacer, spool, then the cap.
+
+**Which way up.** Either way works. The cap and flange are 29 mm across, so they overlap the rim of a spool's 27.0 mm recess by 1 mm all round and can't drop in. With the snap rings toward the cap, the cap bears on a ring instead and the recess goes against the flange. The cap needs no step to fit the recess, because the sleeve already centers the spools.
+
+[`tippet_test_hub.stl`](/static/rod-tools-3d/tippet_test_hub.stl) · [`tippet_cap.stl`](/static/rod-tools-3d/tippet_cap.stl) · [`tippet_hub.stl`](/static/rod-tools-3d/tippet_hub.stl) (three spools) or [`tippet_hub_2_spools.stl`](/static/rod-tools-3d/tippet_hub_2_spools.stl) (two) · [`tippet_spacer.stl`](/static/rod-tools-3d/tippet_spacer.stl) ×2 or ×1 · no hardware · source: [`generate_tippet_hub_stls.py`](/static/rod-tools-3d/generate_tippet_hub_stls.py)
+
+**Check the sizes.** If one spool isn't 8.5 mm tall, change `SPOOL_H` and re-run the script. The Headgate holds about 5″ (127 mm) of stacked spools, enough for three of these hubs. On another holder, check that the post has room.
+
+**Print the test hub and the cap.** The test hub is one spool tall and has the same sleeve and lock as the full one. ASA or PETG, 0.12–0.16 mm layers, 3–4 perimeters, no supports: hub flange down, cap flat face down, as supplied. For ASA use an enclosure, and a brim if the flange lifts. Put one spool on, drop the cap over the slots, push down and turn it clockwise. The spool should spin freely and the cap should click and stay. Then print the full hub and its spacers; the same cap fits.
+
+**With two spools,** you can skip the test hub and print the two-spool hub, the cap and one spacer. It tests the same things, and the spacer too. Lock the cap, hold one spool and turn the other: the held one should stay still. Give it a few dozen turns each way and check that the cap hasn't crept loose. Don't put two spools on the three-spool hub, where they'd have over 9 mm of slack.
+
+| If | Change |
+|---|---|
+| The spool drags on the sleeve | lower `SLEEVE_D` (try 23.9) |
+| The spool wobbles too much | raise `SLEEVE_D` (try 24.2) |
+| The cap won't slide over the tip | raise `REC_D` (try 24.3) |
+| The cap turns with no click, or works loose | raise `DETENT` by 0.05 |
+| The cap won't turn past the bump | lower `DETENT` by 0.05; 0.25 or less means no click |
+| The post is tight in the bore | raise `BORE` |
+
+The script stops with a message if the cap can't go on, turn and hold, if it would clamp the spools, or if the sleeve is too big for them.
 
 ---
 
