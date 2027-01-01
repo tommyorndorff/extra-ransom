@@ -1,0 +1,41 @@
+name = "wall-dashboard"
+main = "src/index.js"
+compatibility_date = "2026-04-01"
+
+# Same zone as the site. The tablet opens https://www.extra-ransom.net/api/wall/
+routes = [
+  { pattern = "www.extra-ransom.net/api/wall/*", zone_name = "extra-ransom.net" }
+]
+# No second address on workers.dev: this page shows private calendar entries.
+workers_dev = false
+preview_urls = false
+
+[[kv_namespaces]]
+binding = "WALL"
+# From `npx wrangler kv namespace create WALL` (an identifier, not a secret; see README.md).
+id = "REPLACE_WITH_ID_FROM_kv_namespace_create"
+
+# Each run fetches whatever is due: weather every 30 min, alerts and calendars every run,
+# the stock once after each US market close.
+[triggers]
+crons = ["*/15 * * * *"]
+
+# Error messages only. invocation_logs must stay false: those logs record request URLs,
+# and /api/wall/open?t=... carries the token.
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = false
+
+[vars]
+SYMBOL = "VTI"              # placeholder: one US ticker, as Twelve Data spells it
+TZ = "America/New_York"     # the household's time zone (IANA name)
+
+# Secrets, not stored here (see README.md):
+#   npx wrangler secret put WALL_TOKEN        (32+ characters; the page stays shut without it)
+#   npx wrangler secret put CALENDARS         (JSON: [{"label":"Family","color":"#c0392b","url":"webcal://..."}])
+#   npx wrangler secret put TWELVE_DATA_KEY   (optional; no key, no stock strip)
+#   npx wrangler secret put LAT
+#   npx wrangler secret put LON
