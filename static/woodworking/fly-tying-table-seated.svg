@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 830" width="900" height="830" role="img" aria-label="Side view of the fly-tying table over a seated person's lap">
+<title>Side view of the fly-tying table over a seated person's lap</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>.steel{fill:#cfd6dc;stroke:#4c5963;stroke-width:1.2}.ghost{fill:#e3e9ee;fill-opacity:.8;stroke:#5a6671;stroke-width:1.1}
+.ply{fill:#f4e7cb;stroke:#4a3320;stroke-width:1.2}.hole{fill:#fff;stroke:#4a3320;stroke-width:1.2}.couch{fill:#dfe4dc;stroke:#8a9585;stroke-width:1.2}
+.body{stroke:#c3cedb;stroke-linecap:round;stroke-linejoin:round;fill:none}</style><rect class="bg" width="900" height="830"/>
+<text class="h" x="450.0" y="28.0" text-anchor="middle">Side view: sitting forward on the edge of the couch</text>
+<rect class="couch" x="53.00" y="591.00" width="357.50" height="143.00"/>
+<rect class="couch" x="53.00" y="533.80" width="357.50" height="57.20"/>
+<polygon class="couch" points="27.0,734.0 7.5,318.0 79.0,318.0 118.0,539.0 118.0,734.0"/>
+<rect class="couch" x="66.00" y="734.00" width="19.50" height="26.00"/>
+<rect class="couch" x="371.50" y="734.00" width="19.50" height="26.00"/>
+<polyline class="body" style="stroke:#c3cedb" stroke-width="112" points="345.5,484.4 345.5,259.5"/>
+<polyline class="body" style="stroke:#c3cedb" stroke-width="73" points="345.5,484.4 566.5,489.6"/>
+<polyline class="body" style="stroke:#c3cedb" stroke-width="55" points="566.5,489.6 579.5,708.0"/>
+<polyline class="body" style="stroke:#c3cedb" stroke-width="39" points="573.0,730.1 651.0,735.3"/>
+<ellipse cx="361.1" cy="136.0" rx="48" ry="58" fill="#c3cedb"/>
+<polygon class="face" points="587.7,448.0 604.0,448.0 604.0,435.0 587.7,435.0"/>
+<polygon class="leg" points="430.4,758.4 455.6,758.4 611.6,435.0 586.4,435.0"/>
+<polygon class="face" points="641.5,682.9 623.7,655.7 631.9,650.4 649.6,677.6"/>
+<polygon class="face" points="452.1,431.8 468.4,431.8 468.4,418.8 452.1,418.8"/>
+<polygon class="wood" points="663.4,758.4 690.6,758.4 469.6,418.8 442.4,418.8"/>
+<circle class="steel" cx="542.6" cy="551.9" r="3.9"/>
+<rect class="face" x="580.18" y="418.75" width="32.10" height="16.25"/>
+<rect class="pull" x="445.20" y="418.75" width="6.50" height="9.75"/>
+<rect class="pull" x="468.76" y="418.75" width="6.50" height="9.75"/>
+<rect class="pull" x="580.83" y="435.00" width="6.50" height="9.75"/>
+<rect class="pull" x="604.40" y="435.00" width="6.50" height="9.75"/>
+<polygon class="face" points="430.0,422.0 430.0,407.4 462.5,407.4 464.8,406.9 467.1,405.4 469.5,402.9 471.8,399.7 474.1,395.9 476.4,391.6 478.8,387.1 481.1,382.5 483.4,378.2 485.7,374.4 488.0,371.2 490.4,368.8 492.7,367.3 495.0,366.8 569.8,366.8 571.6,366.9 573.5,367.4 575.3,368.2 577.2,369.2 579.0,370.4 580.9,371.8 582.8,373.2 584.6,374.7 586.5,376.1 588.3,377.3 590.2,378.3 592.0,379.1 593.9,379.6 595.8,379.8 638.0,379.8 638.0,422.0"/>
+<rect class="ghost" x="456.00" y="407.70" width="78.00" height="6.50"/>
+<rect class="ghost" x="492.40" y="295.90" width="5.20" height="111.80"/>
+<circle class="ghost" cx="495.0" cy="298.5" r="7.2"/>
+<polyline class="body" style="stroke:#aebccc" stroke-width="39" points="344.2,266.0 370.2,390.8 476.8,306.3"/>
+<line class="hid" x1="404.0" y1="138.6" x2="489.8" y2="298.5"/>
+<line class="floor" x1="40.0" y1="760.0" x2="872.0" y2="760.0"/>
+<line class="ext" x1="501.5" y1="298.5" x2="612.0" y2="253.0"/>
+<text class="n" x="615.0" y="257.0" text-anchor="start">hook about 35″ up: at your chest, not your lap</text>
+<line class="ext" x1="612.0" y1="396.0" x2="683.5" y2="357.0"/>
+<text class="n" x="686.5" y="361.0" text-anchor="start">tray lifts off</text>
+<line class="ext" x1="610.5" y1="441.5" x2="683.5" y2="448.0"/>
+<text class="n" x="686.5" y="452.0" text-anchor="start">cleats stop the legs spreading</text>
+<line class="ext" x1="542.6" y1="551.9" x2="683.5" y2="539.0"/>
+<text class="n" x="686.5" y="543.0" text-anchor="start">pivot bolt, each side</text>
+<line class="ext" x1="631.9" y1="675.5" x2="683.5" y2="643.0"/>
+<text class="n" x="686.5" y="647.0" text-anchor="start">stretcher, over your toes</text>
+<text class="n" x="235.0" y="656.0" text-anchor="middle">couch</text>
+<line class="ext" x1="859.0" y1="422.0" x2="638.0" y2="422.0"/>
+<line class="ext" x1="859.0" y1="760.0" x2="638.0" y2="760.0"/>
+<line class="dim" x1="859.0" y1="422.0" x2="859.0" y2="760.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(873.0,591.0) rotate(-90)" text-anchor="middle">26″ to the tray</text>
+<line class="ext" x1="430.4" y1="786.0" x2="430.4" y2="760.0"/>
+<line class="ext" x1="690.6" y1="786.0" x2="690.6" y2="760.0"/>
+<line class="dim" x1="430.4" y1="786.0" x2="690.6" y2="786.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="560.5" y="801.0" text-anchor="middle">20″</text>
+</svg>
