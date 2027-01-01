@@ -1,6 +1,7 @@
 ---
 title: 'Boox Countertop Dashboard: Weather, Calendar and One Stock'
 date: 2027-01-01T00:00:00.000Z
+draft: true
 sidebar:
   order: 7
 ---
@@ -10,6 +11,8 @@ A Boox Note Air 3 C, a 10.3″ color e-ink Android tablet, turned into a family 
 There are three parts: the tablet running a full-screen browser, a small Cloudflare Worker that gathers the data and serves the page, and the frame.
 
 > **Status (2027-01-01):** designed, not yet built. The worker passes its tests and runs on my computer with invented data, and the frame's drawing script passes its fit checks. Nothing has run on the tablet, read a real calendar or been cut from wood. Do [the tablet tests](#test-the-tablet-first) before buying lumber. See [Open questions](#open-questions).
+
+> **On hold, and the data setup will change.** I don't want calendar events reachable from the public internet, so don't turn on Public Calendar or deploy the Cloudflare Worker described below. The plan is to run the same dashboard on the home Linux server, reachable only from the home network, and have it read iCloud over CalDAV with an app-specific password. That version isn't written yet. The screen design, most of the calendar code and the frame carry over.
 
 [![The dashboard on a normal day: large date, 34 degrees and partly cloudy at the top; four events today in a wide column; the next four days in narrow columns with weather icons and events; a stock price with a small line chart along the bottom](/static/electronics/boox-dashboard-normal.png)](/static/electronics/boox-dashboard-normal.png)
 

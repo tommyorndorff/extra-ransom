@@ -1,5 +1,7 @@
 # Countertop dashboard
 
+> **On hold: don't deploy this as it is.** It needs a public iCloud calendar link and stores event titles on Cloudflare, and the owner wants neither. The plan is to move it to a home Linux server, reachable only from the home network, reading iCloud over CalDAV with an app-specific password.
+
 Cloudflare Worker + KV behind the framed e-ink tablet: date, weather, family calendar for today and the next four days, and one stock. Every 15 minutes the worker fetches what is due and stores it. The page only reads what is stored, so when a source fails the last good data stays up with an "as of" time.
 
 | Source | How often | Needs |
