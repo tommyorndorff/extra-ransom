@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1180" width="1160" height="1180" role="img" aria-label="Parts of the tablet frame with dimensions">
+<title>Parts of the tablet frame with dimensions</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>.ply{fill:#f4e7cb;stroke:#4a3320;stroke-width:1.2}.tab{fill:#4b5563;stroke:#1f2937;stroke-width:1.2}
+.scr{fill:#eef0ec;stroke:#1f2937;stroke-width:.8}.felt{fill:#3f7f5f;stroke:none}.foam{fill:#b9c6d6;stroke:#5a6671;stroke-width:1}
+.plug{fill:#9aa6b2;stroke:#2f3b46;stroke-width:1.1}.cord{fill:none;stroke:#2f3b46;stroke-linecap:round}.void{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+.far{fill:#f7ecd9;stroke:#a08a70;stroke-width:1}.edge{stroke:#4a3320;stroke-width:1.1}.spl{fill:#6b4426;stroke:#3a2414;stroke-width:.8}
+.brass{fill:#d8b04a;stroke:#6b5214;stroke-width:1}.cut{stroke:#b0452b;stroke-width:1;stroke-dasharray:9 3 2 3;fill:none}</style><rect class="bg" width="1160" height="1180"/>
+<text class="h" x="580.0" y="26.0" text-anchor="middle">Parts</text>
+<text class="t" x="40.0" y="58.0" text-anchor="start">Rail profiles, 2:1 at 96 px per inch. Front face down, inside edge to the right.</text>
+<polygon class="wood" points="120.0,314.0 456.0,314.0 456.0,266.0 408.0,266.0 408.0,158.0 360.0,158.0 360.0,110.0 120.0,110.0"/>
+<text class="h" x="288.0" y="376.0" text-anchor="middle">All four members</text>
+<line class="ext" x1="120.0" y1="338.0" x2="120.0" y2="317.0"/>
+<line class="ext" x1="456.0" y1="338.0" x2="456.0" y2="317.0"/>
+<line class="dim" x1="120.0" y1="338.0" x2="456.0" y2="338.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="288.0" y="353.0" text-anchor="middle">1 ¾″</text>
+<line class="ext" x1="94.0" y1="110.0" x2="117.0" y2="110.0"/>
+<line class="ext" x1="94.0" y1="314.0" x2="117.0" y2="314.0"/>
+<line class="dim" x1="94.0" y1="110.0" x2="94.0" y2="314.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(88.0,212.0) rotate(-90)" text-anchor="middle">1 1/16″</text>
+<line class="ext" x1="476.0" y1="266.0" x2="459.0" y2="266.0"/>
+<line class="ext" x1="476.0" y1="314.0" x2="459.0" y2="314.0"/>
+<line class="dim" x1="476.0" y1="266.0" x2="476.0" y2="314.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="481.0" y="294.0" text-anchor="start">¼″ lip</text>
+<line class="ext" x1="120.0" y1="92.0" x2="120.0" y2="107.0"/>
+<line class="ext" x1="360.0" y1="92.0" x2="360.0" y2="107.0"/>
+<line class="dim" x1="120.0" y1="92.0" x2="360.0" y2="92.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="240.0" y="87.0" text-anchor="middle">1 ¼″</text>
+<line class="dim" x1="360.0" y1="92.0" x2="456.0" y2="92.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="408.0" y="87.0" text-anchor="middle">½″</text>
+<line class="ext" x1="456.0" y1="92.7" x2="456.0" y2="266.0"/>
+<line class="ext" x1="476.0" y1="110.0" x2="364.0" y2="110.0"/>
+<line class="ext" x1="476.0" y1="158.0" x2="364.0" y2="158.0"/>
+<line class="dim" x1="476.0" y1="110.0" x2="476.0" y2="158.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="481.0" y="138.0" text-anchor="start">¼″ deep: back panel</text>
+<line class="ext" x1="476.0" y1="158.0" x2="412.0" y2="158.0"/>
+<line class="ext" x1="476.0" y1="266.0" x2="412.0" y2="266.0"/>
+<line class="dim" x1="476.0" y1="158.0" x2="476.0" y2="266.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="481.0" y="216.0" text-anchor="start">9/16″: tablet and gap</text>
+<rect class="hid" x="120.00" y="242.00" width="115.20" height="24.00"/>
+<rect class="hid" x="120.00" y="158.00" width="115.20" height="24.00"/>
+<text class="n" x="242.9" y="258.0" text-anchor="start">splines, 5/16″ and ¾″</text>
+<text class="n" x="242.9" y="273.0" text-anchor="start">from the front (corners)</text>
+<polygon class="wood" points="680.0,314.0 1016.0,314.0 1016.0,266.0 764.0,266.0 764.0,110.0 680.0,110.0"/>
+<text class="h" x="848.0" y="376.0" text-anchor="middle">Bottom rail, through the pocket</text>
+<line class="ext" x1="680.0" y1="338.0" x2="680.0" y2="317.0"/>
+<line class="ext" x1="1016.0" y1="338.0" x2="1016.0" y2="317.0"/>
+<line class="dim" x1="680.0" y1="338.0" x2="1016.0" y2="338.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="848.0" y="353.0" text-anchor="middle">1 ¾″</text>
+<line class="ext" x1="654.0" y1="110.0" x2="677.0" y2="110.0"/>
+<line class="ext" x1="654.0" y1="314.0" x2="677.0" y2="314.0"/>
+<line class="dim" x1="654.0" y1="110.0" x2="654.0" y2="314.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(648.0,212.0) rotate(-90)" text-anchor="middle">1 1/16″</text>
+<line class="ext" x1="1036.0" y1="266.0" x2="1019.0" y2="266.0"/>
+<line class="ext" x1="1036.0" y1="314.0" x2="1019.0" y2="314.0"/>
+<line class="dim" x1="1036.0" y1="266.0" x2="1036.0" y2="314.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="1041.0" y="294.0" text-anchor="start">¼″ lip</text>
+<line class="ext" x1="680.0" y1="92.0" x2="680.0" y2="107.0"/>
+<line class="ext" x1="764.0" y1="92.0" x2="764.0" y2="107.0"/>
+<line class="dim" x1="680.0" y1="92.0" x2="764.0" y2="92.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="722.0" y="87.0" text-anchor="middle">7/16″</text>
+<line class="ext" x1="764.0" y1="195.0" x2="764.0" y2="266.0"/>
+<line class="ext" x1="1016.0" y1="195.0" x2="1016.0" y2="266.0"/>
+<line class="dim" x1="764.0" y1="195.0" x2="1016.0" y2="195.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="890.0" y="190.0" text-anchor="middle">1 5/16″ pocket</text>
+<line class="hid" x1="740.0" y1="110.0" x2="740.0" y2="278.0"/>
+<line class="hid" x1="740.0" y1="278.0" x2="831.6" y2="278.0"/>
+<line class="hid" x1="831.6" y1="278.0" x2="831.6" y2="266.0"/>
+<line class="ext" x1="812.4" y1="278.0" x2="1036.0" y2="150.8"/>
+<text class="n" x="1039.0" y="154.8" text-anchor="start">dashed: plug channel,</text>
+<text class="n" x="1039.0" y="170.8" text-anchor="start">floor 5/16″, 3/16″</text>
+<text class="n" x="1039.0" y="186.8" text-anchor="start">of lip left</text>
+<text class="t" x="120.0" y="418.0" text-anchor="start">Bottom rail from the back, after the frame is glued: pocket, channel and ledge blocks</text>
+<polygon class="wood" points="120.0,547.0 648.0,547.0 571.0,470.0 197.0,470.0"/>
+<rect class="face" x="186.00" y="481.00" width="396.00" height="46.75"/>
+<line class="hid" x1="186.0" y1="470.0" x2="186.0" y2="481.0"/>
+<line class="hid" x1="582.0" y1="470.0" x2="582.0" y2="481.0"/>
+<rect class="shelf" x="367.50" y="512.27" width="33.00" height="20.98"/>
+<rect class="leg" x="219.00" y="514.00" width="66.00" height="13.75"/>
+<rect class="leg" x="483.00" y="514.00" width="66.00" height="13.75"/>
+<line class="ext" x1="120.0" y1="571.0" x2="120.0" y2="550.0"/>
+<line class="ext" x1="186.0" y1="571.0" x2="186.0" y2="550.0"/>
+<line class="dim" x1="120.0" y1="571.0" x2="186.0" y2="571.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="153.0" y="586.0" text-anchor="middle">1 ½″</text>
+<line class="ext" x1="186.0" y1="571.0" x2="186.0" y2="550.0"/>
+<line class="ext" x1="582.0" y1="571.0" x2="582.0" y2="550.0"/>
+<line class="dim" x1="186.0" y1="571.0" x2="582.0" y2="571.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="384.0" y="586.0" text-anchor="middle">9″ pocket, corners left round</text>
+<line class="ext" x1="120.0" y1="603.0" x2="120.0" y2="550.0"/>
+<line class="ext" x1="648.0" y1="603.0" x2="648.0" y2="550.0"/>
+<line class="dim" x1="120.0" y1="603.0" x2="648.0" y2="603.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="384.0" y="618.0" text-anchor="middle">12″ long point to long point</text>
+<line class="ext" x1="120.0" y1="454.0" x2="120.0" y2="514.0"/>
+<line class="ext" x1="252.0" y1="454.0" x2="252.0" y2="514.0"/>
+<line class="dim" x1="120.0" y1="454.0" x2="252.0" y2="454.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="186.0" y="449.0" text-anchor="middle">3″ to block</text>
+<line class="ext" x1="252.0" y1="454.0" x2="252.0" y2="512.3"/>
+<line class="ext" x1="384.0" y1="454.0" x2="384.0" y2="512.3"/>
+<line class="dim" x1="252.0" y1="454.0" x2="384.0" y2="454.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="318.0" y="449.0" text-anchor="middle">3″ to channel (est.)</text>
+<line class="ext" x1="538.0" y1="519.0" x2="688.0" y2="478.0"/>
+<text class="n" x="691.0" y="482.0" text-anchor="start">ledge block 5/16″ × 9/16″ × 1 ½″, make 2</text>
+<line class="ext" x1="397.2" y1="516.7" x2="688.0" y2="504.0"/>
+<text class="n" x="691.0" y="508.0" text-anchor="start">plug channel ¾″ wide</text>
+<text class="n" x="691.0" y="560.0" text-anchor="start">Top rail: same, no pocket. Stiles: 9 15/16″ long point to</text>
+<text class="n" x="691.0" y="577.0" text-anchor="start">long point. Finger hole in the left stile (from the front),</text>
+<text class="n" x="691.0" y="594.0" text-anchor="start">on the right when you work from the back.</text>
+<text class="t" x="120.0" y="700.0" text-anchor="start">Foot, 1 1/16″ thick, make 2. Front at the left.</text>
+<polygon class="leg" points="120.0,830.0 120.0,799.0 281.0,751.7 275.0,774.2 338.6,791.2 350.7,746.3 647.0,799.0 647.0,830.0"/>
+<line class="cut" x1="306.8" y1="782.7" x2="294.1" y2="830.0"/>
+<line class="ext" x1="120.0" y1="906.0" x2="120.0" y2="833.0"/>
+<line class="ext" x1="647.0" y1="906.0" x2="647.0" y2="833.0"/>
+<line class="dim" x1="120.0" y1="906.0" x2="647.0" y2="906.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="383.5" y="921.0" text-anchor="middle">8 ½″</text>
+<line class="ext" x1="120.0" y1="876.0" x2="120.0" y2="833.0"/>
+<line class="ext" x1="275.0" y1="876.0" x2="275.0" y2="833.0"/>
+<line class="dim" x1="120.0" y1="876.0" x2="275.0" y2="876.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="197.5" y="891.0" text-anchor="middle">2 ½″</text>
+<line class="ext" x1="120.0" y1="848.0" x2="120.0" y2="833.0"/>
+<line class="ext" x1="294.1" y1="848.0" x2="294.1" y2="833.0"/>
+<line class="dim" x1="120.0" y1="848.0" x2="294.1" y2="848.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="207.1" y="843.0" text-anchor="middle"></text>
+<text class="n" x="302.1" y="852.0" text-anchor="start">screw hole 2.81″ back; counterbore ⅜″ wide, ¼″ deep</text>
+<line class="ext" x1="94.0" y1="799.0" x2="117.0" y2="799.0"/>
+<line class="ext" x1="94.0" y1="830.0" x2="117.0" y2="830.0"/>
+<line class="dim" x1="94.0" y1="799.0" x2="94.0" y2="830.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(88.0,814.5) rotate(-90)" text-anchor="middle">½″</text>
+<line class="ext" x1="671.0" y1="799.0" x2="650.0" y2="799.0"/>
+<line class="ext" x1="671.0" y1="830.0" x2="650.0" y2="830.0"/>
+<line class="dim" x1="671.0" y1="799.0" x2="671.0" y2="830.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(685.0,814.5) rotate(-90)" text-anchor="middle">½″</text>
+<line class="dim" x1="699.7" y1="746.3" x2="699.7" y2="830.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="704.7" y="792.2" text-anchor="start">1 ⅜″</text>
+<line class="ext" x1="350.7" y1="746.3" x2="705.9" y2="746.3"/>
+<line class="ext" x1="341.7" y1="792.5" x2="386.6" y2="811.4"/>
+<text class="n" x="389.6" y="815.4" text-anchor="start">⅝″ of wood under this corner</text>
+<text class="t" x="313.0" y="764.9" text-anchor="middle">1 1/16″</text>
+<text class="n" x="325.4" y="721.5" text-anchor="middle">notch square to the frame, tipped 15°</text>
+<line class="ext" x1="279.2" y1="761.0" x2="216.1" y2="733.9"/>
+<text class="n" x="213.1" y="737.9" text-anchor="end">⅜″ shoulder</text>
+<line class="ext" x1="350.7" y1="752.5" x2="405.2" y2="738.9"/>
+<text class="n" x="408.2" y="742.9" text-anchor="start">¾″ shoulder</text>
+<text class="t" x="770.0" y="665.0" text-anchor="start">Back panel, ¼″ plywood, from the back</text>
+<polygon class="ply" points="1090.9,700.0 1090.9,950.8 1082.4,950.8 1082.4,969.9 1073.9,978.4 943.2,978.4 943.2,963.5 917.7,963.5 917.7,978.4 787.0,978.4 778.5,969.9 778.5,950.8 770.0,950.8 770.0,700.0"/>
+<path class="void" d="M1090.9,915.9 A21.2,21.2 0 0 0 1090.9,957.9"/>
+<line x1="1090.9" y1="916.9" x2="1090.9" y2="956.9" stroke="#fff" stroke-width="3"/>
+<circle class="void" cx="1015.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="1015.4" cy="726.6" r="8.5"/>
+<circle class="void" cx="981.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="981.4" cy="726.6" r="8.5"/>
+<circle class="void" cx="947.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="947.4" cy="726.6" r="8.5"/>
+<circle class="void" cx="913.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="913.4" cy="726.6" r="8.5"/>
+<circle class="void" cx="879.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="879.4" cy="726.6" r="8.5"/>
+<circle class="void" cx="845.4" cy="900.8" r="8.5"/>
+<circle class="void" cx="845.4" cy="726.6" r="8.5"/>
+<line class="ext" x1="770.0" y1="1028.4" x2="770.0" y2="981.4"/>
+<line class="ext" x1="1090.9" y1="1028.4" x2="1090.9" y2="981.4"/>
+<line class="dim" x1="770.0" y1="1028.4" x2="1090.9" y2="1028.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="930.4" y="1043.4" text-anchor="middle">9 7/16″</text>
+<line class="ext" x1="774.2" y1="964.6" x2="790.4" y2="998.4"/>
+<text class="n" x="793.4" y="1002.4" text-anchor="start">¼″ × 13/16″ notch, 2</text>
+<line class="ext" x1="782.8" y1="974.1" x2="810.8" y2="942.7"/>
+<text class="n" x="813.8" y="946.7" text-anchor="start">¼″ bevel, 2</text>
+<line class="ext" x1="754.0" y1="700.0" x2="767.0" y2="700.0"/>
+<line class="ext" x1="754.0" y1="978.4" x2="767.0" y2="978.4"/>
+<line class="dim" x1="754.0" y1="700.0" x2="754.0" y2="978.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(748.0,839.2) rotate(-90)" text-anchor="middle">8 3/16″</text>
+<line class="ext" x1="917.7" y1="998.4" x2="917.7" y2="980.4"/>
+<line class="ext" x1="943.2" y1="998.4" x2="943.2" y2="980.4"/>
+<line class="dim" x1="903.7" y1="998.4" x2="917.7" y2="998.4" marker-end="url(#a)"/>
+<line class="dim" x1="957.2" y1="998.4" x2="943.2" y2="998.4" marker-end="url(#a)"/>
+<text class="t" x="961.2" y="1002.4" text-anchor="start">¾″ × 7/16″ cord notch</text>
+<line class="ext" x1="981.4" y1="762.6" x2="981.4" y2="736.6"/>
+<line class="ext" x1="1015.4" y1="762.6" x2="1015.4" y2="736.6"/>
+<line class="dim" x1="981.4" y1="762.6" x2="1015.4" y2="762.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="998.4" y="777.6" text-anchor="middle">1″</text>
+<text class="n" x="930.4" y="839.2" text-anchor="middle">12 vents, ½″</text>
+<line class="ext" x1="1076.2" y1="933.5" x2="1038.6" y2="922.9"/>
+<text class="n" x="1035.6" y="926.9" text-anchor="end">bored with the stile</text>
+<text class="t" x="120.0" y="965.0" text-anchor="start">Small parts, full size at 96 px per inch</text>
+<polygon class="spl" points="120.0,1010.0 336.0,1010.0 228.0,1118.0"/>
+<line class="dim" x1="120.0" y1="1003.0" x2="336.0" y2="1003.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="228.0" y="998.0" text-anchor="middle">2 ¼″</text>
+<text class="n" x="228.0" y="1146.0" text-anchor="middle">spline: ⅛″ thick, 2 ¼″ × 1 ⅛″</text>
+<text class="n" x="228.0" y="1162.0" text-anchor="middle">before trimming flush, make 8</text>
+<rect class="pull" x="440" y="1040" width="120.0" height="36.0" rx="18"/>
+<circle class="brass" cx="464.0" cy="1058.0" r="9.6"/>
+<line class="ext" x1="440.0" y1="1026.0" x2="440.0" y2="1037.0"/>
+<line class="ext" x1="560.0" y1="1026.0" x2="560.0" y2="1037.0"/>
+<line class="dim" x1="440.0" y1="1026.0" x2="560.0" y2="1026.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="500.0" y="1021.0" text-anchor="middle">1 ¼″</text>
+<line class="ext" x1="440.0" y1="1096.0" x2="440.0" y2="1079.0"/>
+<line class="ext" x1="464.0" y1="1096.0" x2="464.0" y2="1079.0"/>
+<line class="dim" x1="440.0" y1="1096.0" x2="464.0" y2="1096.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="452.0" y="1091.0" text-anchor="middle"></text>
+<text class="n" x="472.0" y="1100.0" text-anchor="start">¼″ to the screw</text>
+<line class="ext" x1="578.0" y1="1040.0" x2="563.0" y2="1040.0"/>
+<line class="ext" x1="578.0" y1="1076.0" x2="563.0" y2="1076.0"/>
+<line class="dim" x1="578.0" y1="1040.0" x2="578.0" y2="1076.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="583.0" y="1062.0" text-anchor="start">⅜″</text>
+<text class="n" x="500.0" y="1146.0" text-anchor="middle">turn button: ¼″ thick,</text>
+<text class="n" x="500.0" y="1162.0" text-anchor="middle">#6 × ¾″ brass round head, make 4</text>
+</svg>

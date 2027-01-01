@@ -1,0 +1,21 @@
+{
+  "name": "wall-dashboard-worker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cloudflare Worker + KV behind the e-ink countertop dashboard (weather, one stock, family calendar)",
+  "scripts": {
+    "sample": "node dev/sample-server.js",
+    "seed": "node dev/seed-local-kv.js",
+    "dev": "wrangler dev --local --persist-to .wrangler/state --test-scheduled",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.js",
+    "bench": "node dev/bench-ics.js"
+  },
+  "dependencies": {
+    "ical.js": "^2.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "type": "module"
+}
