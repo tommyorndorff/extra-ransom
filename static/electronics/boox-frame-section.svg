@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 790" width="1120" height="790" role="img" aria-label="Side section of the tablet frame, with two enlarged details of the bottom rail">
+<title>Side section of the tablet frame, with two enlarged details of the bottom rail</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>.ply{fill:#f4e7cb;stroke:#4a3320;stroke-width:1.2}.tab{fill:#4b5563;stroke:#1f2937;stroke-width:1.2}
+.scr{fill:#eef0ec;stroke:#1f2937;stroke-width:.8}.felt{fill:#3f7f5f;stroke:none}.foam{fill:#b9c6d6;stroke:#5a6671;stroke-width:1}
+.plug{fill:#9aa6b2;stroke:#2f3b46;stroke-width:1.1}.cord{fill:none;stroke:#2f3b46;stroke-linecap:round}.void{fill:#fff;stroke:#4a3320;stroke-width:1.2}
+.far{fill:#f7ecd9;stroke:#a08a70;stroke-width:1}.edge{stroke:#4a3320;stroke-width:1.1}.spl{fill:#6b4426;stroke:#3a2414;stroke-width:.8}
+.brass{fill:#d8b04a;stroke:#6b5214;stroke-width:1}.cut{stroke:#b0452b;stroke-width:1;stroke-dasharray:9 3 2 3;fill:none}</style><rect class="bg" width="1120" height="790"/>
+<text class="h" x="280.0" y="40.0" text-anchor="middle">Section through the centre</text>
+<polygon class="leg" points="60.0,700.0 60.0,674.0 195.0,634.4 190.0,653.2 243.4,667.5 253.5,629.8 502.0,674.0 502.0,700.0"/>
+<polygon class="wood" points="190.0,653.2 213.6,565.3 226.1,568.7 213.2,616.9 210.0,616.1 203.6,640.0 247.6,651.8 243.4,667.5"/>
+<polygon class="wood" points="323.7,154.1 300.2,242.0 312.7,245.3 316.1,232.8 344.4,240.3 347.7,227.8 360.3,231.1 377.1,168.4"/>
+<polygon class="tab" points="215.2,617.4 317.4,235.8 328.9,238.9 226.6,620.5"/>
+<polygon class="felt" points="214.0,613.9 225.3,571.7 227.3,572.2 216.0,614.4"/>
+<polygon class="felt" points="313.3,243.3 315.4,235.3 317.4,235.8 315.3,243.8"/>
+<polygon class="ply" points="243.0,618.6 347.3,229.3 359.9,232.7 255.6,622.0"/>
+<polygon class="plug" points="209.2,637.0 214.5,617.3 260.4,629.6 255.1,649.4"/>
+<polygon class="plug" points="218.4,618.3 221.6,606.3 226.6,607.6 223.4,619.7"/>
+<path class="cord" stroke-width="8.2" d="M257.8,639.5 L272.9,643.5 C309.3,653.9 304.1,694.8 356.1,694.8 L543.6,694.8"/>
+<line class="floor" x1="8.0" y1="700.0" x2="564.4" y2="700.0"/>
+<line class="cut" x1="283.1" y1="441.5" x2="283.1" y2="700.0"/>
+<circle cx="283.1" cy="441.5" r="6" fill="#fff" stroke="#b0452b" stroke-width="2"/>
+<line class="hid" x1="190.0" y1="653.2" x2="190.0" y2="325.6"/>
+<text class="t" x="184.8" y="315.2" text-anchor="middle">15° lean</text>
+<line class="ext" x1="283.1" y1="441.5" x2="366.8" y2="431.1"/>
+<text class="n" x="369.8" y="435.1" text-anchor="start">centre of gravity</text>
+<line class="ext" x1="363.1" y1="220.5" x2="418.8" y2="169.6"/>
+<text class="n" x="421.8" y="173.6" text-anchor="start">top rail</text>
+<line class="ext" x1="341.6" y1="300.8" x2="418.8" y2="237.2"/>
+<text class="n" x="421.8" y="241.2" text-anchor="start">¼″ plywood back</text>
+<line class="ext" x1="309.5" y1="340.7" x2="418.8" y2="289.2"/>
+<text class="n" x="421.8" y="293.2" text-anchor="start">air gap</text>
+<line class="ext" x1="290.4" y1="362.5" x2="418.8" y2="330.8"/>
+<text class="n" x="421.8" y="334.8" text-anchor="start">tablet</text>
+<line class="ext" x1="387.6" y1="694.8" x2="413.6" y2="596.0"/>
+<text class="n" x="416.6" y="600.0" text-anchor="start">cord</text>
+<text class="n" x="117.2" y="691.0" text-anchor="middle">foot, beyond</text>
+<line class="ext" x1="34.0" y1="154.1" x2="60.0" y2="154.1"/>
+<line class="ext" x1="34.0" y1="700.0" x2="60.0" y2="700.0"/>
+<line class="dim" x1="34.0" y1="154.1" x2="34.0" y2="700.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(28.0,427.0) rotate(-90)" text-anchor="middle">10.5″ tall</text>
+<line class="ext" x1="60.0" y1="760.0" x2="60.0" y2="703.0"/>
+<line class="ext" x1="502.0" y1="760.0" x2="502.0" y2="703.0"/>
+<line class="dim" x1="60.0" y1="760.0" x2="502.0" y2="760.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="281.0" y="775.0" text-anchor="middle">8 ½″ foot</text>
+<line class="ext" x1="60.0" y1="724.0" x2="60.0" y2="703.0"/>
+<line class="ext" x1="283.1" y1="724.0" x2="283.1" y2="703.0"/>
+<line class="dim" x1="60.0" y1="724.0" x2="283.1" y2="724.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="171.5" y="739.0" text-anchor="middle">4.3″</text>
+<line class="ext" x1="283.1" y1="724.0" x2="283.1" y2="703.0"/>
+<line class="ext" x1="502.0" y1="724.0" x2="502.0" y2="703.0"/>
+<line class="dim" x1="283.1" y1="724.0" x2="502.0" y2="724.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="392.5" y="739.0" text-anchor="middle">4.2″</text>
+<polygon class="wood" points="660.0,341.0 660.0,134.5 689.5,134.5 689.5,247.9 682.1,247.9 682.1,304.1 785.4,304.1 785.4,341.0"/>
+<polygon class="tab" points="694.1,247.9 694.1,63.7 721.1,63.7 721.1,247.9"/>
+<polygon class="felt" points="689.5,240.8 689.5,141.6 694.1,141.6 694.1,240.8"/>
+<polygon class="ply" points="755.9,234.1 755.9,63.7 785.4,63.7 785.4,234.1"/>
+<polygon class="plug" points="692.5,294.3 692.5,247.9 800.5,247.9 800.5,294.3"/>
+<polygon class="plug" points="701.7,247.9 701.7,219.5 713.5,219.5 713.5,247.9"/>
+<text class="h" x="722.0" y="39.7" text-anchor="middle">A: bottom rail at the plug</text>
+<line class="cut" x1="688.2" y1="63.7" x2="727.0" y2="63.7"/>
+<line class="cut" x1="750.0" y1="63.7" x2="791.3" y2="63.7"/>
+<line class="ext" x1="770.0" y1="116.8" x2="847.4" y2="86.0"/>
+<text class="n" x="850.4" y="90.0" text-anchor="start">plywood back, notched for the plug</text>
+<line class="ext" x1="738.5" y1="152.2" x2="847.4" y2="116.0"/>
+<text class="n" x="850.4" y="120.0" text-anchor="start">0.29″ air gap</text>
+<line class="ext" x1="715.2" y1="187.6" x2="847.4" y2="146.0"/>
+<text class="n" x="850.4" y="150.0" text-anchor="start">tablet: glass faces left</text>
+<line class="ext" x1="788.7" y1="259.7" x2="847.4" y2="261.0"/>
+<text class="n" x="850.4" y="265.0" text-anchor="start">right-angle plug, 10 mm below the edge (est.)</text>
+<line class="ext" x1="755.9" y1="304.1" x2="847.4" y2="291.0"/>
+<text class="n" x="850.4" y="295.0" text-anchor="start">channel ¾″ wide, floor 5/16″ up</text>
+<line class="ext" x1="636.0" y1="134.5" x2="658.0" y2="134.5"/>
+<line class="ext" x1="636.0" y1="341.0" x2="658.0" y2="341.0"/>
+<line class="dim" x1="636.0" y1="134.5" x2="636.0" y2="341.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="631.0" y="241.8" text-anchor="end">1 ¾″</text>
+<line class="ext" x1="660.0" y1="363.0" x2="660.0" y2="344.0"/>
+<line class="ext" x1="785.4" y1="363.0" x2="785.4" y2="344.0"/>
+<line class="dim" x1="660.0" y1="363.0" x2="785.4" y2="363.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="722.7" y="378.0" text-anchor="middle">1 1/16″</text>
+<polygon class="wood" points="660.0,720.0 660.0,513.5 689.5,513.5 689.5,668.4 785.4,668.4 785.4,720.0"/>
+<polygon class="face" points="689.5,668.4 689.5,631.5 755.9,631.5 755.9,668.4"/>
+<polygon class="felt" points="689.5,631.5 689.5,626.9 755.9,626.9 755.9,631.5"/>
+<polygon class="tab" points="694.1,626.9 694.1,442.7 721.1,442.7 721.1,626.9"/>
+<polygon class="felt" points="689.5,619.8 689.5,520.6 694.1,520.6 694.1,619.8"/>
+<polygon class="ply" points="755.9,664.7 755.9,442.7 785.4,442.7 785.4,664.7"/>
+<text class="h" x="722.0" y="418.7" text-anchor="middle">B: bottom rail at a ledge block</text>
+<line class="cut" x1="688.2" y1="442.7" x2="727.0" y2="442.7"/>
+<line class="cut" x1="750.0" y1="442.7" x2="791.3" y2="442.7"/>
+<line class="ext" x1="691.8" y1="537.1" x2="847.4" y2="490.0"/>
+<text class="n" x="850.4" y="494.0" text-anchor="start">1 mm felt between lip and glass</text>
+<line class="ext" x1="744.1" y1="629.2" x2="847.4" y2="580.0"/>
+<text class="n" x="850.4" y="584.0" text-anchor="start">felt on the block</text>
+<line class="ext" x1="744.1" y1="650.7" x2="847.4" y2="610.0"/>
+<text class="n" x="850.4" y="614.0" text-anchor="start">ledge block 5/16″ tall: carries the tablet,</text>
+<text class="n" x="850.4" y="629.0" text-anchor="start">and its back end stops the panel</text>
+<line class="ext" x1="754.4" y1="668.4" x2="847.4" y2="665.0"/>
+<text class="n" x="850.4" y="669.0" text-anchor="start">pocket floor 7/16″ up</text>
+<line class="ext" x1="636.0" y1="513.5" x2="658.0" y2="513.5"/>
+<line class="ext" x1="636.0" y1="720.0" x2="658.0" y2="720.0"/>
+<line class="dim" x1="636.0" y1="513.5" x2="636.0" y2="720.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="631.0" y="620.8" text-anchor="end">1 ¾″</text>
+<line class="ext" x1="660.0" y1="744.0" x2="660.0" y2="723.0"/>
+<line class="ext" x1="689.5" y1="744.0" x2="689.5" y2="723.0"/>
+<line class="dim" x1="660.0" y1="744.0" x2="689.5" y2="744.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="674.8" y="739.0" text-anchor="middle"></text>
+<text class="t" x="674.8" y="762.0" text-anchor="middle">¼″ lip</text>
+<line class="ext" x1="755.9" y1="744.0" x2="755.9" y2="723.0"/>
+<line class="ext" x1="785.4" y1="744.0" x2="785.4" y2="723.0"/>
+<line class="dim" x1="755.9" y1="744.0" x2="785.4" y2="744.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="770.6" y="739.0" text-anchor="middle"></text>
+<text class="t" x="774.6" y="762.0" text-anchor="middle">¼″ panel</text>
+</svg>
