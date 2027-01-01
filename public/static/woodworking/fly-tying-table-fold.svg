@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="Leg layout and the folded X stand">
+<title>Leg layout and the folded X stand</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>.steel{fill:#cfd6dc;stroke:#4c5963;stroke-width:1.2}.ghost{fill:#e3e9ee;fill-opacity:.8;stroke:#5a6671;stroke-width:1.1}
+.ply{fill:#f4e7cb;stroke:#4a3320;stroke-width:1.2}.hole{fill:#fff;stroke:#4a3320;stroke-width:1.2}.couch{fill:#dfe4dc;stroke:#8a9585;stroke-width:1.2}
+.body{stroke:#c3cedb;stroke-linecap:round;stroke-linejoin:round;fill:none}</style><rect class="bg" width="980" height="560"/>
+<text class="h" x="490.0" y="28.0" text-anchor="middle">Leg layout (make two of each), and the stand folded</text>
+<polygon class="wood" points="60.0,110.0 745.7,110.0 770.8,148.5 85.1,148.5"/>
+<circle class="hole" cx="489.5" cy="129.2" r="3.4"/>
+<line class="hid" x1="72.5" y1="129.2" x2="758.2" y2="129.2"/>
+<line class="ext" x1="60.0" y1="94.0" x2="60.0" y2="110.0"/>
+<line class="ext" x1="770.8" y1="94.0" x2="770.8" y2="110.0"/>
+<line class="dim" x1="60.0" y1="94.0" x2="770.8" y2="94.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="415.4" y="89.0" text-anchor="middle">near leg: 32 5/16″ long point to long point</text>
+<line class="ext" x1="72.5" y1="174.5" x2="72.5" y2="129.2"/>
+<line class="ext" x1="489.5" y1="174.5" x2="489.5" y2="129.2"/>
+<line class="dim" x1="72.5" y1="174.5" x2="489.5" y2="174.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="281.0" y="189.5" text-anchor="middle">18 15/16″ to the 5/16″ bolt</text>
+<text class="n" x="782.8" y="133.2" text-anchor="start">both ends 56.9° to the edge, parallel</text>
+<text class="n" x="56.0" y="164.5" text-anchor="start">foot</text>
+<text class="n" x="770.8" y="164.5" text-anchor="end">top</text>
+<polygon class="leg" points="60.0,246.4 667.6,246.4 686.2,284.9 78.6,284.9"/>
+<circle class="hole" cx="457.3" cy="265.6" r="3.4"/>
+<line class="hid" x1="69.3" y1="265.6" x2="676.9" y2="265.6"/>
+<line class="ext" x1="60.0" y1="230.4" x2="60.0" y2="246.4"/>
+<line class="ext" x1="686.2" y1="230.4" x2="686.2" y2="246.4"/>
+<line class="dim" x1="60.0" y1="230.4" x2="686.2" y2="230.4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="373.1" y="225.4" text-anchor="middle">far leg: 28 7/16″ long point to long point</text>
+<line class="ext" x1="69.3" y1="310.9" x2="69.3" y2="265.6"/>
+<line class="ext" x1="457.3" y1="310.9" x2="457.3" y2="265.6"/>
+<line class="dim" x1="69.3" y1="310.9" x2="457.3" y2="310.9" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="263.3" y="325.9" text-anchor="middle">17⅝″ to the 5/16″ bolt</text>
+<text class="n" x="698.2" y="269.6" text-anchor="start">both ends 64.2° to the edge, parallel</text>
+<text class="n" x="56.0" y="300.9" text-anchor="start">foot</text>
+<text class="n" x="686.2" y="300.9" text-anchor="end">top</text>
+<polygon class="leg" points="92.2,450.4 110.7,411.9 718.3,411.9 699.8,450.4"/>
+<polygon class="face" points="681.0,438.8 692.9,414.0 712.7,423.6 700.8,448.4"/>
+<polygon class="face" points="212.4,411.9 267.4,411.9 267.4,395.4 212.4,395.4"/>
+<polygon class="wood" points="85.1,450.5 60.0,412.0 745.7,412.0 770.8,450.5"/>
+<polygon class="face" points="743.4,448.7 728.4,425.7 746.8,413.7 761.8,436.7"/>
+<circle class="steel" cx="489.5" cy="431.2" r="6.6"/>
+<text class="n" x="390.0" y="510.4" text-anchor="middle">folded, from the side: 32 5/16″ long, 2½″ thick, 24 7/16″ wide</text>
+</svg>

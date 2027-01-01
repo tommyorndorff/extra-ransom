@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" role="img" aria-label="Plan of the fly-tying tray">
+<title>Plan of the fly-tying tray</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>.steel{fill:#cfd6dc;stroke:#4c5963;stroke-width:1.2}.ghost{fill:#e3e9ee;fill-opacity:.8;stroke:#5a6671;stroke-width:1.1}
+.ply{fill:#f4e7cb;stroke:#4a3320;stroke-width:1.2}.hole{fill:#fff;stroke:#4a3320;stroke-width:1.2}.couch{fill:#dfe4dc;stroke:#8a9585;stroke-width:1.2}
+.body{stroke:#c3cedb;stroke-linecap:round;stroke-linejoin:round;fill:none}</style><rect class="bg" width="960" height="610"/>
+<text class="h" x="480.0" y="26.0" text-anchor="middle">Tray from above: you sit at the bottom edge</text>
+<rect class="ply" x="131.00" y="121.00" width="686.00" height="406.00"/>
+<rect class="wood" x="110.00" y="100.00" width="21.00" height="448.00"/>
+<rect class="wood" x="817.00" y="100.00" width="21.00" height="448.00"/>
+<rect class="wood" x="131.00" y="527.00" width="686.00" height="21.00"/>
+<rect class="wood" x="131.00" y="100.00" width="686.00" height="21.00"/>
+<rect class="face" x="131.00" y="121.00" width="686.00" height="126.00"/>
+<circle class="hole" cx="201.0" cy="184.0" r="45.5"/>
+<text class="n" x="201.0" y="188.0" text-anchor="middle">cup</text>
+<circle class="hole" cx="747.0" cy="184.0" r="45.5"/>
+<text class="n" x="747.0" y="188.0" text-anchor="middle">cup</text>
+<circle class="hole" cx="327.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="376.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="425.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="474.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="523.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="572.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="621.0" cy="212.0" r="7.0"/>
+<circle class="hole" cx="348.0" cy="156.0" r="12.2"/>
+<circle class="hole" cx="432.0" cy="156.0" r="12.2"/>
+<circle class="hole" cx="516.0" cy="156.0" r="12.2"/>
+<circle class="hole" cx="600.0" cy="156.0" r="12.2"/>
+<circle class="steel" cx="670.0" cy="464.0" r="7.0"/>
+<circle class="steel" cx="698.0" cy="464.0" r="7.0"/>
+<circle class="steel" cx="726.0" cy="464.0" r="7.0"/>
+<circle class="steel" cx="754.0" cy="464.0" r="7.0"/>
+<circle class="steel" cx="670.0" cy="436.0" r="7.0"/>
+<circle class="steel" cx="698.0" cy="436.0" r="7.0"/>
+<circle class="steel" cx="726.0" cy="436.0" r="7.0"/>
+<circle class="steel" cx="754.0" cy="436.0" r="7.0"/>
+<rect class="ghost" x="390.00" y="324.00" width="168.00" height="168.00"/>
+<circle class="steel" cx="418.0" cy="408.0" r="12.6"/>
+<polygon class="steel" points="418.0,402.4 485.2,405.2 485.2,410.8 418.0,413.6"/>
+<text class="n" x="479.6" y="458.4" text-anchor="middle">your vise, on liner</text>
+<rect class="ghost" x="104.40" y="273.60" width="36.40" height="50.40"/>
+<text class="n" x="196.8" y="301.6" text-anchor="middle">light clip</text>
+<text class="n" x="255.6" y="430.4" text-anchor="middle">materials</text>
+<text class="n" x="712.0" y="494.8" text-anchor="middle">hook patch: 8 magnets</text>
+<text class="n" x="474.0" y="188.2" text-anchor="middle">tools ½″</text>
+<text class="n" x="474.0" y="136.4" text-anchor="middle">bobbins ⅞″</text>
+<line class="ext" x1="110.0" y1="58.0" x2="110.0" y2="95.0"/>
+<line class="ext" x1="838.0" y1="58.0" x2="838.0" y2="95.0"/>
+<line class="dim" x1="110.0" y1="58.0" x2="838.0" y2="58.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="474.0" y="53.0" text-anchor="middle">26″</text>
+<line class="ext" x1="110.0" y1="84.0" x2="110.0" y2="95.0"/>
+<line class="ext" x1="201.0" y1="84.0" x2="201.0" y2="95.0"/>
+<line class="dim" x1="110.0" y1="84.0" x2="201.0" y2="84.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="155.5" y="79.0" text-anchor="middle">3¼″</text>
+<line class="ext" x1="60.0" y1="100.0" x2="105.0" y2="100.0"/>
+<line class="ext" x1="60.0" y1="548.0" x2="105.0" y2="548.0"/>
+<line class="dim" x1="60.0" y1="100.0" x2="60.0" y2="548.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(54.0,324.0) rotate(-90)" text-anchor="middle">16″</text>
+<line class="ext" x1="866.0" y1="247.0" x2="841.0" y2="247.0"/>
+<line class="ext" x1="866.0" y1="527.0" x2="841.0" y2="527.0"/>
+<line class="dim" x1="866.0" y1="247.0" x2="866.0" y2="527.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(880.0,387.0) rotate(-90)" text-anchor="middle">10″</text>
+<line class="ext" x1="866.0" y1="121.0" x2="841.0" y2="121.0"/>
+<line class="ext" x1="866.0" y1="247.0" x2="841.0" y2="247.0"/>
+<line class="dim" x1="866.0" y1="121.0" x2="866.0" y2="247.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" transform="translate(880.0,184.0) rotate(-90)" text-anchor="middle">4½″</text>
+<text class="n" x="480.0" y="585.0" text-anchor="middle">Inches. Floor 24 15/16″ × 14 15/16″; deck 24 15/16″ × 4½″. Vise base drawn 6″ × 6″ (est.).</text>
+</svg>
