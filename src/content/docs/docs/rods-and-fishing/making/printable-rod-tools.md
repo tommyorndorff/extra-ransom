@@ -7,7 +7,7 @@ sidebar:
 
 Small shop tools for the bamboo build process. The blank-making tools tie to steps of the [Morgan Hand Mill workflow](/docs/rods-and-fishing/making/morgan-hand-mill/); the grip, ferrule, and finishing tools serve the later stages the class notes stop short of. All are FDM-printable in PETG or PLA, generated parametrically, and validated watertight. STLs export in print orientation.
 
-**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper, the bodkin and the tippet spool hub have their own scripts, linked in their sections.
+**Parametric source:** [`generate_rod_tools_stls.py`](/static/rod-tools-3d/generate_rod_tools_stls.py) — edit the parameter block (indicator stem size, ferrule bore, PVC diameter) and re-run to fit your hardware. The cork grip caliper, the cork turning mandrel, the bodkin and the tippet spool hub have their own scripts, linked in their sections.
 
 ---
 
@@ -142,6 +142,35 @@ Source: [`generate_cork_sanding_block_stls.py`](/static/rod-tools-3d/generate_co
 6. Smooth with the finer grit in the same position, then finish with loose strips.
 
 The cork's end washers must be no bigger than ⅝″ across, so the block's ends can pass over them.
+
+## Cork turning mandrel
+
+[![The mandrel between a chuck and a live centre with a grip on it, the hex in three jaws, and the divot in the small end](/static/rod-tools-3d/previews/cork_mandrel.png?v=20261231)](/static/rod-tools-3d/previews/cork_mandrel.png?v=20261231)
+
+**For:** holding a cork grip on the lathe while you sand it, when its bore is already reamed to a taper. Designed, not printed or tested yet. For rings still on a ¼″ bore, use the threaded rod in [Sherline turning](/docs/rods-and-fishing/making/cork-grips/sherline-turning/) instead.
+
+| | |
+|---|---|
+| Grip | 7″ long, bored 12 mm at the butt and 8 mm at the tip |
+| Taper | 12.45 mm at the shoulder to 8 mm, so a bore reamed up to about 0.4 mm oversize still wedges |
+| Nose | 10 mm of straight 8 mm past the tip, so the paper clears the live centre |
+| Hex | 10 mm across flats, 20 mm long |
+| Divot | 60°, 4 mm across, 3.5 mm deep |
+| Overall | 228 mm (9″) |
+
+[`cork_mandrel.stl`](/static/rod-tools-3d/cork_mandrel.stl) · print 1 · no hardware · source: [`generate_cork_mandrel_stl.py`](/static/rod-tools-3d/generate_cork_mandrel_stl.py)
+
+**Print.** PETG or ASA, 0.16 mm layers, 5 perimeters, 100% infill, a brim, no supports. Print it lying on its flat, as supplied, so the layers run along its length; standing up, it could snap at a layer line. On a 220 mm bed, turn it 45°.
+
+**Use.**
+
+1. Put the hex in the 3-jaw chuck with **one jaw on the face opposite the flat** and the shoulder against the jaws.
+2. Slide the grip on, butt end first, and push it toward the chuck with a slight twist until it wedges. Don't force it; cork splits.
+3. Bring the live centre into the divot, just firmly enough that it turns with the mandrel. Too much pressure bows the mandrel.
+4. Spin it slowly by hand and check that it runs true, then sand with light pressure. The middle bends about 0.45 mm under a 5 N (1 lb) push (est.), so finish with very light passes.
+5. Stop the lathe, back off the centre and twist the grip off toward the small end.
+
+If the grip slips or rocks, its bore doesn't match the taper: wrap masking tape round the mandrel at the loose end. For another bore or length, change `BUTT_D`, `TIP_D` and `GRIP_L` and re-run the script.
 
 ## Bodkin
 
