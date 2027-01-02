@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" width="780" height="540" role="img" aria-label="Step 6: finishing">
+<title>Step 6: finishing</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .cane{fill:#e2bd84;stroke:#4a3320;stroke-width:1.2}
+  .bore{fill:#fff;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:4 3}
+  .wrap{fill:#a9d8ee;stroke:#2d7fa6;stroke-width:1}
+  .braid{fill:#55504c;stroke:#222;stroke-width:1}
+  .cloth{fill:#777069;stroke:#222;stroke-width:1}
+  .weave{stroke:#bdb7b0;stroke-width:.8}
+  .shrink{fill:none;stroke:#d2691e;stroke-width:2.2}
+  .mask{fill:#f3e2a0;stroke:#9a842c;stroke-width:1}
+  .mark{stroke:#c0271c;stroke-width:2}
+  .move{stroke:#c0271c;stroke-width:2.4;fill:none}
+  .heat{stroke:#d2691e;stroke-width:1.6;fill:none}
+  .epoxy{fill:#f0b429;fill-opacity:.35;stroke:#b07d10;stroke-width:1}
+  .thread{stroke:#8c2f39;stroke-width:1.6}
+  .p{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="m" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M0,0 L8,4 L0,8 z" fill="#c0271c"/></marker></defs><rect class="bg" width="780" height="540"/>
+<text class="p" x="14.0" y="18.0" text-anchor="start">a. File and sand: flatten the ridges and taper the step down to the cane</text>
+<rect class="cane" x="70.00" y="66.00" width="320.00" height="68.00"/>
+<rect class="cloth" x="190.00" y="46.00" width="200.00" height="20.00"/>
+<rect class="cloth" x="190.00" y="134.00" width="200.00" height="20.00"/>
+<polygon class="bg" points="190.0,66.0 240.0,46.0 190.0,46.0"/>
+<line class="mark" x1="190.0" y1="66.0" x2="240.0" y2="46.0"/>
+<polygon class="bg" points="190.0,134.0 240.0,154.0 190.0,154.0"/>
+<line class="mark" x1="190.0" y1="134.0" x2="240.0" y2="154.0"/>
+<text class="n" x="410.0" y="64.0" text-anchor="start">this is the glued end of the female</text>
+<text class="p" x="14.0" y="198.0" text-anchor="start">b. A coat of epoxy, lapping just onto the cane</text>
+<rect class="cane" x="70.00" y="246.00" width="320.00" height="68.00"/>
+<polygon class="cloth" points="190.0,246.0 240.0,226.0 390.0,226.0 390.0,246.0"/>
+<polygon class="cloth" points="190.0,314.0 240.0,334.0 390.0,334.0 390.0,314.0"/>
+<polygon class="epoxy" points="165.0,246.0 240.0,221.0 390.0,221.0 390.0,226.0 240.0,226.0 190.0,246.0"/>
+<polygon class="epoxy" points="165.0,314.0 240.0,339.0 390.0,339.0 390.0,334.0 240.0,334.0 190.0,314.0"/>
+<text class="p" x="14.0" y="378.0" text-anchor="start">c. Wrap with thread from the cane up onto the ferrule</text>
+<rect class="cane" x="70.00" y="426.00" width="320.00" height="68.00"/>
+<polygon class="cloth" points="190.0,426.0 240.0,406.0 390.0,406.0 390.0,426.0"/>
+<polygon class="cloth" points="190.0,494.0 240.0,514.0 390.0,514.0 390.0,494.0"/>
+<line class="thread" x1="160.0" y1="424.0" x2="163.0" y2="496.0"/>
+<line class="thread" x1="164.5" y1="424.0" x2="167.5" y2="496.0"/>
+<line class="thread" x1="169.0" y1="424.0" x2="172.0" y2="496.0"/>
+<line class="thread" x1="173.5" y1="424.0" x2="176.5" y2="496.0"/>
+<line class="thread" x1="178.0" y1="424.0" x2="181.0" y2="496.0"/>
+<line class="thread" x1="182.5" y1="424.0" x2="185.5" y2="496.0"/>
+<line class="thread" x1="187.0" y1="424.0" x2="190.0" y2="496.0"/>
+<line class="thread" x1="191.5" y1="423.3" x2="194.5" y2="496.7"/>
+<line class="thread" x1="196.0" y1="421.4" x2="199.0" y2="498.6"/>
+<line class="thread" x1="200.5" y1="419.4" x2="203.5" y2="500.6"/>
+<line class="thread" x1="205.0" y1="417.4" x2="208.0" y2="502.6"/>
+<line class="thread" x1="209.5" y1="415.4" x2="212.5" y2="504.6"/>
+<line class="thread" x1="214.0" y1="413.4" x2="217.0" y2="506.6"/>
+<line class="thread" x1="218.5" y1="411.5" x2="221.5" y2="508.5"/>
+<line class="thread" x1="223.0" y1="409.5" x2="226.0" y2="510.5"/>
+<line class="thread" x1="227.5" y1="407.5" x2="230.5" y2="512.5"/>
+<line class="thread" x1="232.0" y1="405.5" x2="235.0" y2="514.5"/>
+<line class="thread" x1="236.5" y1="403.5" x2="239.5" y2="516.5"/>
+<line class="thread" x1="241.0" y1="402.0" x2="244.0" y2="518.0"/>
+<line class="thread" x1="245.5" y1="402.0" x2="248.5" y2="518.0"/>
+<line class="thread" x1="250.0" y1="402.0" x2="253.0" y2="518.0"/>
+<line class="thread" x1="254.5" y1="402.0" x2="257.5" y2="518.0"/>
+<line class="thread" x1="259.0" y1="402.0" x2="262.0" y2="518.0"/>
+<line class="thread" x1="263.5" y1="402.0" x2="266.5" y2="518.0"/>
+<line class="thread" x1="268.0" y1="402.0" x2="271.0" y2="518.0"/>
+<line class="thread" x1="272.5" y1="402.0" x2="275.5" y2="518.0"/>
+<line class="thread" x1="277.0" y1="402.0" x2="280.0" y2="518.0"/>
+<line class="thread" x1="281.5" y1="402.0" x2="284.5" y2="518.0"/>
+<line class="thread" x1="286.0" y1="402.0" x2="289.0" y2="518.0"/>
+<line class="thread" x1="290.5" y1="402.0" x2="293.5" y2="518.0"/>
+<line class="thread" x1="295.0" y1="402.0" x2="298.0" y2="518.0"/>
+<line class="thread" x1="299.5" y1="402.0" x2="302.5" y2="518.0"/>
+<line class="thread" x1="304.0" y1="402.0" x2="307.0" y2="518.0"/>
+<line class="thread" x1="308.5" y1="402.0" x2="311.5" y2="518.0"/>
+<line class="thread" x1="313.0" y1="402.0" x2="316.0" y2="518.0"/>
+<line class="thread" x1="317.5" y1="402.0" x2="320.5" y2="518.0"/>
+<line class="thread" x1="322.0" y1="402.0" x2="325.0" y2="518.0"/>
+<line class="thread" x1="326.5" y1="402.0" x2="329.5" y2="518.0"/>
+<line class="thread" x1="331.0" y1="402.0" x2="334.0" y2="518.0"/>
+<line class="thread" x1="335.5" y1="402.0" x2="338.5" y2="518.0"/>
+<line class="thread" x1="340.0" y1="402.0" x2="343.0" y2="518.0"/>
+<line class="thread" x1="344.5" y1="402.0" x2="347.5" y2="518.0"/>
+<line class="thread" x1="349.0" y1="402.0" x2="352.0" y2="518.0"/>
+<line class="thread" x1="353.5" y1="402.0" x2="356.5" y2="518.0"/>
+<line class="thread" x1="358.0" y1="402.0" x2="361.0" y2="518.0"/>
+<line class="thread" x1="362.5" y1="402.0" x2="365.5" y2="518.0"/>
+<line class="thread" x1="367.0" y1="402.0" x2="370.0" y2="518.0"/>
+<line class="thread" x1="371.5" y1="402.0" x2="374.5" y2="518.0"/>
+<line class="thread" x1="376.0" y1="402.0" x2="379.0" y2="518.0"/>
+</svg>
