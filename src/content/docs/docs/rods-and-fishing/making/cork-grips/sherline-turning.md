@@ -19,6 +19,14 @@ For a Sherline 4400 (17″ between centres). Planned, not yet tried.
 
 Measure your chuck and live-centre projection. If the total runs long, push the mandrel further into the spindle bore. The 8″-bed 4000 is too short for a full fly grip this way.
 
+## The 11″ spey fore grip
+
+It fits the 4400, barely. The grip with a washer and nut at each end is 11.57″, and about 12″ is left past the chuck after the chuck and live centre (both lengths est.). On the 15″ [glue-up rod](/docs/rods-and-fishing/making/cork-grips/gluing-jig/), push the other 3″ or more back into the spindle bore, with the chuck gripping next to the headstock-end nut. Measure your chuck and centre first: there is only about 0.4″ to spare.
+
+- The mandrel to use is that ¼-20 threaded rod, with the grip still on it and the ¼″ bore unreamed. Ream to fit the blank afterwards. The printed [cork turning mandrel](/docs/rods-and-fishing/making/printable-rod-tools/#cork-turning-mandrel) is for a 7″ grip and is too short.
+- A reamed-bore mandrel for this grip would need over 11″ of taper plus a nose and a chuck end. None is designed.
+- A ¼″ rod over 12″ is springy: a 1 lb push at the middle bends it about 0.02″ if the cork adds no stiffness (est.). Sand with light passes and check the middle diameters last.
+
 ## What to use
 
 | Item | Sherline P/N |

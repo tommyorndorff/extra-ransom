@@ -15,12 +15,14 @@ The rod is plain ¼-20 threaded rod, so the same nuts, knobs and washers fit the
 
 | Qty | Part | Note |
 |---|---|---|
-| 1 | ¼-20 threaded rod (steel or stainless), 12″ | centre-drill one end for the live centre |
+| 1 | ¼-20 threaded rod (steel or stainless), 12″; **15″ or longer for the 11″ spey fore grip** | centre-drill one end for the live centre |
 | 2 | [Platen (STL)](/static/rod-tools-3d/cork_glue_platen.stl) | 1¾″ dia × ½″; small enough to clear the Sherline carriage |
 | 2 | [V saddle (STL)](/static/rod-tools-3d/cork_glue_saddle.stl) | holds 1¼″ rings in line with the rod while the glue is wet; print on its side |
 | 1 | compression spring, about 1½″, slides on the rod | rate not specified or tested |
 | 2 | ¼-20 nuts, plus washers | or the printed ¼-20 knobs from the cork press |
 | | paste wax, waterproof wood glue | Titebond II and III are the usual picks |
+
+**The 11″ [spey fore grip](/docs/rods-and-fishing/making/cork-grips/templates/) does not fit a 12″ rod.** With platens, spring, washers and nut as drawn it needs 14.85″ (derived), so use at least 15″ (cut from a 24″ length). The spey rear grip (8.6″) and fighting butt (5.35″) fit the 12″ rod. The rear grip's knob uses [1½″ rings](/docs/rods-and-fishing/making/cork-grips/templates/), which the platens cover but the saddles are not drawn for.
 
 Generator: `public/static/rod-tools-3d/generate_cork_grip_stls.py`.
 

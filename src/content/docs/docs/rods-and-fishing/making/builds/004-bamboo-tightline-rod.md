@@ -84,7 +84,7 @@ strip: at 50–70″ the wall must stay under about 0.029–0.038″, and at
 ## Hardware
 
 - **Reel seat:** down-locking, at the very end of the butt (114–120″), with
-  a 1–1.5″ cork fighting butt. The reel sits as far back as it can to
+  a 1–1.5″ cork fighting butt ([1½″ template](/docs/rods-and-fishing/making/cork-grips/templates/#fighting-butt-1), (est.)). The reel sits as far back as it can to
   counterbalance 10′ of cane **(prototype)**.
 - **Guides:** 12–13 single-foot, light-wire guides (titanium or fine-wire),
   with the first within 3.5″ of the tip-top and a small stripper 22–24″

@@ -42,6 +42,32 @@ SHAPES = {
     },
 }
 
+# Trout spey grips (Rod 006) and a single-hand fighting butt (Rod 004). Kept out
+# of SHAPES: the sanding blocks and caliper iterate SHAPES, and an 11 in grip
+# fits neither a 9 in paper strip nor a 220 mm bed.
+SPEY_SHAPES = {
+    "spey-fore": {
+        "name": "Trout spey fore grip", "length": 11.0,
+        "points": [(0, 0.720), (0.15, 1.000), (0.55, 1.050), (1, 1.130)],
+        "source": "diameters: Pacific Bay 11.5 in switch drawing; positions and 11 in length (est.)",
+        "ends": ("FRONT (winding check)", "REAR (reel seat)"),
+    },
+    "spey-rear": {
+        "name": "Trout spey rear grip with knob", "length": 4.75,
+        "points": [(0, 1.000), (0.55, 1.030), (0.90, 1.350), (1, 1.200)],
+        "source": "1.00 front, 1.35 knob: Pacific Bay; positions, waist and end (est.)",
+        "ends": ("FRONT (reel seat)", "REAR (knob)"),
+    },
+    "fighting-butt": {
+        "name": "Fighting butt", "length": 1.5,
+        "points": [(0, 0.900), (0.65, 1.200), (1, 1.050)],
+        "source": "all diameters and positions (est.); no published drawing used",
+        "ends": ("FRONT (reel seat)", "REAR (butt)"),
+    },
+}
+KNOB_RING_OD = 1.5               # the rear grip's knob is fatter than a 1-1/4 in ring
+SPEY_ROD_L = 15.0                # shortest 1/4-20 rod (whole inches) for the fore grip
+
 # gluing / turning hardware (chosen)
 ROD_D, ROD_L, ROD_THREAD = 0.25, 12.0, 12.0   # 1/4-20 threaded rod, threaded its whole length
 PLATEN_D, PLATEN_T = 1.75, 0.5
@@ -101,12 +127,16 @@ def write(name, content):
 
 
 def template(key):
-    """One letter-width sheet: full outline with diameters, then a cut-out gauge."""
-    sh = SHAPES[key]
+    """Full outline with diameters, then a cut-out gauge."""
+    spey = key in SPEY_SHAPES
+    sh = SPEY_SHAPES[key] if spey else SHAPES[key]
     L, prof = sh["length"], profile(sh)
-    W = 7.8
+    W = max(7.8, L + 0.9) if spey else 7.8
     ox = (W - L) / 2 * S
-    d = Drawing(int(W * S), int(5.0 * S), ox, 1.55 * S, s=S)
+    # fatter grips push the labels and the gauge down; zero for SHAPES
+    bump = max(0, max(v for _, v in prof) / 2 - 0.55) if spey else 0
+    deeper = 0.1 if spey else 0
+    d = Drawing(int(W * S), int((5.0 + bump + deeper) * S), ox, (1.55 + bump) * S, s=S)
     d.text(d.w / 2, 24, f'{sh["name"]}: {frac(L)} long, 1:1 (print at 100%)', "h")
     d.text(d.w / 2, 42, sh["source"], "n")
     d.poly([(x, -v / 2) for x, v in prof] + [(x, v / 2) for x, v in reversed(prof)], "wood")
@@ -114,12 +144,14 @@ def template(key):
     for i, (p, v) in enumerate(sh["points"]):
         x = p * L
         d.line(x, -v / 2 - 0.12, x, v / 2 + 0.12, "dim")
-        d.text(d.x(x), d.y(-0.78), f"⌀{v:.3f}", "t")
-        d.text(d.x(x), d.y(0.82), f"{x:.2f}″", "n")
-    d.text(ox, d.y(1.02), "FRONT (winding check)", "n", "start")
-    d.text(d.x(L), d.y(1.02), "REAR (reel seat)", "n", "end")
+        d.text(d.x(x), d.y(-0.78 - bump), f"⌀{v:.3f}", "t")
+        d.text(d.x(x), d.y(0.82 + bump), f"{x:.2f}″", "n")
+    front, rear = sh.get("ends", ("FRONT (winding check)", "REAR (reel seat)"))
+    short = L < 3     # end labels would collide, so they read outward
+    d.text(ox, d.y(1.02 + bump), front, "n", "end" if short else "start")
+    d.text(d.x(L), d.y(1.02 + bump), rear, "n", "start" if short else "end")
     # female half-profile gauge: flat datum edge at the top, cut along the curve
-    top, depth = 1.55, 0.95   # gauge: centre line sits `depth` below its top edge
+    top, depth = 1.55 + bump, 0.95 + deeper   # gauge: centre line sits `depth` below its top edge
     d.poly([(-0.25, top), (L + 0.25, top), (L + 0.25, top + depth), (L, top + depth)]
            + [(x, top + depth - v / 2) for x, v in reversed(prof)]
            + [(0, top + depth), (-0.25, top + depth)], "spacer")
@@ -128,8 +160,9 @@ def template(key):
         d.text(d.x(x), d.y(top + 0.24), f"{x:g}", "n")
     d.text(d.w / 2, d.y(top + depth) + 18,
            "Gauge: glue to card or 1/16″ ply, cut on the curve. Ticks are inches from the front end.", "n")
-    d.line(0, 3.0, 1, 3.0, "floor")
-    d.text(d.x(0.5), d.y(3.0) - 6, "1″ check", "n")
+    bar = 3.0 + bump + deeper
+    d.line(0, bar, 1, bar, "floor")
+    d.text(d.x(0.5), d.y(bar) - 6, "1″ check", "n")
     write(f"{key}-template.svg", svg(d, f'{sh["name"]} cork grip template'))
 
 
@@ -207,6 +240,34 @@ def sherline():
     return tail
 
 
+def rod_needed(length):
+    """Threaded rod used in the glue-up, as drawn in glue_jig()."""
+    return 1.0 + 2 * PLATEN_T + length + 2 * WASHER_T + SPRING_L + NUT_T
+
+def spey():
+    """Templates and hardware checks for the spey grips and fighting butt."""
+    for key, sh in SPEY_SHAPES.items():
+        xs = [p for p, _ in sh["points"]]
+        od = KNOB_RING_OD if key == "spey-rear" else RING_OD
+        assert xs == sorted(xs) and xs[0] == 0 and xs[-1] == 1
+        assert all(BORE + 0.25 < v < od for _, v in profile(sh)), key
+        assert od <= PLATEN_D and od < SHERLINE_CARRIAGE_SWING
+        for p, v in sh["points"]:
+            assert abs(diameter(sh, p * sh["length"]) - v) < 1e-9
+        template(key)
+        print(f'\n{sh["name"]} ({sh["length"]}″), glue-up rod {rod_needed(sh["length"]):.2f}″')
+        print("  " + " | ".join(f"{x:g}: {v:.2f}" for x, v in stations(sh)))
+    fore = SPEY_SHAPES["spey-fore"]["length"]
+    assert rod_needed(fore) > ROD_L, "the page says the 12 in rod is too short"
+    assert rod_needed(fore) <= SPEY_ROD_L
+    assert all(rod_needed(SPEY_SHAPES[k]["length"]) <= ROD_L for k in ("spey-rear", "fighting-butt"))
+    # turning: washer and nut each end, between the chuck face and the live centre
+    stack = fore + 2 * (NUT_T + WASHER_T)
+    room = SHERLINE_CENTERS - CHUCK_PROJ - TAIL_PROJ
+    assert stack <= room, "fore grip does not fit the 4400"
+    print(f"\nFore grip on the 4400: {stack:.2f}″ of {room:g}″ past the chuck; "
+          f"at least {SPEY_ROD_L - room:g}″ of a {SPEY_ROD_L:g}″ rod goes into the spindle")
+
 def main():
     for key, sh in SHAPES.items():
         xs = [p for p, _ in sh["points"]]
@@ -217,6 +278,7 @@ def main():
         template(key)
         print(f'\n{sh["name"]} ({sh["length"]}″)')
         print("  " + " | ".join(f"{x:g}: {v:.2f}" for x, v in stations(sh)))
+    spey()
     comparison()
     glue_jig()
     print(f"\nSherline 4400 length used: {sherline():.2f} of {SHERLINE_CENTERS}")

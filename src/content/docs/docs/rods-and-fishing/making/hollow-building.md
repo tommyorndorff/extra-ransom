@@ -8,8 +8,9 @@ Strategies, and eventually tools and jigs, for hollowing split-cane strips
 before the glue-up: how thin the walls can go, where the cane has to stay
 solid, and how to cut the cavity. It's written for the
 [10′ tightline](/docs/rods-and-fishing/making/builds/004-bamboo-tightline-rod/)
-and the [11′ trout spey](/docs/rods-and-fishing/making/builds/005-bamboo-trout-spey-rod/),
-the two spliced rods that lean on it. The tapers themselves are developed
+and the [11′ trout spey](/docs/rods-and-fishing/making/builds/005-bamboo-trout-spey-rod/)
+(since replaced by a [lighter 10′6″ rod](/docs/rods-and-fishing/making/builds/006-bamboo-2-3wt-trout-spey-rod/)),
+the two spliced rods it was worked out for. The tapers themselves are developed
 in [CaneDNA](https://canedna.extra-ransom.net/), not here.
 
 > **Status: stub.** The wall geometry is worked out; the technique and

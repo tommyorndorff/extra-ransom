@@ -5,6 +5,10 @@ sidebar:
   order: 320
 ---
 
+> **Superseded.** [Rod 006](/docs/rods-and-fishing/making/builds/006-bamboo-2-3wt-trout-spey-rod/),
+> a lighter 2/3 wt, replaces this rod, which won't be built. The page stays as
+> a record of its splice and hollowing working.
+
 An 11′ three-piece, spliced, hollow-built split-cane **trout spey rod**, a
 two-handed rod for a short Skagit head and sink tips. It needs a stout tip
 that can turn over a sink tip, and a butt that bends smoothly under a
