@@ -111,7 +111,7 @@ Coin sizes are the legal or Mint figures ([31 U.S.C. § 5112](https://www.law.co
 
 ## Cork sanding block
 
-[![A Ritz sanding block, the block against the turning cork, and the faces of all four blocks](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20261228)](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20261228)
+[![A Ritz sanding block, the block against the turning cork, and the faces of all four blocks](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20270101)](/static/rod-tools-3d/previews/cork_sanding_block.png?v=20270101)
 
 **For:** sanding a cork grip to shape on the lathe. Designed, not printed or tested yet.
 
@@ -119,7 +119,7 @@ One long face is the outline of the finished grip, with sandpaper stuck to it. P
 
 | Block | Size | Paper, each face | True the cylinder to | Fattest at |
 |---|---|---|---|---|
-| [Ritz](/static/rod-tools-3d/cork_sanding_block_ritz.stl) | 7″ | 1⅛″ × 7″ | 1⅛″ | both ends |
+| [Ritz](/static/rod-tools-3d/cork_sanding_block_ritz.stl?v=20270101) | 7″ | 1⅛″ × 7″ | 1.09″ | front end |
 | [Full wells](/static/rod-tools-3d/cork_sanding_block_full_wells.stl) | 7½″ | 1⅛″ × 7½″ | 1.10″ | rear end |
 | [Snub-nose half wells](/static/rod-tools-3d/cork_sanding_block_snub_nose_half_wells.stl) | 7″ | 1⅛″ × 7″ | 1.06″ | rear end |
 | [Western](/static/rod-tools-3d/cork_sanding_block_western.stl) | 7½″ | 1⅛″ × 7½″ | 1.10″ | rear end |
@@ -135,7 +135,7 @@ Source: [`generate_cork_sanding_block_stls.py`](/static/rod-tools-3d/generate_co
 **Use.**
 
 1. True the cork to a cylinder with the flat back, down to the diameter in the table.
-2. Stop the lathe. Pencil a line round the cork at its fattest point (both ends for a Ritz) and a few more along its length.
+2. Stop the lathe. Pencil a line round the cork at its fattest point and a few more along its length.
 3. Hold the block by the finger grooves with **FRONT** at the front of the grip and the two engraved lines at the ends of the cork.
 4. Start the lathe at roughing speed and push the block straight at the grip with light, even pressure. Don't slide it along the cork; that smears the shape. Lift it off often to clear the dust and let the cork cool.
 5. The cork is cut first where the finished grip is thinnest. Stop when the pencil line at the fattest point just starts to go: the whole face is now touching and the grip is at size.

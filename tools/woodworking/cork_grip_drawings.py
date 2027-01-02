@@ -22,8 +22,8 @@ RING_OD, RING_T, BORE = 1.25, 0.5, 0.25
 SHAPES = {
     "ritz": {
         "name": "Ritz", "length": 6.5,
-        "points": [(0, 1.125), (0.62, 0.880), (1, 1.125)],
-        "source": "diameters: one forum post, seen only as a search snippet; positions (est.)",
+        "points": [(0, 1.090), (1, 0.900)],
+        "source": "straight taper; diameters (est.) from a photo, taking the length as 6.5 in",
     },
     "full-wells": {
         "name": "Full wells", "length": 7.0,
