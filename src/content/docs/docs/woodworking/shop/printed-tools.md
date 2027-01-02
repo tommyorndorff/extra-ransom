@@ -263,6 +263,27 @@ A round shelf with a **130 mm, 5 mm deep pocket** in its top that the organizer'
 
 [`sanding_shelf.stl`](/static/woodworking-3d/sanding_shelf.stl) · print 1 · source [`generate_sanding_shelf_stls.py`](/static/woodworking-3d/generate_sanding_shelf_stls.py) (pocket size and depth, rim, floor, plate, gussets and screw positions are named parameters; it checks that the gussets and countersinks clear the pocket and that the mesh is watertight)
 
+## Vacuum nozzle wheels
+
+<img src="/static/woodworking-3d/previews/vac_nozzle_wheels.png" width="320" align="right">
+
+**For:** making a 12″ Ridgid floor nozzle roll on two 608 bearings instead of scraping the floor.
+
+A frame that snaps onto the nozzle's mouth, printed in two halves that overlap in the middle so each fits a 256 mm bed. The idea and the split snap axle come from *Ridgid Vacuum Nozzle Wheels* by [Jimbo70](https://www.printables.com/@Jimbo70) ([archive](https://web.archive.org/web/2024/https://www.printables.com/@Jimbo70)) on Printables, which is one piece for a smaller nozzle. **Status:** test prints confirmed the bearing fit, the end fit, the curve and a shallower 1.4 mm clip. The 1.8 mm clip and the finished halves are not yet proven.
+
+| Feature | Value |
+|---|---|
+| Nozzle it fits | Mouth 12.125″ × 1.75″ inside, 5.7 mm wall, one long side curving in to 1⅞″ outside at mid-length, with a bead around the rim. Measure yours: other Ridgid nozzles differ |
+| Size | 326 × 62.4 mm assembled |
+| Wheels | Two 608 bearings (8 × 22 × 7 mm), 0.5″ in from each end wall, because only 0.25″ is clear inside the mouth at the very ends |
+| Floor clearance | 4 mm under the frame |
+| Clips | Two on each long side, hooking 1.8 mm past the pocket, 5.3 mm above the rim |
+| Joint | 20 mm lap with four locating pegs, glued |
+
+**Print:** flat side down in **PETG**, 5–6 walls, supports on (the axles and the right half's lap tab need them). Print the **curve gauge** and **clip test** first: lay the nozzle on the gauge to check the curve, then snap the clip over the bead a few times and look for whitening at its foot. To assemble, clear the supports, fit the bearings, dry-fit both halves on the nozzle, then glue the lap with the halves clipped on (keep glue off the nozzle).
+
+[`vac_nozzle_wheels_curve_gauge.stl`](/static/woodworking-3d/vac_nozzle_wheels_curve_gauge.stl) and [`vac_nozzle_wheels_clip_test.stl`](/static/woodworking-3d/vac_nozzle_wheels_clip_test.stl) · print 1 each, then [`vac_nozzle_wheels_left.stl`](/static/woodworking-3d/vac_nozzle_wheels_left.stl) and [`vac_nozzle_wheels_right.stl`](/static/woodworking-3d/vac_nozzle_wheels_right.stl) · print 1 each · 2 × 608 bearings, CA or epoxy · source [`generate_vac_nozzle_wheels_stls.py`](/static/woodworking-3d/generate_vac_nozzle_wheels_stls.py) (nozzle size, curve, clip depth and wheel position are named parameters)
+
 ## Drill bit holder
 
 <img src="/static/woodworking-3d/previews/bit_holder_2x.png" width="240" align="right">
