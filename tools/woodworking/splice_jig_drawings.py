@@ -48,8 +48,9 @@ SOLE_W, SOLE_L = 2.5, 6.0       # block plane sole (low-angle 60-1/2 size, schem
 BR_X0, BR_L, BR_T = 1.5, 1.0, 0.75   # hold-down bridge: x start, length along the jig, thickness
 BLOCK_H_TAIL = BELOW + R_TOP    # 1.50
 
-# splices the two rods need (swelled F2F at the splice centre; see the rod pages)
+# splices the rods need (swelled F2F at the splice centre; see the rod pages)
 RODS = [("Rod 004 upper", 0.155), ("Rod 004 lower", 0.265), ("Rod 005 upper", 0.233), ("Rod 005 lower", 0.375),
+        ("Rod 006 upper", 0.206), ("Rod 006 lower", 0.320),
         ("Rod 005 form table, end of lower", 0.388)]
 
 
@@ -92,7 +93,7 @@ def checks():
     assert abs(DROP - 0.5) < 1e-9 and abs(R_TOP - 0.6) < 1e-9 and abs(R_NOSE - 0.1) < 1e-9
     assert F_MAX >= 0.388, "must seat the spey's 0.388 form-table end"
     assert F_MIN <= 0.155 + 1e-9, "must reach the tightline's smallest splice"
-    for F in (F_MIN, 0.155, 0.265, 0.233, 0.375, 0.388, F_MAX):
+    for F in (F_MIN, 0.155, 0.265, 0.233, 0.375, 0.206, 0.320, 0.388, F_MAX):
         assert 0 <= u_sh(F) + 1e-9 and u_end(F) <= L_RAMP + 1e-9, F
         assert abs(u_end(F) - u_sh(F) - bevel_len(F)) < 1e-9
     # the bottom flat of a flat-down hex sits where the V is exactly one side wide; walls touch the section

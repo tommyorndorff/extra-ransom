@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Printed parts for the cork-grip pages: two gluing platens, two V saddles and
-a half-profile gauge per grip shape.
+a half-profile gauge per grip shape (the 11 in spey fore grip's in two pieces).
 
 Requirements:  pip install manifold3d trimesh numpy matplotlib
 Usage:         python3 generate_cork_grip_stls.py   (needs the repo layout)
@@ -45,24 +45,32 @@ def part_saddle():
     return prof.extrude(14.0)
 
 
-def part_gauge(key):
-    sh = G.SHAPES[key]
-    L, depth, end = sh["length"] * IN, 0.95 * IN, 0.25 * IN
-    pts = [(x * IN, depth - v * IN / 2) for x, v in G.profile(sh)]
-    outline = [(-end, 0), (L + end, 0), (L + end, depth), (L, depth)] \
-        + list(reversed(pts)) + [(0, depth), (-end, depth)]
+def part_gauge(sh, span=None, deep_in=0.95):
+    """`span` (inches) cuts one piece of a gauge too long for the bed."""
+    lo, hi = span or (0, sh["length"])
+    L, depth, end = sh["length"] * IN, deep_in * IN, 0.25 * IN
+    a, b = lo * IN, hi * IN
+    left, right = lo == 0, hi == sh["length"]       # which real ends this piece has
+    x0, x1 = (-end if left else a), (L + end if right else b)
+    xs = [lo] + [x for x, _ in G.profile(sh) if lo < x < hi] + [hi]
+    pts = [(x * IN, depth - G.diameter(sh, x) * IN / 2) for x in xs] if span \
+        else [(x * IN, depth - v * IN / 2) for x, v in G.profile(sh)]
+    outline = [(x0, 0), (x1, 0)] + ([(x1, depth), (b, depth)] if right else []) \
+        + list(reversed(pts)) + ([(a, depth), (x0, depth)] if left else [])
     # reverse for counter-clockwise winding
     m = CrossSection([list(reversed(outline))]).extrude(GAUGE_T)
     if m.volume() <= 0:
         m = CrossSection([outline]).extrude(GAUGE_T)
     # hanging eye off the front end, clear of the curve and the notches
-    eye = (-end - EYE_OUT, depth / 2)
+    # (a rear piece carries it off the rear end instead)
+    eye = (-end - EYE_OUT if left else x1 + EYE_OUT, depth / 2)
     lug = CrossSection.circle(EYE_R, SEG).translate(eye) \
-        + CrossSection.square((EYE_OUT + 0.1, 2 * EYE_R)).translate((eye[0], eye[1] - EYE_R))
+        + CrossSection.square((EYE_OUT + 0.1, 2 * EYE_R)).translate(
+            (eye[0] if left else x1 - 0.1, eye[1] - EYE_R))
     m += lug.extrude(GAUGE_T)
     m -= R.cyl_z(GAUGE_T + 2, EYE_D, SEG).translate((*eye, -1))
     # one notch per half inch on the straight edge, from the front end
-    for i in range(int(sh["length"] / 0.5) + 1):
+    for i in range(math.ceil(lo / 0.5), int(hi / 0.5) + 1):
         deep = 4.0 if i % 2 == 0 else 2.0
         m -= R.box(i * 0.5 * IN - 0.4, i * 0.5 * IN + 0.4, -1, deep, -1, GAUGE_T + 1)
     return m
@@ -71,7 +79,14 @@ def part_gauge(key):
 def main():
     parts = {"cork_glue_platen": part_platen(), "cork_glue_saddle": part_saddle()}
     for key in G.SHAPES:
-        parts["cork_gauge_" + key.replace("-", "_")] = part_gauge(key)
+        parts["cork_gauge_" + key.replace("-", "_")] = part_gauge(G.SHAPES[key])
+    for key, sh in G.SPEY_SHAPES.items():
+        name, half = "cork_gauge_" + key.replace("-", "_"), sh["length"] / 2
+        if sh["length"] * IN + 30 <= 220:
+            parts[name] = part_gauge(sh, deep_in=1.05)
+        else:
+            parts[name + "_front"] = part_gauge(sh, (0, half), 1.05)
+            parts[name + "_rear"] = part_gauge(sh, (half, sh["length"]), 1.05)
     for name, m in parts.items():
         import trimesh
         mesh = m.to_mesh()

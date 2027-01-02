@@ -7,8 +7,8 @@ sidebar:
 A **proposed** jig for planing the 24:1 splice bevels on finished hexagonal
 rod sections, which is how a spliced joint replaces a metal ferrule. It is
 for the [10′ tightline](/docs/rods-and-fishing/making/builds/004-bamboo-tightline-rod/)
-and the [11′ trout spey](/docs/rods-and-fishing/making/builds/005-bamboo-trout-spey-rod/),
-whose splices are 3–9″ long. A **hand block plane** rides a fixed 24:1 ramp
+and the [10′6″ trout spey](/docs/rods-and-fishing/making/builds/006-bamboo-2-3wt-trout-spey-rod/),
+whose splices are 3–7″ long. A **hand block plane** rides a fixed 24:1 ramp
 on two jaw tops, and the section lies in a **60° V-groove** between them.
 
 > **Status: drawn, not built.** It started from a machine-drafted prototype
@@ -71,7 +71,7 @@ jaw tops and cuts the section down to the ramp:
 | V at the tail | **0.600″ deep × 0.693″ wide** | 1.5 × the largest section (derived) |
 | V at the nose | 0.100″ deep × 0.115″ wide | the jaw tops have fallen 0.500″ |
 | Ramp | **12″ at 1:24**, 0.500″ drop, 2.386° | prototype's ratio, chosen length |
-| Sections it takes | **F2F 0.14″ to 0.40″** | covers all four splices, and the form table's 0.388″ (derived) |
+| Sections it takes | **F2F 0.14″ to 0.40″** | covers every splice below, and Rod 005's 0.388″ form-table end (derived) |
 | Blunt tip | 0.030″ | prototype: 0.025–0.035″ |
 | Plane | low-angle block plane, sole about 2.5″ × 6″ | bears 0.9″ on each jaw at the tail (derived) |
 | Bridge | ¾ × 1 × 3½″, at 1½″ from the back end | ends 2.5″ behind the ramp start (chosen) |
@@ -92,8 +92,8 @@ bevel to the 0.030″ tip. The bevel length is what the splice needs.
 | 0.40″ | 0.00″ | 8.88″ | **13.88″** | 8.88″ |
 
 The stop line is 24 × (0.570″ − F ÷ 2) from the ramp start, so the lines
-fall 0.6″ apart for every 0.05″ of F **(derived)**. For the four splices
-(swelled F2F from the rod pages):
+fall 0.6″ apart for every 0.05″ of F **(derived)**. For the splices on
+each rod (swelled F2F from the rod pages; Rod 005 has been replaced by 006):
 
 | Splice | F2F | Stop line, from the back end | Bevel | 24 × F2F (rod page) |
 |---|---:|---:|---:|---:|
@@ -101,6 +101,8 @@ fall 0.6″ apart for every 0.05″ of F **(derived)**. For the four splices
 | Rod 004 lower | 0.265″ | 15.50″ | 5.64″ | 6.36″ |
 | Rod 005 upper | 0.233″ | 15.88″ | 4.87″ | 5.59″ |
 | Rod 005 lower | 0.375″ | 14.18″ | 8.28″ | 9.00″ |
+| Rod 006 upper | 0.206″ | 16.21″ | 4.22″ | 4.94″ |
+| Rod 006 lower | 0.320″ | 14.84″ | 6.96″ | 7.68″ |
 
 > **A blunt tip makes the bevel 0.72″ shorter than the rod pages' splice
 > lengths.** Those use 24 × F2F, which assumes a razor feather. With a 0.030″
