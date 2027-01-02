@@ -14,6 +14,7 @@ Everything about building split-cane bamboo fly rods: the process, the tools, th
 - [Morgan Hand Mill Manual](/docs/rods-and-fishing/making/morgan-hand-mill-manual/) — machine and manual reference, re-written
 - [Rod Tapers & Tools](/docs/rods-and-fishing/making/tapers/) — taper libraries and design software
 - [Hollow Building](/docs/rods-and-fishing/making/hollow-building/) — wall geometry, where the cane stays solid, and the tools still to design
+- [Graphite Ferrules](/docs/rods-and-fishing/making/graphite-ferrules/) — carbon ferrules slip-formed on the rod, planned
 - [3D-Printed Rodmaking Tools](/docs/rods-and-fishing/making/printable-rod-tools/) — printable gauges, jigs, presses, and stands
 
 ## Build logs
