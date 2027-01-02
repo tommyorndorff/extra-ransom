@@ -40,6 +40,19 @@ For a different rod size, change `ROD_D` in the drawing script and regenerate.
 
 For an uplocking hooded seat, glue the rear two rings separately and inlet them before adding them, so the thin hood wall is not crushed.
 
+## Wall hanger
+
+[![Printed wall hanger: a slotted arm with a knob seat, two side gussets and a screw plate](/static/rod-tools-3d/previews/cork_jig_hanger.png)](/static/rod-tools-3d/cork_jig_hanger.stl)
+
+Hangs the loaded jig upright while the glue cures. Designed, not printed or tested yet. [`cork_jig_hanger.stl`](/static/rod-tools-3d/cork_jig_hanger.stl), 60 × 72 × 59 mm, holds the rod 35 mm off the wall.
+
+- Print it on its back (as exported), wall face on the bed, no supports. PETG, 4 walls (untested).
+- Fix with two #8 × 1½″ pan-head screws into a stud, or into anchors.
+- Spin a [printed knob](/docs/rods-and-fishing/making/printable-rod-tools/#cork-press) onto the top end of the rod, **nut pocket up**, leaving at least ¼″ of bare rod between it and the clamp stack below.
+- Slide the bare rod into the slot from the front with the knob held just above the arm, then lower the knob into its seat.
+
+Generator: `public/static/rod-tools-3d/generate_cork_jig_hanger_stl.py`.
+
 ## Open questions
 
 - Which spring gives enough pressure without crushing Flor-grade rings. Try it on scrap rings.
