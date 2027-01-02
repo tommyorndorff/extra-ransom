@@ -12,7 +12,7 @@ Templates, published measurements, a gluing jig and a lathe set-up for shaping c
 - [Gluing jig](/docs/rods-and-fishing/making/cork-grips/gluing-jig/): rings on ¼-20 threaded rod with spring take-up
 - [Turning on a Sherline lathe](/docs/rods-and-fishing/making/cork-grips/sherline-turning/): set-up for the 4400 (17″ between centres)
 
-[![The four grip shapes at the same scale](/static/rod-tools/cork-grips/grip-shapes.svg)](/static/rod-tools/cork-grips/grip-shapes.svg)
+[![The four grip shapes at the same scale](/static/rod-tools/cork-grips/grip-shapes.svg?v=20270101)](/static/rod-tools/cork-grips/grip-shapes.svg?v=20270101)
 
 ## Cork
 

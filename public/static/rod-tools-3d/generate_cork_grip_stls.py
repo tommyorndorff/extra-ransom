@@ -24,6 +24,9 @@ ROD_CLEAR = G.ROD_D * IN + 0.4
 RING_R = G.RING_OD * IN / 2
 AXIS_H = 30.0          # rod axis above the bench, saddles
 GAUGE_T = 3.0
+EYE_D = 8.0            # hole for a storage ring
+EYE_R = 8.5            # outside radius of the eye
+EYE_OUT = 5.0          # hole centre beyond the gauge's front end
 
 
 def part_platen():
@@ -52,6 +55,12 @@ def part_gauge(key):
     m = CrossSection([list(reversed(outline))]).extrude(GAUGE_T)
     if m.volume() <= 0:
         m = CrossSection([outline]).extrude(GAUGE_T)
+    # hanging eye off the front end, clear of the curve and the notches
+    eye = (-end - EYE_OUT, depth / 2)
+    lug = CrossSection.circle(EYE_R, SEG).translate(eye) \
+        + CrossSection.square((EYE_OUT + 0.1, 2 * EYE_R)).translate((eye[0], eye[1] - EYE_R))
+    m += lug.extrude(GAUGE_T)
+    m -= R.cyl_z(GAUGE_T + 2, EYE_D, SEG).translate((*eye, -1))
     # one notch per half inch on the straight edge, from the front end
     for i in range(int(sh["length"] / 0.5) + 1):
         deep = 4.0 if i % 2 == 0 else 2.0
