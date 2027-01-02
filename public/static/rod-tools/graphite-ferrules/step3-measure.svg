@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" role="img" aria-label="Step 3: measuring the cloth length">
+<title>Step 3: measuring the cloth length</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .cane{fill:#e2bd84;stroke:#4a3320;stroke-width:1.2}
+  .bore{fill:#fff;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:4 3}
+  .wrap{fill:#a9d8ee;stroke:#2d7fa6;stroke-width:1}
+  .braid{fill:#55504c;stroke:#222;stroke-width:1}
+  .cloth{fill:#777069;stroke:#222;stroke-width:1}
+  .weave{stroke:#bdb7b0;stroke-width:.8}
+  .shrink{fill:none;stroke:#d2691e;stroke-width:2.2}
+  .mask{fill:#f3e2a0;stroke:#9a842c;stroke-width:1}
+  .mark{stroke:#c0271c;stroke-width:2}
+  .move{stroke:#c0271c;stroke-width:2.4;fill:none}
+  .heat{stroke:#d2691e;stroke-width:1.6;fill:none}
+  .epoxy{fill:#f0b429;fill-opacity:.35;stroke:#b07d10;stroke-width:1}
+  .thread{stroke:#8c2f39;stroke-width:1.6}
+  .p{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="m" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M0,0 L8,4 L0,8 z" fill="#c0271c"/></marker></defs><rect class="bg" width="780" height="330"/>
+<text class="p" x="14.0" y="18.0" text-anchor="start">a. Wind masking tape round the male 6 times (two tapes ≈ one cloth)</text>
+<circle class="cane" cx="150" cy="100" r="15"/>
+<polyline fill="none" stroke="#9a842c" stroke-width="3" points="150.0,84.0 154.2,84.3 158.3,85.6 161.9,88.1 164.9,91.4 166.9,95.5 167.8,100.0 167.4,104.7 165.9,109.2 163.2,113.2 159.5,116.4 155.0,118.6 150.0,119.5 144.9,119.1 140.0,117.4 135.6,114.4 132.1,110.3 129.8,105.4 128.8,100.0 129.2,94.4 131.1,89.1 134.4,84.4 138.8,80.6 144.1,78.1 150.0,77.0 156.0,77.5 161.8,79.6 166.9,83.1 170.9,87.9 173.6,93.7 174.8,100.0 174.2,106.5 171.9,112.7 168.1,118.1 163.0,122.4 156.8,125.3 150.0,126.5 143.1,125.9 136.5,123.5 130.6,119.4 126.0,113.8 123.0,107.2 121.8,100.0 122.4,92.6 125.0,85.6 129.4,79.4 135.3,74.5 142.3,71.3 150.0,70.0 157.8,70.7 165.3,73.5 171.8,78.2 177.0,84.4 180.4,91.9 181.8,100.0 180.9,108.3 178.0,116.2 173.1,123.1 166.5,128.5 158.6,132.1 150.0,133.5 141.3,132.6 133.0,129.5 125.7,124.3 120.0,117.3 116.2,109.0 114.8,100.0 115.7,90.8 119.0,82.1 124.5,74.5 131.8,68.5 140.5,64.5 150.0,63.0 159.7,64.0 168.8,67.5 176.8,73.2 183.1,80.9 187.1,90.0 188.8,100.0 187.7,110.1 184.1,119.7 178.0,128.0 170.0,134.6 160.4,138.8 150.0,140.5 139.4,139.4 129.5,135.6 120.7,129.3 113.9,120.8 109.5,110.9 107.8,100.0 108.9,89.0 112.9,78.6 119.5,69.5 128.3,62.4 138.7,57.8 150.0,56.0 161.5,57.2 172.3,61.4 181.7,68.3 189.1,77.4 193.9,88.2 195.8,100.0 194.5,111.9 190.1,123.2 183.0,133.0 173.5,140.6 162.2,145.6 150.0,147.5 137.6,146.2 126.0,141.6 115.8,134.2 107.9,124.3 102.7,112.7 100.8,100.0 102.1,87.2 106.8,75.1 114.6,64.6 124.8,56.3 136.9,51.0 150.0,49.0 163.3,50.5 175.8,55.3 186.7,63.3 195.2,73.9 200.7,86.4 202.8,100.0 201.2,113.7 196.2,126.7 187.9,137.9 177.0,146.7 164.0,152.4 150.0,154.5 135.8,152.9 122.5,147.7 110.8,139.2 101.8,127.8 95.9,114.5 93.8,100.0 95.4,85.4 100.8,71.6 109.6,59.6 121.3,50.3 135.1,44.3 150.0,42.0"/>
+<text class="n" x="250.0" y="104.0" text-anchor="start">end view</text>
+<text class="p" x="14.0" y="198.0" text-anchor="start">b. Unwind it and measure: that is the cloth length</text>
+<rect class="mask" x="60" y="230" width="648" height="14"/>
+<line class="ext" x1="60" y1="244" x2="60" y2="272"/>
+<line class="ext" x1="708" y1="244" x2="708" y2="272"/>
+<line class="dim" x1="60" y1="266" x2="708" y2="266" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="383.8" y="288.0" text-anchor="middle">9¼″ on this rod: the long side of the pattern below</text>
+</svg>
