@@ -76,7 +76,7 @@ def joint(out):
     d = Drawing(760, 260, 60, 70, s=90)
     rod, male_t, fem_t = 0.42, 0.07, 0.10
     y0, y1 = 0.35, 0.35 + rod
-    end = SOCKET + MALE                                    # male's inner end
+    end = SLIDE + SOCKET                                   # female's upper end
     d.rect(-0.4, y0, MALE, y1, "leg")                      # lower (butt) section
     d.rect(0, y0 - male_t, MALE, y0, "pull")               # male sleeve
     d.rect(0, y1, MALE, y1 + male_t, "pull")
@@ -84,7 +84,7 @@ def joint(out):
     for a, b in ((y0 - male_t - fem_t, y0 - male_t), (y1 + male_t, y1 + male_t + fem_t)):
         d.rect(0, a, end, b, "spacer")                     # female
     d.dim_h(0, MALE, 40, f"male {frac(MALE)}", pyo=d.y(y0 - male_t - fem_t))
-    d.dim_h(MALE, end, 40, f"glued on {frac(SOCKET)}", pyo=d.y(y0 - male_t - fem_t))
+    d.dim_h(SLIDE, end, 40, f"glued on {frac(SOCKET)}", pyo=d.y(y0 - male_t - fem_t))
     base = d.y(y1 + male_t + fem_t)
     d.leader(d.x(0.6), d.y(y1 + male_t / 2), d.x(0.2), base + 45, "male sleeve, glued to the lower section")
     d.leader(d.x(3.0), base, d.x(3.0), base + 70, "female, glued to the upper section")

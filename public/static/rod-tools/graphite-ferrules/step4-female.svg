@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 1250" width="780" height="1250" role="img" aria-label="Step 4: forming the female over the male">
+<title>Step 4: forming the female over the male</title>
+<style>
+  .bg{fill:#fff}
+  .wood{fill:#ecd2ac;stroke:#4a3320;stroke-width:1.3;stroke-linejoin:round}
+  .leg{fill:#dcb988;stroke:#4a3320;stroke-width:1.3}
+  .face{fill:#f3dfbf;stroke:#4a3320;stroke-width:1.3}
+  .pull{fill:#5a3b26;stroke:#2b1a0f;stroke-width:1}
+  .shelf{fill:#e6c79c;stroke:#4a3320;stroke-width:1.3}
+  .hid{fill:none;stroke:#7a6a5a;stroke-width:1.1;stroke-dasharray:5 3}
+  .spacer{fill:#cfc3b4;stroke:#6b5b4b;stroke-width:1}
+  .floor{stroke:#333;stroke-width:1.6}
+  .dim{stroke:#1f5fa8;stroke-width:1;fill:none}
+  .ext{stroke:#8fb0d8;stroke-width:.8}
+  .t{font:12px 'Helvetica Neue',Arial,sans-serif;fill:#1f3a5f}
+  .n{font:11px 'Helvetica Neue',Arial,sans-serif;fill:#444}
+  .h{font:600 15px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+  </marker>
+</defs>
+<style>
+  .cane{fill:#e2bd84;stroke:#4a3320;stroke-width:1.2}
+  .bore{fill:#fff;stroke:#7a6a5a;stroke-width:1;stroke-dasharray:4 3}
+  .wrap{fill:#a9d8ee;stroke:#2d7fa6;stroke-width:1}
+  .braid{fill:#55504c;stroke:#222;stroke-width:1}
+  .cloth{fill:#777069;stroke:#222;stroke-width:1}
+  .weave{stroke:#bdb7b0;stroke-width:.8}
+  .shrink{fill:none;stroke:#d2691e;stroke-width:2.2}
+  .mask{fill:#f3e2a0;stroke:#9a842c;stroke-width:1}
+  .mark{stroke:#c0271c;stroke-width:2}
+  .move{stroke:#c0271c;stroke-width:2.4;fill:none}
+  .heat{stroke:#d2691e;stroke-width:1.6;fill:none}
+  .epoxy{fill:#f0b429;fill-opacity:.35;stroke:#b07d10;stroke-width:1}
+  .thread{stroke:#8c2f39;stroke-width:1.6}
+  .p{font:600 13px 'Helvetica Neue',Arial,sans-serif;fill:#222}
+</style>
+<defs><marker id="m" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M0,0 L8,4 L0,8 z" fill="#c0271c"/></marker></defs><rect class="bg" width="780" height="1250"/>
+<text class="p" x="14.0" y="18.0" text-anchor="start">a. Build the stub up with masking tape until it is level with the male</text>
+<rect class="cane" x="40.00" y="66.00" width="502.50" height="68.00"/>
+<rect class="braid" x="130.00" y="58.00" width="237.50" height="8.00"/>
+<rect class="braid" x="130.00" y="134.00" width="237.50" height="8.00"/>
+<line class="weave" x1="135.0" y1="66.0" x2="141.0" y2="58.0"/>
+<line class="weave" x1="135.0" y1="142.0" x2="141.0" y2="134.0"/>
+<line class="weave" x1="145.0" y1="66.0" x2="151.0" y2="58.0"/>
+<line class="weave" x1="145.0" y1="142.0" x2="151.0" y2="134.0"/>
+<line class="weave" x1="155.0" y1="66.0" x2="161.0" y2="58.0"/>
+<line class="weave" x1="155.0" y1="142.0" x2="161.0" y2="134.0"/>
+<line class="weave" x1="165.0" y1="66.0" x2="171.0" y2="58.0"/>
+<line class="weave" x1="165.0" y1="142.0" x2="171.0" y2="134.0"/>
+<line class="weave" x1="175.0" y1="66.0" x2="181.0" y2="58.0"/>
+<line class="weave" x1="175.0" y1="142.0" x2="181.0" y2="134.0"/>
+<line class="weave" x1="185.0" y1="66.0" x2="191.0" y2="58.0"/>
+<line class="weave" x1="185.0" y1="142.0" x2="191.0" y2="134.0"/>
+<line class="weave" x1="195.0" y1="66.0" x2="201.0" y2="58.0"/>
+<line class="weave" x1="195.0" y1="142.0" x2="201.0" y2="134.0"/>
+<line class="weave" x1="205.0" y1="66.0" x2="211.0" y2="58.0"/>
+<line class="weave" x1="205.0" y1="142.0" x2="211.0" y2="134.0"/>
+<line class="weave" x1="215.0" y1="66.0" x2="221.0" y2="58.0"/>
+<line class="weave" x1="215.0" y1="142.0" x2="221.0" y2="134.0"/>
+<line class="weave" x1="225.0" y1="66.0" x2="231.0" y2="58.0"/>
+<line class="weave" x1="225.0" y1="142.0" x2="231.0" y2="134.0"/>
+<line class="weave" x1="235.0" y1="66.0" x2="241.0" y2="58.0"/>
+<line class="weave" x1="235.0" y1="142.0" x2="241.0" y2="134.0"/>
+<line class="weave" x1="245.0" y1="66.0" x2="251.0" y2="58.0"/>
+<line class="weave" x1="245.0" y1="142.0" x2="251.0" y2="134.0"/>
+<line class="weave" x1="255.0" y1="66.0" x2="261.0" y2="58.0"/>
+<line class="weave" x1="255.0" y1="142.0" x2="261.0" y2="134.0"/>
+<line class="weave" x1="265.0" y1="66.0" x2="271.0" y2="58.0"/>
+<line class="weave" x1="265.0" y1="142.0" x2="271.0" y2="134.0"/>
+<line class="weave" x1="275.0" y1="66.0" x2="281.0" y2="58.0"/>
+<line class="weave" x1="275.0" y1="142.0" x2="281.0" y2="134.0"/>
+<line class="weave" x1="285.0" y1="66.0" x2="291.0" y2="58.0"/>
+<line class="weave" x1="285.0" y1="142.0" x2="291.0" y2="134.0"/>
+<line class="weave" x1="295.0" y1="66.0" x2="301.0" y2="58.0"/>
+<line class="weave" x1="295.0" y1="142.0" x2="301.0" y2="134.0"/>
+<line class="weave" x1="305.0" y1="66.0" x2="311.0" y2="58.0"/>
+<line class="weave" x1="305.0" y1="142.0" x2="311.0" y2="134.0"/>
+<line class="weave" x1="315.0" y1="66.0" x2="321.0" y2="58.0"/>
+<line class="weave" x1="315.0" y1="142.0" x2="321.0" y2="134.0"/>
+<line class="weave" x1="325.0" y1="66.0" x2="331.0" y2="58.0"/>
+<line class="weave" x1="325.0" y1="142.0" x2="331.0" y2="134.0"/>
+<line class="weave" x1="335.0" y1="66.0" x2="341.0" y2="58.0"/>
+<line class="weave" x1="335.0" y1="142.0" x2="341.0" y2="134.0"/>
+<line class="weave" x1="345.0" y1="66.0" x2="351.0" y2="58.0"/>
+<line class="weave" x1="345.0" y1="142.0" x2="351.0" y2="134.0"/>
+<line class="weave" x1="355.0" y1="66.0" x2="361.0" y2="58.0"/>
+<line class="weave" x1="355.0" y1="142.0" x2="361.0" y2="134.0"/>
+<rect class="mask" x="367.50" y="58.00" width="175.00" height="8.00"/>
+<rect class="mask" x="367.50" y="134.00" width="175.00" height="8.00"/>
+<text class="n" x="557.5" y="64.0" text-anchor="start">no step, or the tube locks on</text>
+<text class="p" x="14.0" y="218.0" text-anchor="start">b. Grease, then one layer of food wrap over male and stub</text>
+<rect class="cane" x="40.00" y="266.00" width="502.50" height="68.00"/>
+<rect class="braid" x="130.00" y="258.00" width="237.50" height="8.00"/>
+<rect class="braid" x="130.00" y="334.00" width="237.50" height="8.00"/>
+<line class="weave" x1="135.0" y1="266.0" x2="141.0" y2="258.0"/>
+<line class="weave" x1="135.0" y1="342.0" x2="141.0" y2="334.0"/>
+<line class="weave" x1="145.0" y1="266.0" x2="151.0" y2="258.0"/>
+<line class="weave" x1="145.0" y1="342.0" x2="151.0" y2="334.0"/>
+<line class="weave" x1="155.0" y1="266.0" x2="161.0" y2="258.0"/>
+<line class="weave" x1="155.0" y1="342.0" x2="161.0" y2="334.0"/>
+<line class="weave" x1="165.0" y1="266.0" x2="171.0" y2="258.0"/>
+<line class="weave" x1="165.0" y1="342.0" x2="171.0" y2="334.0"/>
+<line class="weave" x1="175.0" y1="266.0" x2="181.0" y2="258.0"/>
+<line class="weave" x1="175.0" y1="342.0" x2="181.0" y2="334.0"/>
+<line class="weave" x1="185.0" y1="266.0" x2="191.0" y2="258.0"/>
+<line class="weave" x1="185.0" y1="342.0" x2="191.0" y2="334.0"/>
+<line class="weave" x1="195.0" y1="266.0" x2="201.0" y2="258.0"/>
+<line class="weave" x1="195.0" y1="342.0" x2="201.0" y2="334.0"/>
+<line class="weave" x1="205.0" y1="266.0" x2="211.0" y2="258.0"/>
+<line class="weave" x1="205.0" y1="342.0" x2="211.0" y2="334.0"/>
+<line class="weave" x1="215.0" y1="266.0" x2="221.0" y2="258.0"/>
+<line class="weave" x1="215.0" y1="342.0" x2="221.0" y2="334.0"/>
+<line class="weave" x1="225.0" y1="266.0" x2="231.0" y2="258.0"/>
+<line class="weave" x1="225.0" y1="342.0" x2="231.0" y2="334.0"/>
+<line class="weave" x1="235.0" y1="266.0" x2="241.0" y2="258.0"/>
+<line class="weave" x1="235.0" y1="342.0" x2="241.0" y2="334.0"/>
+<line class="weave" x1="245.0" y1="266.0" x2="251.0" y2="258.0"/>
+<line class="weave" x1="245.0" y1="342.0" x2="251.0" y2="334.0"/>
+<line class="weave" x1="255.0" y1="266.0" x2="261.0" y2="258.0"/>
+<line class="weave" x1="255.0" y1="342.0" x2="261.0" y2="334.0"/>
+<line class="weave" x1="265.0" y1="266.0" x2="271.0" y2="258.0"/>
+<line class="weave" x1="265.0" y1="342.0" x2="271.0" y2="334.0"/>
+<line class="weave" x1="275.0" y1="266.0" x2="281.0" y2="258.0"/>
+<line class="weave" x1="275.0" y1="342.0" x2="281.0" y2="334.0"/>
+<line class="weave" x1="285.0" y1="266.0" x2="291.0" y2="258.0"/>
+<line class="weave" x1="285.0" y1="342.0" x2="291.0" y2="334.0"/>
+<line class="weave" x1="295.0" y1="266.0" x2="301.0" y2="258.0"/>
+<line class="weave" x1="295.0" y1="342.0" x2="301.0" y2="334.0"/>
+<line class="weave" x1="305.0" y1="266.0" x2="311.0" y2="258.0"/>
+<line class="weave" x1="305.0" y1="342.0" x2="311.0" y2="334.0"/>
+<line class="weave" x1="315.0" y1="266.0" x2="321.0" y2="258.0"/>
+<line class="weave" x1="315.0" y1="342.0" x2="321.0" y2="334.0"/>
+<line class="weave" x1="325.0" y1="266.0" x2="331.0" y2="258.0"/>
+<line class="weave" x1="325.0" y1="342.0" x2="331.0" y2="334.0"/>
+<line class="weave" x1="335.0" y1="266.0" x2="341.0" y2="258.0"/>
+<line class="weave" x1="335.0" y1="342.0" x2="341.0" y2="334.0"/>
+<line class="weave" x1="345.0" y1="266.0" x2="351.0" y2="258.0"/>
+<line class="weave" x1="345.0" y1="342.0" x2="351.0" y2="334.0"/>
+<line class="weave" x1="355.0" y1="266.0" x2="361.0" y2="258.0"/>
+<line class="weave" x1="355.0" y1="342.0" x2="361.0" y2="334.0"/>
+<rect class="mask" x="367.50" y="258.00" width="175.00" height="8.00"/>
+<rect class="mask" x="367.50" y="334.00" width="175.00" height="8.00"/>
+<rect class="wrap" x="90.00" y="255.00" width="452.50" height="3.00"/>
+<rect class="wrap" x="90.00" y="342.00" width="452.50" height="3.00"/>
+<text class="p" x="14.0" y="418.0" text-anchor="start">c. Roll the wet cloth on: 6 turns at the joint, thinner at the ends</text>
+<rect class="cane" x="40.00" y="466.00" width="502.50" height="68.00"/>
+<rect class="braid" x="130.00" y="458.00" width="237.50" height="8.00"/>
+<rect class="braid" x="130.00" y="534.00" width="237.50" height="8.00"/>
+<line class="weave" x1="135.0" y1="466.0" x2="141.0" y2="458.0"/>
+<line class="weave" x1="135.0" y1="542.0" x2="141.0" y2="534.0"/>
+<line class="weave" x1="145.0" y1="466.0" x2="151.0" y2="458.0"/>
+<line class="weave" x1="145.0" y1="542.0" x2="151.0" y2="534.0"/>
+<line class="weave" x1="155.0" y1="466.0" x2="161.0" y2="458.0"/>
+<line class="weave" x1="155.0" y1="542.0" x2="161.0" y2="534.0"/>
+<line class="weave" x1="165.0" y1="466.0" x2="171.0" y2="458.0"/>
+<line class="weave" x1="165.0" y1="542.0" x2="171.0" y2="534.0"/>
+<line class="weave" x1="175.0" y1="466.0" x2="181.0" y2="458.0"/>
+<line class="weave" x1="175.0" y1="542.0" x2="181.0" y2="534.0"/>
+<line class="weave" x1="185.0" y1="466.0" x2="191.0" y2="458.0"/>
+<line class="weave" x1="185.0" y1="542.0" x2="191.0" y2="534.0"/>
+<line class="weave" x1="195.0" y1="466.0" x2="201.0" y2="458.0"/>
+<line class="weave" x1="195.0" y1="542.0" x2="201.0" y2="534.0"/>
+<line class="weave" x1="205.0" y1="466.0" x2="211.0" y2="458.0"/>
+<line class="weave" x1="205.0" y1="542.0" x2="211.0" y2="534.0"/>
+<line class="weave" x1="215.0" y1="466.0" x2="221.0" y2="458.0"/>
+<line class="weave" x1="215.0" y1="542.0" x2="221.0" y2="534.0"/>
+<line class="weave" x1="225.0" y1="466.0" x2="231.0" y2="458.0"/>
+<line class="weave" x1="225.0" y1="542.0" x2="231.0" y2="534.0"/>
+<line class="weave" x1="235.0" y1="466.0" x2="241.0" y2="458.0"/>
+<line class="weave" x1="235.0" y1="542.0" x2="241.0" y2="534.0"/>
+<line class="weave" x1="245.0" y1="466.0" x2="251.0" y2="458.0"/>
+<line class="weave" x1="245.0" y1="542.0" x2="251.0" y2="534.0"/>
+<line class="weave" x1="255.0" y1="466.0" x2="261.0" y2="458.0"/>
+<line class="weave" x1="255.0" y1="542.0" x2="261.0" y2="534.0"/>
+<line class="weave" x1="265.0" y1="466.0" x2="271.0" y2="458.0"/>
+<line class="weave" x1="265.0" y1="542.0" x2="271.0" y2="534.0"/>
+<line class="weave" x1="275.0" y1="466.0" x2="281.0" y2="458.0"/>
+<line class="weave" x1="275.0" y1="542.0" x2="281.0" y2="534.0"/>
+<line class="weave" x1="285.0" y1="466.0" x2="291.0" y2="458.0"/>
+<line class="weave" x1="285.0" y1="542.0" x2="291.0" y2="534.0"/>
+<line class="weave" x1="295.0" y1="466.0" x2="301.0" y2="458.0"/>
+<line class="weave" x1="295.0" y1="542.0" x2="301.0" y2="534.0"/>
+<line class="weave" x1="305.0" y1="466.0" x2="311.0" y2="458.0"/>
+<line class="weave" x1="305.0" y1="542.0" x2="311.0" y2="534.0"/>
+<line class="weave" x1="315.0" y1="466.0" x2="321.0" y2="458.0"/>
+<line class="weave" x1="315.0" y1="542.0" x2="321.0" y2="534.0"/>
+<line class="weave" x1="325.0" y1="466.0" x2="331.0" y2="458.0"/>
+<line class="weave" x1="325.0" y1="542.0" x2="331.0" y2="534.0"/>
+<line class="weave" x1="335.0" y1="466.0" x2="341.0" y2="458.0"/>
+<line class="weave" x1="335.0" y1="542.0" x2="341.0" y2="534.0"/>
+<line class="weave" x1="345.0" y1="466.0" x2="351.0" y2="458.0"/>
+<line class="weave" x1="345.0" y1="542.0" x2="351.0" y2="534.0"/>
+<line class="weave" x1="355.0" y1="466.0" x2="361.0" y2="458.0"/>
+<line class="weave" x1="355.0" y1="542.0" x2="361.0" y2="534.0"/>
+<rect class="mask" x="367.50" y="458.00" width="175.00" height="8.00"/>
+<rect class="mask" x="367.50" y="534.00" width="175.00" height="8.00"/>
+<rect class="wrap" x="90.00" y="455.00" width="452.50" height="3.00"/>
+<rect class="wrap" x="90.00" y="542.00" width="452.50" height="3.00"/>
+<polygon class="cloth" points="105.0,455.0 105.0,447.0 267.5,435.0 392.5,435.0 542.5,450.0 542.5,455.0"/>
+<polygon class="cloth" points="105.0,545.0 105.0,553.0 267.5,565.0 392.5,565.0 542.5,550.0 542.5,545.0"/>
+<line class="mark" x1="367.5" y1="572.0" x2="367.5" y2="584.0"/>
+<text class="n" x="367.5" y="600.0" text-anchor="middle">thickest over the joint</text>
+<text class="p" x="14.0" y="638.0" text-anchor="start">d. Shrink tape, forward and back, pulled hard; heat 12 minutes</text>
+<rect class="cane" x="40.00" y="686.00" width="502.50" height="68.00"/>
+<rect class="braid" x="130.00" y="678.00" width="237.50" height="8.00"/>
+<rect class="braid" x="130.00" y="754.00" width="237.50" height="8.00"/>
+<line class="weave" x1="135.0" y1="686.0" x2="141.0" y2="678.0"/>
+<line class="weave" x1="135.0" y1="762.0" x2="141.0" y2="754.0"/>
+<line class="weave" x1="145.0" y1="686.0" x2="151.0" y2="678.0"/>
+<line class="weave" x1="145.0" y1="762.0" x2="151.0" y2="754.0"/>
+<line class="weave" x1="155.0" y1="686.0" x2="161.0" y2="678.0"/>
+<line class="weave" x1="155.0" y1="762.0" x2="161.0" y2="754.0"/>
+<line class="weave" x1="165.0" y1="686.0" x2="171.0" y2="678.0"/>
+<line class="weave" x1="165.0" y1="762.0" x2="171.0" y2="754.0"/>
+<line class="weave" x1="175.0" y1="686.0" x2="181.0" y2="678.0"/>
+<line class="weave" x1="175.0" y1="762.0" x2="181.0" y2="754.0"/>
+<line class="weave" x1="185.0" y1="686.0" x2="191.0" y2="678.0"/>
+<line class="weave" x1="185.0" y1="762.0" x2="191.0" y2="754.0"/>
+<line class="weave" x1="195.0" y1="686.0" x2="201.0" y2="678.0"/>
+<line class="weave" x1="195.0" y1="762.0" x2="201.0" y2="754.0"/>
+<line class="weave" x1="205.0" y1="686.0" x2="211.0" y2="678.0"/>
+<line class="weave" x1="205.0" y1="762.0" x2="211.0" y2="754.0"/>
+<line class="weave" x1="215.0" y1="686.0" x2="221.0" y2="678.0"/>
+<line class="weave" x1="215.0" y1="762.0" x2="221.0" y2="754.0"/>
+<line class="weave" x1="225.0" y1="686.0" x2="231.0" y2="678.0"/>
+<line class="weave" x1="225.0" y1="762.0" x2="231.0" y2="754.0"/>
+<line class="weave" x1="235.0" y1="686.0" x2="241.0" y2="678.0"/>
+<line class="weave" x1="235.0" y1="762.0" x2="241.0" y2="754.0"/>
+<line class="weave" x1="245.0" y1="686.0" x2="251.0" y2="678.0"/>
+<line class="weave" x1="245.0" y1="762.0" x2="251.0" y2="754.0"/>
+<line class="weave" x1="255.0" y1="686.0" x2="261.0" y2="678.0"/>
+<line class="weave" x1="255.0" y1="762.0" x2="261.0" y2="754.0"/>
+<line class="weave" x1="265.0" y1="686.0" x2="271.0" y2="678.0"/>
+<line class="weave" x1="265.0" y1="762.0" x2="271.0" y2="754.0"/>
+<line class="weave" x1="275.0" y1="686.0" x2="281.0" y2="678.0"/>
+<line class="weave" x1="275.0" y1="762.0" x2="281.0" y2="754.0"/>
+<line class="weave" x1="285.0" y1="686.0" x2="291.0" y2="678.0"/>
+<line class="weave" x1="285.0" y1="762.0" x2="291.0" y2="754.0"/>
+<line class="weave" x1="295.0" y1="686.0" x2="301.0" y2="678.0"/>
+<line class="weave" x1="295.0" y1="762.0" x2="301.0" y2="754.0"/>
+<line class="weave" x1="305.0" y1="686.0" x2="311.0" y2="678.0"/>
+<line class="weave" x1="305.0" y1="762.0" x2="311.0" y2="754.0"/>
+<line class="weave" x1="315.0" y1="686.0" x2="321.0" y2="678.0"/>
+<line class="weave" x1="315.0" y1="762.0" x2="321.0" y2="754.0"/>
+<line class="weave" x1="325.0" y1="686.0" x2="331.0" y2="678.0"/>
+<line class="weave" x1="325.0" y1="762.0" x2="331.0" y2="754.0"/>
+<line class="weave" x1="335.0" y1="686.0" x2="341.0" y2="678.0"/>
+<line class="weave" x1="335.0" y1="762.0" x2="341.0" y2="754.0"/>
+<line class="weave" x1="345.0" y1="686.0" x2="351.0" y2="678.0"/>
+<line class="weave" x1="345.0" y1="762.0" x2="351.0" y2="754.0"/>
+<line class="weave" x1="355.0" y1="686.0" x2="361.0" y2="678.0"/>
+<line class="weave" x1="355.0" y1="762.0" x2="361.0" y2="754.0"/>
+<rect class="mask" x="367.50" y="678.00" width="175.00" height="8.00"/>
+<rect class="mask" x="367.50" y="754.00" width="175.00" height="8.00"/>
+<rect class="cloth" x="105.00" y="659.00" width="437.50" height="16.00"/>
+<rect class="cloth" x="105.00" y="765.00" width="437.50" height="16.00"/>
+<line class="shrink" x1="105.0" y1="784.0" x2="127.0" y2="656.0"/>
+<line class="shrink" x1="116.0" y1="784.0" x2="138.0" y2="656.0"/>
+<line class="shrink" x1="127.0" y1="784.0" x2="149.0" y2="656.0"/>
+<line class="shrink" x1="138.0" y1="784.0" x2="160.0" y2="656.0"/>
+<line class="shrink" x1="149.0" y1="784.0" x2="171.0" y2="656.0"/>
+<line class="shrink" x1="160.0" y1="784.0" x2="182.0" y2="656.0"/>
+<line class="shrink" x1="171.0" y1="784.0" x2="193.0" y2="656.0"/>
+<line class="shrink" x1="182.0" y1="784.0" x2="204.0" y2="656.0"/>
+<line class="shrink" x1="193.0" y1="784.0" x2="215.0" y2="656.0"/>
+<line class="shrink" x1="204.0" y1="784.0" x2="226.0" y2="656.0"/>
+<line class="shrink" x1="215.0" y1="784.0" x2="237.0" y2="656.0"/>
+<line class="shrink" x1="226.0" y1="784.0" x2="248.0" y2="656.0"/>
+<line class="shrink" x1="237.0" y1="784.0" x2="259.0" y2="656.0"/>
+<line class="shrink" x1="248.0" y1="784.0" x2="270.0" y2="656.0"/>
+<line class="shrink" x1="259.0" y1="784.0" x2="281.0" y2="656.0"/>
+<line class="shrink" x1="270.0" y1="784.0" x2="292.0" y2="656.0"/>
+<line class="shrink" x1="281.0" y1="784.0" x2="303.0" y2="656.0"/>
+<line class="shrink" x1="292.0" y1="784.0" x2="314.0" y2="656.0"/>
+<line class="shrink" x1="303.0" y1="784.0" x2="325.0" y2="656.0"/>
+<line class="shrink" x1="314.0" y1="784.0" x2="336.0" y2="656.0"/>
+<line class="shrink" x1="325.0" y1="784.0" x2="347.0" y2="656.0"/>
+<line class="shrink" x1="336.0" y1="784.0" x2="358.0" y2="656.0"/>
+<line class="shrink" x1="347.0" y1="784.0" x2="369.0" y2="656.0"/>
+<line class="shrink" x1="358.0" y1="784.0" x2="380.0" y2="656.0"/>
+<line class="shrink" x1="369.0" y1="784.0" x2="391.0" y2="656.0"/>
+<line class="shrink" x1="380.0" y1="784.0" x2="402.0" y2="656.0"/>
+<line class="shrink" x1="391.0" y1="784.0" x2="413.0" y2="656.0"/>
+<line class="shrink" x1="402.0" y1="784.0" x2="424.0" y2="656.0"/>
+<line class="shrink" x1="413.0" y1="784.0" x2="435.0" y2="656.0"/>
+<line class="shrink" x1="424.0" y1="784.0" x2="446.0" y2="656.0"/>
+<line class="shrink" x1="435.0" y1="784.0" x2="457.0" y2="656.0"/>
+<line class="shrink" x1="446.0" y1="784.0" x2="468.0" y2="656.0"/>
+<line class="shrink" x1="457.0" y1="784.0" x2="479.0" y2="656.0"/>
+<line class="shrink" x1="468.0" y1="784.0" x2="490.0" y2="656.0"/>
+<line class="shrink" x1="479.0" y1="784.0" x2="501.0" y2="656.0"/>
+<line class="shrink" x1="490.0" y1="784.0" x2="512.0" y2="656.0"/>
+<line class="shrink" x1="501.0" y1="784.0" x2="523.0" y2="656.0"/>
+<line class="shrink" x1="512.0" y1="784.0" x2="534.0" y2="656.0"/>
+<path class="heat" d="M290.0,807.0 q-6,-7 0,-14 t0,-14"/>
+<path class="heat" d="M308.0,807.0 q-6,-7 0,-14 t0,-14"/>
+<path class="heat" d="M326.0,807.0 q-6,-7 0,-14 t0,-14"/>
+<text class="p" x="14.0" y="858.0" text-anchor="start">e. Strip the tape and slide the female off; clean out wrap and tape</text>
+<rect class="cane" x="40.00" y="906.00" width="502.50" height="68.00"/>
+<rect class="braid" x="130.00" y="898.00" width="237.50" height="8.00"/>
+<rect class="braid" x="130.00" y="974.00" width="237.50" height="8.00"/>
+<line class="weave" x1="135.0" y1="906.0" x2="141.0" y2="898.0"/>
+<line class="weave" x1="135.0" y1="982.0" x2="141.0" y2="974.0"/>
+<line class="weave" x1="145.0" y1="906.0" x2="151.0" y2="898.0"/>
+<line class="weave" x1="145.0" y1="982.0" x2="151.0" y2="974.0"/>
+<line class="weave" x1="155.0" y1="906.0" x2="161.0" y2="898.0"/>
+<line class="weave" x1="155.0" y1="982.0" x2="161.0" y2="974.0"/>
+<line class="weave" x1="165.0" y1="906.0" x2="171.0" y2="898.0"/>
+<line class="weave" x1="165.0" y1="982.0" x2="171.0" y2="974.0"/>
+<line class="weave" x1="175.0" y1="906.0" x2="181.0" y2="898.0"/>
+<line class="weave" x1="175.0" y1="982.0" x2="181.0" y2="974.0"/>
+<line class="weave" x1="185.0" y1="906.0" x2="191.0" y2="898.0"/>
+<line class="weave" x1="185.0" y1="982.0" x2="191.0" y2="974.0"/>
+<line class="weave" x1="195.0" y1="906.0" x2="201.0" y2="898.0"/>
+<line class="weave" x1="195.0" y1="982.0" x2="201.0" y2="974.0"/>
+<line class="weave" x1="205.0" y1="906.0" x2="211.0" y2="898.0"/>
+<line class="weave" x1="205.0" y1="982.0" x2="211.0" y2="974.0"/>
+<line class="weave" x1="215.0" y1="906.0" x2="221.0" y2="898.0"/>
+<line class="weave" x1="215.0" y1="982.0" x2="221.0" y2="974.0"/>
+<line class="weave" x1="225.0" y1="906.0" x2="231.0" y2="898.0"/>
+<line class="weave" x1="225.0" y1="982.0" x2="231.0" y2="974.0"/>
+<line class="weave" x1="235.0" y1="906.0" x2="241.0" y2="898.0"/>
+<line class="weave" x1="235.0" y1="982.0" x2="241.0" y2="974.0"/>
+<line class="weave" x1="245.0" y1="906.0" x2="251.0" y2="898.0"/>
+<line class="weave" x1="245.0" y1="982.0" x2="251.0" y2="974.0"/>
+<line class="weave" x1="255.0" y1="906.0" x2="261.0" y2="898.0"/>
+<line class="weave" x1="255.0" y1="982.0" x2="261.0" y2="974.0"/>
+<line class="weave" x1="265.0" y1="906.0" x2="271.0" y2="898.0"/>
+<line class="weave" x1="265.0" y1="982.0" x2="271.0" y2="974.0"/>
+<line class="weave" x1="275.0" y1="906.0" x2="281.0" y2="898.0"/>
+<line class="weave" x1="275.0" y1="982.0" x2="281.0" y2="974.0"/>
+<line class="weave" x1="285.0" y1="906.0" x2="291.0" y2="898.0"/>
+<line class="weave" x1="285.0" y1="982.0" x2="291.0" y2="974.0"/>
+<line class="weave" x1="295.0" y1="906.0" x2="301.0" y2="898.0"/>
+<line class="weave" x1="295.0" y1="982.0" x2="301.0" y2="974.0"/>
+<line class="weave" x1="305.0" y1="906.0" x2="311.0" y2="898.0"/>
+<line class="weave" x1="305.0" y1="982.0" x2="311.0" y2="974.0"/>
+<line class="weave" x1="315.0" y1="906.0" x2="321.0" y2="898.0"/>
+<line class="weave" x1="315.0" y1="982.0" x2="321.0" y2="974.0"/>
+<line class="weave" x1="325.0" y1="906.0" x2="331.0" y2="898.0"/>
+<line class="weave" x1="325.0" y1="982.0" x2="331.0" y2="974.0"/>
+<line class="weave" x1="335.0" y1="906.0" x2="341.0" y2="898.0"/>
+<line class="weave" x1="335.0" y1="982.0" x2="341.0" y2="974.0"/>
+<line class="weave" x1="345.0" y1="906.0" x2="351.0" y2="898.0"/>
+<line class="weave" x1="345.0" y1="982.0" x2="351.0" y2="974.0"/>
+<line class="weave" x1="355.0" y1="906.0" x2="361.0" y2="898.0"/>
+<line class="weave" x1="355.0" y1="982.0" x2="361.0" y2="974.0"/>
+<rect class="cloth" x="265.00" y="879.00" width="437.50" height="16.00"/>
+<rect class="cloth" x="265.00" y="985.00" width="437.50" height="16.00"/>
+<line class="move" x1="717.5" y1="940.0" x2="762.5" y2="940.0" marker-end="url(#m)"/>
+<text class="n" x="40.0" y="1012.0" text-anchor="start">the male stays on the rod</text>
+<text class="p" x="14.0" y="1078.0" text-anchor="start">f. Saw off the stub, and ⅛″ of the male's end with it</text>
+<rect class="cane" x="40.00" y="1126.00" width="315.00" height="68.00"/>
+<rect class="braid" x="130.00" y="1118.00" width="225.00" height="8.00"/>
+<rect class="braid" x="130.00" y="1194.00" width="225.00" height="8.00"/>
+<line class="weave" x1="135.0" y1="1126.0" x2="141.0" y2="1118.0"/>
+<line class="weave" x1="135.0" y1="1202.0" x2="141.0" y2="1194.0"/>
+<line class="weave" x1="145.0" y1="1126.0" x2="151.0" y2="1118.0"/>
+<line class="weave" x1="145.0" y1="1202.0" x2="151.0" y2="1194.0"/>
+<line class="weave" x1="155.0" y1="1126.0" x2="161.0" y2="1118.0"/>
+<line class="weave" x1="155.0" y1="1202.0" x2="161.0" y2="1194.0"/>
+<line class="weave" x1="165.0" y1="1126.0" x2="171.0" y2="1118.0"/>
+<line class="weave" x1="165.0" y1="1202.0" x2="171.0" y2="1194.0"/>
+<line class="weave" x1="175.0" y1="1126.0" x2="181.0" y2="1118.0"/>
+<line class="weave" x1="175.0" y1="1202.0" x2="181.0" y2="1194.0"/>
+<line class="weave" x1="185.0" y1="1126.0" x2="191.0" y2="1118.0"/>
+<line class="weave" x1="185.0" y1="1202.0" x2="191.0" y2="1194.0"/>
+<line class="weave" x1="195.0" y1="1126.0" x2="201.0" y2="1118.0"/>
+<line class="weave" x1="195.0" y1="1202.0" x2="201.0" y2="1194.0"/>
+<line class="weave" x1="205.0" y1="1126.0" x2="211.0" y2="1118.0"/>
+<line class="weave" x1="205.0" y1="1202.0" x2="211.0" y2="1194.0"/>
+<line class="weave" x1="215.0" y1="1126.0" x2="221.0" y2="1118.0"/>
+<line class="weave" x1="215.0" y1="1202.0" x2="221.0" y2="1194.0"/>
+<line class="weave" x1="225.0" y1="1126.0" x2="231.0" y2="1118.0"/>
+<line class="weave" x1="225.0" y1="1202.0" x2="231.0" y2="1194.0"/>
+<line class="weave" x1="235.0" y1="1126.0" x2="241.0" y2="1118.0"/>
+<line class="weave" x1="235.0" y1="1202.0" x2="241.0" y2="1194.0"/>
+<line class="weave" x1="245.0" y1="1126.0" x2="251.0" y2="1118.0"/>
+<line class="weave" x1="245.0" y1="1202.0" x2="251.0" y2="1194.0"/>
+<line class="weave" x1="255.0" y1="1126.0" x2="261.0" y2="1118.0"/>
+<line class="weave" x1="255.0" y1="1202.0" x2="261.0" y2="1194.0"/>
+<line class="weave" x1="265.0" y1="1126.0" x2="271.0" y2="1118.0"/>
+<line class="weave" x1="265.0" y1="1202.0" x2="271.0" y2="1194.0"/>
+<line class="weave" x1="275.0" y1="1126.0" x2="281.0" y2="1118.0"/>
+<line class="weave" x1="275.0" y1="1202.0" x2="281.0" y2="1194.0"/>
+<line class="weave" x1="285.0" y1="1126.0" x2="291.0" y2="1118.0"/>
+<line class="weave" x1="285.0" y1="1202.0" x2="291.0" y2="1194.0"/>
+<line class="weave" x1="295.0" y1="1126.0" x2="301.0" y2="1118.0"/>
+<line class="weave" x1="295.0" y1="1202.0" x2="301.0" y2="1194.0"/>
+<line class="weave" x1="305.0" y1="1126.0" x2="311.0" y2="1118.0"/>
+<line class="weave" x1="305.0" y1="1202.0" x2="311.0" y2="1194.0"/>
+<line class="weave" x1="315.0" y1="1126.0" x2="321.0" y2="1118.0"/>
+<line class="weave" x1="315.0" y1="1202.0" x2="321.0" y2="1194.0"/>
+<line class="weave" x1="325.0" y1="1126.0" x2="331.0" y2="1118.0"/>
+<line class="weave" x1="325.0" y1="1202.0" x2="331.0" y2="1194.0"/>
+<line class="weave" x1="335.0" y1="1126.0" x2="341.0" y2="1118.0"/>
+<line class="weave" x1="335.0" y1="1202.0" x2="341.0" y2="1194.0"/>
+<line class="weave" x1="345.0" y1="1126.0" x2="351.0" y2="1118.0"/>
+<line class="weave" x1="345.0" y1="1202.0" x2="351.0" y2="1194.0"/>
+<rect class="cane" x="417.50" y="1126.00" width="175.00" height="68.00"/>
+<rect class="braid" x="405.00" y="1118.00" width="12.50" height="8.00"/>
+<rect class="braid" x="405.00" y="1194.00" width="12.50" height="8.00"/>
+<line class="weave" x1="410.0" y1="1126.0" x2="416.0" y2="1118.0"/>
+<line class="weave" x1="410.0" y1="1202.0" x2="416.0" y2="1194.0"/>
+<line class="mark" x1="380.0" y1="1110.0" x2="380.0" y2="1210.0"/>
+<text class="n" x="380.0" y="1228.0" text-anchor="middle">cut</text>
+<line class="ext" x1="130.0" y1="1222.0" x2="130.0" y2="1202.0"/>
+<line class="ext" x1="355.0" y1="1222.0" x2="355.0" y2="1202.0"/>
+<line class="dim" x1="130.0" y1="1222.0" x2="355.0" y2="1222.0" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="t" x="242.5" y="1237.0" text-anchor="middle">finished male 2¼″</text>
+<text class="n" x="607.5" y="1164.0" text-anchor="start">scrap</text>
+</svg>

@@ -13,6 +13,10 @@ keeps the rod's flats lined up.
 > Outdoors), in my own words. Tags: **(video)** said or shown there;
 > **(derived)** worked out here; **(judgment)** my own view, untested.
 
+> **Photos help.** This
+> [Bob Clay 11′ 1/2 7 wt spey rod listing](https://www.spinozarods.com/products/riverwatch-bob-clay-bamboo-spey-rod-11-1-2-7wt)
+> at Spinoza Rods has pictures that make the joint easier to understand.
+
 ## What it is
 
 Clay's ferrule has two carbon parts, built on a five-strip spey rod
@@ -24,7 +28,7 @@ Clay's ferrule has two carbon parts, built on a five-strip spey rod
 - a **female** tube of woven cloth, formed over that male, then glued to the
   upper section.
 
-![Side view of the finished joint](/static/rod-tools/graphite-ferrules/joint.svg)
+![Side view of the finished joint](/static/rod-tools/graphite-ferrules/joint.svg?v=20270101)
 
 Clay credits Ted Barnhart's
 [universal ferrule](https://www.slideshare.net/slideshow/building-a-universal-ferrule-for-bamboo-fly-rod-ldg-a-universal-ferrule-from-composite-material-9614/39107263)
@@ -46,6 +50,21 @@ have to hold two rod sections in line while the epoxy sets **(video)**.
 One maker puts a carbon ferrule at about
 [40% of the weight of nickel silver](https://www.bamboorodmaking.com/Tips-files/Hardware-files/Ferrules-files/Styles.html);
 I found no measured weights.
+
+### The idea in short
+
+The rod is its own mold. Cloth and epoxy wrapped round something take its
+shape, so the ferrule is built on the cane it has to fit:
+
+1. Make a thin carbon **skin** on the lower section. That is the male.
+2. Wrap a thicker carbon **tube** over that skin and on past it, onto a spare
+   length of rod (the stub).
+3. Pull the tube off, cut the stub away, and glue the tube onto the **upper**
+   section, where the stub used to be.
+
+The male then slides into the tube, and fits because the tube was formed on
+it. The figures under [Method](#method) are side views cut through the middle,
+with the thickness of the rod and layers exaggerated.
 
 ## Materials
 
@@ -73,6 +92,8 @@ in a porcelain socket and a sheet-metal baffle above it. It reaches about
 190 °F. Barnhart's slides give 170–180 °F for about 25 minutes. The video
 gives no box dimensions; I'd guess 7–10″ a side.
 
+[![Heat box and holding jig](/static/rod-tools/graphite-ferrules/fixtures.svg?v=20270101)](/static/rod-tools/graphite-ferrules/fixtures.svg?v=20270101)
+
 **Holding jig (video).** A long base with two braced uprights either side of
 the box, and slotted wood clamp blocks with wing nuts, so the rod sticks out
 into the box while you wrap it.
@@ -90,12 +111,16 @@ The sizes are for one butt joint on an 11′ 7/8 wt spey rod **(video)**.
 
 ### 1. Leave the lower section long
 
+[![Butt section with the mark and the stub](/static/rod-tools/graphite-ferrules/step1-long-section.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step1-long-section.svg?v=20270101)
+
 The section should finish at 45½″. Mark it at 45⅝″ (the extra ⅛″ becomes a
 gap at the end of the joint) and leave another 1¾″ of rod past the mark.
 Clay hollows the cane inside the male so that any swelling has somewhere to
 go.
 
 ### 2. Male sleeve
+
+[![Six stages of making the male sleeve](/static/rod-tools/graphite-ferrules/step2-male.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step2-male.svg?v=20270101)
 
 1. Glue three turns of food wrap round the station with rubber cement, as a
    shim and release layer.
@@ -113,6 +138,8 @@ go.
    toward the tip, with no hollows, or the joint won't come apart.
 
 ### 3. Cloth pattern
+
+[![Wrapping tape round the male to find the cloth length](/static/rod-tools/graphite-ferrules/step3-measure.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step3-measure.svg?v=20270101)
 
 Wrap masking tape round the male six times (two thicknesses of tape are
 about one of cloth) and measure the length: here 9¼″ **(video)**. Six turns
@@ -133,6 +160,8 @@ fray. Carbon cloth dulls scissors quickly.
 
 ### 4. Female
 
+[![Six stages of forming the female over the male](/static/rod-tools/graphite-ferrules/step4-female.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step4-female.svg?v=20270101)
+
 1. Build up masking tape on the stub, just past the male, until it is level
    with or slightly above the male (four or five layers). A step there locks
    the tube on.
@@ -151,12 +180,18 @@ fray. Carbon cloth dulls scissors quickly.
 
 ### 5. Glue the female to the upper section
 
-Mix G/flex by weight and coat both surfaces well; push on and off a few times
-so the joint isn't starved. Line up the marks and push until the section
+[![Gluing the female to the tip section, then the assembled joint](/static/rod-tools/graphite-ferrules/step5-glue.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step5-glue.svg?v=20270101)
+
+Mix G/flex by weight and coat both the cane and the inside of the tube. The
+fit is close, so sliding the female on scrapes much of the glue off and can
+leave dry patches (a "starved" joint). Push it on, pull it off, add more
+epoxy and repeat a few times. On the last push, line up the marks and push until the section
 bottoms out. Check the slide length on the male, wipe off the squeeze-out and
 heat for 12 minutes **(video)**.
 
 ### 6. Finish
+
+[![Sanding, coating and wrapping the ferrule](/static/rod-tools/graphite-ferrules/step6-finish.svg?v=20270101)](/static/rod-tools/graphite-ferrules/step6-finish.svg?v=20270101)
 
 File and sand the shrink-tape ridges off each flat, and fair the step from
 carbon to cane so the thread can climb it. Brush on a coat of epoxy that
